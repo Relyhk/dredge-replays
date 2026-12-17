@@ -1,0 +1,124 @@
+G2 | vs C0013 | 2026-12-12 | OTD | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Holdout Settlement, Forest, Generous Ent
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Survivors' Encampment
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Melded Moxite, discard Sneaky Snacker
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Holdout Settlement, Survivors' Encampment, Forest, Molten Gatekeeper, Satyr Wayfinder picks Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Forest, Stinkweed Imp
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Sneaky Snacker attacks (HL-2)
+m2: Glint Hawk, Melded Moxite, discard Melded Moxite
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Malevolent Rumble, Stinkweed Imp, Town Greeter, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Dawnbringer Cleric, Lembas, // hero: Cycle Generous Ent
+[Life H 18 / O 20]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Forest, Scrapwork Mutt, Circle of the Land Druid, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a Eldrazi Spawn token, Haunted Mire, Stinkweed Imp
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Melded Moxite, discard Bojuka Bog, Dispatch
+co: Glint Hawk attacks, Sneaky Snacker attacks (HL-2), Block Glint Hawk with Stinkweed Imp, discard Faerie Macabre, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Stinkweed Imp and Stinkweed Imp
+m2: Ragged Short Spear, discard Rustvale Bridge
+[Life H 16 / O 20]
+--T6--
+uk: 
+dr: Rotten Reunion
+m1: Dread Return, Generous Ent creates a Food token, Holdout Settlement
+[Life H 16 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Kor Skyfisher, Return Melded Moxite to hand, Melded Moxite, discard Sneaky Snacker, // hero: Rotten Reunion, // hero: Rotten Reunion creates a Zombie token, Dispatch
+co: Sneaky Snacker attacks (HL-2)
+[Life H 14 / O 20]
+--T7--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Dread Return, Scrapwork Mutt, Survivors' Encampment, Generous Ent, Malevolent Rumble picks Generous Ent, Malevolent Rumble creates a Eldrazi Spawn token, Scrapwork Mutt, discard Generous Ent, flashback Dread Return, Sac Satyr Wayfinder, Sac token, Sac token, Generous Ent creates a Food token
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wind-Scarred Crag (OL+1), Activate Ragged Short Spear (Equip {3}) targeting Kor Skyfisher
+co: Kor Skyfisher attacks, Block Kor Skyfisher with Generous Ent
+m2: Lightning Bolt, // hero: Activate Food Token
+[Life H 14 / O 21]
+--T8--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement, Lotleth Giant (OL-?)
+[Life H 14 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Pursue the Past, discard Boros Garrison
+co: Sneaky Snacker attacks (HL-2)
+[Life H 12 / O 21]
+--T9--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Lotleth Giant attacks, Block Lotleth Giant with Dawnbringer Cleric
+m2: Khalni Garden, Khalni Garden creates a Plant token, // opp: Activate Melded Moxite, // opp: Melded Moxite creates a Robot token, // opp: Galvanic Blast
+[Life H 12 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Glint Hawk, Activate Ragged Short Spear (Equip {3}) targeting Sneaky Snacker
+co: Sneaky Snacker attacks (HL-2)
+m2: Melded Moxite, discard Prismatic Strands, Great Furnace, // hero: Activate Food Token, // hero: flashback Rotten Reunion, // hero: Rotten Reunion creates a Zombie token
+[Life H 10 / O 21]
+--T10--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Gnaw to the Bone, Ancient Grudge, Dread Return, Molten Gatekeeper, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper, Satyr Wayfinder, Molten Gatekeeper (OL-1), Satyr Wayfinder reveals Town Greeter, Lotleth Giant, Circle of the Land Druid, Town Greeter, flashback Dread Return, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Sac Satyr Wayfinder, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1)
+[Life H 10 / O 19]
+End: Opp concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 2x Circle of the Land Druid, 1x Lotleth Giant, 1x Dread Return, 3x Gnaw to the Bone, 1x Ancient Grudge, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

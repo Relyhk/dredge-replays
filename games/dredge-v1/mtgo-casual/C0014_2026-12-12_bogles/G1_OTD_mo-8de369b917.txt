@@ -1,0 +1,90 @@
+G1 | vs C0014 | 2026-12-12 | OTD | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Survivors' Encampment, Forest, Circle of the Land Druid, Scrapwork Mutt, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Forest, Gladecover Scout
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Molten Gatekeeper
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Abundant Growth, Ethereal Armor
+co: Gladecover Scout attacks (HL-1)
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Holdout Settlement, Generous Ent, Dread Return, Town Greeter, Town Greeter picks Holdout Settlement
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Ancestral Mask
+co: Gladecover Scout attacks, Block Gladecover Scout with Plant Token
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Malevolent Rumble, Malevolent Rumble reveals Wooded Ridgeline, Generous Ent, Survivors' Encampment, Town Greeter, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Circle of the Land Druid, Circle of the Land Druid mills 4: Gnaw to the Bone, Haunted Mire, Circle of the Land Druid, Gnaw to the Bone
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Cartouche of Solidarity, Cartouche of Solidarity creates a Warrior token
+co: Gladecover Scout attacks, Block Gladecover Scout with Circle of the Land Druid, // hero: Return Haunted Mire to hand
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Holdout Settlement, Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Dread Return, Lotleth Giant, Town Greeter
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Gladecover Scout attacks, Block Gladecover Scout with Town Greeter
+[Life H 19 / O 20]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Holdout Settlement, Khalni Garden, Scrapwork Mutt, Satyr Wayfinder picks Forest, Forest
+co: Scrapwork Mutt attacks (OL-2)
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Ancestral Mask
+co: Gladecover Scout attacks, Block Gladecover Scout with Satyr Wayfinder, // hero: flashback Gnaw to the Bone (HL+?)
+[Life H 19 / O 18]
+--T6--
+uk: 
+dr: Gnaw to the Bone
+m1: Molten Gatekeeper, Scrapwork Mutt, Molten Gatekeeper (OL-1), discard Gnaw to the Bone, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+co: Satyr Wayfinder attacks (OL-1)
+[Life H 19 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Malevolent Rumble, Malevolent Rumble reveals Utopia Sprawl, Ash Barrens, Utopia Sprawl, Ethereal Armor, Malevolent Rumble picks Ethereal Armor, Malevolent Rumble creates a Eldrazi Spawn token, Ethereal Armor
+co: Warrior Token attacks (HL-1), Gladecover Scout attacks, Block Gladecover Scout with Plant Token
+[Life H 18 / O 15]
+--T7--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Survivors' Encampment, Molten Gatekeeper, Forest, Stinkweed Imp), flashback Dread Return, Sac Scrapwork Mutt, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1)
+[Life H 18 / O 13]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

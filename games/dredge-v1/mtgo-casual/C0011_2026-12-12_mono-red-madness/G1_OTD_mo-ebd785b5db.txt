@@ -1,0 +1,76 @@
+G1 | vs C0011 | 2026-12-12 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Forest, Circle of the Land Druid, Circle of the Land Druid, Scrapwork Mutt, Scrapwork Mutt, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Generous Ent
+m1: Forest, // opp: Lava Dart
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, discard Mountain, Grab the Prize, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Satyr Wayfinder, Generous Ent, Dread Return, Dread Return
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, discard Sneaky Snacker, Grab the Prize
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Molten Gatekeeper
+m1: Cycle Generous Ent
+co: Satyr Wayfinder attacks (OL-1)
+m2: Forest, Scrapwork Mutt, // opp: Lava Dart, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Dread Return, Gnaw to the Bone, Malevolent Rumble, Satyr Wayfinder)
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Voldaren Epicure (HL-1), Voldaren Epicure creates a Blood token, Underworld Rage-Hound
+co: Sneaky Snacker attacks (HL-2)
+[Life H 17 / O 19]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Stinkweed Imp, Gnaw to the Bone, Lotleth Giant, Circle of the Land Druid, flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Generous Ent creates a Food token
+[Life H 17 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Guttersnipe
+co: Underworld Rage-Hound attacks, Voldaren Epicure attacks (HL-1), Sneaky Snacker attacks (HL-2), Block Underworld Rage-Hound with Generous Ent, discard Vision of Love, Activate Blood Token
+[Life H 14 / O 19]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Stinkweed Imp, Holdout Settlement, Haunted Mire, Town Greeter)
+m1: flashback Gnaw to the Bone (HL+?), // opp: flashback Lava Dart, // opp: Sac Mountain, // opp: Guttersnipe (HL-2), // opp: flashback Lava Dart, // opp: Sac Mountain, // opp: Guttersnipe (HL-2)
+[Life H 10 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Clockwork Percussionist
+[Life H 10 / O 19]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Survivors' Encampment, Town Greeter, Holdout Settlement, Malevolent Rumble)
+m1: flashback Gnaw to the Bone (HL+?)
+[Life H 10 / O 19]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

@@ -1,0 +1,67 @@
+G1 | vs C0009 | 2026-12-12 | OTP | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Forest, Lotleth Giant, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rimewood Falls
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Lotleth Giant, Town Greeter, Khalni Garden, Satyr Wayfinder, Satyr Wayfinder picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Tangled Islet, Candy Trail
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Satyr Wayfinder attacks (OL-1)
+m2: Holdout Settlement, Stinkweed Imp
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Wild Growth, Fertile Ground
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Khalni Garden, Generous Ent, Lotleth Giant, Scrapwork Mutt, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks (OL-1), Satyr Wayfinder attacks (OL-1), Plant Token attacks
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Cycle Lórien Revealed, Ponder, Wild Growth, Activate Candy Trail (OL+3)
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Generous Ent, Dread Return, Satyr Wayfinder, Molten Gatekeeper, Unearth Molten Gatekeeper (haste, exile at EOT)
+co: Molten Gatekeeper attacks (OL-2), Town Greeter attacks (OL-1), Stinkweed Imp attacks (OL-1), Satyr Wayfinder attacks (OL-1)
+m2: flashback Dread Return, Sac Town Greeter, Sac Stinkweed Imp, Sac Satyr Wayfinder, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Ponder, Rimewood Falls, Cycle Vizier of Tumbling Sands, Ponder, Twitch, Brainstorm, Utopia Sprawl, Utopia Sprawl picks blue for Utopia Sprawl, Fertile Ground, Cycle Vizier of Tumbling Sands, Deep Analysis, Cycle Esper Sojourners, Twitch, Deep Analysis, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Lórien Revealed, Fertile Ground
+[Life H 20 / O 13]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

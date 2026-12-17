@@ -1,0 +1,60 @@
+G3 | vs C0014 | 2026-12-12 | OTP | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Generous Ent, Molten Gatekeeper
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest, Cycle Generous Ent
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Town Greeter, Scrapwork Mutt, Molten Gatekeeper, Satyr Wayfinder
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Utopia Sprawl, Utopia Sprawl picks white for Utopia Sprawl, Silhana Ledgewalker
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Town Greeter, Stinkweed Imp, Ray of Revelation, Satyr Wayfinder picks Forest, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Armadillo Cloak
+co: Silhana Ledgewalker attacks (HL-1)
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Generous Ent, Dread Return, Fang Dragon, Stinkweed Imp)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Fang Dragon, Forest, Survivors' Encampment, Stinkweed Imp, Satyr Wayfinder), Survivors' Encampment
+co: Satyr Wayfinder attacks (OL-1), Town Greeter attacks (OL-1)
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Malevolent Rumble, Malevolent Rumble reveals Utopia Sprawl, Forest, Ethereal Armor, Cartouche of Solidarity, Malevolent Rumble picks Ethereal Armor, Malevolent Rumble creates a Eldrazi Spawn token, Ethereal Armor, Utopia Sprawl, Utopia Sprawl picks white for Utopia Sprawl
+co: Silhana Ledgewalker attacks (HL-1), // hero: flashback Ray of Revelation
+[Life H 18 / O 18]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Generous Ent, Dread Return, Lotleth Giant, Molten Gatekeeper)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Khalni Garden, Holdout Settlement, Lotleth Giant, Forest, Ray of Revelation), Forest, Molten Gatekeeper, flashback Dread Return, Sac Scrapwork Mutt, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1), flashback Dread Return, Sac Scrapwork Mutt, Sac Molten Gatekeeper, Sac Lotleth Giant, Lotleth Giant (OL-?)
+[Life H 18 / O 17]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 4x Malevolent Rumble, 3x Rotten Reunion, 3x Circle of the Land Druid, 1x Flaring Pain
+==================

@@ -1,0 +1,89 @@
+G3 | vs L1-M2 | 2026-12-14 | OTD | W
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Forest, Forest, Circle of the Land Druid, Scrapwork Mutt, Generous Ent, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Goblin Cohort
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Goblin Cohort
+co: Goblin Cohort attacks
+[Life H 18 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Holdout Settlement, Scrapwork Mutt, discard Circle of the Land Druid, // opp: Galvanic Blast, Scrapwork Mutt dies
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Voldaren Epicure, Voldaren Epicure creates a Blood token, Mountain
+co: Goblin Cohort attacks, Goblin Cohort attacks
+[Life H 13 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Town Greeter, Town Greeter mills 4: Generous Ent, Town Greeter, Scrapwork Mutt, Stinkweed Imp, Forest
+[Life H 13 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Clockwork Percussionist
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks, Goblin Cohort attacks, Goblin Cohort attacks, Block Voldaren Epicure with Town Greeter, // hero: Cycle Generous Ent, Voldaren Epicure dies, // hero: Town Greeter dies
+[Life H 8 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return, Holdout Settlement, Malevolent Rumble, Forest, Lotleth Giant)
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Circle of the Land Druid, Khalni Garden, Dread Return, Satyr Wayfinder picks Khalni Garden, Circle of the Land Druid, Circle of the Land Druid mills 4: Generous Ent, Khalni Garden, Fang Dragon, Gnaw to the Bone, // opp: Lightning Bolt
+[Life H 5 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: discard Jackal Familiar, Blood token dies, Activate Blood Token, Clockwork Percussionist
+co: Clockwork Percussionist attacks, Clockwork Percussionist attacks, Goblin Cohort attacks, Goblin Cohort attacks, Block Goblin Cohort with Satyr Wayfinder, Block Goblin Cohort with Circle of the Land Druid, // hero: Return Holdout Settlement to hand, // hero: Circle of the Land Druid dies, // hero: Satyr Wayfinder dies
+[Life H 3 / O 20]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Holdout Settlement, Stinkweed Imp, Survivors' Encampment, Satyr Wayfinder)
+m1: Khalni Garden, Khalni Garden creates a Plant token, flashback Gnaw to the Bone
+[Life H 33 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: Clockwork Percussionist attacks, Clockwork Percussionist attacks, Goblin Cohort attacks, Goblin Cohort attacks
+[Life H 26 / O 20]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Town Greeter, Satyr Wayfinder, Fang Dragon, Khalni Garden)
+m1: Stinkweed Imp, Holdout Settlement, // opp: Clockwork Percussionist dies, // opp: Clockwork Percussionist dies, // opp: Voldaren Epicure dies, Forktail Sweep
+[Life H 26 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Goblin Cohort with Clockwork Percussionist, Goblin Tomb Raider, // hero: Stinkweed Imp dies
+co: Goblin Tomb Raider attacks, Goblin Cohort attacks, Goblin Cohort attacks
+m2: Chain Lightning with Clockwork Percussionist
+[Life H 20 / O 20]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Fang Dragon, Molten Gatekeeper, Molten Gatekeeper, Stinkweed Imp)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Molten Gatekeeper, Malevolent Rumble, Lotleth Giant, Molten Gatekeeper), flashback Dread Return, Sac Scrapwork Mutt (unearthed), Sac Molten Gatekeeper (unearthed), Sac Plant token, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O -3]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 2x Gnaw to the Bone, 2x Ray of Revelation, 1x Flaring Pain
+==================

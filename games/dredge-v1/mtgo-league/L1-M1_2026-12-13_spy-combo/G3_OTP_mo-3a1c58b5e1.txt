@@ -1,0 +1,52 @@
+G3 | vs L1-M1 | 2026-12-13 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Holdout Settlement, Forest, Rotten Reunion, Scrapwork Mutt, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Roost Seek
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Stinkweed Imp
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Town Greeter, Stinkweed Imp, Stinkweed Imp, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Wall of Roots, Saruli Caretaker
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Generous Ent, Satyr Wayfinder, Holdout Settlement, Forest)
+m1: Town Greeter, Town Greeter mills 4: Dread Return, Dread Return, Khalni Garden, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Eldrazi Spawn token dies, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Scrapwork Mutt, Haunted Mire, Satyr Wayfinder, Generous Ent)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Gatecreeper Vine, Forest, Saruli Caretaker, Jaspera Sentinel
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Malevolent Rumble, Town Greeter, Generous Ent, Malevolent Rumble)
+m1: Holdout Settlement, flashback Dread Return, Sac Scrapwork Mutt, Sac Town Greeter, Sac Plant token, Scrapwork Mutt returns to battlefield, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Forest, Molten Gatekeeper, Dread Return, Forest)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Balustrade Spy, Balustrade Spy reveals Nyxborn Hydra, Overgrown Battlement, Winding Way, Balustrade Spy, Saruli Caretaker, Land Grant, Gatecreeper Vine, Faerie Macabre, Land Grant, Generous Ent, flashback Dread Return, Sac Gatecreeper Vine, Sac Balustrade Spy, Sac Jaspera Sentinel, Lotleth Giant returns to battlefield, // hero: Rotten Reunion, // hero: Rotten Reunion creates a Zombie token
+[Life H 20 / O 20]
+End: Opp concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 2x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

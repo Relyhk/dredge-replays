@@ -1,0 +1,136 @@
+G2 | vs L1-M3 | 2026-12-16 | OTD | W
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Survivors' Encampment, Forest, Scrapwork Mutt, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Holdout Settlement
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Molten Gatekeeper, Stinkweed Imp, Forest, Malevolent Rumble), // opp: Brainstorm, // opp: Thought Scour, // opp: Thought Scour mills 2: Thought Scour, Hydroblast
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Brainstorm, Island, Tolarian Terror
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Haunted Mire, Forest, Town Greeter, Generous Ent)
+m1: Survivors' Encampment, Molten Gatekeeper
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snuff Out by paying 4 life, // hero: Molten Gatekeeper dies
+co: Tolarian Terror attacks
+m2: Unexpected Fangs, Island
+[Life H 14 / O 22]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Stinkweed Imp, Holdout Settlement
+[Life H 14 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Ice Tunnel
+[Life H 14 / O 22]
+--T5--
+uk: 
+dr: Rotten Reunion
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Lotleth Giant, Circle of the Land Druid, Khalni Garden, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, // opp: Cycle Lórien Revealed
+[Life H 14 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb, Island, // hero: Plant token dies, // hero: Plant token dies, // hero: Stinkweed Imp is exiled, // hero: Town Greeter is exiled, // hero: Scrapwork Mutt is exiled, Arms of Hadar, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+co: Tolarian Terror attacks
+[Life H 8 / O 28]
+--T6--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Survivors' Encampment, Molten Gatekeeper, Satyr Wayfinder, Holdout Settlement, Stinkweed Imp
+[Life H 8 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: Thought Scour, Thought Scour mills 2: Thought Scour, Island, Island
+[Life H 8 / O 28]
+--T7--
+uk: 
+dr: Khalni Garden
+m1: 
+[Life H 8 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 8 / O 28]
+--T8--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered]
+[Life H 8 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 8 / O 28]
+--T9--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Molten Gatekeeper, Lotleth Giant, Rotten Reunion, Holdout Settlement, Town Greeter picks Holdout Settlement, Holdout Settlement
+[Life H 8 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: Arms of Hadar, // hero: Stinkweed Imp dies, // hero: Town Greeter dies, // hero: Circle of the Land Druid dies, // hero: Return Survivors' Encampment to hand
+co: Tolarian Terror attacks
+[Life H 2 / O 34]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Khalni Garden, Dread Return, Scrapwork Mutt, Scrapwork Mutt)
+m1: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp
+[Life H 2 / O 34]
+--Opp--
+uk: 
+dr: 
+m1: // hero: flashback Rotten Reunion, Spell Pierce, [Rotten Reunion countered]
+[Life H 2 / O 34]
+--T11--
+uk: 
+dr: Scrapwork Mutt
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Rotten Reunion, Circle of the Land Druid, Circle of the Land Druid mills 4: Dread Return, Stinkweed Imp, Lotleth Giant, Town Greeter, Survivors' Encampment, Scrapwork Mutt is exiled
+[Life H 2 / O 34]
+--Opp--
+uk: 
+dr: 
+m1: Lórien Revealed, Ice Tunnel, // hero: flashback Rotten Reunion, // hero: Rotten Reunion creates a Zombie token
+[Life H 2 / O 34]
+--T12--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Stinkweed Imp, Survivors' Encampment, Ancient Grudge, Satyr Wayfinder)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Wooded Ridgeline, Forest, Ancient Grudge, Gnaw to the Bone), Dread Return, // opp: Counterspell, [Dread Return countered], Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, flashback Dread Return, Lotleth Giant returns to battlefield, Return Khalni Garden to hand, Lotleth Giant trigger, Molten Gatekeeper trigger, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger, flashback Dread Return, Lotleth Giant returns to battlefield, Molten Gatekeeper trigger, Lotleth Giant trigger, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger, Molten Gatekeeper trigger
+[Life H 2 / O 34]
+End: Opp concedes T12.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2). Sideboard: 1x Circle of the Land Druid, 1x Dread Return, 1x Lotleth Giant, 2x Ancient Grudge, 2x Gnaw to the Bone, 1x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

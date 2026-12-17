@@ -1,0 +1,69 @@
+G2 | vs C0008 | 2026-12-11 | OTD | L
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Magitek Infantry
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Generous Ent
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Clowning Around, Clowning Around creates a Clown Robot token
+co: Magitek Infantry attacks (HL-1)
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Khalni Garden
+m1: Survivors' Encampment, Ancient Grudge
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Clown Robot Token attacks, Clown Robot Token attacks, Clown Robot Token attacks, Magitek Infantry attacks (HL-1)
+m2: Salt Road Packbeast
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: Town Greeter, Town Greeter mills 4: Lotleth Giant, Gnaw to the Bone, Generous Ent, Circle of the Land Druid, Holdout Settlement
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Thraben Inspector, Thraben Inspector creates a Clue token
+co: Salt Road Packbeast attacks (HL-4), Clown Robot Token attacks, Clown Robot Token attacks, Clown Robot Token attacks, Magitek Infantry attacks, Block Magitek Infantry with Town Greeter
+m2: Ramosian Rally by tap an untapped creature you control, // hero: flashback Ancient Grudge
+[Life H 14 / O 20]
+--T4--
+uk: 
+dr: Satyr Wayfinder
+m1: Khalni Garden, Khalni Garden creates a Plant token, flashback Gnaw to the Bone (HL+?)
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Thraben Inspector attacks (HL-1), Salt Road Packbeast attacks, Clown Robot Token attacks, Clown Robot Token attacks, Clown Robot Token attacks, Magitek Infantry attacks (HL-1), Block Salt Road Packbeast with Plant Token
+m2: Search Party Captain
+[Life H 12 / O 20]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Survivors' Encampment, Dread Return, Fang Dragon
+[Life H 12 / O 20]
+End: Hero concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 3x Circle of the Land Druid, 1x Dread Return, 1x Flaring Pain, 2x Gnaw to the Bone, 3x Rotten Reunion, 1x Stinkweed Imp, 2x Ray of Revelation, 2x Lotleth Giant
+==================

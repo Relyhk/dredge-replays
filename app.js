@@ -6,7 +6,7 @@
   const PH = ['uk', 'dr', 'm1', 'co', 'm2', 'et'];
   const PH_SHORT = { uk: 'UPK', dr: 'DRW', m1: 'M1', co: 'CMB', m2: 'M2', et: 'END' };
 
-  let manifest = null, cards = {}, filt = { deck: 'all', type: 'all', q: '' };
+  let manifest = null, cards = {}, filt = { deck: 'all', type: 'all', pd: 'all', arch: 'all', q: '' };
   let R = null; // current replay {meta, game, steps, i}
 
   // ---------- data ----------
@@ -24,6 +24,9 @@
     };
     row($('#f-deck'), 'deck', decks, manifest.decks);
     row($('#f-type'), 'type', types, manifest.types);
+    row($('#f-pd'), 'pd', ['OTP', 'OTD'], { OTP: 'On the play', OTD: 'On the draw' });
+    const archs = [...new Set(manifest.games.map(g => g.archetype))].sort();
+    $('#f-arch').innerHTML = `<option value="all">All archetypes</option>` + archs.map(a => `<option value="${esc(a)}" ${filt.arch === a ? 'selected' : ''}>${esc(a)}</option>`).join('');
   }
   function rec(games) {
     const w = games.filter(g => g.result === 'W').length, l = games.filter(g => g.result === 'L').length;
@@ -33,7 +36,8 @@
     renderFilters();
     const q = filt.q.toLowerCase();
     const games = manifest.games.filter(g => (filt.deck === 'all' || g.deck === filt.deck) && (filt.type === 'all' || g.type === filt.type) &&
-      (!q || (g.opponent + ' ' + g.archetype + ' ' + g.match).toLowerCase().includes(q)));
+      (filt.pd === 'all' || g.playDraw === filt.pd) && (filt.arch === 'all' || g.archetype === filt.arch) &&
+      (!q || (g.opponent + ' ' + g.code + ' ' + g.archetype + ' ' + g.match).toLowerCase().includes(q)));
     $('#lib-count').textContent = `${games.length} games`;
     const groups = new Map();
     for (const g of games) {
@@ -54,7 +58,8 @@
         const g0 = gs[0];
         const w = gs.filter(g => g.result === 'W').length, l = gs.filter(g => g.result === 'L').length;
         const mres = w > l ? 'W' : l > w ? 'L' : '';
-        const who = g0.opponent ? `${esc(g0.archetype)} <span class="meta">(${esc(g0.opponent)})</span>` : esc(g0.archetype);
+        const who = (g0.code ? `<span class="code">${esc(g0.code)}</span> ` : '') + esc(g0.archetype) +
+          (g0.opponent && g0.opponent !== g0.code ? ` <span class="meta">(${esc(g0.opponent)})</span>` : '');
         html += `<div class="match"><div class="match-top"><b>${who}</b><span class="res-${mres}">${w}-${l}</span></div>
           <div class="meta">${esc(g0.date)} · ${esc(mk)}</div><div class="games">` +
           gs.map(g => `<a class="gbtn" href="#/g/${g.id}"><span class="r ${g.result}">${g.result || '?'}</span> G${g.game} · ${g.playDraw}${g.endTurn ? ' · T' + g.endTurn : ''}${g.excluded ? ' · excl.' : ''}</a>`).join('') +
@@ -77,8 +82,8 @@
       const { steps } = eng.build(game);
       R = { meta, game, steps, eng, i: 0 };
       $('#scrub').max = steps.length - 1;
-      $('#r-title').innerHTML = `G${meta.game} vs ${esc(meta.archetype)} <span class="res-${meta.result}">${meta.result}</span>`;
-      $('#r-sub').textContent = [meta.deckLabel, meta.typeLabel, meta.playDraw, meta.date, meta.opponent].filter(Boolean).join(' · ');
+      $('#r-title').innerHTML = `${meta.code ? esc(meta.code) + ' ' : ''}G${meta.game} vs ${esc(meta.archetype)} <span class="res-${meta.result}">${meta.result}</span>`;
+      $('#r-sub').textContent = [meta.deckLabel, meta.typeLabel, meta.playDraw, meta.date, meta.opponent !== meta.code ? meta.opponent : ''].filter(Boolean).join(' · ');
     }
     show('replay');
     go(Math.max(0, Math.min(R.steps.length - 1, stepIdx || 0)), true);
@@ -297,6 +302,7 @@
     if (t.id === 'btn-info') { openInfo(); return; }
     if (t.id === 'sheet-close') { closeSheet(); return; }
   });
+  $('#f-arch').addEventListener('change', (e) => { filt.arch = e.target.value; renderLibrary(); });
   $('#f-search').addEventListener('input', (e) => { filt.q = e.target.value; renderLibrary(); });
   $('#scrub').addEventListener('input', (e) => go(parseInt(e.target.value)));
   document.addEventListener('keydown', (e) => {

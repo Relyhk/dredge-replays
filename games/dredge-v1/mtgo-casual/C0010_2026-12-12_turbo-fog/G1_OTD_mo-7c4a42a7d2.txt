@@ -1,0 +1,135 @@
+G1 | vs C0010 | 2026-12-12 | OTD | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Gnaw to the Bone, Survivors' Encampment, Haunted Mire, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Thornwood Falls (OL+1)
+[Life H 20 / O 21]
+--T1--
+uk: 
+dr: Molten Gatekeeper
+m1: Haunted Mire
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Stinkweed Imp
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Lotleth Giant, Town Greeter, Town Greeter, Malevolent Rumble
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Radiant Fountain (OL+2)
+[Life H 20 / O 23]
+--T3--
+uk: 
+dr: Forest
+m1: Forest
+co: Town Greeter attacks (OL-1)
+m2: Stinkweed Imp, // opp: Behold the Multiverse by paying its foretell cost
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 22]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: 
+co: Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1)
+m2: Circle of the Land Druid, Circle of the Land Druid mills 4: Khalni Garden, Satyr Wayfinder, Molten Gatekeeper, Satyr Wayfinder, Wooded Ridgeline, // opp: Weather the Storm, // opp: Arcane Denial, [Weather the Storm countered]
+[Life H 20 / O 20]
+--Opp--
+uk: Arcane Denial picks the number 2
+dr: 
+m1: Bojuka Bog, Growth Spiral
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Lotleth Giant
+m1: 
+co: Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1)
+m2: Molten Gatekeeper, // opp: Growth Spiral
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Thornwood Falls (OL+1)
+[Life H 20 / O 18]
+--T6--
+uk: 
+dr: Forest
+m1: 
+co: Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1), // opp: Tangle
+m2: Forest, // opp: Weather the Storm, // opp: Arcane Denial, [Weather the Storm countered]
+[Life H 20 / O 13]
+--Opp--
+uk: Arcane Denial picks the number 2
+dr: 
+m1: Simic Growth Chamber, Return Bojuka Bog to hand
+[Life H 20 / O 13]
+--T7--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Paradox Gardens
+[Life H 20 / O 13]
+--T8--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+co: Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1)
+m2: Satyr Wayfinder, Molten Gatekeeper (OL-1), Satyr Wayfinder reveals Survivors' Encampment, Holdout Settlement, Molten Gatekeeper, Malevolent Rumble, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment, Stinkweed Imp, Molten Gatekeeper (OL-1)
+[Life H 20 / O 6]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+[Life H 20 / O 6]
+--T9--
+uk: 
+dr: Dread Return
+m1: 
+co: Stinkweed Imp attacks (OL-1), Satyr Wayfinder attacks (OL-1), Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1), // opp: Moment's Peace
+[Life H 20 / O -1]
+--Opp--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O -1]
+--T10--
+uk: 
+dr: Dread Return
+m1: 
+co: Stinkweed Imp attacks (OL-1), Satyr Wayfinder attacks (OL-1), Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1), // opp: flashback Moment's Peace, // opp: Plunder the Trollshaws, // opp: flashback Plunder the Trollshaws
+[Life H 20 / O -8]
+--Opp--
+uk: 
+dr: 
+m1: Simic Growth Chamber, Return Bojuka Bog to hand, discard Fog, discard Moment's Peace
+[Life H 20 / O -8]
+--T11--
+uk: 
+dr: Generous Ent
+m1: 
+co: Stinkweed Imp attacks (OL-1), Satyr Wayfinder attacks (OL-1), Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1), Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1), // opp: Tangle
+[Life H 20 / O -15]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Molten Gatekeeper, Town Greeter. Bottomed: Stinkweed Imp. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

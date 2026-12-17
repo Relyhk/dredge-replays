@@ -1,0 +1,79 @@
+G1 | vs L1-M4 | 2026-12-16 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Circle of the Land Druid, Circle of the Land Druid, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Drossforge Bridge
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Scrapwork Mutt, Gnaw to the Bone, Wooded Ridgeline, Satyr Wayfinder picks Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Seat of the Synod, Blood Fountain, Blood Fountain creates a Blood token, Thoughtcast
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Town Greeter
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Scrapwork Mutt, Forest, Stinkweed Imp, Stinkweed Imp), Wooded Ridgeline
+co: Satyr Wayfinder attacks
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Refurbished Familiar, // hero: discard Circle of the Land Druid, Ichor Wellspring
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Forest, Stinkweed Imp, Scrapwork Mutt, Town Greeter)
+m1: 
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Refurbished Familiar, // opp: Refurbished Familiar dies, Scrapwork Mutt dies
+m2: Molten Gatekeeper
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, // hero: discard Circle of the Land Druid, Great Furnace, Blood token dies, // hero: Molten Gatekeeper dies, // hero: Satyr Wayfinder dies, // hero: Plant token dies, Ichor Wellspring dies, Ichor Wellspring, Krark-Clan Shaman, Activate Krark-Clan Shaman, Activate Krark-Clan Shaman, Activate Krark-Clan Shaman
+[Life H 20 / O 18]
+--T5--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent, Haunted Mire, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Khalni Garden, Generous Ent, Town Greeter, Generous Ent)
+co: Scrapwork Mutt attacks
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, // hero: Scrapwork Mutt is exiled, Myr Enforcer
+co: Refurbished Familiar attacks
+[Life H 18 / O 16]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Gnaw to the Bone, Molten Gatekeeper, Satyr Wayfinder, Circle of the Land Druid)
+m1: Town Greeter, Town Greeter mills 4: Forest, Malevolent Rumble, Lotleth Giant, Dread Return, Town Greeter picks Forest, Forest, Stinkweed Imp, // opp: Activate Blood Fountain (Return up to two target creature cards from your graveyard to your hand.) targeting Refurbished Familiar and Krark-Clan Shaman
+[Life H 18 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, Blood Fountain dies, // hero: discard Stinkweed Imp
+co: Myr Enforcer attacks, Refurbished Familiar attacks
+m2: Galvanic Blast, Nihil Spellbomb, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 12 / O 16]
+End: Hero concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

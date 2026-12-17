@@ -1,0 +1,118 @@
+G1 | vs C0006 | 2026-12-11 | OTP | L
+--0--
+Mull?: 2
+Hand: Gnaw to the Bone, Holdout Settlement, Forest, Forest, Scrapwork Mutt
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Soul's Attendant
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Molten Gatekeeper, Scrapwork Mutt, Scrapwork Mutt, Khalni Garden)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Soul's Attendant, Mardu Devotee
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Forest
+m1: Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Dread Return, Forest, Malevolent Rumble, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Town Greeter, Town Greeter mills 4: Molten Gatekeeper, Circle of the Land Druid, Forest, Generous Ent
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Cartouche of Solidarity, Cartouche of Solidarity creates a Warrior token
+co: Mardu Devotee attacks, Soul's Attendant attacks (HL-1), Block Mardu Devotee with Scrapwork Mutt
+m2: Search Party Captain
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Survivors' Encampment
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Stinkweed Imp, Town Greeter, Lotleth Giant, Stinkweed Imp), Forest
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks (OL-2), Block Scrapwork Mutt with Warrior Token
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Mardu Devotee, Snow-Covered Plains
+co: Search Party Captain attacks (HL-2), Mardu Devotee attacks (HL-1), Soul's Attendant attacks (HL-1), Soul's Attendant attacks (HL-1)
+[Life H 14 / O 18]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Lotleth Giant, Wooded Ridgeline, Malevolent Rumble, Molten Gatekeeper)
+m1: 
+[Life H 14 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mardu Devotee attacks (HL-1), Search Party Captain attacks (HL-2), Mardu Devotee attacks (HL-1), Soul's Attendant attacks (HL-1), Soul's Attendant attacks (HL-1), Return Mardu Devotee to hand
+m2: Leonardo, Big Brother by paying {W} and returning an unblocked attacking creature you control to its owner's hand with sneak, // hero: Gnaw to the Bone (HL+?), Mardu Devotee, Snow-Covered Plains
+[Life H 8 / O 18]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Khalni Garden, Holdout Settlement)
+m1: Stinkweed Imp
+[Life H 8 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Search Party Captain
+co: Mardu Devotee attacks (HL-1), Leonardo attacks, Big Brother attacks, Mardu Devotee attacks (HL-1), Search Party Captain attacks (HL-2), Soul's Attendant attacks (HL-1), Soul's Attendant attacks (HL-1), Block Leonardo, Big Brother with Stinkweed Imp
+m2: Search Party Captain
+[Life H 2 / O 18]
+--T7--
+uk: 
+dr: Holdout Settlement
+m1: Survivors' Encampment
+[Life H 2 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Hinterland Sanctifier, Unflinching Hortimancer, Hinterland Sanctifier (OL+1), // hero: flashback Gnaw to the Bone (HL+?)
+co: Search Party Captain attacks (HL-2), Search Party Captain attacks (HL-2), Mardu Devotee attacks (HL-1), Mardu Devotee attacks (HL-1), Search Party Captain attacks (HL-2), Soul's Attendant attacks (HL-1), Soul's Attendant attacks (HL-1)
+[Life H -8 / O 19]
+--T8--
+uk: 
+dr: Stinkweed Imp
+m1: Holdout Settlement, Stinkweed Imp
+[Life H -8 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Soul's Attendant, Hinterland Sanctifier (OL+1)
+co: Unflinching Hortimancer attacks (HL-2), Hinterland Sanctifier attacks (HL-1), Search Party Captain attacks (HL-2), Search Party Captain attacks (HL-2), Mardu Devotee attacks (HL-1), Mardu Devotee attacks (HL-1), Search Party Captain attacks (HL-2), Soul's Attendant attacks (HL-1), Soul's Attendant attacks (HL-1), // hero: flashback Gnaw to the Bone (HL+?)
+[Life H -21 / O 20]
+--T9--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Stinkweed Imp, Haunted Mire, Scrapwork Mutt, Dread Return)
+m1: Stinkweed Imp, flashback Gnaw to the Bone (HL+?)
+[Life H -21 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Healer's Hawk, Hinterland Sanctifier (OL+1)
+co: Search Party Captain attacks (HL-2), Search Party Captain attacks (HL-2), Search Party Captain attacks (HL-2), Soul's Attendant attacks (HL-1)
+[Life H -28 / O 21]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Generous Ent, Satyr Wayfinder, Lotleth Giant, Generous Ent)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Circle of the Land Druid, Malevolent Rumble, Town Greeter, Circle of the Land Druid), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Molten Gatekeeper, Satyr Wayfinder, Lotleth Giant, Town Greeter)
+[Life H -28 / O 19]
+End: Hero concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Khalni Garden, Scrapwork Mutt, Dread Return, Dread Return, Molten Gatekeeper, Town Greeter. Mulligan 2 hand: Gnaw to the Bone, Lotleth Giant, Lotleth Giant, Lotleth Giant, Scrapwork Mutt, Molten Gatekeeper, Malevolent Rumble. Bottomed: Dread Return, Dread Return. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

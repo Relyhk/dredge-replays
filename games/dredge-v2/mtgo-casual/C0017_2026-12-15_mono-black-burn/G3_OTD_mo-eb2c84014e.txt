@@ -1,0 +1,73 @@
+G3 | vs C0017 | 2026-12-15 | OTD | W
+--0--
+Mull?: 0
+Hand: Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Nihil Spellbomb
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Khalni Garden
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Cycle Generous Ent, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Witch's Cottage
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Malevolent Rumble, Forest, Fang Dragon, Satyr Wayfinder, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Tyrant's Choice, Bojuka Bog
+[Life H 16 / O 20]
+--T4--
+uk: 
+dr: Gnaw to the Bone
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Fang Dragon, Ancient Grudge, Lotleth Giant, Generous Ent, Khalni Garden, // opp: Nihil Spellbomb dies, // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero, Khalni Garden creates a Plant token
+co: Plant Token attacks, Circle of the Land Druid attacks
+[Life H 16 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Dry Spell, // hero: Circle of the Land Druid leaves the battlefield, // hero: Plant token dies, // hero: Plant token dies, // hero: Satyr Wayfinder leaves the battlefield, Tyrant's Choice
+[Life H 11 / O 18]
+--T5--
+uk: 
+dr: Generous Ent
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Town Greeter, Scrapwork Mutt, Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment
+[Life H 11 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Alms of the Vein, Bump in the Night, // hero: flashback Gnaw to the Bone
+[Life H 5 / O 21]
+--T6--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement
+[Life H 15 / O 21]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Fang Dragon, 1x Death Spark, 4x Masked Vandal, 1x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain
+==================

@@ -1,0 +1,109 @@
+G1 | vs C0002 | 2026-12-09 | OTD | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Survivors' Encampment, Survivors' Encampment, Lotleth Giant, Circle of the Land Druid, Generous Ent, Dread Return
+--Opp--
+O.Mull?: 2
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Nihil Spellbomb
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Dimir Aqueduct, Return Vault of Whispers to hand, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Baleful Strix, Refurbished Familiar, // hero: discard Stinkweed Imp
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Molten Gatekeeper, Town Greeter, Molten Gatekeeper, Satyr Wayfinder)
+m1: Khalni Garden, Khalni Garden creates a Plant token, Circle of the Land Druid, Circle of the Land Druid mills 4: Holdout Settlement, Holdout Settlement, Malevolent Rumble, Scrapwork Mutt
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers
+co: Refurbished Familiar attacks (HL-2), Baleful Strix attacks (HL-1)
+m2: Blood Fountain, Blood Fountain creates a Blood token
+[Life H 17 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Survivors' Encampment, Dread Return, // opp: Metallic Rebuke, [Dread Return countered], // opp: Reckoner's Bargain
+co: Circle of the Land Druid attacks (OL-1)
+[Life H 17 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Blood Fountain, Blood Fountain creates a Blood token, Dimir Aqueduct, Return Vault of Whispers to hand
+co: Refurbished Familiar attacks (HL-2), Baleful Strix attacks (HL-1)
+[Life H 14 / O 19]
+--T5--
+uk: 
+dr: Generous Ent
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Stinkweed Imp, Molten Gatekeeper (OL-1)
+co: Molten Gatekeeper attacks (OL-2), Circle of the Land Druid attacks (OL-1)
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Molten Gatekeeper, Sac Plant token, // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 14 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Pactdoll Terror (HL-1), Seat of the Synod, Pactdoll Terror (HL-1)
+[Life H 12 / O 15]
+--T6--
+uk: 
+dr: Khalni Garden
+m1: Cycle Generous Ent, Forest, Circle of the Land Druid, Circle of the Land Druid mills 4: Dread Return, Gnaw to the Bone, Khalni Garden, Lotleth Giant, Circle of the Land Druid, Circle of the Land Druid mills 4: Wooded Ridgeline, Satyr Wayfinder, Forest, Forest, // opp: Fanatical Offering, // opp: Fanatical Offering creates a Map token, // opp: Pactdoll Terror (HL-1)
+[Life H 11 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Pactdoll Terror (HL-1), discard Mistvault Bridge, Activate Blood Token, Refurbished Familiar, Pactdoll Terror (HL-1), // hero: discard Lotleth Giant
+co: Refurbished Familiar attacks, Baleful Strix attacks, Block Refurbished Familiar with Stinkweed Imp, Block Baleful Strix with Stinkweed Imp, Block Refurbished Familiar with Stinkweed Imp
+m2: Myr Enforcer, Pactdoll Terror (HL-1), Activate Map Token (Target creature you control explores.) targeting Refurbished Familiar
+[Life H 8 / O 15]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Satyr Wayfinder, Molten Gatekeeper, Gnaw to the Bone, Scrapwork Mutt)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Molten Gatekeeper, Stinkweed Imp, Stinkweed Imp, Circle of the Land Druid), flashback Gnaw to the Bone (HL+?)
+[Life H 8 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Myr Enforcer attacks, Refurbished Familiar attacks (HL-2), Pactdoll Terror attacks (HL-3), Baleful Strix attacks (HL-1), Block Myr Enforcer with Circle of the Land Druid, // hero: Return Khalni Garden to hand
+m2: Seat of the Synod, Pactdoll Terror (HL-1)
+[Life H 1 / O 15]
+--T8--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Town Greeter, Gnaw to the Bone, Dread Return, Malevolent Rumble)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper (OL-1), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-2), Stinkweed Imp, Molten Gatekeeper (OL-2)
+co: Molten Gatekeeper attacks (OL-2)
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Molten Gatekeeper, Sac Molten Gatekeeper, Return Forest to hand, Lotleth Giant (OL-?)
+[Life H 1 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 1 / O 8]
+End: Opp concedes T8.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

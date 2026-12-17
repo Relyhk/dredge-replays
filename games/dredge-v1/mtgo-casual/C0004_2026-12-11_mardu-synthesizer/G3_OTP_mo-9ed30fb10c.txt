@@ -1,0 +1,128 @@
+G3 | vs C0004 | 2026-12-11 | OTP | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Ancient Grudge, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Generous Ent
+--Opp--
+O.Mull?: 2
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Ancient Grudge
+m1: Holdout Settlement, Ancient Grudge
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Cycle Generous Ent, Forest, Town Greeter, Town Greeter mills 4: Haunted Mire, Forest, Survivors' Encampment, Town Greeter, Town Greeter picks Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Molten Gatekeeper, Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder picks Forest, Forest
+co: Town Greeter attacks (OL-1)
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Khalni Garden, Molten Gatekeeper, Generous Ent, Malevolent Rumble picks Generous Ent, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment, Stinkweed Imp
+co: Satyr Wayfinder attacks (OL-1), Town Greeter attacks (OL-1), Plant Token attacks
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb, Ancient Den, Glint Hawk
+[Life H 20 / O 17]
+--T6--
+uk: 
+dr: Holdout Settlement
+m1: Survivors' Encampment, Generous Ent, Generous Ent creates a Food token
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Mountain, Experimental Synthesizer, Fanatical Offering with Experimental Synthesizer, Fanatical Offering creates a Map token
+[Life H 20 / O 17]
+--T7--
+uk: 
+dr: Circle of the Land Druid
+m1: Scrapwork Mutt, discard Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT)
+co: Molten Gatekeeper attacks (OL-2), Generous Ent attacks, Stinkweed Imp attacks (OL-1), Eldrazi Spawn Token attacks, Satyr Wayfinder attacks (OL-1), Town Greeter attacks (OL-1), Plant Token attacks, Block Generous Ent with Glint Hawk
+m2: Circle of the Land Druid, Molten Gatekeeper (OL-1)
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Drown in Sorrow, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero, Krark-Clan Shaman
+[Life H 20 / O 11]
+--T8--
+uk: 
+dr: Forest
+m1: 
+co: Generous Ent attacks (OL-5)
+[Life H 20 / O 6]
+--Opp--
+uk: 
+dr: 
+m1: Activate Map Token (Target creature you control explores.) targeting Krark-Clan Shaman, Snow-Covered Plains, Hopeful Eidolon with Bestow
+co: Krark-Clan Shaman attacks (HL-1), // hero: Activate Food Token
+[Life H 19 / O 6]
+--T9--
+uk: 
+dr: Town Greeter
+m1: Forest
+co: Generous Ent attacks (OL-5)
+[Life H 19 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Glint Hawk, Boros Garrison, Return Bojuka Bog to hand
+co: Krark-Clan Shaman attacks (HL-1)
+[Life H 18 / O 1]
+--T10--
+uk: 
+dr: Malevolent Rumble
+m1: Town Greeter, Town Greeter mills 4: Dread Return, Lotleth Giant, Lotleth Giant, Khalni Garden, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token
+co: Generous Ent attacks (OL-5), // opp: Activate Krark-Clan Shaman
+[Life H 18 / O -4]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Captivating Cave, Activate Captivating Cave (Put two +1/+1 counters on target creature.) targeting Krark-Clan Shaman
+co: Glint Hawk attacks (HL-2), Krark-Clan Shaman attacks (HL-1)
+[Life H 15 / O -4]
+--T11--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Town Greeter, Circle of the Land Druid, Scrapwork Mutt, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Town Greeter, Town Greeter mills 4: Stinkweed Imp, Malevolent Rumble, Stinkweed Imp, Generous Ent, Unearth Scrapwork Mutt (haste, exile at EOT), discard Forest, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Satyr Wayfinder, Flaring Pain, Circle of the Land Druid, Holdout Settlement)
+co: Scrapwork Mutt attacks (OL-2), Generous Ent attacks (OL-5), // opp: Activate Krark-Clan Shaman
+[Life H 15 / O -11]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Ancient Grudge, Lotleth Giant, Scrapwork Mutt, Generous Ent, Generous Ent, Malevolent Rumble. Bottomed: Lotleth Giant. Sideboard: 1x Circle of the Land Druid, 1x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Dread Return
+==================

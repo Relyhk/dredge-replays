@@ -1,0 +1,61 @@
+G1 | vs C0013 | 2026-12-12 | OTP | W
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, Circle of the Land Druid, Haunted Mire, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wind-Scarred Crag (OL+1)
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Lotleth Giant, Scrapwork Mutt, Lotleth Giant, Stinkweed Imp
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Glint Hawk
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Forest, Holdout Settlement, Holdout Settlement, Malevolent Rumble picks Forest, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Survivors' Encampment, Molten Gatekeeper, Circle of the Land Druid, Satyr Wayfinder picks Survivors' Encampment
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den
+co: Glint Hawk attacks (HL-2)
+[Life H 18 / O 21]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Malevolent Rumble)
+m1: Survivors' Encampment, Dread Return, Lotleth Giant (OL-?)
+co: Town Greeter attacks (OL-1)
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+[Life H 18 / O 20]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Satyr Wayfinder, Generous Ent, Lotleth Giant, Stinkweed Imp)
+m1: 
+co: Lotleth Giant attacks (OL-6), Satyr Wayfinder attacks (OL-1), Town Greeter attacks, Block Town Greeter with Glint Hawk
+m2: Circle of the Land Druid, Circle of the Land Druid mills 4: Dread Return, Town Greeter, Wooded Ridgeline, Dread Return, flashback Dread Return, Sac Circle of the Land Druid, Sac Satyr Wayfinder, Sac Lotleth Giant, Return Holdout Settlement to hand, Lotleth Giant (OL-?)
+[Life H 18 / O 13]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Lotleth Giant, Generous Ent, Dread Return, Town Greeter. Bottomed: Khalni Garden. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

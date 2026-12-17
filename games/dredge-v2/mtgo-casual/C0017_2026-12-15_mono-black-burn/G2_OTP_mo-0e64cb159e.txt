@@ -1,0 +1,122 @@
+G2 | vs C0017 | 2026-12-15 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Gnaw to the Bone, Survivors' Encampment, Lotleth Giant, Fang Dragon, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Holdout Settlement
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Holdout Settlement, Fang Dragon, Scrapwork Mutt, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Raven of Fell Omens, Tormod's Crypt
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Circle of the Land Druid, Fang Dragon, Gnaw to the Bone, Malevolent Rumble picks Fang Dragon, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Jagged Barrens, Raven of Fell Omens trigger, Tyrant's Choice
+co: Raven of Fell Omens attacks, // hero: Cycle Generous Ent
+[Life H 13 / O 21]
+--T4--
+uk: 
+dr: Forest
+m1: Forest, Unearth Scrapwork Mutt (haste, exile at EOT), discard Dread Return
+co: Scrapwork Mutt attacks
+m2: flashback Dread Return, // opp: Tormod's Crypt dies, Eldrazi Spawn token dies, Sac Scrapwork Mutt (unearthed), Sac Eldrazi Spawn token, Sac Plant token, Generous Ent returns to battlefield, // opp: Activate Tormod's Crypt (Exile target player's graveyard.) targeting Hero, // opp: Raven of Fell Omens trigger, flashback Gnaw to the Bone
+[Life H 22 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Sovereign's Bite, Raven of Fell Omens trigger
+co: Raven of Fell Omens attacks
+[Life H 17 / O 24]
+--T5--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment
+[Life H 17 / O 24]
+--Opp--
+uk: 
+dr: 
+m1: Tyrant's Choice, Bump in the Night, Raven of Fell Omens trigger
+co: Raven of Fell Omens attacks
+m2: Swamp
+[Life H 12 / O 25]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Holdout Settlement
+[Life H 12 / O 25]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Raven of Fell Omens attacks
+m2: Sovereign's Bite, Raven of Fell Omens trigger
+[Life H 7 / O 29]
+--T7--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Forest, Circle of the Land Druid, Town Greeter, Satyr Wayfinder picks Forest, Forest, Stinkweed Imp
+[Life H 7 / O 29]
+--Opp--
+uk: 
+dr: 
+m1: Raven of Fell Omens, Fruit of Tizerus, Raven of Fell Omens trigger
+[Life H 3 / O 31]
+--T8--
+uk: 
+dr: Malevolent Rumble
+m1: Forktail Sweep, // opp: Raven of Fell Omens leaves the battlefield, // opp: Raven of Fell Omens leaves the battlefield, Forktail Sweep
+[Life H 3 / O 31]
+--Opp--
+uk: 
+dr: 
+m1: Vampire's Kiss
+[Life H 1 / O 33]
+--T9--
+uk: 
+dr: Stinkweed Imp
+m1: Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Town Greeter, Gnaw to the Bone, Gnaw to the Bone, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a Eldrazi Spawn token, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Scrapwork Mutt, Haunted Mire, Scrapwork Mutt, Death Spark), flashback Gnaw to the Bone
+co: Stinkweed Imp attacks, Satyr Wayfinder attacks
+[Life H 13 / O 31]
+--Opp--
+uk: 
+dr: 
+m1: Serrated Scorpion, // hero: Exile Tyrant's Choice, // hero: Exile Tormod's Crypt, // hero: Exile Sovereign's Bite, Escape Fruit of Tizerus
+[Life H 11 / O 31]
+--T10--
+uk: 
+dr: (unknown)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Fang Dragon, Satyr Wayfinder, Generous Ent, Stinkweed Imp, Khalni Garden), Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Dread Return, Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Satyr Wayfinder, Dread Return, Stinkweed Imp, Survivors' Encampment)
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Scrapwork Mutt attacks, Stinkweed Imp attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Serrated Scorpion, // opp: Serrated Scorpion trigger, Scrapwork Mutt dies, // opp: Serrated Scorpion dies, Scrapwork Mutt is exiled, Scrapwork Mutt is exiled
+[Life H 9 / O 27]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, // hero: Eldrazi Spawn token dies, // hero: flashback Gnaw to the Bone
+[Life H 31 / O 27]
+End: Opp concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Masked Vandal, 3x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

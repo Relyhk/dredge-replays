@@ -22,7 +22,7 @@ button { font: inherit; color: inherit; }
 .filter-row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
 .filter-row button { flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); cursor: pointer; font-size: 13px; }
 .filter-row button.on { background: var(--gold); color: #111; border-color: var(--gold); font-weight: 600; }
-#f-search { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 15px; }
+#f-search, #f-arch { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 15px; }
 #lib-list { padding: 4px 12px 40px; }
 .group-h { margin: 18px 0 8px; display: flex; align-items: baseline; gap: 8px; }
 .group-h h2 { font-size: 15px; margin: 0; }
@@ -127,3 +127,7 @@ button { font: inherit; color: inherit; }
   .chip { font-size: 14px; }
   #board { display: grid; grid-template-columns: 1fr; }
 }
+
+.two { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+#f-arch { appearance: none; }
+.code { font-family: ui-monospace, Menlo, monospace; color: var(--gold); font-size: 13px; margin-right: 4px; }

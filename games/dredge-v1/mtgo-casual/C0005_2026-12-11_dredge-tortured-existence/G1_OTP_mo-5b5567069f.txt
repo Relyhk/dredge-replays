@@ -1,0 +1,79 @@
+G1 | vs C0005 | 2026-12-11 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Survivors' Encampment, Survivors' Encampment, Lotleth Giant, Generous Ent, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Woodland Chasm, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Haunted Mire
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Basking Rootwalla, Swamp, Snarling Gorehound, Malevolent Rumble picks Swamp, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Gnaw to the Bone, Generous Ent, Molten Gatekeeper, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a Eldrazi Spawn token, Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Woodland Chasm, Dread Return, Golgari Brownscale, Swamp, Satyr Wayfinder picks Woodland Chasm, Swamp, Barrier of Bones
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Molten Gatekeeper, Survivors' Encampment, Circle of the Land Druid, Molten Gatekeeper (OL-1), Circle of the Land Druid mills 4: Malevolent Rumble, Satyr Wayfinder, Scrapwork Mutt, Satyr Wayfinder
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Snarling Gorehound, Malevolent Rumble, Stinkweed Imp, Swamp, Satyr Wayfinder picks Swamp, Woodland Chasm
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Molten Gatekeeper (OL-1), Satyr Wayfinder reveals Circle of the Land Druid, Circle of the Land Druid, Forest, Forest, Satyr Wayfinder picks Forest, Forest
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Lotleth Giant, Basking Rootwalla, Lotleth Giant, Troll of Khazad-dûm)
+m1: Swamp, Acorn Harvest, flashback Dread Return, Sac Eldrazi Spawn token, Sac Satyr Wayfinder, Sac Satyr Wayfinder, Lotleth Giant (HL-?), // hero: flashback Gnaw to the Bone (HL+?)
+[Life H 20 / O 18]
+--T6--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Molten Gatekeeper (OL-1), Satyr Wayfinder reveals Gnaw to the Bone, Forest, Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder picks Forest, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return, Barrier of Bones, Generous Ent, Golgari Brownscale, Dread Return)
+m1: 
+co: Lotleth Giant attacks, Block Lotleth Giant with Circle of the Land Druid, // hero: Return Forest to hand
+m2: Stinkweed Imp, flashback Dread Return, Sac Stinkweed Imp, Sac Barrier of Bones, Sac Lotleth Giant, // hero: flashback Gnaw to the Bone (HL+?), Lotleth Giant (HL-?), flashback Dread Return, Sac Eldrazi Spawn token, Sac Eldrazi Spawn token, Sac Lotleth Giant, Lotleth Giant (HL-?)
+[Life H 20 / O 16]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Holdout Settlement, Khalni Garden, Town Greeter, Forest)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Stinkweed Imp, Stinkweed Imp, Town Greeter, Dread Return), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Lotleth Giant, Dread Return, Dread Return, Town Greeter), flashback Dread Return, Sac Molten Gatekeeper, Sac Satyr Wayfinder, Sac Satyr Wayfinder, Lotleth Giant (OL-?)
+[Life H 20 / O 14]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

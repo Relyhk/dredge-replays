@@ -1,0 +1,70 @@
+G1 | vs C0017 | 2026-12-15 | OTD | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Holdout Settlement, Forest, Masked Vandal, Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Holdout Settlement
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rakdos Carnarium, Return Swamp to hand
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Malevolent Rumble, Khalni Garden, Dread Return, Lotleth Giant, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Raven of Fell Omens
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Scrapwork Mutt
+m1: Malevolent Rumble, Malevolent Rumble reveals Wooded Ridgeline, Forest, Generous Ent, Molten Gatekeeper, Malevolent Rumble picks Wooded Ridgeline, Malevolent Rumble creates a Eldrazi Spawn token, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, Raven of Fell Omens trigger, Black Mage's Rod, Black Mage's Rod creates a Hero token
+co: Raven of Fell Omens attacks
+[Life H 18 / O 21]
+--T4--
+uk: 
+dr: Dread Return
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Satyr Wayfinder, Survivors' Encampment, Khalni Garden, Scrapwork Mutt), Eldrazi Spawn token dies, Eldrazi Spawn token dies, Molten Gatekeeper, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Black Mage's Rod, Hero Token trigger, Black Mage's Rod creates a Hero token, Sign in Blood, Hero Token trigger, Bump in the Night, Raven of Fell Omens trigger, Hero Token trigger
+co: Raven of Fell Omens attacks
+[Life H 8 / O 19]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Scrapwork Mutt, Lotleth Giant, Town Greeter, Forest)
+m1: Masked Vandal, // opp: Black Mage's Rod is exiled, Molten Gatekeeper trigger, Holdout Settlement, Stinkweed Imp, Molten Gatekeeper trigger
+co: Scrapwork Mutt attacks
+[Life H 8 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Black Mage's Rod, Hero Token trigger, Black Mage's Rod creates a Hero token, Alms of the Vein, Raven of Fell Omens trigger, Hero Token trigger, Fruit of Tizerus, Hero Token trigger
+[Life H 0 / O 19]
+End: Hero concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Circle of the Land Druid, Scrapwork Mutt, Malevolent Rumble, Wooded Ridgeline, Town Greeter. Bottomed: Dread Return. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Death Spark, 1x Flaring Pain
+==================

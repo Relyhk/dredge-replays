@@ -1,0 +1,78 @@
+G2 | vs C0003 | 2026-12-09 | OTP | W
+--0--
+Mull?: 1
+Hand: Holdout Settlement, Forest, Scrapwork Mutt, Generous Ent, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 3
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Roost Seek, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Forest, Circle of the Land Druid, Khalni Garden, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Wall of Roots, Quirion Ranger
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Gnaw to the Bone, Generous Ent, Satyr Wayfinder, Khalni Garden, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Mesmeric Fiend, Masked Vandal, Winding Way, Overgrown Battlement, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Wall of Roots, Forest, Overgrown Battlement
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Holdout Settlement
+m1: Town Greeter, Town Greeter mills 4: Survivors' Encampment, Holdout Settlement, Scrapwork Mutt, Survivors' Encampment, Town Greeter picks Holdout Settlement, Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Forest, Gnaw to the Bone, Generous Ent, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wall of Roots, Wall of Roots, Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Forest, Masked Vandal, Land Grant, Overgrown Battlement, Overgrown Battlement
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Malevolent Rumble, Town Greeter, Circle of the Land Druid, Lotleth Giant, Holdout Settlement, Dread Return, Lotleth Giant (OL-?)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Generous Ent, Masked Vandal, Masked Vandal
+[Life H 20 / O 20]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Haunted Mire, Stinkweed Imp, Circle of the Land Druid, Gnaw to the Bone, Rotten Reunion), flashback Gnaw to the Bone (HL+?), Khalni Garden, Khalni Garden creates a Plant token
+co: Lotleth Giant attacks, Block Lotleth Giant with Masked Vandal
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Saruli Caretaker
+[Life H 20 / O 20]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Rotten Reunion, Satyr Wayfinder, Survivors' Encampment, Satyr Wayfinder, Khalni Garden)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Stinkweed Imp, Scrapwork Mutt, Dread Return, Dread Return), flashback Gnaw to the Bone (HL+?), flashback Dread Return, Sac Town Greeter, Sac Town Greeter, Sac Lotleth Giant, Generous Ent creates a Food token, flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac token, Return Khalni Garden to hand, Lotleth Giant (OL-?)
+[Life H 20 / O 20]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Forest, Lotleth Giant, Rotten Reunion, Circle of the Land Druid, Dread Return, Malevolent Rumble, Town Greeter. Bottomed: Generous Ent. Sideboard: 4x Ancient Grudge, 4x Molten Gatekeeper, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

@@ -1,0 +1,110 @@
+G1 | vs C0015 | 2026-12-14 | OTP | L
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Forest, Circle of the Land Druid, Circle of the Land Druid, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Forest, Malevolent Rumble, Generous Ent, Khalni Garden, Satyr Wayfinder picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Desert, Campfire
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, Malevolent Rumble reveals Wooded Ridgeline, Gnaw to the Bone, Stinkweed Imp, Scrapwork Mutt, Malevolent Rumble picks Wooded Ridgeline, Malevolent Rumble creates a Eldrazi Spawn token, Wooded Ridgeline, // opp: Activate Campfire
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 22]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Survivors' Encampment, Stinkweed Imp, Survivors' Encampment, Forest)
+m1: Circle of the Land Druid, Eldrazi Spawn token dies, Circle of the Land Druid mills 4: Circle of the Land Druid, Town Greeter, Khalni Garden, Town Greeter, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Molten Gatekeeper, Dread Return, Forest, Survivors' Encampment), // opp: Plant token dies
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Plant Token, // opp: Activate Campfire, Scrapwork Mutt is exiled
+[Life H 20 / O 23]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb, Golgari Rot Farm, Return Khalni Garden to hand
+[Life H 20 / O 23]
+--T5--
+uk: 
+dr: Generous Ent
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger
+co: Molten Gatekeeper attacks, Circle of the Land Druid attacks, Satyr Wayfinder attacks, // opp: Activate Desert (This land deals 1 damage to target attacking creature.) targeting Satyr Wayfinder, // opp: Activate Campfire, Satyr Wayfinder dies, Molten Gatekeeper is exiled
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token, Ichor Wellspring
+[Life H 20 / O 20]
+--T6--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Molten Gatekeeper, Generous Ent, Stinkweed Imp, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a Eldrazi Spawn token, Cycle Generous Ent, Haunted Mire
+co: Circle of the Land Druid attacks, // opp: Activate Desert (This land deals 1 damage to target attacking creature.) targeting Circle of the Land Druid, Return Khalni Garden to hand, Circle of the Land Druid dies
+m2: flashback Dread Return, // opp: Nihil Spellbomb dies, Sac Eldrazi Spawn token, Sac Plant token, Sac Plant token, Generous Ent returns to battlefield, // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Lembas, Swamp
+[Life H 20 / O 19]
+--T7--
+uk: 
+dr: Lotleth Giant
+m1: Molten Gatekeeper, Scrapwork Mutt, Molten Gatekeeper trigger, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Lotleth Giant, Lotleth Giant, Holdout Settlement, Satyr Wayfinder), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger, // opp: Fanatical Offering, // opp: Ichor Wellspring dies, // opp: Fanatical Offering creates a Map token, // opp: Eviscerator's Insight, // opp: Lembas dies
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, Campfire, Nutrient Block, Cut Down, Nihil Spellbomb
+[Life H 20 / O 17]
+--T8--
+uk: 
+dr: Gnaw to the Bone
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Molten Gatekeeper, Molten Gatekeeper, Dread Return, Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT)
+co: Molten Gatekeeper attacks, Scrapwork Mutt attacks, // opp: Heritage Reclamation choosing "Destroy target artifact.", Block Molten Gatekeeper with Plant Token, Scrapwork Mutt dies, Molten Gatekeeper is exiled
+m2: flashback Dread Return, Plant token dies, Sac Circle of the Land Druid, Sac Molten Gatekeeper (unearthed), Sac Plant token, Molten Gatekeeper returns to battlefield, Return Holdout Settlement to hand, Stinkweed Imp, Molten Gatekeeper trigger, Holdout Settlement
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Lembas, Golgari Rot Farm, Return Bojuka Bog to hand
+[Life H 20 / O 16]
+--T9--
+uk: 
+dr: Satyr Wayfinder
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger
+co: Molten Gatekeeper attacks, Stinkweed Imp attacks, Molten Gatekeeper attacks, // opp: Cast Down, Molten Gatekeeper dies, Molten Gatekeeper is exiled
+m2: Satyr Wayfinder, Molten Gatekeeper trigger, Satyr Wayfinder reveals Scrapwork Mutt, Town Greeter, Khalni Garden, Satyr Wayfinder, Satyr Wayfinder picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger, // opp: Activate Campfire, // opp: Activate Campfire
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Pestilence, // hero: Plant token dies, // hero: Satyr Wayfinder dies, // hero: Stinkweed Imp dies, Activate Pestilence, Activate Pestilence, Bojuka Bog, // hero: Gnaw to the Bone, Activate Campfire
+[Life H 34 / O 14]
+End: Hero concedes T9.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

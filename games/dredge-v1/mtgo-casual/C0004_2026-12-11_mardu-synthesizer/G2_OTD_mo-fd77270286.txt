@@ -1,0 +1,155 @@
+G2 | vs C0004 | 2026-12-11 | OTD | L
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Satyr Wayfinder, Holdout Settlement, Forest, Scrapwork Mutt, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Mountain, Lembas
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Lotleth Giant, Circle of the Land Druid, Dread Return, Malevolent Rumble
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Drossforge Bridge
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Malevolent Rumble, Molten Gatekeeper, Stinkweed Imp, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a Eldrazi Spawn token
+co: Town Greeter attacks (OL-1)
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Kor Skyfisher, Return Experimental Synthesizer to hand, Bojuka Bog, Galvanic Blast
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Satyr Wayfinder, Stinkweed Imp, Ancient Grudge, Ancient Grudge, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Navigator's Compass with Experimental Synthesizer, Navigator's Compass (OL+3), Drossforge Bridge
+co: Kor Skyfisher attacks (HL-2)
+[Life H 18 / O 22]
+--T5--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Survivors' Encampment, Lotleth Giant, Forest, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment
+co: Satyr Wayfinder attacks (OL-1)
+[Life H 18 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Hopeful Eidolon with Bestow
+co: Kor Skyfisher attacks (HL-2)
+m2: Rustvale Bridge, // hero: flashback Ancient Grudge, // hero: flashback Ancient Grudge
+[Life H 16 / O 21]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Khalni Garden, Scrapwork Mutt, Survivors' Encampment, Generous Ent)
+m1: 
+co: Satyr Wayfinder attacks (OL-1), Satyr Wayfinder attacks (OL-1)
+m2: Stinkweed Imp
+[Life H 16 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Drown in Sorrow, // hero: Ancient Grudge
+co: Kor Skyfisher attacks (HL-2)
+m2: Nihil Spellbomb, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 14 / O 19]
+--T7--
+uk: 
+dr: (unknown)
+m1: Scrapwork Mutt, discard Ancient Grudge, Wooded Ridgeline
+[Life H 14 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Kor Skyfisher attacks (HL-2)
+[Life H 12 / O 19]
+--T8--
+uk: 
+dr: (unknown)
+m1: Molten Gatekeeper, Circle of the Land Druid, Molten Gatekeeper (OL-1), Molten Gatekeeper mills 4: Scrapwork Mutt, Town Greeter, Malevolent Rumble, Stinkweed Imp
+co: Scrapwork Mutt attacks (OL-2)
+[Life H 12 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Cleansing Wildfire, Captivating Cave, Activate Captivating Cave (Put two +1/+1 counters on target creature.) targeting Kor Skyfisher
+co: Kor Skyfisher attacks (HL-2)
+[Life H 10 / O 16]
+--T9--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Khalni Garden, Lotleth Giant, Haunted Mire, Forest)
+m1: Gnaw to the Bone (HL+?), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Forest
+co: Scrapwork Mutt attacks (OL-2), Circle of the Land Druid attacks (OL-1), Molten Gatekeeper attacks (OL-2), Scrapwork Mutt attacks (OL-2)
+[Life H 10 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Kor Skyfisher attacks (HL-2)
+m2: Great Furnace
+[Life H 8 / O 8]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Satyr Wayfinder, Scrapwork Mutt, Town Greeter, Generous Ent)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper (OL-1), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-2), discard Dread Return
+co: Scrapwork Mutt attacks (OL-2), Molten Gatekeeper attacks (OL-2), Molten Gatekeeper attacks (OL-2), Scrapwork Mutt attacks (OL-2)
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Molten Gatekeeper, Return Khalni Garden to hand, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+[Life H 8 / O -5]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Kor Skyfisher attacks (HL-2), // hero: flashback Gnaw to the Bone (HL+?)
+m2: Journey to Nowhere
+[Life H 6 / O -5]
+--T11--
+uk: 
+dr: (unknown)
+m1: 
+co: Molten Gatekeeper attacks (OL-2), Scrapwork Mutt attacks (OL-2)
+m2: Stinkweed Imp, Molten Gatekeeper (OL-1)
+[Life H 6 / O -10]
+--Opp--
+uk: 
+dr: 
+m1: Galvanic Blast
+co: Kor Skyfisher attacks (HL-2)
+m2: Kor Skyfisher, Return Bojuka Bog to hand, Krark-Clan Shaman, Activate Krark-Clan Shaman, Activate Krark-Clan Shaman, Activate Krark-Clan Shaman, Bojuka Bog
+[Life H 4 / O -10]
+--T12--
+uk: 
+dr: (unknown)
+m1: 
+[Life H 4 / O -10]
+End: Hero concedes T12.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 2x Circle of the Land Druid, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Dread Return. Draw capture mismatch (log shows 11 cards drawn, game log has 12 draws) - draws left unknown.
+==================

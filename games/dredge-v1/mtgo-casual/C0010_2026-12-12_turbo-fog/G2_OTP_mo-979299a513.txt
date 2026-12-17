@@ -1,0 +1,118 @@
+G2 | vs C0010 | 2026-12-12 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, Haunted Mire, Scrapwork Mutt, Generous Ent, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Thornwood Falls (OL+1)
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Lotleth Giant
+m1: Khalni Garden, Khalni Garden creates a Plant token, Cycle Generous Ent
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed, Tangled Islet
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: Wooded Ridgeline, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Molten Gatekeeper, Generous Ent, Malevolent Rumble, Flaring Pain)
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+[Life H 20 / O 21]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Dread Return, Khalni Garden, Satyr Wayfinder, Satyr Wayfinder picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token
+co: Scrapwork Mutt attacks (OL-2)
+m2: flashback Dread Return, Sac Scrapwork Mutt, Sac token, Sac token
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Dread Return, Circle of the Land Druid, Lotleth Giant, Forest, Malevolent Rumble picks Forest, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper (OL-1), Forest, Scrapwork Mutt, Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Molten Gatekeeper, Forest, Lotleth Giant, Town Greeter)
+co: Molten Gatekeeper attacks (OL-2), Satyr Wayfinder attacks (OL-1), // opp: Behold the Multiverse by paying its foretell cost
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Island, discard Plunder the Trollshaws
+[Life H 20 / O 14]
+--T6--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Scrapwork Mutt attacks (OL-2), Molten Gatekeeper attacks (OL-2), Satyr Wayfinder attacks (OL-1)
+m2: Survivors' Encampment, Satyr Wayfinder, Molten Gatekeeper (OL-1), Satyr Wayfinder reveals Holdout Settlement, Town Greeter, Circle of the Land Druid, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment, Dread Return, // opp: discard Faerie Macabre, // opp: Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Molten Gatekeeper, // opp: Plunder the Trollshaws, // opp: Cycle Lórien Revealed, // opp: Weather the Storm
+[Life H 20 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Island, Preordain
+[Life H 20 / O 8]
+--T7--
+uk: 
+dr: Town Greeter
+m1: 
+co: Satyr Wayfinder attacks (OL-1), Scrapwork Mutt attacks (OL-2), Molten Gatekeeper attacks (OL-2), Satyr Wayfinder attacks (OL-1)
+m2: Town Greeter, Molten Gatekeeper (OL-1), Molten Gatekeeper mills 4: Lotleth Giant, Forest, Forest, Circle of the Land Druid, Town Greeter picks Forest, flashback Dread Return, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Sac Satyr Wayfinder, // opp: discard Faerie Macabre, // opp: Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Dread Return, Stinkweed Imp, Molten Gatekeeper (OL-1), Forest, // opp: Embrace the Paradox, // opp: Return Bojuka Bog to hand
+[Life H 20 / O 0]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+[Life H 20 / O 0]
+--T8--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Stinkweed Imp attacks (OL-1), Town Greeter attacks (OL-1), Molten Gatekeeper attacks (OL-2)
+m2: Survivors' Encampment
+[Life H 20 / O -4]
+--Opp--
+uk: 
+dr: 
+m1: Murmuring Mystic, Thornwood Falls (OL+1)
+[Life H 20 / O -3]
+--T9--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+co: Stinkweed Imp attacks (OL-1)
+[Life H 20 / O -5]
+--Opp--
+uk: 
+dr: 
+m1: Simic Growth Chamber, Return Bojuka Bog to hand
+[Life H 20 / O -5]
+--T10--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+co: Stinkweed Imp attacks (OL-1), // opp: Moment's Peace, // opp: Murmuring Mystic creates a Bird Illusion token, // opp: Weather the Storm
+[Life H 20 / O -7]
+End: Hero concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 4x Gnaw to the Bone, 1x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation
+==================

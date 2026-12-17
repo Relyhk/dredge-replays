@@ -1,0 +1,87 @@
+G2 | vs C0007 | 2026-12-11 | OTD | W
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Satyr Wayfinder, Survivors' Encampment, Lotleth Giant, Dread Return, Malevolent Rumble, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Island, Ponder
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Circle of the Land Druid
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Survivors' Encampment, Circle of the Land Druid, // opp: Counterspell, [Circle of the Land Druid countered]
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Circle of the Land Druid, // opp: Return Island to hand, // opp: Deprive, [Circle of the Land Druid countered]
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Mental Note, Mental Note mills 2: Brainstorm, Thought Scour, Tolarian Terror
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Circle of the Land Druid, Malevolent Rumble, Forest, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment, Circle of the Land Druid, Circle of the Land Druid mills 4: Lotleth Giant, Khalni Garden, Satyr Wayfinder, Generous Ent, // opp: Gut Shot, Return Khalni Garden to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Brainstorm, Island
+co: Tolarian Terror attacks (HL-5)
+m2: Tolarian Terror
+[Life H 15 / O 20]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Dread Return, Town Greeter, Satyr Wayfinder, Circle of the Land Druid, Khalni Garden, Khalni Garden creates a Plant token, // opp: Gut Shot, // opp: Thought Scour, // opp: Thought Scour mills 2: Lórien Revealed, Sleep of the Dead
+[Life H 15 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Tolarian Terror attacks (HL-5), Tolarian Terror attacks (HL-5)
+m2: Cryptic Serpent
+[Life H 5 / O 20]
+--T6--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Gnaw to the Bone (HL+?)
+[Life H 5 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Lórien Revealed
+co: Cryptic Serpent attacks (HL-6), Tolarian Terror attacks (HL-5), Tolarian Terror attacks (HL-5)
+[Life H -11 / O 20]
+--T7--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Dread Return, Lotleth Giant (OL-?), Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant, flashback Dread Return, Sac Scrapwork Mutt, Sac token, Sac token, Lotleth Giant (OL-?)
+[Life H -11 / O 20]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 1x Dread Return, 1x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

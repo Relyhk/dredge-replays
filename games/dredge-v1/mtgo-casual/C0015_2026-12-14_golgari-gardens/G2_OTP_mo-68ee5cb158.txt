@@ -1,0 +1,127 @@
+G2 | vs C0015 | 2026-12-14 | OTP | W
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Nutrient Block
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Wooded Ridgeline
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Lotleth Giant, Generous Ent, Lotleth Giant, Stinkweed Imp
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Tithing Blade, // hero: Plant token dies
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Haunted Mire, Stinkweed Imp, Dread Return, Forest, Satyr Wayfinder)
+m1: Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Forest, Circle of the Land Druid, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment, Eldrazi Spawn token dies, Town Greeter, Town Greeter mills 4: Forest, Town Greeter, Ray of Revelation, Satyr Wayfinder
+co: Satyr Wayfinder attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Fanatical Offering, Nutrient Block dies, Fanatical Offering creates a Map token, Haunted Mire
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return, Holdout Settlement, Town Greeter, Dread Return, Stinkweed Imp)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Ancient Grudge, Ancient Grudge, Khalni Garden, Molten Gatekeeper), flashback Dread Return, Sac Scrapwork Mutt, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant trigger, Wooded Ridgeline
+[Life H 20 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Tithing Blade, // hero: Lotleth Giant dies, Nihil Spellbomb, // hero: flashback Ancient Grudge, Tithing Blade dies
+[Life H 20 / O 5]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Nihil Spellbomb dies, // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero, flashback Ancient Grudge, // opp: Tithing Blade dies, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Bonder's Ornament, Campfire, // hero: Ancient Grudge, Campfire dies, Activate Campfire
+[Life H 20 / O 7]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Stinkweed Imp
+[Life H 20 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Desert, Ichor Wellspring, Cauldron Familiar, Pestilence
+[Life H 19 / O 8]
+--T7--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment
+co: Stinkweed Imp attacks
+m2: Stinkweed Imp
+[Life H 19 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token, Fanatical Offering, Ichor Wellspring dies, Fanatical Offering creates a Map token, Campfire, Map token dies, Map token dies, Activate Map Token (Target creature you control explores.) targeting Cauldron Familiar, Activate Map Token (Target creature you control explores.) targeting Cauldron Familiar, // hero: flashback Ancient Grudge, Campfire dies
+[Life H 19 / O 7]
+--T8--
+uk: 
+dr: Generous Ent
+m1: 
+co: Stinkweed Imp attacks, Plant token dies, // opp: Plant token dies, Stinkweed Imp attacks, // opp: Activate Pestilence, // opp: Activate Pestilence, Stinkweed Imp dies, Stinkweed Imp dies
+m2: Generous Ent, Generous Ent creates a Food token
+[Life H 17 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Cast Down, // hero: Generous Ent dies, Troll of Khazad-dûm, Golgari Rot Farm, Return Khalni Garden to hand
+co: Cauldron Familiar attacks
+[Life H 14 / O 5]
+--T9--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper
+[Life H 14 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Activate Bonder's Ornament
+co: Troll of Khazad-dûm attacks
+m2: Khalni Garden, Khalni Garden creates a Plant token, Eviscerator's Insight, Plant token dies, Nutrient Block, // hero: Food token dies, // hero: Activate Food Token
+[Life H 11 / O 5]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Generous Ent, Scrapwork Mutt, Circle of the Land Druid, Scrapwork Mutt)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Satyr Wayfinder, Circle of the Land Druid, Malevolent Rumble, Circle of the Land Druid), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Khalni Garden, Forest, Molten Gatekeeper, Ancient Grudge), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger
+co: Molten Gatekeeper attacks, Scrapwork Mutt attacks, // opp: Activate Pestilence, Block Molten Gatekeeper with Cauldron Familiar, Scrapwork Mutt is exiled, Scrapwork Mutt is exiled, Molten Gatekeeper is exiled, // opp: Cauldron Familiar dies
+[Life H 10 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: Activate Nutrient Block, Nutrient Block dies, Khalni Garden, Khalni Garden creates a Plant token, Fanatical Offering, Plant token dies, Fanatical Offering creates a Map token
+co: Troll of Khazad-dûm attacks
+[Life H 4 / O 4]
+--T11--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Molten Gatekeeper, Forest, Town Greeter, Survivors' Encampment)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger
+[Life H 4 / O 3]
+End: Opp concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain
+==================

@@ -1,0 +1,48 @@
+G1 | vs C0003 | 2026-12-09 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Gnaw to the Bone, Survivors' Encampment, Forest, Forest, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Scrapwork Mutt, Satyr Wayfinder, Dread Return, Khalni Garden, Town Greeter picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Wall of Roots, Roost Seek
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Stinkweed Imp
+m1: Town Greeter, Town Greeter mills 4: Generous Ent, Khalni Garden, Satyr Wayfinder, Dread Return, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Sac Town Greeter, Sac Town Greeter, Sac token, Generous Ent creates a Food token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Balustrade Spy, Sagu Wildling, Lead the Stampede, Lead the Stampede, Jaspera Sentinel, Roost Seek
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Lotleth Giant
+m1: 
+co: Generous Ent attacks (OL-5)
+[Life H 20 / O 15]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

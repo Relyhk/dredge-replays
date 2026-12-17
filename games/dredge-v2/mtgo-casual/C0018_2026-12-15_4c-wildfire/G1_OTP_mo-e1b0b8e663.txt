@@ -1,0 +1,43 @@
+G1 | vs C0018 | 2026-12-15 | OTP | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Satyr Wayfinder, Forest, Haunted Mire, Scrapwork Mutt, Generous Ent, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Razortide Bridge
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Survivors' Encampment, Wooded Ridgeline, Khalni Garden, Satyr Wayfinder picks Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Cryogen Relic
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Lotleth Giant, Scrapwork Mutt, Khalni Garden, Masked Vandal)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Gnaw to the Bone, Holdout Settlement, Forest, Gnaw to the Bone), Wooded Ridgeline
+co: Satyr Wayfinder attacks
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Dispatch
+[Life H 20 / O 19]
+End: Opp concedes T3.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1). Sideboard: 2x Masked Vandal, 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain
+==================

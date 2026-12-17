@@ -1,0 +1,52 @@
+G1 | vs L1-M2 | 2026-12-14 | OTD | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Gnaw to the Bone, Holdout Settlement, Survivors' Encampment, Scrapwork Mutt, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Mogg Conscripts
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Dread Return
+m1: Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Clockwork Percussionist, Goblin Tomb Raider
+co: Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Mogg Conscripts attacks, // hero: Cycle Generous Ent
+[Life H 15 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Lotleth Giant, Gnaw to the Bone, Stinkweed Imp
+[Life H 15 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Jackal Familiar
+co: Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Mogg Conscripts attacks, Block Clockwork Percussionist with Satyr Wayfinder, // hero: Satyr Wayfinder dies, Clockwork Percussionist dies
+m2: Goblin Cohort with Clockwork Percussionist
+[Life H 11 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Dread Return, Satyr Wayfinder, Khalni Garden, Stinkweed Imp)
+m1: Survivors' Encampment, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Molten Gatekeeper, Town Greeter, Khalni Garden, Malevolent Rumble), // opp: Galvanic Blast, Scrapwork Mutt dies
+[Life H 11 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: Goblin Cohort attacks, Jackal Familiar attacks, Goblin Tomb Raider attacks, Mogg Conscripts attacks
+m2: Galvanic Blast
+[Life H 0 / O 20]
+End: Hero concedes T3.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Dread Return. Bottomed: Gnaw to the Bone. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

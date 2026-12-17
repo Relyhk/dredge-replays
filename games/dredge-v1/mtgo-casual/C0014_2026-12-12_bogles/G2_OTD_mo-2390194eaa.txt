@@ -1,0 +1,70 @@
+G2 | vs C0014 | 2026-12-12 | OTD | L
+--0--
+Mull?: 1
+Hand: Ray of Revelation, Stinkweed Imp, Khalni Garden, Lotleth Giant, Generous Ent, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Forest, Gladecover Scout
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Abundant Growth, Rancor
+co: Gladecover Scout attacks (HL-1)
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Forest, Khalni Garden, Forest, Malevolent Rumble, Town Greeter picks Forest
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Utopia Sprawl, Utopia Sprawl picks white for Utopia Sprawl, Ethereal Armor
+co: Gladecover Scout attacks (HL-1)
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Forest
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ash Barrens, Armadillo Cloak, Abundant Growth, Rancor
+co: Gladecover Scout attacks, Block Gladecover Scout with Town Greeter, Block Gladecover Scout with Plant Token, // hero: Ray of Revelation, // hero: flashback Ray of Revelation, Return Rancor to hand, Return Rancor to hand
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Malevolent Rumble, Malevolent Rumble reveals Malevolent Rumble, Ethereal Armor, Silhana Ledgewalker, Slippery Bogle, Malevolent Rumble picks Ethereal Armor, Malevolent Rumble creates a Eldrazi Spawn token, // hero: Cycle Generous Ent
+[Life H 18 / O 20]
+--T5--
+uk: 
+dr: (unknown)
+m1: Molten Gatekeeper, Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Scrapwork Mutt, Generous Ent, Generous Ent, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper (OL-1)
+[Life H 18 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Rancor, Ethereal Armor
+[Life H 18 / O 19]
+End: Hero concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Holdout Settlement, Forest, Forest, Dread Return, Dread Return. Bottomed: Molten Gatekeeper. Sideboard: 4x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Flaring Pain. Draw capture mismatch (log shows 6 cards drawn, game log has 5 draws) - draws left unknown.
+==================

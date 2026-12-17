@@ -1,0 +1,138 @@
+G2 | vs L1-M1 | 2026-12-13 | OTD | L
+--0--
+Mull?: 1
+Hand: Khalni Garden, Gnaw to the Bone, Satyr Wayfinder, Forest, Rotten Reunion, Scrapwork Mutt
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Dread Return
+m1: Khalni Garden, Khalni Garden creates a Plant token, // opp: Cycle Generous Ent
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Overgrown Battlement
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Rotten Reunion
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Molten Gatekeeper, Generous Ent, Dread Return, Satyr Wayfinder picks Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wall of Roots, Saruli Caretaker, Gatecreeper Vine, Swamp, Mesmeric Fiend
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wall of Roots, Nyxborn Hydra with Bestow
+co: Mesmeric Fiend attacks, // hero: Rotten Reunion, // hero: Rotten Reunion creates a Zombie token
+[Life H 12 / O 20]
+--T4--
+uk: 
+dr: Dread Return
+m1: flashback Dread Return, Sac Satyr Wayfinder, Sac Zombie token, Sac Plant token, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 12 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks
+m2: Overgrown Battlement, // hero: Food token dies, // hero: Activate Food Token, // hero: Rotten Reunion, // hero: Rotten Reunion creates a Zombie token
+[Life H 7 / O 20]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Generous Ent, Lotleth Giant, Holdout Settlement, Town Greeter picks Holdout Settlement, Holdout Settlement
+[Life H 7 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks, Block Mesmeric Fiend with Generous Ent, // hero: Generous Ent dies
+m2: Saruli Caretaker
+[Life H 6 / O 20]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 6 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks, Block Mesmeric Fiend with Lotleth Giant, // hero: Lotleth Giant dies
+[Life H 3 / O 16]
+--T7--
+uk: 
+dr: Wooded Ridgeline
+m1: Wooded Ridgeline, Unearth Molten Gatekeeper (haste, exile at EOT), flashback Dread Return, Sac Molten Gatekeeper (unearthed), Sac Town Greeter, Sac Zombie token, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 3 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Mesmeric Fiend, // hero: Gnaw to the Bone
+co: Mesmeric Fiend attacks
+[Life H 11 / O 12]
+--T8--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 3 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks, // hero: flashback Gnaw to the Bone
+[Life H 3 / O 12]
+--T9--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Forest, Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder picks Forest, Forest
+[Life H 3 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks, Block Mesmeric Fiend with Lotleth Giant, Block Mesmeric Fiend with Satyr Wayfinder, // hero: flashback Rotten Reunion, // hero: Rotten Reunion creates a Zombie token, // hero: Lotleth Giant dies, // hero: Satyr Wayfinder dies
+[Life H 1 / O 12]
+--T10--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, Scrapwork Mutt is exiled, Circle of the Land Druid mills 4: Malevolent Rumble, Scrapwork Mutt, Gnaw to the Bone, Town Greeter, Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant
+[Life H 1 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Mesmeric Fiend attacks, // hero: flashback Gnaw to the Bone
+m2: Sagu Wildling, Land Grant, Forest
+[Life H 13 / O 15]
+--T11--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, Stinkweed Imp, Molten Gatekeeper trigger
+[Life H 13 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Balustrade Spy
+[Life H 13 / O 14]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Mulligan 1 hand: Lotleth Giant, Lotleth Giant, Rotten Reunion, Scrapwork Mutt, Malevolent Rumble, Town Greeter, Town Greeter. Bottomed: Molten Gatekeeper. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 1x Gnaw to the Bone, 1x Lotleth Giant, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

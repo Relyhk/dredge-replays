@@ -1,0 +1,75 @@
+G2 | vs C0006 | 2026-12-11 | OTP | W
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Forest, Haunted Mire, Generous Ent, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Mardu Devotee
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Cycle Generous Ent, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Unflinching Hortimancer
+co: Mardu Devotee attacks (HL-1)
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Forest, Khalni Garden, Lotleth Giant, Scrapwork Mutt, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a Eldrazi Spawn token, Circle of the Land Druid, Circle of the Land Druid mills 4: Stinkweed Imp, Lotleth Giant, Town Greeter, Khalni Garden
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains
+co: Mardu Devotee attacks (HL-1), Return Mardu Devotee to hand
+m2: Leonardo, Big Brother by paying {W} and returning an unblocked attacking creature you control to its owner's hand with sneak, Mardu Devotee
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Dread Return, Scrapwork Mutt, Satyr Wayfinder, Dread Return)
+m1: Survivors' Encampment, Dread Return, Lotleth Giant (OL-?)
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Soul's Attendant, Unflinching Hortimancer
+co: Leonardo attacks, Big Brother attacks
+[Life H 18 / O 20]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Fang Dragon, Satyr Wayfinder, Gnaw to the Bone, Scrapwork Mutt, Malevolent Rumble picks Fang Dragon, Malevolent Rumble creates a Eldrazi Spawn token
+co: Lotleth Giant attacks, Block Lotleth Giant with Mardu Devotee
+m2: Stinkweed Imp
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Leonardo attacks, Big Brother attacks, Block Leonardo, Big Brother with Circle of the Land Druid, // hero: Return Khalni Garden to hand
+m2: Search Party Captain
+[Life H 18 / O 20]
+--T6--
+uk: 
+dr: Forest
+m1: Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Malevolent Rumble, Molten Gatekeeper, Town Greeter, Stinkweed Imp), Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Lotleth Giant, Flaring Pain, Satyr Wayfinder, Holdout Settlement), flashback Dread Return, Sac Scrapwork Mutt, Sac Stinkweed Imp, Sac Lotleth Giant, Lotleth Giant (OL-?), flashback Dread Return, Sac Scrapwork Mutt, Sac Lotleth Giant, Sac token, Lotleth Giant (OL-?)
+[Life H 18 / O 20]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Satyr Wayfinder, Fang Dragon, Scrapwork Mutt, Scrapwork Mutt, Generous Ent, Molten Gatekeeper, Malevolent Rumble. Bottomed: Lotleth Giant. Sideboard: 4x Ancient Grudge, 2x Gnaw to the Bone, 3x Rotten Reunion, 2x Circle of the Land Druid, 2x Ray of Revelation, 2x Molten Gatekeeper
+==================

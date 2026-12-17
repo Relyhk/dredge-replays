@@ -1,0 +1,99 @@
+G2 | vs L1-M2 | 2026-12-14 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Gnaw to the Bone, Holdout Settlement, Holdout Settlement, Lotleth Giant, Circle of the Land Druid, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Clockwork Percussionist
+co: Clockwork Percussionist attacks
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Haunted Mire
+m1: Holdout Settlement, Circle of the Land Druid, Circle of the Land Druid mills 4: Generous Ent, Circle of the Land Druid, Town Greeter, Fang Dragon
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Goblin Tomb Raider
+co: Goblin Tomb Raider attacks
+[Life H 17 / O 20]
+--T3--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, // opp: Galvanic Blast, Circle of the Land Druid dies
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: Goblin Tomb Raider attacks, Clockwork Percussionist attacks, // hero: Cycle Generous Ent
+[Life H 13 / O 20]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Wooded Ridgeline, // opp: Lightning Bolt, Gnaw to the Bone, // opp: Lightning Bolt
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Goblin Bushwhacker with kicker, // hero: Plant token dies
+co: Goblin Bushwhacker attacks, Voldaren Epicure attacks, Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Block Goblin Tomb Raider with Plant Token
+[Life H 13 / O 20]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: Malevolent Rumble, // opp: Clockwork Percussionist dies, // opp: Goblin Bushwhacker dies, // opp: Voldaren Epicure dies, Malevolent Rumble reveals Fang Dragon, Dread Return, Khalni Garden, Fang Dragon, Malevolent Rumble picks Fang Dragon, Malevolent Rumble creates a Eldrazi Spawn token, Forktail Sweep, Haunted Mire
+[Life H 13 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: discard Mountain, Blood token dies, Activate Blood Token, Voldaren Epicure, Voldaren Epicure creates a Blood token, Mountain, Relic of Progenitus with Clockwork Percussionist
+co: Goblin Tomb Raider attacks
+[Life H 10 / O 20]
+--T6--
+uk: 
+dr: Forest
+m1: Holdout Settlement, Stinkweed Imp
+[Life H 10 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Jackal Familiar
+co: Voldaren Epicure attacks, Goblin Tomb Raider attacks, Block Voldaren Epicure with Stinkweed Imp, // hero: flashback Gnaw to the Bone, // hero: Exile Relic of Progenitus, Activate Relic of Progenitus, Voldaren Epicure dies
+[Life H 8 / O 20]
+--T7--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest, Fang Dragon, // opp: Blood token dies, // opp: discard Mountain, // opp: Activate Blood Token
+[Life H 8 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Goblin Cohort
+[Life H 8 / O 20]
+--T8--
+uk: 
+dr: Forest
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Forest, Stinkweed Imp, Lotleth Giant, Satyr Wayfinder picks Forest, Forest, Lotleth Giant, Eldrazi Spawn token dies
+co: Fang Dragon attacks
+[Life H 8 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 8 / O 12]
+End: Opp concedes T8.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain
+==================

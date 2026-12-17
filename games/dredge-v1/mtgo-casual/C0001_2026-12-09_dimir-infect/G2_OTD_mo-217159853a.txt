@@ -1,0 +1,75 @@
+G2 | vs C0001 | 2026-12-09 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Forest, Haunted Mire, Molten Gatekeeper, Molten Gatekeeper, Malevolent Rumble, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Dismal Backwater (OL+1)
+[Life H 20 / O 21]
+--T1--
+uk: 
+dr: Malevolent Rumble
+m1: Haunted Mire
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Khalni Garden
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Fang Dragon, Holdout Settlement, Town Greeter, Scrapwork Mutt, Satyr Wayfinder picks Holdout Settlement, // opp: Prologue to Phyresis
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Innocent Blood, Contentious Plan
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Malevolent Rumble, Malevolent Rumble reveals Ancient Grudge, Forest, Town Greeter, Malevolent Rumble, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Serum Visions, Island, Innocent Blood
+[Life H 20 / O 21]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Town Greeter, Town Greeter mills 4: Ancient Grudge, Survivors' Encampment, Scrapwork Mutt, Circle of the Land Druid, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Molten Gatekeeper, // opp: Experimental Augury
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Dismal Backwater (OL+1), Opt
+[Life H 20 / O 22]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: Scrapwork Mutt, Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Wooded Ridgeline, Khalni Garden, Holdout Settlement, Molten Gatekeeper), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper (OL-1), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Dread Return, Forest, Generous Ent, Fang Dragon), Holdout Settlement
+co: Scrapwork Mutt attacks (OL-2), Molten Gatekeeper attacks (OL-2), Town Greeter attacks (OL-1), // opp: Plunder the Trollshaws
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Island, Plunder the Trollshaws
+[Life H 20 / O 15]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Dread Return, Lotleth Giant, Forest, Ancient Grudge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper (OL-1), Malevolent Rumble, // opp: Bring the Ending, [Malevolent Rumble countered], Malevolent Rumble, // opp: Bring the Ending, [Malevolent Rumble countered]
+co: Molten Gatekeeper attacks (OL-2), Scrapwork Mutt attacks (OL-2), Molten Gatekeeper attacks (OL-2)
+m2: flashback Dread Return, Sac Scrapwork Mutt, Sac Molten Gatekeeper, Sac Molten Gatekeeper, Lotleth Giant (OL-?)
+[Life H 20 / O 8]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Gnaw to the Bone, 3x Rotten Reunion, 2x Satyr Wayfinder, 2x Ray of Revelation, 1x Flaring Pain
+==================

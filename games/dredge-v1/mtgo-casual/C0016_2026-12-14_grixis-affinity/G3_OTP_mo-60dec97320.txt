@@ -1,0 +1,91 @@
+G3 | vs C0016 | 2026-12-14 | OTP | L
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, Forest, Scrapwork Mutt, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Generous Ent, Lotleth Giant, Circle of the Land Druid, Circle of the Land Druid
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge, Blood Fountain, Blood Fountain creates a Blood token
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Malevolent Rumble, Malevolent Rumble reveals Survivors' Encampment, Generous Ent, Khalni Garden, Fang Dragon, Malevolent Rumble picks Fang Dragon, Malevolent Rumble creates a Eldrazi Spawn token, Forest
+co: Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Nihil Spellbomb
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment
+co: Town Greeter attacks
+m2: Scrapwork Mutt, discard Satyr Wayfinder
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Drossforge Bridge, Refurbished Familiar, // hero: discard Haunted Mire, Myr Enforcer, Myr Enforcer
+[Life H 20 / O 18]
+--T5--
+uk: 
+dr: Ancient Grudge
+m1: Ancient Grudge, // opp: Myr Enforcer dies, flashback Ancient Grudge, // opp: Myr Enforcer dies
+co: Scrapwork Mutt attacks, Town Greeter attacks
+m2: Khalni Garden, Eldrazi Spawn token dies, // opp: Refurbished Familiar dies, Khalni Garden creates a Plant token, Forktail Sweep
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge, Utrom Monitor
+[Life H 20 / O 15]
+--T6--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Scrapwork Mutt attacks, Town Greeter attacks, // opp: Reckoner's Bargain, // opp: Blood token dies
+[Life H 20 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Blood Fountain dies
+co: Utrom Monitor attacks, Activate Blood Fountain (Return up to two target creature cards from your graveyard to your hand.) targeting Myr Enforcer and Refurbished Familiar
+m2: Myr Enforcer, Refurbished Familiar, // hero: discard Scrapwork Mutt
+[Life H 17 / O 12]
+--T7--
+uk: 
+dr: Ancient Grudge
+m1: 
+[Life H 17 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Krark-Clan Shaman, Great Furnace dies, // hero: Town Greeter dies, Krark-Clan Shaman dies, // hero: Scrapwork Mutt dies, // hero: Plant token dies, Activate Krark-Clan Shaman
+co: Refurbished Familiar attacks, Myr Enforcer attacks, Utrom Monitor attacks
+[Life H 8 / O 12]
+End: Hero concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Dread Return, Town Greeter, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain
+==================

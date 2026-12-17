@@ -1,0 +1,128 @@
+G2 | vs C0018 | 2026-12-15 | OTD | L
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, Forest, Forest, Generous Ent, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Drossforge Bridge
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Stinkweed Imp
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains, Cleansing Wildfire, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Masked Vandal
+m1: Forest, Town Greeter, Town Greeter mills 4: Malevolent Rumble, Satyr Wayfinder, Satyr Wayfinder, Dread Return
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cleansing Wildfire, Giant's Boulder, Goldmire Bridge
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Masked Vandal
+m1: Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Lotleth Giant, Forest, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment
+co: Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, // hero: discard Stinkweed Imp, Vault of Whispers, Glint Hawk, // hero: Eldrazi Spawn token dies, // hero: Ancient Grudge, Refurbished Familiar dies, Giant's Boulder leaves the battlefield, Giant's Boulder, Nihil Spellbomb, Nihil Spellbomb dies, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Survivors' Encampment
+m1: Wooded Ridgeline
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, // hero: discard Masked Vandal, Mistvault Bridge
+co: Glint Hawk attacks
+[Life H 18 / O 19]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Masked Vandal, // opp: Refurbished Familiar is exiled
+co: Town Greeter attacks
+m2: Holdout Settlement
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Glint Hawk attacks
+[Life H 16 / O 18]
+--T6--
+uk: 
+dr: Holdout Settlement
+m1: Town Greeter, Town Greeter mills 4: Generous Ent, Lotleth Giant, Holdout Settlement, Holdout Settlement, Town Greeter picks Holdout Settlement, Holdout Settlement, // opp: Giant's Boulder dies
+co: Masked Vandal attacks, Town Greeter attacks, // opp: Activate Giant's Boulder (Destroy target permanent.) targeting Masked Vandal, Masked Vandal dies
+[Life H 16 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, // hero: discard Survivors' Encampment
+co: Glint Hawk attacks
+[Life H 14 / O 17]
+--T7--
+uk: 
+dr: Masked Vandal
+m1: Masked Vandal, // opp: Refurbished Familiar is exiled
+co: Town Greeter attacks, Town Greeter attacks
+[Life H 14 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+co: Glint Hawk attacks
+[Life H 12 / O 15]
+--T8--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Khalni Garden, Scrapwork Mutt, Malevolent Rumble, Haunted Mire, Unearth Scrapwork Mutt (haste, exile at EOT), discard Khalni Garden, Town Greeter, Town Greeter mills 4: Khalni Garden, Khalni Garden, Scrapwork Mutt, Generous Ent
+co: Scrapwork Mutt attacks, Masked Vandal attacks, Town Greeter attacks, Town Greeter attacks
+[Life H 12 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix, // hero: Scrapwork Mutt is exiled, Glint Hawk, Baleful Strix leaves the battlefield, Baleful Strix, Razortide Bridge
+co: Glint Hawk attacks
+[Life H 10 / O 10]
+--T9--
+uk: 
+dr: Lotleth Giant
+m1: Unearth Scrapwork Mutt (haste, exile at EOT)
+co: Scrapwork Mutt attacks, Town Greeter attacks, Circle of the Land Druid attacks, Masked Vandal attacks, Town Greeter attacks, Town Greeter attacks, Block Masked Vandal with Baleful Strix, Block Circle of the Land Druid with Glint Hawk, Return Haunted Mire to hand, // opp: Baleful Strix dies, Masked Vandal leaves the battlefield, Circle of the Land Druid leaves the battlefield, Scrapwork Mutt is exiled
+m2: Haunted Mire
+[Life H 10 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb, Nihil Spellbomb dies, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+co: Glint Hawk attacks
+[Life H 8 / O 5]
+--T10--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Town Greeter attacks, Town Greeter attacks, Town Greeter attacks, Block Town Greeter with Glint Hawk, Town Greeter dies
+m2: Lotleth Giant, // opp: Galvanic Blast, Lotleth Giant trigger
+[Life H 4 / O 3]
+End: Hero concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T2). Sideboard: 3x Molten Gatekeeper, 4x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain
+==================

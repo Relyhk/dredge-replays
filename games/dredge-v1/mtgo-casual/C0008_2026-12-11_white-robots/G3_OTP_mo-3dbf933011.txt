@@ -1,0 +1,81 @@
+G3 | vs C0008 | 2026-12-11 | OTP | W
+--0--
+Mull?: 1
+Hand: Khalni Garden, Khalni Garden, Survivors' Encampment, Forest, Fang Dragon, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains, Magitek Infantry
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Dread Return, Malevolent Rumble, Circle of the Land Druid
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains, Clowning Around
+co: Magitek Infantry attacks (HL-1)
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Stinkweed Imp
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Clown Robot Token attacks, Clown Robot Token attacks, Magitek Infantry attacks, Block Clown Robot Token with Stinkweed Imp, Block Magitek Infantry with Town Greeter
+m2: Search Party Captain, Search Party Captain, Thraben Inspector, Thraben Inspector creates a Clue token
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Lotleth Giant, Generous Ent, Generous Ent, Khalni Garden, Satyr Wayfinder picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Sac Stinkweed Imp, Sac Satyr Wayfinder, Sac token, Generous Ent creates a Food token
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains, Activate Clue Token, Thraben Inspector, Thraben Inspector creates a Clue token, Novice Inspector, Novice Inspector creates a Clue token
+[Life H 19 / O 20]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Town Greeter, Molten Gatekeeper, Gnaw to the Bone, Malevolent Rumble)
+m1: Stinkweed Imp, Forest
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Activate Clue Token, Activate Clue Token, Magitek Infantry
+co: Novice Inspector attacks (HL-1), Thraben Inspector attacks (HL-1), Thraben Inspector attacks (HL-1), Search Party Captain attacks, Search Party Captain attacks, Clown Robot Token attacks, Block Search Party Captain with Stinkweed Imp, Block Search Party Captain with Generous Ent
+m2: Ramosian Rally by tap an untapped creature you control, // hero: Activate Food Token
+[Life H 16 / O 20]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Haunted Mire, Scrapwork Mutt, Holdout Settlement, Malevolent Rumble)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Stinkweed Imp, Fang Dragon, Fang Dragon, Satyr Wayfinder)
+co: Scrapwork Mutt attacks (OL-2), Generous Ent attacks (OL-5)
+m2: flashback Gnaw to the Bone (HL+?)
+[Life H 16 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Magitek Infantry attacks (HL-1), Novice Inspector attacks (HL-1), Thraben Inspector attacks (HL-1), Thraben Inspector attacks (HL-1), Clown Robot Token attacks
+m2: Search Party Captain, Mechanized Ninja Cavalry
+[Life H 12 / O 13]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Gnaw to the Bone, Forest, Lotleth Giant, Scrapwork Mutt, Generous Ent, Dread Return, Molten Gatekeeper. Bottomed: Stinkweed Imp. Sideboard: 4x Ancient Grudge, 1x Dread Return, 1x Flaring Pain, 2x Circle of the Land Druid, 3x Rotten Reunion, 1x Gnaw to the Bone, 2x Ray of Revelation, 1x Lotleth Giant. Draw capture mismatch (log shows 4 cards drawn, game log has 3 draws) - draws left unknown.
+==================

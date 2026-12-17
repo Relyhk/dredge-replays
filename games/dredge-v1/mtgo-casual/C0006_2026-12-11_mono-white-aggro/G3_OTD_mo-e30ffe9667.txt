@@ -1,0 +1,92 @@
+G3 | vs C0006 | 2026-12-11 | OTD | W
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Holdout Settlement, Survivors' Encampment, Generous Ent, Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Hinterland Sanctifier
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Fang Dragon
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Soul's Attendant, Hinterland Sanctifier (OL+1)
+co: Hinterland Sanctifier attacks (HL-1), // hero: Cycle Generous Ent
+[Life H 19 / O 21]
+--T2--
+uk: 
+dr: Stinkweed Imp
+m1: Wooded Ridgeline
+[Life H 19 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Plains, Hinterland Sanctifier (OL+1)
+co: Soul's Attendant attacks (HL-1), Hinterland Sanctifier attacks (HL-1)
+m2: Search Party Captain, Hinterland Sanctifier (OL+2)
+[Life H 17 / O 24]
+--T3--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Molten Gatekeeper
+[Life H 17 / O 24]
+--Opp--
+uk: 
+dr: 
+m1: Soul's Attendant, Hinterland Sanctifier (OL+2), Healer's Hawk, Hinterland Sanctifier (OL+2), Lunarch Veteran, Hinterland Sanctifier (OL+2)
+[Life H 17 / O 30]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Khalni Garden, Generous Ent, Forest, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper (OL-1), Forktail Sweep, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1)
+[Life H 17 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Search Party Captain attacks (HL-2), Hinterland Sanctifier attacks, Hinterland Sanctifier attacks (HL-1), Block Hinterland Sanctifier with Molten Gatekeeper, Return Search Party Captain to hand
+m2: Leonardo, Big Brother by paying {W} and returning an unblocked attacking creature you control to its owner's hand with sneak, Hinterland Sanctifier (OL+2), Search Party Captain, Hinterland Sanctifier (OL+1), Mardu Devotee, Hinterland Sanctifier (OL+1)
+[Life H 14 / O 32]
+--T5--
+uk: 
+dr: Forest
+m1: Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper (OL-1), Stinkweed Imp, Molten Gatekeeper (OL-1)
+[Life H 14 / O 30]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 14 / O 30]
+--T6--
+uk: 
+dr: Town Greeter
+m1: Molten Gatekeeper (OL-1), Town Greeter, Molten Gatekeeper (OL-2), Molten Gatekeeper mills 4: Town Greeter, Circle of the Land Druid, Lotleth Giant, Satyr Wayfinder, Forest
+[Life H 14 / O 27]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 14 / O 27]
+--T7--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Fang Dragon, Molten Gatekeeper (OL-2)
+[Life H 14 / O 25]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 14 / O 25]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Mulligan 1 hand: Flaring Pain, Stinkweed Imp, Holdout Settlement, Lotleth Giant, Haunted Mire, Dread Return, Molten Gatekeeper. Bottomed: Lotleth Giant. Sideboard: 4x Ancient Grudge, 2x Gnaw to the Bone, 3x Rotten Reunion, 2x Circle of the Land Druid, 2x Ray of Revelation, 2x Molten Gatekeeper
+==================

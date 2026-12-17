@@ -1,0 +1,65 @@
+G1 | vs C0001 | 2026-12-09 | OTD | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Forest, Circle of the Land Druid, Molten Gatekeeper, Malevolent Rumble, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Dismal Backwater (OL+1)
+[Life H 20 / O 21]
+--T1--
+uk: 
+dr: Circle of the Land Druid
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Serum Visions
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Town Greeter, Town Greeter mills 4: Wooded Ridgeline, Stinkweed Imp, Khalni Garden, Stinkweed Imp, Town Greeter picks Wooded Ridgeline
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Dismal Backwater (OL+1)
+[Life H 20 / O 22]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Town Greeter, Stinkweed Imp, Dread Return, Scrapwork Mutt)
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Forest, Scrapwork Mutt, Dread Return, Generous Ent
+co: Town Greeter attacks (OL-1)
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 21]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Lotleth Giant, Generous Ent, Generous Ent, Town Greeter)
+m1: Wooded Ridgeline
+co: Circle of the Land Druid attacks (OL-1), Town Greeter attacks (OL-1)
+m2: Malevolent Rumble, // opp: Bring the Ending, [Malevolent Rumble countered]
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Blighted Agent
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Khalni Garden, Lotleth Giant, Lotleth Giant, Holdout Settlement)
+m1: Malevolent Rumble, Malevolent Rumble reveals Gnaw to the Bone, Molten Gatekeeper, Gnaw to the Bone, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token, Unearth Molten Gatekeeper (haste, exile at EOT), flashback Dread Return, Sac Circle of the Land Druid, Sac Town Greeter, Sac token, Return Holdout Settlement to hand, Lotleth Giant (OL-?), Molten Gatekeeper (OL-1), flashback Dread Return, Sac Molten Gatekeeper, Sac token, Sac Lotleth Giant, Lotleth Giant (OL-?)
+[Life H 20 / O 18]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

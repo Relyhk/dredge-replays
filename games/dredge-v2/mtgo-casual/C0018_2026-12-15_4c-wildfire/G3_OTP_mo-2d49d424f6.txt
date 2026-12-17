@@ -1,0 +1,55 @@
+G3 | vs C0018 | 2026-12-15 | OTP | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Ancient Grudge, Satyr Wayfinder, Forest, Scrapwork Mutt, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Razortide Bridge, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Town Greeter, Scrapwork Mutt, Stinkweed Imp
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Cleansing Wildfire
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Town Greeter, Generous Ent, Gnaw to the Bone, Khalni Garden)
+m1: Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Stinkweed Imp, Dread Return, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token, Khalni Garden, Khalni Garden creates a Plant token
+co: Satyr Wayfinder attacks
+m2: flashback Dread Return, Sac Eldrazi Spawn token, Sac Satyr Wayfinder, Sac Plant token, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Cleansing Wildfire, Goldmire Bridge
+[Life H 20 / O 11]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Ancient Grudge, Cycle Generous Ent, Forest
+co: Lotleth Giant attacks
+[Life H 20 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Cryogen Relic, Glint Hawk, Cryogen Relic leaves the battlefield, Dispatch, Drossforge Bridge
+[Life H 20 / O 5]
+End: Opp concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Circle of the Land Druid, 3x Molten Gatekeeper, 3x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain
+==================

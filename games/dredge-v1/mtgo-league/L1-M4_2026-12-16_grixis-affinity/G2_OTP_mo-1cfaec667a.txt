@@ -1,0 +1,183 @@
+G2 | vs L1-M4 | 2026-12-16 | OTP | L
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Holdout Settlement, Generous Ent, Dread Return, Dread Return, Molten Gatekeeper, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Drossforge Bridge, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Town Greeter, Town Greeter mills 4: Scrapwork Mutt, Lotleth Giant, Stinkweed Imp, Town Greeter
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Molten Gatekeeper
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge, Galvanic Blast
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Dread Return
+co: Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Myr Enforcer
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Molten Gatekeeper
+m1: Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Malevolent Rumble, Malevolent Rumble, Lotleth Giant, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Lotleth Giant, Survivors' Encampment, Holdout Settlement, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment, Scrapwork Mutt dies, Town Greeter dies, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Ichor Wellspring, Myr Enforcer
+[Life H 20 / O 8]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Malevolent Rumble, Ancient Grudge, Lotleth Giant, Gnaw to the Bone)
+m1: Scrapwork Mutt, discard Ancient Grudge, flashback Ancient Grudge, // opp: Reckoner's Bargain, flashback Ancient Grudge
+co: Lotleth Giant attacks, // opp: Myr Enforcer dies, // opp: Myr Enforcer dies
+[Life H 20 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Fanatical Offering, Fanatical Offering creates a Map token, Seat of the Synod, Ichor Wellspring, Krark-Clan Shaman, Refurbished Familiar, // hero: discard Dread Return
+[Life H 20 / O 9]
+--T7--
+uk: 
+dr: Molten Gatekeeper
+m1: // opp: Activate Krark-Clan Shaman, // opp: Vault of Whispers dies, Lotleth Giant dies, // opp: Ichor Wellspring dies, // opp: token dies, // opp: Refurbished Familiar dies, // opp: Seat of the Synod dies, // opp: Krark-Clan Shaman dies, Scrapwork Mutt dies, // opp: Activate Krark-Clan Shaman, // opp: Activate Krark-Clan Shaman, // opp: Activate Krark-Clan Shaman, // opp: Activate Krark-Clan Shaman
+[Life H 20 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Ichor Wellspring, Swamp, Nihil Spellbomb, // hero: flashback Gnaw to the Bone, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 48 / O 9]
+--T8--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline
+[Life H 48 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Fanatical Offering, Fanatical Offering creates a Map token, Krark-Clan Shaman, Drossforge Bridge, Ichor Wellspring dies
+[Life H 48 / O 9]
+--T9--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp
+[Life H 48 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Activate Map Token (Target creature you control explores.) targeting Krark-Clan Shaman, Silverbluff Bridge, token dies, discard Vault of Whispers, discard Drossforge Bridge
+[Life H 48 / O 9]
+--T10--
+uk: 
+dr: Generous Ent
+m1: 
+co: Stinkweed Imp attacks
+m2: Generous Ent, Generous Ent creates a Food token
+[Life H 48 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Mistvault Bridge
+[Life H 48 / O 8]
+--T11--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+co: Generous Ent attacks, Stinkweed Imp attacks, // opp: Toxin Analysis, // opp: Toxin Analysis creates a Clue token, // opp: Activate Clue Token, // opp: Activate Krark-Clan Shaman, // opp: Krark-Clan Shaman dies, token dies, // opp: Great Furnace dies, // opp: Fanatical Offering, // opp: Fanatical Offering creates a Map token, Generous Ent dies
+m2: Molten Gatekeeper, // opp: Hydroblast choosing "Counter target spell if it's red.", [Molten Gatekeeper countered], Satyr Wayfinder, Satyr Wayfinder reveals Forest, Ancient Grudge, Generous Ent, Town Greeter, Satyr Wayfinder picks Forest, Forest
+[Life H 48 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, // hero: discard Molten Gatekeeper, Activate Map Token (Target creature you control explores.) targeting Refurbished Familiar, Seat of the Synod, token dies
+[Life H 48 / O 9]
+--T12--
+uk: 
+dr: Stinkweed Imp
+m1: flashback Ancient Grudge, Satyr Wayfinder dies, Stinkweed Imp dies, // opp: Hydroblast choosing "Counter target spell if it's red.", [Ancient Grudge countered], Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Hydroblast choosing "Destroy target permanent if it's red.", Dread Return, Generous Ent returns to battlefield, Molten Gatekeeper trigger, Generous Ent creates a Food token, flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 48 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Reckoner's Bargain, Refurbished Familiar, // hero: discard Stinkweed Imp, Mistvault Bridge, Seat of the Synod dies, Myr Enforcer
+[Life H 48 / O 8]
+--T13--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Khalni Garden, Forest, Survivors' Encampment, Khalni Garden)
+m1: 
+co: Generous Ent attacks, Generous Ent attacks, Block Generous Ent with Refurbished Familiar, Block Generous Ent with Myr Enforcer, Block Generous Ent with Refurbished Familiar, // opp: Reckoner's Bargain, // opp: Refurbished Familiar dies, Generous Ent dies, // opp: Myr Enforcer dies
+[Life H 48 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Vault of Whispers, // hero: token dies, // hero: token dies, // hero: token dies, // hero: Activate Food Token, // hero: Activate Food Token, // hero: Activate Food Token
+[Life H 57 / O 12]
+--T14--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Generous Ent attacks, Block Generous Ent with Refurbished Familiar, // opp: Refurbished Familiar dies, Generous Ent dies
+m2: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp, // opp: Galvanic Blast
+[Life H 57 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Ichor Wellspring, Blood Fountain, Blood Fountain creates a Blood token
+[Life H 57 / O 12]
+--T15--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Haunted Mire, Forest, Stinkweed Imp, Satyr Wayfinder, Circle of the Land Druid), // opp: Blood Fountain dies
+m1: Stinkweed Imp
+co: Stinkweed Imp attacks, // opp: Activate Blood Fountain (Return up to two target creature cards from your graveyard to your hand.) targeting Refurbished Familiar and Refurbished Familiar
+[Life H 57 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Refurbished Familiar, Refurbished Familiar, Krark-Clan Shaman, Blood Fountain, Blood Fountain creates a Blood token
+[Life H 57 / O 11]
+--T16--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Generous Ent, Molten Gatekeeper, Forest, Scrapwork Mutt), // opp: Refurbished Familiar dies, // opp: Refurbished Familiar dies, Scrapwork Mutt is exiled
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Ancient Grudge, flashback Ancient Grudge
+co: Stinkweed Imp attacks, Stinkweed Imp attacks, // opp: Galvanic Blast, // opp: Galvanic Blast, Stinkweed Imp dies, Stinkweed Imp dies
+[Life H 57 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Activate Blood Fountain (Return up to two target creature cards from your graveyard to your hand.) targeting Refurbished Familiar and Refurbished Familiar, Refurbished Familiar, Myr Enforcer, Refurbished Familiar, Nihil Spellbomb
+[Life H 57 / O 11]
+End: Hero concedes T16.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2, T3, T6, T7, Opp turn after T7, T13). Sideboard: 2x Circle of the Land Druid, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

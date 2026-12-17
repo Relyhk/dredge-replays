@@ -1,0 +1,163 @@
+G1 | vs L1-M3 | 2026-12-16 | OTP | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Forest, Generous Ent, Generous Ent, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer, // hero: Cycle Generous Ent
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Forest, Town Greeter, Town Greeter mills 4: Forest, Molten Gatekeeper, Survivors' Encampment, Gnaw to the Bone, Town Greeter picks Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment, Stinkweed Imp, // opp: Abandon Attachments, // opp: discard Twinned Vision
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Dread Return
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered], Cycle Generous Ent, Wooded Ridgeline
+co: Stinkweed Imp attacks, Town Greeter attacks, // opp: Brainstorm
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Mental Note, Mental Note mills 2: Sneaky Snacker, Spell Pierce, Island
+[Life H 20 / O 18]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered]
+co: Stinkweed Imp attacks, Town Greeter attacks, Cycle Generous Ent
+m2: Haunted Mire
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Island, Murmuring Mystic
+[Life H 20 / O 16]
+--T6--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment
+co: Stinkweed Imp attacks
+m2: Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token, // opp: Thought Scour, // opp: Murmuring Mystic creates a Bird Illusion token, // opp: Murmuring Mystic mills 2: Thought Scour, Snuff Out
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: discard Island, flashback Twinned Vision, Murmuring Mystic creates a Bird Illusion token, Contaminated Aquifer, // hero: Food token dies, // hero: Activate Food Token
+[Life H 23 / O 15]
+--T7--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Holdout Settlement, Khalni Garden, Malevolent Rumble, Dread Return, Town Greeter picks Khalni Garden, Khalni Garden, // opp: Bird Illusion token dies, Stinkweed Imp dies, Town Greeter dies, Khalni Garden creates a Plant token
+co: Generous Ent attacks, Block Generous Ent with Bird Illusion Token
+m2: Stinkweed Imp, flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 23 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 23 / O 15]
+--T8--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Satyr Wayfinder, Forest, Molten Gatekeeper, Lotleth Giant), Town Greeter dies, Plant token dies
+m1: 
+co: Generous Ent attacks, Generous Ent attacks, // opp: Snuff Out, // opp: Murmuring Mystic creates a Bird Illusion token, Block Generous Ent with Sneaky Snacker, Generous Ent dies, // opp: Sneaky Snacker dies, Generous Ent dies
+m2: Lotleth Giant, // opp: Counterspell, // opp: Murmuring Mystic creates a Bird Illusion token, [Lotleth Giant countered], flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 23 / O 4]
+--Opp--
+uk: 
+dr: 
+m1: Brainstorm, Murmuring Mystic creates a Bird Illusion token, Island, Lórien Revealed, Murmuring Mystic creates a Bird Illusion token
+[Life H 23 / O 4]
+--T9--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Lotleth Giant, Circle of the Land Druid, Satyr Wayfinder, Satyr Wayfinder)
+m1: Stinkweed Imp, Stinkweed Imp dies, // opp: Sneaky Snacker dies
+[Life H 23 / O 4]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks, Block Sneaky Snacker with Stinkweed Imp
+m2: Brainstorm, Murmuring Mystic creates a Bird Illusion token, Contaminated Aquifer, // hero: flashback Gnaw to the Bone
+[Life H 55 / O 4]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Forest, Stinkweed Imp, Dread Return, Circle of the Land Druid)
+m1: Stinkweed Imp, Stinkweed Imp dies, // opp: Sneaky Snacker dies
+[Life H 49 / O 4]
+--Opp--
+uk: 
+dr: 
+m1: Mental Note, Murmuring Mystic creates a Bird Illusion token, Murmuring Mystic mills 2: Sneaky Snacker, Thought Scour, Tolarian Terror
+co: Sneaky Snacker attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Block Sneaky Snacker with Stinkweed Imp
+[Life H 49 / O 4]
+--T11--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Town Greeter, Scrapwork Mutt, Molten Gatekeeper, Malevolent Rumble)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Snuff Out, // opp: Murmuring Mystic creates a Bird Illusion token, Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, Stinkweed Imp, Molten Gatekeeper trigger, flashback Dread Return, // opp: Counterspell, // opp: Murmuring Mystic creates a Bird Illusion token, [Dread Return countered]
+[Life H 49 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks
+m2: Sneaky Snacker
+[Life H 40 / O 1]
+--T12--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Khalni Garden, Gnaw to the Bone, Circle of the Land Druid, Town Greeter)
+m1: Stinkweed Imp
+[Life H 40 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Sneaky Snacker attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Block Sneaky Snacker with Stinkweed Imp, // hero: flashback Gnaw to the Bone, // hero: Stinkweed Imp dies, Sneaky Snacker dies
+[Life H 78 / O 1]
+--T13--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Molten Gatekeeper, Scrapwork Mutt, Scrapwork Mutt, Scrapwork Mutt)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Snuff Out, // opp: Murmuring Mystic creates a Bird Illusion token, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Holdout Settlement, Khalni Garden, Dread Return, Gnaw to the Bone), Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Suffocating Fumes, // opp: Murmuring Mystic creates a Bird Illusion token
+[Life H 78 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Bird Illusion Token attacks, Bird Illusion Token attacks, Tolarian Terror attacks, Bird Illusion Token attacks, Bird Illusion Token attacks
+[Life H 69 / O 1]
+--T14--
+uk: 
+dr: Holdout Settlement
+m1: Stinkweed Imp, Stinkweed Imp
+[Life H 69 / O 1]
+End: Opp concedes T14.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T3, T4, T6, Opp turn after T8, T9, T10). Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================
