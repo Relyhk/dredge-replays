@@ -3,3 +3,6 @@
 Step-by-step replays of Pauper Dredge games: self-playtest games plus MTGO casual and league matches. Open the site on any phone or computer and step through each game by action, phase or turn.
 
 Games live in `games/<deck version>/<game type>/<match>/`. MTGO opponents are anonymised: casual matches are numbered C0001, C0002…, league matches L1-M1 (league run 1, match 1) and so on. Filter by deck, game type, play/draw or opponent archetype.
+
+## Card review
+On the games page, **Card review** walks you through every moment a card from a question in `review.json` shows up on your side (opening hand, draw, mill, reveal, search). Pick an answer, add a note, and tap **Next unanswered**. Answers are saved in your browser; use **Download CSV** or **Copy CSV** to keep or share them. Add more questions by adding entries to `review.json`.

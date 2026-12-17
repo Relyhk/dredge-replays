@@ -35,9 +35,7 @@
   function renderLibrary() {
     renderFilters();
     const q = filt.q.toLowerCase();
-    const games = manifest.games.filter(g => (filt.deck === 'all' || g.deck === filt.deck) && (filt.type === 'all' || g.type === filt.type) &&
-      (filt.pd === 'all' || g.playDraw === filt.pd) && (filt.arch === 'all' || g.archetype === filt.arch) &&
-      (!q || (g.opponent + ' ' + g.code + ' ' + g.archetype + ' ' + g.match).toLowerCase().includes(q)));
+    const games = filteredGames();
     $('#lib-count').textContent = `${games.length} games`;
     const groups = new Map();
     for (const g of games) {
@@ -70,18 +68,31 @@
   }
 
   // ---------- replay ----------
+  const built = new Map();
+  async function buildGame(meta) {
+    if (built.has(meta.id)) return built.get(meta.id);
+    const text = await fetch('games/' + meta.path).then(r => r.text());
+    const game = E.parseGame(text);
+    const heroCards = (manifest.decklists[meta.deck] || '').split(/\n/).map(l => (l.match(/^\s*\d+\s+(.+?)\s*$/) || [])[1]).filter(Boolean);
+    const eng = E.makeEngine(cards, { opponentName: meta.opponent, tokens: [], heroCards });
+    const b = { meta, game, steps: eng.build(game).steps };
+    built.set(meta.id, b);
+    return b;
+  }
+  function filteredGames() {
+    const q = filt.q.toLowerCase();
+    return manifest.games.filter(g => (filt.deck === 'all' || g.deck === filt.deck) && (filt.type === 'all' || g.type === filt.type) &&
+      (filt.pd === 'all' || g.playDraw === filt.pd) && (filt.arch === 'all' || g.archetype === filt.arch) &&
+      (!q || (g.opponent + ' ' + g.code + ' ' + g.archetype + ' ' + g.match).toLowerCase().includes(q)));
+  }
+
   async function openGame(id, stepIdx) {
     const meta = manifest.games.find(g => g.id === id);
     if (!meta) { location.hash = '#/'; return; }
     if (!R || R.meta.id !== id) {
-      const text = await fetch('games/' + meta.path).then(r => r.text());
-      const game = E.parseGame(text);
-      const tokens = [];
-      const heroCards = (manifest.decklists[meta.deck] || '').split(/\n/).map(l => (l.match(/^\s*\d+\s+(.+?)\s*$/) || [])[1]).filter(Boolean);
-      const eng = E.makeEngine(cards, { opponentName: meta.opponent, tokens, heroCards });
-      const { steps } = eng.build(game);
-      R = { meta, game, steps, eng, i: 0 };
-      $('#scrub').max = steps.length - 1;
+      const b = await buildGame(meta);
+      R = { meta, game: b.game, steps: b.steps, i: 0 };
+      $('#scrub').max = R.steps.length - 1;
       $('#r-title').innerHTML = `${meta.code ? esc(meta.code) + ' ' : ''}G${meta.game} vs ${esc(meta.archetype)} <span class="res-${meta.result}">${meta.result}</span>`;
       $('#r-sub').textContent = [meta.deckLabel, meta.typeLabel, meta.playDraw, meta.date, meta.opponent !== meta.code ? meta.opponent : ''].filter(Boolean).join(' · ');
     }
@@ -180,6 +191,7 @@
     const h = `#/g/${R.meta.id}/${R.i}`;
     if (location.hash !== h) history.replaceState(null, '', h);
     if (!$('#sheet').classList.contains('hidden') && $('#sheet').dataset.kind === 'log') openLog();
+    for (const h of hooks) { try { h.onStep && h.onStep(R); } catch (err) { console.error(err); } }
   }
 
   const phaseKey = (s) => `${s.sec}|${s.kind === 'start' ? 'start' : s.phase}`;
@@ -286,6 +298,7 @@
     closeSheet();
     if (m) openGame(m[1], m[2] ? parseInt(m[2]) : 0);
     else { show('library'); renderLibrary(); }
+    for (const h of hooks) { try { h.onRoute && h.onRoute(m ? 'replay' : 'library'); } catch (err) { console.error(err); } }
   }
 
   // ---------- events ----------
@@ -293,7 +306,7 @@
     const t = e.target.closest('[data-k],[data-nav],[data-jump],[data-card],[data-zone],#btn-back,#btn-info,#sheet-close,#cardview');
     if (!t) { if (e.target.id === 'sheet') closeSheet(); return; }
     if (t.id === 'cardview') { t.classList.add('hidden'); return; }
-    if (t.dataset.k) { filt[t.dataset.k] = t.dataset.v; renderLibrary(); return; }
+    if (t.dataset.k) { filt[t.dataset.k] = t.dataset.v; renderLibrary(); libChanged(); return; }
     if (t.dataset.nav) { nav(t.dataset.nav); return; }
     if (t.dataset.jump) { const j = parseInt(t.dataset.jump); if ($('#sheet').dataset.kind !== 'log' || true) go(j); return; }
     if (t.dataset.card) { viewCard(t.dataset.card); return; }
@@ -302,7 +315,8 @@
     if (t.id === 'btn-info') { openInfo(); return; }
     if (t.id === 'sheet-close') { closeSheet(); return; }
   });
-  $('#f-arch').addEventListener('change', (e) => { filt.arch = e.target.value; renderLibrary(); });
+  function libChanged() { for (const h of hooks) { try { h.onRoute && h.onRoute('library'); } catch (err) { console.error(err); } } }
+  $('#f-arch').addEventListener('change', (e) => { filt.arch = e.target.value; renderLibrary(); libChanged(); });
   $('#f-search').addEventListener('input', (e) => { filt.q = e.target.value; renderLibrary(); });
   $('#scrub').addEventListener('input', (e) => go(parseInt(e.target.value)));
   document.addEventListener('keydown', (e) => {
@@ -313,5 +327,13 @@
   });
   window.addEventListener('hashchange', route);
 
-  loadData().then(route).catch(err => { document.body.insertAdjacentHTML('beforeend', `<p style="padding:20px">Could not load games: ${esc(err.message)}</p>`); });
+  // plugin API (review.js uses it)
+  const hooks = [];
+  window.ReplayApp = {
+    addHook: (h) => hooks.push(h), get R() { return R; }, go: (i) => go(i), buildGame, filteredGames,
+    get manifest() { return manifest; }, openSheet, closeSheet, esc,
+    open: (id, i) => { location.hash = `#/g/${id}/${i}`; },
+  };
+  window.addEventListener('load', () => {});
+  loadData().then(async () => { for (const h of hooks) { if (h.onReady) { try { await h.onReady(); } catch (err) { console.error(err); } } } route(); }).catch(err => { document.body.insertAdjacentHTML('beforeend', `<p style="padding:20px">Could not load games: ${esc(err.message)}</p>`); });
 })();

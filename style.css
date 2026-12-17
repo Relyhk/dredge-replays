@@ -131,3 +131,19 @@ button { font: inherit; color: inherit; }
 .two { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
 #f-arch { appearance: none; }
 .code { font-family: ui-monospace, Menlo, monospace; color: var(--gold); font-size: 13px; margin-right: 4px; }
+
+/* review plugin */
+#review, .rv-card { margin: 8px 0; padding: 10px 12px; border-radius: 14px; background: #221f14; border: 1px solid var(--gold); }
+#rv-lib { padding: 0 12px; }
+.rv-head { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.rv-head select { margin-left: auto; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 14px; max-width: 60%; }
+.rv-x { margin-left: auto; background: none; border: 0; color: var(--dim); font-size: 18px; cursor: pointer; min-width: 36px; min-height: 36px; }
+.rv-seen { margin-top: 6px; font-size: 14px; }
+.rv-prompt { margin-top: 4px; font-size: 13px; }
+.rv-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 6px; margin-top: 8px; }
+.rv-opts button { padding: 8px 6px; font-size: 13px; }
+.rv-opts button, .rv-actions button { padding: 10px 12px; min-height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); cursor: pointer; font-size: 14px; }
+.rv-opts button.on { background: var(--hero); color: #111; border-color: var(--hero); font-weight: 700; }
+.rv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; }
+.rv-actions button.primary { background: var(--gold); color: #111; border-color: var(--gold); font-weight: 700; }
+#rv-note { width: 100%; margin-top: 8px; padding: 9px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 16px; }
