@@ -25,7 +25,11 @@
       // only cards leaving your library: opening hand, draws, mills, reveals, searches
       const lib = (s.fromLib && s.fromLib.hero) || [];
       const seen = q.cards.filter(c => lib.includes(c));
-      if (seen.length) out.push({ step: j, seen, key: `${b.meta.id}|${q.id}|${out.length}` });
+      if (!seen.length) return;
+      // key from the step's content, so answers stay put if detection rules change
+      const base = `${b.meta.id}|${q.id}|${s.sec}|${s.text}`;
+      const dup = out.filter(x => x.base === base).length;
+      out.push({ step: j, seen, base, key: `${base}|${dup}` });
     });
     momentsCache.set(ck, out);
     return out;
