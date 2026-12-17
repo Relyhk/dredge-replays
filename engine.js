@@ -120,7 +120,8 @@
   function zonesOf(side) { return [side.hand, side.handExtra, side.bf.map(c => c.name), side.gy, side.ex]; }
   function clone(s) { return JSON.parse(JSON.stringify(s)); }
   function rm(arr, name) { const i = arr.indexOf(name); if (i >= 0) { arr.splice(i, 1); return true; } return false; }
-  function rmBf(bf, name) { const i = bf.findIndex(c => c.name === name); if (i >= 0) return bf.splice(i, 1)[0]; return null; }
+  const same = (a, b) => a === b || a.toLowerCase() === b.toLowerCase();
+  function rmBf(bf, name) { let i = bf.findIndex(c => c.name === name); if (i < 0) i = bf.findIndex(c => same(c.name, name)); if (i >= 0) return bf.splice(i, 1)[0]; return null; }
   function clean(n) { return n.replace(/\s*★/g, '').replace(/\s*\[tapped\]/gi, '').replace(/\s*\((?:HL|OL)[+-]\d+\)/g, '').trim(); }
 
   function makeEngine(cardDB, opts) {
@@ -159,13 +160,24 @@
       const owners = [me, them];
       const toGy = (side, name) => { if (!isToken(name)) side.gy.push(name); };
       const fromBfAny = (name) => { for (const s of owners) { const c = rmBf(s.bf, name); if (c) return [s, c]; } return null; };
+      // the log says this card is in the graveyard; if we still have it in play, its death wasn't logged
+      const fromGy = (side, name) => rm(side.gy, name) || !!rmBf(side.bf, name);
+      // a permanent leaving play: unearthed creatures are exiled instead of going to the graveyard
+      const leaveBf = (name, preferUnearthed) => {
+        for (const s of owners) {
+          let i = preferUnearthed ? s.bf.findIndex(c => same(c.name, name) && c.unearthed) : -1;
+          if (i < 0) i = s.bf.findIndex(c => same(c.name, name));
+          if (i >= 0) { const c = s.bf.splice(i, 1)[0]; if (!c.tok) (c.unearthed ? s.ex : s.gy).push(name); st._ueExiled = c.unearthed ? name : null; return [s, c]; }
+        }
+        return null;
+      };
       const libOut = (side, n, names) => {
         if (typeof side.lib === 'number') side.lib = Math.max(0, side.lib - n);
         // remember which cards came off the library this step (used by the review plugin)
         if (names && st._fromLib) st._fromLib[side === st.hero ? 'hero' : 'opp'].push(...names);
       };
       const handAdd = (side, name) => { if (side.handHidden) side.handExtra++; else side.hand.push(name); };
-      const handRm = (side, name) => { if (rm(side.hand, name)) return true; if (side.handHidden && side.handExtra > 0) { side.handExtra--; return true; } return false; };
+      const handRm = (side, name) => { if (rm(side.hand, name) || rm(side.hand, '(unknown card)')) return true; if (side.handHidden && side.handExtra > 0) { side.handExtra--; return true; } return false; };
       // MTGO exports can tag a whole "// opp: a, b, c" run with one actor, so find the card's real owner
       const sideWith = (zone, name) => me[zone].includes(name) ? me : them[zone].includes(name) ? them : null;
       let m;
@@ -194,7 +206,8 @@
         return { kind: 'ok' };
       }
       if (/^\[.*\]$/.test(a)) return { kind: 'note', note: a.slice(1, -1) };
-      if (a === '(dredge)' || a === 'search' || /^shuffle( library)?$/i.test(a)) return { kind: 'skip' };
+      if (a === '(dredge)') { st._drawDone = true; return { kind: 'skip' }; }
+      if (a === 'search' || /^shuffle( library)?$/i.test(a)) return { kind: 'skip' };
       if (a === '(unknown)') { handAdd(me, '(unknown card)'); libOut(me, 1, ['(unknown card)']); return { kind: 'ok' }; }
 
       if ((m = a.match(/^Activate (.+?) \((.*)\) targeting (.+)$/i))) {
@@ -226,19 +239,25 @@
           /^.+: gain \d+ life/i.test(a) || /^(Mulligan|Keep)/i.test(a)) return { kind: 'skip' };
 
       if ((m = a.match(/^(.+?) exiled \(unearth/i)) || (m = a.match(/^(.+?) is exiled$/i))) {
-        const n = m[1].trim(); const f = fromBfAny(n);
-        if (f && !f[1].tok) f[0].ex.push(n);
+        const n = m[1].trim();
+        if (st._ueExiled === n) { st._ueExiled = null; return { kind: 'ok' }; } // already exiled when it left play
+        let f = null;
+        for (const sd of owners) { const i = sd.bf.findIndex(c => same(c.name, n) && c.unearthed); if (i >= 0) { f = [sd, sd.bf.splice(i, 1)[0]]; break; } }
+        if (!f && /\(unearth/i.test(a)) { /* the unearthed copy is already gone */ return { kind: 'ok' }; }
+        if (!f) f = fromBfAny(n);
+        if (f) { if (!f[1].tok) f[0].ex.push(n); }
+        else { for (const sd of owners) if (rm(sd.gy, n)) { sd.ex.push(n); break; } } // it "died" a step earlier
         return { kind: 'ok' };
       }
       if ((m = a.match(/^(?:Monarch )?draw (.+?)(?:\s*\(.*\))?$/i))) { handAdd(me, m[1].trim()); libOut(me, 1, [m[1].trim()]); return { kind: 'ok' }; }
       if ((m = a.match(/^discard (.+?)(?:\s*\(.*\))?$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
       if ((m = a.match(/^Sac (.+?)(?:\s*\(.*\))?$/i))) {
-        const n = m[1].trim(); const f = fromBfAny(n);
-        toGy(f ? f[0] : me, n); return { kind: 'ok' };
+        const n = m[1].trim(); const f = leaveBf(n, /\(unearthed\)/i.test(a));
+        if (!f) toGy(me, n);
+        return { kind: 'ok' };
       }
       if ((m = a.match(/^(.+?) (dies|leaves the battlefield|is destroyed|is put into (?:the |a )?graveyard)$/i))) {
-        const n = m[1].trim(); const f = fromBfAny(n);
-        if (f) toGy(f[0], n);
+        leaveBf(m[1].trim(), false);
         return { kind: 'ok' };
       }
       if ((m = a.match(/^Exile (.+?) from (?:the |a |your |their )?graveyard$/i))) {
@@ -254,6 +273,10 @@
         else if (handRm(me, n)) me.ex.push(n);
         else me.ex.push(n);
         return { kind: 'ok' };
+      }
+      if ((m = a.match(/^.+?: (.+?) returned to (?:your |their )?hand$/i)) || (m = a.match(/^(.+?) returned to (?:your |their )?hand$/i))) {
+        const n = m[1].trim(); const s2 = sideWith('gy', n) || sideWith('ex', n) || me;
+        rm(s2.gy, n) || rm(s2.ex, n) || rmBf(s2.bf, n); handAdd(s2, n); return { kind: 'ok' };
       }
       if ((m = a.match(/^Return (.+?) to hand from exile$/i))) { const n = m[1].trim(); rm(me.ex, n); handAdd(me, n); return { kind: 'ok' }; }
       if ((m = a.match(/^Return (.+?) to (?:its owner's |their )?hand$/i))) {
@@ -274,7 +297,11 @@
         return { kind: 'ok' };
       }
       if ((m = a.match(/^flashback (.+?)(?:\s*\(.*\))?(?:\s*@.*)?$/i))) {
-        const n = m[1].trim(); const s = sideWith('gy', n) || me; rm(s.gy, n); s.ex.push(n); return { kind: 'ok' };
+        const n = m[1].trim(); const s = sideWith('gy', n) || me; fromGy(s, n); s.ex.push(n);
+        // "flashback Dread Return (sacrificed A, B, C) @ X": the sacrificed creatures leave play
+        const sac = a.match(/\(sacrificed ([^)]*)\)/i);
+        if (sac) for (const c of sac[1].split(',').map(x => x.trim()).filter(Boolean)) leaveBf(c, true);
+        return { kind: 'ok' };
       }
       if ((m = a.match(/^Escape (.+?)(?:\s*\(.*\))?(?:\s*@.*)?$/i))) {
         const n = m[1].trim(); const s = sideWith('gy', n) || me; rm(s.gy, n);
@@ -295,7 +322,7 @@
       if (/ creates? /i.test(a)) return { kind: 'skip' };
       if ((m = a.match(/^Dredge (.+?)\s*\(mill (\d+):\s*(.*)\)$/i))) {
         const n = m[1].trim(); const s0 = sideWith('gy', n); if (s0 && s0 !== me) { me = s0; them = st[me === st.hero ? 'opp' : 'hero']; }
-        rm(me.gy, n); handAdd(me, n);
+        fromGy(me, n); handAdd(me, n); if (phase === 'dr') st._drawDone = true;
         const milled = m[3].split(',').map(clean).filter(Boolean);
         for (const c of milled) toGy(me, c);
         libOut(me, milled.length, milled); return { kind: 'ok', milled };
@@ -316,7 +343,7 @@
       if ((m = a.match(/^Cycle (.+?)$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
       if ((m = a.match(/^.+? picks (.+?)$/i))) { const n = clean(m[1]); const s = sideWith('gy', n) || me; rm(s.gy, n); handAdd(s, n); return { kind: 'ok' }; }
       if ((m = a.match(/^Unearth (.+?)(?:\s*\(.*\))?$/i))) {
-        const n = m[1].trim(); const s = sideWith('gy', n) || me; rm(s.gy, n); s.bf.push(card(n, { unearthed: true, zone: 'creature' })); return { kind: 'ok' };
+        const n = m[1].trim(); const s = sideWith('gy', n) || me; fromGy(s, n); s.bf.push(card(n, { unearthed: true, zone: 'creature' })); return { kind: 'ok' };
       }
       if ((m = a.match(/^(.+?) \[put into play\],\s*(.+?) returns to hand$/i))) {
         const ninja = m[1].trim(), back = m[2].trim();
@@ -361,9 +388,12 @@
       // a bare card name
       let name = a.replace(/\s*@\s*.+$/, '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s*\[tapped\]\s*/gi, '').replace(/\s*\[.*?\]\s*/g, ' ').trim();
       if (!name) return { kind: 'skip' };
-      if (phase === 'dr') { handAdd(me, name); libOut(me, 1, [name]); return { kind: 'ok' }; }
+      // the first card named on the draw line is the draw; anything after it was played
+      if (phase === 'dr' && !st._drawDone) { st._drawDone = true; handAdd(me, name); libOut(me, 1, [name]); return { kind: 'ok' }; }
       if (!/^[A-Z0-9"'\u00C0-\u024F]/.test(name)) return { kind: 'unknown' };
       const known = isKnown(name);
+      // "Molten Gatekeeper (OL-1)": a trigger of a card already in play, not a new copy
+      if (!me.hand.includes(name) && me.bf.some(c => same(c.name, name)) && (!me.handHidden || /\((?:HL|OL)[+-]\d+\)/.test(text))) return { kind: 'skip' };
       const heroCards = opts.heroCards || null;
       if (!me.handHidden && !me.hand.includes(name)) {
         // an MTGO "// hero: ..." run often names the other player's trigger source, e.g. "Refurbished Familiar"
@@ -392,7 +422,7 @@
         fromLib: { hero: (g.heroHand || []).slice(), opp: (g.oppHand || []).slice() } });
       const unknown = [];
       g.sections.forEach((sec, si) => {
-        curSec = si; st._sec = si;
+        curSec = si; st._sec = si; st._drawDone = false;
         const label = (sec.who === 'hero' ? 'Your turn ' : 'Opp turn ') + sec.turn;
         // untap the active player's permanents
         for (const c of st[sec.who].bf) c.tapped = false;
