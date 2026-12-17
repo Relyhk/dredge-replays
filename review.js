@@ -17,18 +17,14 @@
   const Q = () => questions.find(q => q.id === qid) || questions[0];
 
   // ---- finding moments ----
-  function visible(side, name) {
-    const n = (arr) => arr.filter(x => x === name).length;
-    return n(side.hand) + n(side.gy) + n(side.ex) + side.bf.filter(c => c.name === name).length;
-  }
   function momentsOf(b, q) {
     const ck = b.meta.id + '|' + q.id;
     if (momentsCache.has(ck)) return momentsCache.get(ck);
     const out = [];
     b.steps.forEach((s, j) => {
-      if (s.kind === 'life') return;
-      const prev = j > 0 ? b.steps[j - 1].state.hero : null;
-      const seen = q.cards.filter(c => visible(s.state.hero, c) > (prev ? visible(prev, c) : 0));
+      // only cards leaving your library: opening hand, draws, mills, reveals, searches
+      const lib = (s.fromLib && s.fromLib.hero) || [];
+      const seen = q.cards.filter(c => lib.includes(c));
       if (seen.length) out.push({ step: j, seen, key: `${b.meta.id}|${q.id}|${out.length}` });
     });
     momentsCache.set(ck, out);

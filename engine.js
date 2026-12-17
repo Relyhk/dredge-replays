@@ -159,7 +159,11 @@
       const owners = [me, them];
       const toGy = (side, name) => { if (!isToken(name)) side.gy.push(name); };
       const fromBfAny = (name) => { for (const s of owners) { const c = rmBf(s.bf, name); if (c) return [s, c]; } return null; };
-      const libOut = (side, n) => { if (typeof side.lib === 'number') side.lib = Math.max(0, side.lib - n); };
+      const libOut = (side, n, names) => {
+        if (typeof side.lib === 'number') side.lib = Math.max(0, side.lib - n);
+        // remember which cards came off the library this step (used by the review plugin)
+        if (names && st._fromLib) st._fromLib[side === st.hero ? 'hero' : 'opp'].push(...names);
+      };
       const handAdd = (side, name) => { if (side.handHidden) side.handExtra++; else side.hand.push(name); };
       const handRm = (side, name) => { if (rm(side.hand, name)) return true; if (side.handHidden && side.handExtra > 0) { side.handExtra--; return true; } return false; };
       // MTGO exports can tag a whole "// opp: a, b, c" run with one actor, so find the card's real owner
@@ -175,7 +179,7 @@
       }
       if ((m = a.match(/^(Hero|Opp) draws \d+ \((.+)\)$/i))) {
         const side = st[m[1].toLowerCase()];
-        for (const n of m[2].split(',').map(s => s.trim()).filter(Boolean)) { handAdd(side, n); libOut(side, 1); }
+        for (const n of m[2].split(',').map(s => s.trim()).filter(Boolean)) { handAdd(side, n); libOut(side, 1, [n]); }
         return { kind: 'ok' };
       }
       if ((m = a.match(/^Lotleth Giant deals (\d+) damage \(/i))) { them.life -= parseInt(m[1]); return { kind: 'ok' }; }
@@ -191,7 +195,7 @@
       }
       if (/^\[.*\]$/.test(a)) return { kind: 'note', note: a.slice(1, -1) };
       if (a === '(dredge)' || a === 'search' || /^shuffle( library)?$/i.test(a)) return { kind: 'skip' };
-      if (a === '(unknown)') { handAdd(me, '(unknown card)'); libOut(me, 1); return { kind: 'ok' }; }
+      if (a === '(unknown)') { handAdd(me, '(unknown card)'); libOut(me, 1, ['(unknown card)']); return { kind: 'ok' }; }
 
       if ((m = a.match(/^Activate (.+?) \((.*)\) targeting (.+)$/i))) {
         const eff = m[2], tgt = m[3].trim();
@@ -226,7 +230,7 @@
         if (f && !f[1].tok) f[0].ex.push(n);
         return { kind: 'ok' };
       }
-      if ((m = a.match(/^(?:Monarch )?draw (.+?)(?:\s*\(.*\))?$/i))) { handAdd(me, m[1].trim()); libOut(me, 1); return { kind: 'ok' }; }
+      if ((m = a.match(/^(?:Monarch )?draw (.+?)(?:\s*\(.*\))?$/i))) { handAdd(me, m[1].trim()); libOut(me, 1, [m[1].trim()]); return { kind: 'ok' }; }
       if ((m = a.match(/^discard (.+?)(?:\s*\(.*\))?$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
       if ((m = a.match(/^Sac (.+?)(?:\s*\(.*\))?$/i))) {
         const n = m[1].trim(); const f = fromBfAny(n);
@@ -294,20 +298,20 @@
         rm(me.gy, n); handAdd(me, n);
         const milled = m[3].split(',').map(clean).filter(Boolean);
         for (const c of milled) toGy(me, c);
-        libOut(me, milled.length); return { kind: 'ok', milled };
+        libOut(me, milled.length, milled); return { kind: 'ok', milled };
       }
       const srcSide = (src) => (!me.bf.some(c => c.name === src) && them.bf.some(c => c.name === src)) ? them : me;
       if ((m = a.match(/^(.+?) mills (\d+):\s*(.*)$/i))) {
         me = srcSide(m[1].trim());
         const milled = m[3].split(',').map(clean).filter(Boolean);
         for (const c of milled) toGy(me, c);
-        libOut(me, milled.length); return { kind: 'ok', milled };
+        libOut(me, milled.length, milled); return { kind: 'ok', milled };
       }
       if ((m = a.match(/^(.+?) reveals (.+)$/i))) {
         me = srcSide(m[1].trim());
         const milled = m[2].split(',').map(clean).filter(Boolean);
         for (const c of milled) toGy(me, c);
-        libOut(me, milled.length); return { kind: 'ok', milled };
+        libOut(me, milled.length, milled); return { kind: 'ok', milled };
       }
       if ((m = a.match(/^Cycle (.+?)$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
       if ((m = a.match(/^.+? picks (.+?)$/i))) { const n = clean(m[1]); const s = sideWith('gy', n) || me; rm(s.gy, n); handAdd(s, n); return { kind: 'ok' }; }
@@ -324,12 +328,12 @@
       }
       if ((m = a.match(/^(.+?) to GY$/i))) {
         const n = m[1].trim();
-        if (!(rmBf(me.bf, n) || handRm(me, n))) libOut(me, 1);
+        if (!(rmBf(me.bf, n) || handRm(me, n))) libOut(me, 1, [n]);
         me.gy.push(n); return { kind: 'ok' };
       }
       if ((m = a.match(/^(.+?) to hand$/i))) {
         const n = m[1].trim();
-        if (!(rm(me.gy, n) || rm(me.ex, n))) libOut(me, 1);
+        if (!(rm(me.gy, n) || rm(me.ex, n))) libOut(me, 1, [n]);
         handAdd(me, n); return { kind: 'ok' };
       }
       if ((m = a.match(/^(.+?) to exile$/i))) {
@@ -357,7 +361,7 @@
       // a bare card name
       let name = a.replace(/\s*@\s*.+$/, '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s*\[tapped\]\s*/gi, '').replace(/\s*\[.*?\]\s*/g, ' ').trim();
       if (!name) return { kind: 'skip' };
-      if (phase === 'dr') { handAdd(me, name); libOut(me, 1); return { kind: 'ok' }; }
+      if (phase === 'dr') { handAdd(me, name); libOut(me, 1, [name]); return { kind: 'ok' }; }
       if (!/^[A-Z0-9"'\u00C0-\u024F]/.test(name)) return { kind: 'unknown' };
       const known = isKnown(name);
       const heroCards = opts.heroCards || null;
@@ -384,7 +388,8 @@
       if (!g.oppHand) st.opp.handExtra = 7 - (g.oppMulls ? Math.min(g.oppMulls, 7) : 0);
       const steps = [];
       const push = (s) => { s.state = clone(st); steps.push(s); };
-      push({ kind: 'start', sec: -1, who: null, phase: null, text: 'Opening hands', label: 'Opening hands' });
+      push({ kind: 'start', sec: -1, who: null, phase: null, text: 'Opening hands', label: 'Opening hands',
+        fromLib: { hero: (g.heroHand || []).slice(), opp: (g.oppHand || []).slice() } });
       const unknown = [];
       g.sections.forEach((sec, si) => {
         curSec = si; st._sec = si;
@@ -394,7 +399,9 @@
         push({ kind: 'start', sec: si, who: sec.who, phase: null, actor: sec.who, text: label + ' begins', label });
         for (const ev of sec.phases) {
           const before = { hero: JSON.stringify(zonesOf(st.hero)), opp: JSON.stringify(zonesOf(st.opp)) };
+          st._fromLib = { hero: [], opp: [] };
           const r = apply(st, ev.actor, ev.phase, ev.text);
+          const fromLib = st._fromLib; delete st._fromLib;
           // show who really acted when an MTGO "// opp:" run carried on into our own actions
           const ch = { hero: before.hero !== JSON.stringify(zonesOf(st.hero)), opp: before.opp !== JSON.stringify(zonesOf(st.opp)) };
           const other = ev.actor === 'hero' ? 'opp' : 'hero';
@@ -402,7 +409,7 @@
           if (r.kind === 'skip' && /^(search|shuffle( library)?|\(dredge\))$/i.test(ev.text)) continue;
           if (r.kind === 'unknown') unknown.push(ev.text);
           push({ kind: r.kind === 'note' ? 'note' : 'action', sec: si, who: sec.who, phase: ev.phase, actor: ev.actor,
-            text: ev.text, note: r.note, label });
+            text: ev.text, note: r.note, label, fromLib });
         }
         // unearthed creatures are exiled at end of turn
         for (const side of ['hero', 'opp']) {
