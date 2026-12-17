@@ -29,12 +29,39 @@
       // key from the step's content, so answers stay put if detection rules change
       const base = `${b.meta.id}|${q.id}|${s.sec}|${s.text}`;
       const dup = out.filter(x => x.base === base).length;
-      out.push({ step: j, seen, base, key: `${base}|${dup}` });
+      out.push({ step: j, seen, base, key: `${base}|${dup}`, alt: `${b.meta.id}|${q.id}|${s.label}|${s.text}|${dup}` });
     });
     momentsCache.set(ck, out);
     return out;
   }
-  const answered = (m) => !!store.answers[m.key];
+  // answers that came from a CSV (saved on the site, or imported here); answers made in this browser win
+  let shared = {};
+  const ans = (m) => store.answers[m.key] || shared[m.alt] || (store.imported || {})[m.alt] || null;
+  const answered = (m) => !!ans(m);
+  function parseCsv(text) {
+    const rows = []; let row = [], cur = '', q = false;
+    for (let i = 0; i < text.length; i++) {
+      const c = text[i];
+      if (q) { if (c === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(cur); cur = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(cur); rows.push(row); row = []; cur = ''; }
+      else cur += c;
+    }
+    if (cur || row.length) { row.push(cur); rows.push(row); }
+    const [h, ...body] = rows.filter(r => r.length > 1);
+    return body.map(r => Object.fromEntries(h.map((k, i) => [k, r[i] || ''])));
+  }
+  function indexRows(rows) {
+    const out = {}, seen = {};
+    for (const r of rows) {
+      if (!r.game_id || !r.answer) continue;
+      const base = `${r.game_id}|${r.question}|${r.turn}|${r.action}`;
+      const n = seen[base] = (seen[base] === undefined ? 0 : seen[base] + 1);
+      out[`${base}|${n}`] = r;
+    }
+    return out;
+  }
 
   async function nextUnanswered(fromCurrent) {
     const q = Q(); if (!q) return;
@@ -63,7 +90,7 @@
   // ---- answering ----
   function record(m, answer) {
     const R = A.R, s = R.steps[m.step], h = s.state.hero, o = s.state.opp, meta = R.meta;
-    const old = store.answers[m.key] || {};
+    const old = ans(m) || {};
     store.answers[m.key] = {
       question: Q().id, answer, note: old.note || '', answered_at: new Date().toISOString(),
       game_id: meta.id, match: meta.code || meta.match, deck: meta.deckLabel, type: meta.typeLabel, archetype: meta.archetype,
@@ -91,11 +118,11 @@
     const b = { meta: R.meta, steps: R.steps };
     const ms = momentsOf(b, q);
     const m = ms.find(x => x.step === R.i);
-    const btns = (mm) => { const a = store.answers[mm.key];
+    const btns = (mm) => { const a = ans(mm);
       return `<div class="rv-opts">${q.options.map(o => `<button data-rv-key="${esc(mm.key)}" data-rv-ans="${esc(o)}" class="${a && a.answer === o ? 'on' : ''}">${esc(o)}</button>`).join('')}</div>`; };
     let body = '';
     if (m) {
-      const a = store.answers[m.key];
+      const a = ans(m);
       body = `<div class="rv-seen">Seen now: <b>${esc(m.seen.join(' + '))}</b></div><div class="rv-prompt">${esc(q.prompt)} Not sure yet? Just keep stepping; it stays open below.</div>
         ${btns(m)}<input id="rv-note" data-rv-key="${esc(m.key)}" type="text" placeholder="Note (optional)" value="${esc(a ? a.note : '')}" ${a ? '' : 'disabled'}>`;
     }
@@ -117,13 +144,15 @@
     box.innerHTML = `<div class="rv-card"><div class="rv-head"><b>Card review</b>
       <select id="rv-q" aria-label="Question">${questions.map(q => `<option value="${esc(q.id)}" ${q.id === Q().id ? 'selected' : ''}>${esc(q.label)}</option>`).join('')}</select></div>
       <div class="sub" id="rv-prog">${n} answered on this device. Counting moments in the games shown…</div>
-      <div class="rv-actions"><button data-rv="start" class="primary">Start / continue</button><button data-rv="export">Download CSV</button><button data-rv="copy">Copy CSV</button></div></div>`;
+      <div class="rv-actions"><button data-rv="start" class="primary">Start / continue</button><button data-rv="export">Download CSV</button><button data-rv="copy">Copy CSV</button><button data-rv="import">Import CSV</button><input type="file" id="rv-file" accept=".csv,text/csv" hidden></div></div>`;
     const p = await progress();
-    const el = $('#rv-prog'); if (el) el.textContent = `${p.done} of ${p.total} moments answered in the games shown (filters apply). Answers are saved in this browser only, so export them to keep or share.`;
+    const el = $('#rv-prog'); if (el) el.textContent = `${p.done} of ${p.total} moments answered in the games shown (filters apply). New answers are saved in this browser; answers already on the site show everywhere. Use Download CSV and Import CSV to move new ones between devices.`;
   }
 
   function csv() {
     const rows = Object.values(store.answers);
+    const mine = new Set(rows.map(r => `${r.game_id}|${r.question}|${r.turn}|${r.action}`));
+    for (const r of Object.values(Object.assign({}, shared, store.imported || {}))) if (!mine.has(`${r.game_id}|${r.question}|${r.turn}|${r.action}`)) rows.push(r);
     const cols = ['question', 'answer', 'note', 'match', 'game', 'play_draw', 'result', 'deck', 'type', 'archetype', 'turn', 'phase', 'seen', 'action',
       'life_you', 'life_opp', 'hand', 'gy_size', 'gy_creatures', 'battlefield', 'decided_at', 'game_id', 'step', 'answered_at'];
     const q = (v) => { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
@@ -142,6 +171,7 @@
     const a = t.dataset.rv;
     if (a === 'exit') { active = false; renderPanel(A.R); }
     else if (a === 'next') nextUnanswered(true);
+    else if (a === 'import') $('#rv-file').click();
     else if (a === 'start') { active = true; nextUnanswered(false); }
     else if (a === 'export') {
       const url = URL.createObjectURL(new Blob([csv()], { type: 'text/csv' }));
@@ -150,7 +180,12 @@
       try { await navigator.clipboard.writeText(csv()); t.textContent = 'Copied'; } catch (err) { t.textContent = 'Copy failed'; }
     }
   });
-  document.addEventListener('change', (e) => {
+  document.addEventListener('change', async (e) => {
+    if (e.target.id === 'rv-file' && e.target.files[0]) {
+      const rows = parseCsv(await e.target.files[0].text());
+      store.imported = Object.assign(store.imported || {}, indexRows(rows)); save();
+      momentsCache.clear(); renderLibraryBox(); return;
+    }
     if (e.target.id === 'rv-q') { qid = e.target.value; store.qid = qid; save(); renderLibraryBox(); }
     if (e.target.id === 'rv-note') {
       const a = store.answers[e.target.dataset.rvKey];
@@ -161,6 +196,7 @@
   A.addHook({
     onReady: async () => {
       load();
+      try { shared = indexRows(parseCsv(await fetch('review_answers.csv').then(r => r.ok ? r.text() : ''))); } catch (e) { shared = {}; }
       try { questions = await fetch('review.json').then(r => r.json()); } catch (e) { questions = []; }
       qid = store.qid && questions.some(q => q.id === store.qid) ? store.qid : (questions[0] || {}).id;
       try { window.__cards = await fetch('cards.json').then(r => r.json()); } catch (e) { /* optional */ }
