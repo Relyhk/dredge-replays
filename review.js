@@ -68,7 +68,7 @@
       question: Q().id, answer, note: old.note || '', answered_at: new Date().toISOString(),
       game_id: meta.id, match: meta.code || meta.match, deck: meta.deckLabel, type: meta.typeLabel, archetype: meta.archetype,
       game: meta.game, play_draw: meta.playDraw, result: meta.result, turn: s.label, phase: s.phase || '', step: m.step,
-      seen: m.seen.join(' + '), action: s.text, life_you: h.life, life_opp: o.life,
+      seen: m.seen.join(' + '), action: s.text, decided_at: R.steps[R.i].label + (R.i === m.step ? '' : ' (later)'), life_you: h.life, life_opp: o.life,
       hand: h.hand.join('; '), gy_size: h.gy.length,
       gy_creatures: h.gy.filter(n => /Creature/.test(((window.__cards || {})[n] || ''))).length,
       battlefield: h.bf.map(c => c.name).join('; '),
@@ -89,19 +89,25 @@
     if (!active || !q || !R) { el.classList.add('hidden'); return; }
     el.classList.remove('hidden');
     const b = { meta: R.meta, steps: R.steps };
-    const m = momentsOf(b, q).find(x => x.step === R.i);
-    let body;
+    const ms = momentsOf(b, q);
+    const m = ms.find(x => x.step === R.i);
+    const btns = (mm) => { const a = store.answers[mm.key];
+      return `<div class="rv-opts">${q.options.map(o => `<button data-rv-key="${esc(mm.key)}" data-rv-ans="${esc(o)}" class="${a && a.answer === o ? 'on' : ''}">${esc(o)}</button>`).join('')}</div>`; };
+    let body = '';
     if (m) {
       const a = store.answers[m.key];
-      body = `<div class="rv-seen">Seen: <b>${esc(m.seen.join(' + '))}</b></div><div class="rv-prompt">${esc(q.prompt)}</div>
-        <div class="rv-opts">${q.options.map(o => `<button data-rv-ans="${esc(o)}" class="${a && a.answer === o ? 'on' : ''}">${esc(o)}</button>`).join('')}</div>
-        <input id="rv-note" type="text" placeholder="Note (optional)" value="${esc(a ? a.note : '')}" ${a ? '' : 'disabled'}>`;
-    } else {
-      body = `<div class="rv-prompt sub">No ${esc(q.cards.join(' / '))} moment on this step.</div>`;
+      body = `<div class="rv-seen">Seen now: <b>${esc(m.seen.join(' + '))}</b></div><div class="rv-prompt">${esc(q.prompt)} Not sure yet? Just keep stepping; it stays open below.</div>
+        ${btns(m)}<input id="rv-note" data-rv-key="${esc(m.key)}" type="text" placeholder="Note (optional)" value="${esc(a ? a.note : '')}" ${a ? '' : 'disabled'}>`;
     }
+    // earlier moments in this game still waiting for an answer
+    const pending = ms.filter(x => x.step < R.i && !answered(x));
+    if (pending.length) {
+      body += `<div class="rv-pending-h">Still open from earlier in this game (${pending.length})</div>` +
+        pending.map(x => `<div class="rv-pending"><div class="sub"><a href="#/g/${esc(R.meta.id)}/${x.step}">${esc(R.steps[x.step].label)}</a> · ${esc(x.seen.join(' + '))}: ${esc(R.steps[x.step].text)}</div>${btns(x)}</div>`).join('');
+    }
+    if (!body) body = `<div class="rv-prompt sub">No ${esc(q.cards.join(' / '))} moment on this step.</div>`;
     el.innerHTML = `<div class="rv-head"><b>Review:</b> ${esc(q.label)}<button class="rv-x" data-rv="exit" aria-label="Stop reviewing">✕</button></div>${body}
       <div class="rv-actions"><button data-rv="next" class="primary">Next unanswered ⏩</button><span id="rv-status" class="sub"></span></div>`;
-    el.dataset.key = m ? m.key : '';
   }
   async function renderLibraryBox() {
     let box = $('#rv-lib');
@@ -119,7 +125,7 @@
   function csv() {
     const rows = Object.values(store.answers);
     const cols = ['question', 'answer', 'note', 'match', 'game', 'play_draw', 'result', 'deck', 'type', 'archetype', 'turn', 'phase', 'seen', 'action',
-      'life_you', 'life_opp', 'hand', 'gy_size', 'gy_creatures', 'battlefield', 'game_id', 'step', 'answered_at'];
+      'life_you', 'life_opp', 'hand', 'gy_size', 'gy_creatures', 'battlefield', 'decided_at', 'game_id', 'step', 'answered_at'];
     const q = (v) => { v = v == null ? '' : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
     return [cols.join(','), ...rows.map(r => cols.map(c => q(r[c])).join(','))].join('\n');
   }
@@ -128,7 +134,7 @@
     const t = e.target.closest('[data-rv],[data-rv-ans]');
     if (!t) return;
     if (t.dataset.rvAns) {
-      const R = A.R, key = $('#review').dataset.key;
+      const R = A.R, key = t.dataset.rvKey;
       const m = momentsOf({ meta: R.meta, steps: R.steps }, Q()).find(x => x.key === key);
       if (m) { record(m, t.dataset.rvAns); renderPanel(R); }
       return;
@@ -147,7 +153,7 @@
   document.addEventListener('change', (e) => {
     if (e.target.id === 'rv-q') { qid = e.target.value; store.qid = qid; save(); renderLibraryBox(); }
     if (e.target.id === 'rv-note') {
-      const a = store.answers[$('#review').dataset.key];
+      const a = store.answers[e.target.dataset.rvKey];
       if (a) { a.note = e.target.value; save(); }
     }
   });
