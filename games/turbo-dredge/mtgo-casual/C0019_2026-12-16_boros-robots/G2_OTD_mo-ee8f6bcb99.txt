@@ -1,0 +1,94 @@
+G2 | vs C0019 | 2026-12-16 | OTD | L
+--0--
+Mull?: 1
+Hand: (hidden - MTGO import)
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Springleaf Drum
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, HYDRA Assault Robot
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Dread Return, Khalni Garden, Circle of the Land Druid, Scrapwork Mutt, Town Greeter picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Machinesmith Automaton
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Fang Dragon, Masked Vandal, Satyr Wayfinder, Scrapwork Mutt, Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge, Machinesmith Automaton
+co: Machinesmith Automaton attacks, Block Machinesmith Automaton with Plant Token
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Scrapwork Mutt, discard Holdout Settlement, Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Masked Vandal returns to battlefield
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Experimental Synthesizer with Experimental Synthesizer, Great Furnace, Glint Hawk, Melded Moxite with Experimental Synthesizer, discard Experimental Synthesizer
+co: Machinesmith Automaton attacks, Block Machinesmith Automaton with Masked Vandal
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: (unknown)
+m1: Dread Return, Masked Vandal returns to battlefield, Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Melded Moxite, discard Great Furnace, Ancient Den, Glint Hawk, Glint Hawk with Experimental Synthesizer, Dispatch
+co: Glint Hawk attacks (HL-2), HYDRA Assault Robot attacks (HL-1)
+[Life H 17 / O 20]
+--T6--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Gnaw to the Bone (HL+?)
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Mechanized Ninja Cavalry with Experimental Synthesizer, Mechanized Ninja Cavalry creates a Robot token, Boros Garrison, Return Mountain to hand
+co: Glint Hawk attacks (HL-2), Glint Hawk attacks (HL-2), Glint Hawk attacks (HL-2), HYDRA Assault Robot attacks (HL-1), // hero: flashback Gnaw to the Bone (HL+?)
+m2: Rally the Peasants
+[Life H 10 / O 20]
+--T7--
+uk: 
+dr: (unknown)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Generous Ent, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Fang Dragon, Gnaw to the Bone, Satyr Wayfinder, Forest), Forktail Sweep, flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 10 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Glint Hawk attacks (HL-2), Glint Hawk attacks (HL-2), Glint Hawk attacks (HL-2), HYDRA Assault Robot attacks, Block HYDRA Assault Robot with Generous Ent
+m2: flashback Rally the Peasants
+[Life H 4 / O 20]
+End: Hero concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2
+==================

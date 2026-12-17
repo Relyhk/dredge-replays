@@ -1,0 +1,129 @@
+G2 | vs [07.8%] Mono Blue Terror | 2026-12-17 | OTP | W
+--0--
+Mull?: 0
+Hand: 2x Generous Ent, Forest, Wooded Ridgeline, Malevolent Rumble, Holdout Settlement, Masked Vandal
+--Opp--
+O.Mull?: 0
+O.Hand: Counterspell, 4x Island, Thought Scour, Mental Note
+SEED_H: Town Greeter|Scrapwork Mutt|Holdout Settlement|Survivors' Encampment|Forest|Stinkweed Imp|Satyr Wayfinder|Malevolent Rumble|Winding Way|Lotleth Giant|Dread Return|Forest|Malevolent Rumble|Haunted Mire|Town Greeter|Malevolent Rumble|Masked Vandal|Town Greeter|Winding Way|Satyr Wayfinder|Scrapwork Mutt|Gnaw to the Bone|Circle of the Land Druid|Survivors' Encampment|Dread Return|Lotleth Giant|Stinkweed Imp|Khalni Garden|Circle of the Land Druid|Forest|Khalni Garden|Khalni Garden|Satyr Wayfinder|Stinkweed Imp|Winding Way|Winding Way|Lotleth Giant|Forest|Gnaw to the Bone|Scrapwork Mutt|Circle of the Land Druid|Satyr Wayfinder|Stinkweed Imp|Circle of the Land Druid|Holdout Settlement|Generous Ent|Town Greeter|Scrapwork Mutt|Dread Return|Survivors' Encampment|Lotleth Giant|Generous Ent|Khalni Garden
+SEED_O: Lórien Revealed|Gut Shot|Spell Pierce|Force Spike|Island|Brainstorm|Delver of Secrets|Tolarian Terror|Force Spike|Island|Island|Island|Island|Thought Scour|Artful Dodge|Island|Island|Lórien Revealed|Cryptic Serpent|Cryptic Serpent|Force Spike|Tolarian Terror|Sleep of the Dead|Thought Scour|Island|Counterspell|Tolarian Terror|Artful Dodge|Thought Scour|Mental Note|Lórien Revealed|Counterspell|Island|Force Spike|Delver of Secrets|Delver of Secrets|Cryptic Serpent|Cryptic Serpent|Brainstorm|Island|Mental Note|Delver of Secrets|Tolarian Terror|Spell Pierce|Island|Mental Note|Brainstorm|Counterspell|Island|Lórien Revealed|Brainstorm|Disrupt|Gut Shot
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Town Greeter
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Holdout Settlement, Survivors' Encampment, Forest, Town Greeter picks Holdout Settlement, reveal Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk: Mental Note, Gut Shot to GY, Spell Pierce to GY // Mental Note resolves, draw Force Spike
+dr: Island
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Stinkweed Imp
+m1: Holdout Settlement, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Malevolent Rumble, Winding Way, Lotleth Giant, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Sac Eldrazi Spawn Token, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return ★, Forest, Malevolent Rumble, Haunted Mire, Town Greeter)
+co: Town Greeter attacks, Scrapwork Mutt attacks (OL-3)
+m2: Scrapwork Mutt exiled (unearth end step)
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library, Thought Scour, Cryptic Serpent to GY, Artful Dodge to GY // Thought Scour resolves, draw Island
+[Life H 20 / O 17]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 17]
+--T4--
+uk:
+dr: Malevolent Rumble
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Masked Vandal, Town Greeter, Winding Way, Satyr Wayfinder, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Gnaw to the Bone ★, Circle of the Land Druid, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co: Town Greeter attacks (OL-1)
+m2:
+et:
+[Life H 20 / O 16]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 16]
+--T5--
+uk:
+dr: Dread Return, Cycle Generous Ent, search, Forest to hand, shuffle library
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Khalni Garden, Town Greeter, Winding Way, Forest, Satyr Wayfinder picks Khalni Garden, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return ★, Scrapwork Mutt ★, Khalni Garden, Stinkweed Imp ★, Holdout Settlement)
+co: Scrapwork Mutt attacks, Town Greeter attacks, Town Greeter attacks (OL-4)
+m2: Scrapwork Mutt exiled (unearth end step)
+et:
+[Life H 20 / O 12]
+--Opp--
+uk:
+dr: Force Spike
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 12]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Generous Ent, Scrapwork Mutt ★, Lotleth Giant, Generous Ent, Satyr Wayfinder)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Masked Vandal // Hero draws 1 (Winding Way), Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Winding Way // Hero draws 1 (Satyr Wayfinder)
+co: Town Greeter attacks, Town Greeter attacks, Satyr Wayfinder attacks, Scrapwork Mutt attacks, Scrapwork Mutt attacks (OL-7)
+m2: Scrapwork Mutt exiled (unearth end step) // Scrapwork Mutt exiled (unearth end step)
+et:
+[Life H 20 / O 5]
+--Opp--
+uk:
+dr: Counterspell
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 5]
+--T7--
+uk:
+dr: Stinkweed Imp
+m1:
+co: Town Greeter attacks, Town Greeter attacks, Satyr Wayfinder attacks (OL-3)
+m2: Survivors' Encampment, Stinkweed Imp, Stinkweed Imp // opp: Force Spike // hero: Sac Eldrazi Spawn Token // Force Spike resolves // opp: Force Spike // Force Spike resolves, [Stinkweed Imp countered]
+et:
+[Life H 20 / O 2]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Brainstorm, draw Tolarian Terror, draw Delver of Secrets, draw Island, Island to top of library, Island to top of library, Cycle Lórien Revealed, search, Island to hand, shuffle library, Island, Tolarian Terror, Delver of Secrets // Brainstorm resolves
+co:
+m2:
+et:
+[Life H 20 / O 2]
+--T8--
+uk:
+dr: Survivors' Encampment
+m1: Dread Return @ Lotleth Giant // opp: Counterspell // Counterspell resolves, [Dread Return @ Lotleth Giant countered] // hero: Sac Town Greeter, Sac Town Greeter, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Town Greeter, Town Greeter, Satyr Wayfinder) @ Lotleth Giant // opp: Counterspell // Counterspell resolves, [flashback Dread Return (sacrificed Town Greeter, Town Greeter, Satyr Wayfinder) @ Lotleth Giant countered] // hero: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Gnaw to the Bone ★, Circle of the Land Druid, Lotleth Giant, Sac Stinkweed Imp, Sac Plant Token, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Stinkweed Imp, Plant Token, Satyr Wayfinder) @ Lotleth Giant // flashback Dread Return (sacrificed Stinkweed Imp, Plant Token, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 20 damage (20 creatures in GY)
+
+End: Opp concedes T8.
+==================
+
