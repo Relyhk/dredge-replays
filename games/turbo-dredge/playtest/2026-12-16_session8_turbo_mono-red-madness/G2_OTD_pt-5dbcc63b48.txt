@@ -1,0 +1,65 @@
+G2 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTD | L
+--0--
+Mull?: 0
+Hand: Masked Vandal, Khalni Garden, 2x Lotleth Giant, Holdout Settlement, Winding Way, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: 3x Mountain, Grab the Prize, Sneaky Snacker, Faithless Looting, Voldaren Epicure
+SEED_H: Town Greeter|Dread Return|Satyr Wayfinder|Circle of the Land Druid|Circle of the Land Druid|Town Greeter|Generous Ent|Gnaw to the Bone|Scrapwork Mutt|Scrapwork Mutt|Wooded Ridgeline|Khalni Garden|Dread Return|Malevolent Rumble|Survivors' Encampment|Lotleth Giant|Khalni Garden|Winding Way|Lotleth Giant|Khalni Garden|Winding Way|Stinkweed Imp|Malevolent Rumble|Generous Ent|Stinkweed Imp|Masked Vandal|Gnaw to the Bone|Town Greeter|Satyr Wayfinder|Survivors' Encampment|Generous Ent|Town Greeter|Forest|Stinkweed Imp|Scrapwork Mutt|Generous Ent|Satyr Wayfinder|Holdout Settlement|Forest|Stinkweed Imp|Forest|Survivors' Encampment|Malevolent Rumble|Dread Return|Circle of the Land Druid|Malevolent Rumble|Forest|Forest|Haunted Mire|Winding Way|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder
+SEED_O: Mountain|Guttersnipe|Lava Dart|Faithless Looting|Fiery Temper|Sneaky Snacker|Mountain|Mountain|Mountain|Kessig Flamebreather|Lightning Bolt|Mountain|Fireblast|Sneaky Snacker|Faithless Looting|Voldaren Epicure|Grab the Prize|Mountain|Fireblast|Fiery Temper|Mountain|Lightning Bolt|Guttersnipe|Voldaren Epicure|Fiery Temper|Kessig Flamebreather|Kessig Flamebreather|Voldaren Epicure|Mountain|Grab the Prize|Kessig Flamebreather|Guttersnipe|Mountain|Mountain|Highway Robbery|Lava Dart|Fiery Temper|Mountain|Lava Dart|Mountain|Highway Robbery|Mountain|Mountain|Grab the Prize|Sneaky Snacker|Fireblast|Lightning Bolt|Lava Dart|Faithless Looting|Lightning Bolt|Mountain|Highway Robbery|Highway Robbery
+--Opp--
+uk:
+dr:
+m1:
+co:
+m2: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves, Blood (HL-1)
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Town Greeter
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Voldaren Epicure attacks (HL-1)
+m2: Grab the Prize, discard Sneaky Snacker // Grab the Prize resolves (HL-2), draw Guttersnipe, draw Lava Dart // Sneaky Snacker returns resolves
+et:
+[Life H 16 / O 20]
+--T2--
+uk:
+dr: Dread Return
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Satyr Wayfinder, Circle of the Land Druid, Circle of the Land Druid, Town Greeter
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain
+co: Sneaky Snacker attacks, Voldaren Epicure attacks (HL-3)
+m2: Guttersnipe
+et:
+[Life H 13 / O 20]
+--T3--
+uk:
+dr: Generous Ent
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest [put into play], Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Stinkweed Imp ★, Generous Ent, Forest, Stinkweed Imp ★
+co:
+m2:
+et:
+[Life H 13 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Faithless Looting // Guttersnipe deals 2 damage resolves // Faithless Looting resolves // Opp draws 2 (Sneaky Snacker, Mountain), discard Faithless Looting, Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3), Lava Dart @ Hero
+
+End: Hero concedes T4.
+==================
+

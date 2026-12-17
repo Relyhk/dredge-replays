@@ -1,0 +1,81 @@
+G1 | vs [11.7%] Mono Red Madness | 2026-12-13 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Wooded Ridgeline, Malevolent Rumble, Molten Gatekeeper, Lotleth Giant, Survivors' Encampment, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: Kessig Flamebreather, Sneaky Snacker, 3x Mountain, Voldaren Epicure, Fiery Temper
+SEED_H: Stinkweed Imp|Generous Ent|Holdout Settlement|Molten Gatekeeper|Town Greeter|Khalni Garden|Forest|Scrapwork Mutt|Satyr Wayfinder|Survivors' Encampment|Circle of the Land Druid|Dread Return|Dread Return|Lotleth Giant|Circle of the Land Druid|Khalni Garden|Molten Gatekeeper|Satyr Wayfinder|Forest|Gnaw to the Bone|Town Greeter|Malevolent Rumble|Scrapwork Mutt|Forest|Town Greeter|Dread Return|Lotleth Giant|Generous Ent|Generous Ent|Molten Gatekeeper|Forest|Haunted Mire|Holdout Settlement|Stinkweed Imp|Town Greeter|Generous Ent|Malevolent Rumble|Scrapwork Mutt|Forest|Gnaw to the Bone|Circle of the Land Druid|Gnaw to the Bone|Holdout Settlement|Scrapwork Mutt|Satyr Wayfinder|Malevolent Rumble|Dread Return|Stinkweed Imp|Stinkweed Imp|Satyr Wayfinder|Survivors' Encampment|Lotleth Giant|Khalni Garden
+SEED_O: Guttersnipe|Faithless Looting|Mountain|Sneaky Snacker|Sneaky Snacker|Mountain|Fireblast|Grab the Prize|Highway Robbery|Lightning Bolt|Mountain|Faithless Looting|Lava Dart|Mountain|Mountain|Fiery Temper|Mountain|Lightning Bolt|Kessig Flamebreather|Fireblast|Sneaky Snacker|Voldaren Epicure|Faithless Looting|Mountain|Mountain|Grab the Prize|Mountain|Mountain|Mountain|Fiery Temper|Lava Dart|Mountain|Voldaren Epicure|Highway Robbery|Lightning Bolt|Highway Robbery|Mountain|Kessig Flamebreather|Lightning Bolt|Mountain|Faithless Looting|Guttersnipe|Fireblast|Grab the Prize|Fiery Temper|Lava Dart|Lava Dart|Grab the Prize|Kessig Flamebreather|Highway Robbery|Guttersnipe|Voldaren Epicure|Mountain
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Guttersnipe
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (OL-1)
+co:
+m2:
+et:
+[Life H 20 / O 19]
+--T2--
+uk:
+dr: Stinkweed Imp
+m1: Survivors' Encampment, Malevolent Rumble @ Hero // Malevolent Rumble @ Hero resolves // Malevolent Rumble mills 4: Generous Ent, Holdout Settlement, Molten Gatekeeper ★, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 20 / O 19]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain
+co: Voldaren Epicure attacks (HL-2) (OL+1) [Fixing life totals]
+m2: Kessig Flamebreather
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Khalni Garden
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Forest, Scrapwork Mutt ★, Satyr Wayfinder, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Guttersnipe
+co: Kessig Flamebreather attacks (HL-1)
+m2:
+et:
+[Life H 17 / O 20]
+--T4--
+uk:
+dr: Circle of the Land Druid
+m1: Molten Gatekeeper, Survivors' Encampment, Circle of the Land Druid // Molten Gatekeeper deals 1 damage resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Dread Return ★, Dread Return ★, Lotleth Giant, Circle of the Land Druid, Sac Eldrazi Spawn Token, Sac Town Greeter, Sac Plant Token, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Town Greeter, Plant Token, Circle of the Land Druid) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Plant Token, Circle of the Land Druid) @ Lotleth Giant resolves // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 7 damage (7 creatures in GY)
+co:
+m2:
+et:
+[Life H 17 / O 11]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Faithless Looting resolves // Opp draws 2 (Sneaky Snacker, Mountain), discard Sneaky Snacker, Fiery Temper (Madness) @ Gatekeeper // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Gatekeeper resolves // hero: Molten Gatekeeper dies // opp: Mountain
+co:
+m2:
+et:
+[Life H 11 / O 11]
+--T5--
+uk:
+dr: Khalni Garden
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Molten Gatekeeper ★, Satyr Wayfinder, Forest, Gnaw to the Bone ★, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Town Greeter), Sac Lotleth Giant, Sac Circle of the Land Druid, Sac Plant Token, flashback Dread Return (sacrificed Lotleth Giant, Circle of the Land Druid, Plant Token) @ Lotleth Giant // flashback Dread Return (sacrificed Lotleth Giant, Circle of the Land Druid, Plant Token) @ Lotleth Giant resolves // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Forest returned to hand, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+
+End: Opp concedes T5.
+==================
+

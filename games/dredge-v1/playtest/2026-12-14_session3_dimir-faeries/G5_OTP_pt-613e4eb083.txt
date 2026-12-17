@@ -1,0 +1,88 @@
+G5 | vs [10.7%] Dimir Faeries | 2026-12-14 | OTP | W
+--0--
+Mull?: 1
+Hand: Molten Gatekeeper, Scrapwork Mutt, Satyr Wayfinder, Khalni Garden, Survivors' Encampment, Town Greeter, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: Island, Campfire, Counterspell, Baleful Strix, Ninja of the Deep Hours, Augur of Bolas, Bojuka Bog
+SEED_H: Stinkweed Imp|Molten Gatekeeper|Circle of the Land Druid|Holdout Settlement|Lotleth Giant|Lotleth Giant|Khalni Garden|Forest|Dread Return|Dread Return|Malevolent Rumble|Forest|Dread Return|Gnaw to the Bone|Scrapwork Mutt|Khalni Garden|Lotleth Giant|Stinkweed Imp|Town Greeter|Scrapwork Mutt|Town Greeter|Molten Gatekeeper|Generous Ent|Generous Ent|Stinkweed Imp|Generous Ent|Gnaw to the Bone|Satyr Wayfinder|Molten Gatekeeper|Stinkweed Imp|Satyr Wayfinder|Haunted Mire|Forest|Scrapwork Mutt|Holdout Settlement|Survivors' Encampment|Dread Return|Malevolent Rumble|Gnaw to the Bone|Malevolent Rumble|Holdout Settlement|Forest|Circle of the Land Druid|Forest|Malevolent Rumble|Khalni Garden|Satyr Wayfinder|Generous Ent|Town Greeter|Wooded Ridgeline|Survivors' Encampment|Circle of the Land Druid|Lotleth Giant
+SEED_O: Cast Down|Spellstutter Sprite|Brainstorm|Plunder the Trollshaws|Faerie Seer|Contaminated Aquifer|Dispel|Plunder the Trollshaws|Augur of Bolas|Brainstorm|Snuff Out|Contaminated Aquifer|Brainstorm|Faerie Seer|Extract a Confession|Snuff Out|Spellstutter Sprite|Spellstutter Sprite|Ninja of the Deep Hours|Lórien Revealed|Baleful Strix|Lórien Revealed|Thorn of the Black Rose|Counterspell|Dispel|Island|Bojuka Bog|Island|Island|Contaminated Aquifer|Swamp|Cast Down|Lórien Revealed|Snuff Out|Counterspell|Island|Lórien Revealed|Island|Island|Snuff Out|Cast Down|Contaminated Aquifer|Augur of Bolas|Thorn of the Black Rose|Island|Baleful Strix|Baleful Strix|Arms of Hadar|Island|Faerie Seer|Island|Counterspell|Contaminated Landscape
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Cast Down
+m1: Island, Campfire
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Stinkweed Imp
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Molten Gatekeeper ★, Circle of the Land Druid, Holdout Settlement, Lotleth Giant, Town Greeter picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (3) to exile // opp: Campfire activated // Campfire activated resolves (OL+2)
+co:
+m2:
+et:
+[Life H 20 / O 22]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Holdout Settlement, Molten Gatekeeper
+co: Town Greeter attacks (OL-1)
+m2:
+et:
+[Life H 20 / O 21]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Brainstorm, draw Plunder the Trollshaws, draw Faerie Seer, draw Contaminated Aquifer, Ninja of the Deep Hours to top of library, Cast Down to top of library, Contaminated Aquifer [tapped] // Brainstorm resolves, Campfire activated // Campfire activated resolves (OL+2)
+co:
+m2:
+et:
+[Life H 20 / O 23]
+--T4--
+uk:
+dr: Khalni Garden
+m1: Satyr Wayfinder // Molten Gatekeeper deals 1 damage resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Dread Return ★, Dread Return ★, Malevolent Rumble, Satyr Wayfinder picks Forest, Forest, Scrapwork Mutt // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Dread Return ★, Gnaw to the Bone ★, Scrapwork Mutt ★, Khalni Garden)
+co: Molten Gatekeeper attacks, Town Greeter attacks (OL-3)
+m2:
+et:
+[Life H 20 / O 18]
+--Opp--
+uk:
+dr: Cast Down
+m1: Faerie Seer // Faerie Seer ETB resolves, Ninja of the Deep Hours to bottom of library, Dispel to bottom of library
+co:
+m2:
+et:
+[Life H 20 / O 18]
+--T5--
+uk:
+dr: Lotleth Giant
+m1: Circle of the Land Druid // Molten Gatekeeper deals 1 damage resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Stinkweed Imp ★, Town Greeter, Scrapwork Mutt ★, Town Greeter, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Molten Gatekeeper triggered // Molten Gatekeeper triggered resolves (OL-1)
+co: Town Greeter attacks, Molten Gatekeeper attacks, Satyr Wayfinder attacks, Scrapwork Mutt attacks // opp: Block Scrapwork Mutt with Faerie Seer, Faerie Seer dies // hero: Scrapwork Mutt dies
+m2: Unearth Scrapwork Mutt (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Generous Ent, Generous Ent, Stinkweed Imp ★, Generous Ent), Sac Circle of the Land Druid, Sac Town Greeter, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Circle of the Land Druid, Town Greeter, Satyr Wayfinder) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Town Greeter, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 12 damage (12 creatures in GY) // Scrapwork Mutt exiled (unearth end step)
+et: // opp: Cast Down @ Lotleth Giant // hero: Lotleth Giant dies // Cast Down @ Lotleth Giant resolves
+[Life H 20 / O 2]
+--Opp--
+uk:
+dr: Plunder the Trollshaws
+
+End: Opp concedes T6.
+Notes: Faeries stumbling on land isn't going to happen every time but I felt pretty cozy with Gatekeeper in play.
+==================

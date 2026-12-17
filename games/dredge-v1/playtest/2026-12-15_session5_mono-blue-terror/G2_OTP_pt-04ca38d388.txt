@@ -1,0 +1,168 @@
+G2 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTP | W
+--0--
+Mull?: 3
+Hand: Haunted Mire, Stinkweed Imp, Khalni Garden, Generous Ent, Malevolent Rumble, Circle of the Land Druid, Satyr Wayfinder
+--Opp--
+O.Mull?: 0
+O.Hand: Spell Pierce, Tolarian Terror, Brainstorm, Sleep of the Dead, Artful Dodge, 2x Island
+SEED_H: Generous Ent|Khalni Garden|Lotleth Giant|Khalni Garden|Town Greeter|Survivors' Encampment|Circle of the Land Druid|Stinkweed Imp|Forest|Khalni Garden|Stinkweed Imp|Malevolent Rumble|Dread Return|Survivors' Encampment|Lotleth Giant|Forest|Circle of the Land Druid|Scrapwork Mutt|Dread Return|Malevolent Rumble|Satyr Wayfinder|Gnaw to the Bone|Gnaw to the Bone|Stinkweed Imp|Scrapwork Mutt|Survivors' Encampment|Town Greeter|Dread Return|Town Greeter|Molten Gatekeeper|Scrapwork Mutt|Molten Gatekeeper|Wooded Ridgeline|Holdout Settlement|Forest|Gnaw to the Bone|Holdout Settlement|Satyr Wayfinder|Generous Ent|Lotleth Giant|Holdout Settlement|Circle of the Land Druid|Forest|Malevolent Rumble|Molten Gatekeeper|Scrapwork Mutt|Generous Ent|Lotleth Giant|Molten Gatekeeper|Satyr Wayfinder|Forest|Dread Return|Town Greeter
+SEED_O: Gut Shot|Island|Island|Delver of Secrets|Island|Lórien Revealed|Island|Cryptic Serpent|Thought Scour|Force Spike|Island|Tolarian Terror|Mental Note|Island|Brainstorm|Artful Dodge|Island|Lórien Revealed|Counterspell|Tolarian Terror|Thought Scour|Thought Scour|Counterspell|Brainstorm|Disrupt|Counterspell|Force Spike|Cryptic Serpent|Thought Scour|Island|Mental Note|Island|Spell Pierce|Lórien Revealed|Force Spike|Force Spike|Island|Lórien Revealed|Brainstorm|Island|Counterspell|Delver of Secrets|Island|Cryptic Serpent|Cryptic Serpent|Gut Shot|Delver of Secrets|Delver of Secrets|Island|Tolarian Terror|Mental Note|Mental Note|Island
+--T1--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Gut Shot
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1:
+co:
+m2: Island
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Gnaw to the Bone
+m1: Malevolent Rumble // opp: Spell Pierce // Spell Pierce resolves, [Malevolent Rumble countered] // hero: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: // opp: Gut Shot @ Plant Token (OL-2) // Gut Shot @ Plant Token resolves // hero: Plant Token dies
+m2:
+et:
+[Life H 20 / O 18]
+--Opp--
+uk:
+dr: Island
+m1: Brainstorm, draw Delver of Secrets, draw Island, draw Lórien Revealed, Island to top of library, Lórien Revealed to top of library, Delver of Secrets, Island // Brainstorm resolves
+co:
+m2:
+et:
+[Life H 20 / O 18]
+--T4--
+uk:
+dr: Generous Ent
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Malevolent Rumble, Forest, Gnaw to the Bone ★, Satyr Wayfinder picks Forest, Forest, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Town Greeter, Survivors' Encampment, Khalni Garden, Town Greeter
+co:
+m2:
+et:
+[Life H 20 / O 18]
+--Opp--
+uk: Lórien Revealed to top of library
+dr: Lórien Revealed, reveal Lórien Revealed, Delver of Secrets +1 Flipped (1 total)
+m1:
+co: Delver of Secrets attacks (HL-3)
+m2: Island, Cycle Lórien Revealed, search, Island to hand, shuffle library, Tolarian Terror
+et:
+[Life H 17 / O 18]
+--T5--
+uk:
+dr: Generous Ent
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Stinkweed Imp
+co:
+m2:
+et:
+[Life H 17 / O 18]
+--Opp--
+uk:
+dr: Island
+m1: Island, Sleep of the Dead @ Stinkweed Imp // Sleep of the Dead @ Stinkweed Imp resolves // hero: Stinkweed Imp +1 DNU (1 total)
+co: Delver of Secrets attacks, Tolarian Terror attacks // hero: Block Tolarian Terror with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand (HL-3)
+m2:
+et:
+[Life H 14 / O 18]
+--T6--
+uk: Stinkweed Imp -1 DNU (none remaining)
+dr: Molten Gatekeeper
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Satyr Wayfinder, Sac Stinkweed Imp, Sac Plant Token, flashback Dread Return (sacrificed Satyr Wayfinder, Stinkweed Imp, Plant Token) @ Generous Ent // flashback Dread Return (sacrificed Satyr Wayfinder, Stinkweed Imp, Plant Token) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 14 / O 18]
+--Opp--
+uk:
+dr: Mental Note
+m1: Island, Mental Note, Artful Dodge to GY, Delver of Secrets to GY // Mental Note resolves, draw Force Spike, flashback Sleep of the Dead @ Generous Ent, Exile Delver of Secrets from graveyard, Exile Mental Note from graveyard, Exile Lórien Revealed from graveyard // flashback Sleep of the Dead @ Generous Ent resolves // hero: Generous Ent +1 DNU (1 total)
+co: Delver of Secrets attacks, Tolarian Terror attacks (HL-3) // hero: Block Tolarian Terror with Molten Gatekeeper, Molten Gatekeeper dies
+m2:
+et: // hero: Sac Food Token (HL+3)
+[Life H 14 / O 18]
+--T7--
+uk: Generous Ent -1 DNU (none remaining), Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Satyr Wayfinder, Forest, Lotleth Giant, Satyr Wayfinder)
+dr: (dredge), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 20 life (10 creatures in GY)
+m1:
+co:
+m2: Stinkweed Imp // opp: Force Spike // Force Spike resolves, [Stinkweed Imp countered]
+et:
+[Life H 34 / O 18]
+--Opp--
+uk:
+dr: Force Spike
+m1:
+co: Tolarian Terror attacks, Delver of Secrets attacks (HL-8)
+m2:
+et:
+[Life H 26 / O 18]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Molten Gatekeeper ★, Circle of the Land Druid, Survivors' Encampment, Town Greeter)
+dr: (dredge), Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 28 life (14 creatures in GY)
+m1:
+co: Generous Ent attacks (OL-5)
+m2: Stinkweed Imp // opp: Force Spike // Force Spike resolves, [Stinkweed Imp countered]
+et:
+[Life H 54 / O 13]
+--Opp--
+uk:
+dr: Counterspell
+m1:
+co: Tolarian Terror attacks, Delver of Secrets attacks (HL-8)
+m2:
+et:
+[Life H 46 / O 13]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Molten Gatekeeper ★, Circle of the Land Druid, Gnaw to the Bone ★, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Town Greeter, Satyr Wayfinder, Khalni Garden, Lotleth Giant)
+co: Generous Ent attacks, Scrapwork Mutt attacks (OL-7)
+m2: Scrapwork Mutt exiled (unearth end step)
+et:
+[Life H 46 / O 6]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Tolarian Terror attacks (HL-5)
+m2:
+et: // hero: flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 42 life (21 creatures in GY)
+[Life H 83 / O 6]
+--T10--
+uk: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Dread Return ★, Dread Return ★, Molten Gatekeeper ★, Khalni Garden)
+dr: (dredge)
+m1:
+co: Generous Ent attacks // opp: Block Generous Ent with Delver of Secrets, Delver of Secrets dies // hero: Generous Ent // opp: Counterspell // Counterspell resolves, [Generous Ent countered]
+m2:
+et:
+[Life H 83 / O 6]
+--Opp--
+uk:
+dr: Counterspell
+m1:
+
+End: Opp concedes T11.
+==================

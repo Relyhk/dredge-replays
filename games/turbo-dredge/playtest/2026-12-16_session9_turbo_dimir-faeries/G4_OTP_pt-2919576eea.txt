@@ -1,0 +1,145 @@
+G4 | vs [10.7%] Dimir Faeries | 2026-12-16 | OTP | L
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Wooded Ridgeline, 2x Lotleth Giant, Malevolent Rumble, Generous Ent, Winding Way
+--Opp--
+O.Mull?: 1
+O.Hand: Contaminated Landscape, Snuff Out, Bojuka Bog, Island, Faerie Seer, Spellstutter Sprite, Counterspell
+SEED_H: Gnaw to the Bone|Haunted Mire|Circle of the Land Druid|Winding Way|Town Greeter|Khalni Garden|Satyr Wayfinder|Lotleth Giant|Dread Return|Gnaw to the Bone|Malevolent Rumble|Town Greeter|Stinkweed Imp|Stinkweed Imp|Holdout Settlement|Khalni Garden|Satyr Wayfinder|Town Greeter|Generous Ent|Generous Ent|Forest|Survivors' Encampment|Holdout Settlement|Circle of the Land Druid|Circle of the Land Druid|Dread Return|Survivors' Encampment|Town Greeter|Survivors' Encampment|Forest|Forest|Generous Ent|Masked Vandal|Scrapwork Mutt|Scrapwork Mutt|Scrapwork Mutt|Khalni Garden|Khalni Garden|Lotleth Giant|Circle of the Land Druid|Masked Vandal|Malevolent Rumble|Malevolent Rumble|Satyr Wayfinder|Winding Way|Holdout Settlement|Dread Return|Forest|Scrapwork Mutt|Winding Way|Stinkweed Imp|Stinkweed Imp|Forest
+SEED_O: Faerie Seer|Spellstutter Sprite|Swamp|Island|Island|Snuff Out|Augur of Bolas|Thorn of the Black Rose|Plunder the Trollshaws|Contaminated Aquifer|Brainstorm|Augur of Bolas|Augur of Bolas|Ninja of the Deep Hours|Snuff Out|Counterspell|Lórien Revealed|Cast Down|Lórien Revealed|Bojuka Bog|Snuff Out|Brainstorm|Campfire|Island|Island|Island|Lórien Revealed|Dispel|Thorn of the Black Rose|Counterspell|Spellstutter Sprite|Extract a Confession|Plunder the Trollshaws|Baleful Strix|Cast Down|Island|Contaminated Aquifer|Dispel|Contaminated Aquifer|Island|Arms of Hadar|Contaminated Aquifer|Cast Down|Island|Ninja of the Deep Hours|Island|Baleful Strix|Counterspell|Baleful Strix|Lórien Revealed|Faerie Seer|Brainstorm|Baleful Strix
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Swamp to top of library
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Gnaw to the Bone, Cycle Generous Ent, search, Haunted Mire to hand, shuffle library
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Swamp
+m1: Swamp
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk:
+dr: Circle of the Land Druid
+m1: Satyr Wayfinder // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Satyr Wayfinder countered]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Contaminated Landscape
+co: Faerie Seer attacks, Spellstutter Sprite attacks (HL-2)
+m2:
+et:
+[Life H 17 / O 20]
+--T4--
+uk:
+dr: Holdout Settlement
+m1: Malevolent Rumble // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Malevolent Rumble countered]
+co:
+m2: Holdout Settlement
+et: // opp: Sac Contaminated Landscape, search, Island, shuffle library
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (3) to exile
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks (HL-3)
+m2:
+et:
+[Life H 14 / O 20]
+--T5--
+uk:
+dr: Gnaw to the Bone
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Generous Ent, Circle of the Land Druid, Forest, Generous Ent
+co:
+m2:
+et:
+[Life H 14 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks (HL-3)
+m2: Faerie Seer // Faerie Seer ETB resolves, Island to bottom of library, Baleful Strix to bottom of library
+et:
+[Life H 11 / O 20]
+--T6--
+uk:
+dr: Lotleth Giant
+m1: Winding Way // opp: Counterspell // Counterspell resolves, [Winding Way countered]
+co: Circle of the Land Druid attacks (OL-1)
+m2:
+et:
+[Life H 11 / O 19]
+--Opp--
+uk:
+dr: Cast Down
+m1: Faerie Seer // Faerie Seer ETB resolves, Baleful Strix to bottom of library, Island to bottom of library
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks, Faerie Seer attacks (HL-4)
+m2:
+et:
+[Life H 7 / O 19]
+--T7--
+uk:
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Survivors' Encampment, Forest, Malevolent Rumble, Lotleth Giant
+co: Circle of the Land Druid attacks (OL-1)
+m2:
+et:
+[Life H 7 / O 18]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1:
+co: Faerie Seer attacks, Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks, Faerie Seer attacks (HL-5)
+m2: Lórien Revealed // Lórien Revealed resolves, draw Baleful Strix, draw Contaminated Aquifer, draw Plunder the Trollshaws
+et:
+[Life H 2 / O 18]
+--T8--
+uk:
+dr: Masked Vandal
+m1:
+co: Circle of the Land Druid attacks, Circle of the Land Druid attacks (OL-2)
+m2: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 8 life (4 creatures in GY)
+et:
+[Life H 10 / O 16]
+--Opp--
+uk:
+dr: Plunder the Trollshaws
+m1: Contaminated Aquifer [tapped], Baleful Strix // Baleful Strix ETB resolves, draw Counterspell
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks, Faerie Seer attacks, Faerie Seer attacks (HL-5)
+m2:
+et:
+[Life H 5 / O 16]
+--T9--
+uk:
+dr: Satyr Wayfinder
+m1: flashback Gnaw to the Bone // opp: Counterspell // Counterspell resolves, [flashback Gnaw to the Bone countered]
+
+End: Hero concedes T9.
+Notes: That was a bad keep by us.
+==================

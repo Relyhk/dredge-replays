@@ -1,0 +1,80 @@
+G5 | vs [11.7%] Mono Red Madness | 2026-12-14 | OTD | L
+--0--
+Mull?: 1
+Hand: Wooded Ridgeline, 2x Satyr Wayfinder, 2x Forest, Circle of the Land Druid, Survivors' Encampment
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Sneaky Snacker, Faithless Looting, 3x Mountain, Fireblast
+SEED_H: Lotleth Giant|Generous Ent|Survivors' Encampment|Khalni Garden|Khalni Garden|Generous Ent|Town Greeter|Generous Ent|Forest|Stinkweed Imp|Lotleth Giant|Malevolent Rumble|Stinkweed Imp|Molten Gatekeeper|Scrapwork Mutt|Dread Return|Stinkweed Imp|Circle of the Land Druid|Holdout Settlement|Scrapwork Mutt|Dread Return|Satyr Wayfinder|Circle of the Land Druid|Generous Ent|Town Greeter|Malevolent Rumble|Scrapwork Mutt|Town Greeter|Molten Gatekeeper|Malevolent Rumble|Khalni Garden|Circle of the Land Druid|Molten Gatekeeper|Khalni Garden|Lotleth Giant|Molten Gatekeeper|Dread Return|Satyr Wayfinder|Dread Return|Stinkweed Imp|Town Greeter|Survivors' Encampment|Haunted Mire|Forest|Gnaw to the Bone|Lotleth Giant|Gnaw to the Bone|Forest|Holdout Settlement|Gnaw to the Bone|Scrapwork Mutt|Malevolent Rumble|Holdout Settlement
+SEED_O: Fiery Temper|Guttersnipe|Mountain|Kessig Flamebreather|Mountain|Voldaren Epicure|Fiery Temper|Faithless Looting|Mountain|Grab the Prize|Highway Robbery|Voldaren Epicure|Grab the Prize|Mountain|Grab the Prize|Voldaren Epicure|Highway Robbery|Mountain|Guttersnipe|Kessig Flamebreather|Lightning Bolt|Lightning Bolt|Sneaky Snacker|Mountain|Lightning Bolt|Faithless Looting|Fireblast|Faithless Looting|Fiery Temper|Mountain|Highway Robbery|Fiery Temper|Kessig Flamebreather|Voldaren Epicure|Mountain|Mountain|Mountain|Lava Dart|Mountain|Kessig Flamebreather|Guttersnipe|Lightning Bolt|Fireblast|Lava Dart|Lava Dart|Mountain|Highway Robbery|Lava Dart|Mountain|Sneaky Snacker|Mountain|Mountain|Grab the Prize
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Faithless Looting // Faithless Looting resolves // Opp draws 2 (Fiery Temper, Guttersnipe), discard Sneaky Snacker, discard Sneaky Snacker
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Lotleth Giant
+m1: Wooded Ridgeline [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Mountain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Survivors' Encampment, Khalni Garden, Khalni Garden, Generous Ent, Satyr Wayfinder picks Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Kessig Flamebreather
+m1: Mountain, Guttersnipe
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Town Greeter
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Forest, Stinkweed Imp ★, Lotleth Giant, Town Greeter picks Forest, Forest, Cycle Generous Ent, search, Forest to hand, shuffle library
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Mountain, flashback Faithless Looting @ Hero // Guttersnipe deals 2 damage resolves // flashback Faithless Looting @ Hero resolves // Opp draws 2 (Voldaren Epicure, Fiery Temper), Fiery Temper (Madness) @ Hero, discard Mountain // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 13 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Dread Return ★, Town Greeter, Circle of the Land Druid, Holdout Settlement)
+dr: (dredge)
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Scrapwork Mutt ★, Malevolent Rumble, Town Greeter, Khalni Garden, Survivors' Encampment, Sac Satyr Wayfinder, Sac Town Greeter, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Circle of the Land Druid) @ Generous Ent // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Circle of the Land Druid) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 13 / O 20]
+--Opp--
+uk: 
+dr: Faithless Looting
+m1: Kessig Flamebreather, Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Faithless Looting resolves // Opp draws 2 (Mountain, Grab the Prize), Fiery Temper (Madness) @ Hero, discard Voldaren Epicure // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3), Sac Mountain, Sac Mountain, Fireblast @ Hero
+
+End: Hero concedes T5.
+==================

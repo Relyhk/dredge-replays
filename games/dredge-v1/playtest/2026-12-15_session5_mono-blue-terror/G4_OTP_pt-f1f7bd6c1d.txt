@@ -1,0 +1,129 @@
+G4 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTP | W
+--0--
+Mull?: 3
+Hand: Malevolent Rumble, Molten Gatekeeper, Generous Ent, Khalni Garden, Forest, Survivors' Encampment, Lotleth Giant
+--Opp--
+O.Mull?: 0
+O.Hand: Delver of Secrets, Cryptic Serpent, Island, Counterspell, Lórien Revealed, Brainstorm, Sleep of the Dead
+SEED_H: Generous Ent|Lotleth Giant|Satyr Wayfinder|Wooded Ridgeline|Stinkweed Imp|Survivors' Encampment|Dread Return|Gnaw to the Bone|Dread Return|Dread Return|Gnaw to the Bone|Dread Return|Forest|Forest|Satyr Wayfinder|Molten Gatekeeper|Town Greeter|Circle of the Land Druid|Scrapwork Mutt|Town Greeter|Gnaw to the Bone|Scrapwork Mutt|Molten Gatekeeper|Khalni Garden|Stinkweed Imp|Haunted Mire|Generous Ent|Survivors' Encampment|Molten Gatekeeper|Malevolent Rumble|Circle of the Land Druid|Generous Ent|Town Greeter|Circle of the Land Druid|Satyr Wayfinder|Holdout Settlement|Town Greeter|Stinkweed Imp|Stinkweed Imp|Holdout Settlement|Khalni Garden|Forest|Scrapwork Mutt|Scrapwork Mutt|Lotleth Giant|Holdout Settlement|Malevolent Rumble|Malevolent Rumble|Forest|Khalni Garden|Satyr Wayfinder|Circle of the Land Druid|Lotleth Giant
+SEED_O: Artful Dodge|Island|Island|Lórien Revealed|Island|Force Spike|Lórien Revealed|Island|Force Spike|Island|Thought Scour|Brainstorm|Lórien Revealed|Island|Mental Note|Tolarian Terror|Cryptic Serpent|Thought Scour|Counterspell|Island|Delver of Secrets|Spell Pierce|Gut Shot|Tolarian Terror|Force Spike|Mental Note|Tolarian Terror|Cryptic Serpent|Island|Delver of Secrets|Island|Island|Artful Dodge|Tolarian Terror|Island|Cryptic Serpent|Mental Note|Spell Pierce|Disrupt|Gut Shot|Brainstorm|Mental Note|Island|Force Spike|Thought Scour|Counterspell|Delver of Secrets|Island|Island|Island|Counterspell|Brainstorm|Thought Scour
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Artful Dodge
+m1: Island, Delver of Secrets
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Survivors' Encampment, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Lotleth Giant, Satyr Wayfinder, Wooded Ridgeline, Stinkweed Imp ★, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Delver of Secrets attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Dread Return ★, Gnaw to the Bone ★, Dread Return ★, Dread Return ★)
+dr: (dredge)
+m1: Forest, Molten Gatekeeper // opp: Brainstorm, draw Island, draw Lórien Revealed, draw Island, Lórien Revealed to top of library, Lórien Revealed to top of library // Brainstorm resolves // Molten Gatekeeper resolves
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk: Delver of Secrets +1 Flipped (1 total)
+dr: Lórien Revealed
+m1: Cycle Lórien Revealed, search, Island to hand, shuffle library, Island
+co: Delver of Secrets attacks (HL-3)
+m2:
+et:
+[Life H 16 / O 20]
+--T4--
+uk:
+dr: Gnaw to the Bone
+m1: Satyr Wayfinder // Molten Gatekeeper deals 1 damage resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Forest, Forest, Satyr Wayfinder, Satyr Wayfinder picks Forest, Forest
+co: Molten Gatekeeper attacks (OL-2)
+m2:
+et:
+[Life H 16 / O 17]
+--Opp--
+uk:
+dr: Tolarian Terror
+m1: Island
+co: Delver of Secrets attacks (HL-3)
+m2:
+et:
+[Life H 13 / O 17]
+--T5--
+uk:
+dr: Molten Gatekeeper
+m1:
+co: Molten Gatekeeper attacks, Satyr Wayfinder attacks (OL-3)
+m2: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped], Sac Forest, Molten Gatekeeper // opp: Counterspell // Counterspell resolves, [Molten Gatekeeper countered]
+et:
+[Life H 13 / O 14]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Cycle Lórien Revealed, search, Island to hand, shuffle library, Island, Sleep of the Dead @ Molten Gatekeeper // hero: Molten Gatekeeper +1 DNU (1 total) // Sleep of the Dead @ Molten Gatekeeper resolves
+co: Delver of Secrets attacks (HL-3)
+m2: Tolarian Terror
+et:
+[Life H 10 / O 14]
+--T6--
+uk: Molten Gatekeeper -1 DNU (none remaining)
+dr: Stinkweed Imp, Forest returns to battlefield [Note - Should not have been sacceed. Was a misclick]
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 10 life (5 creatures in GY), Sac Eldrazi Spawn Token, Stinkweed Imp // Molten Gatekeeper deals 1 damage resolves
+co:
+m2:
+et:
+[Life H 20 / O 13]
+--Opp--
+uk:
+dr: Spell Pierce
+m1: Island, Artful Dodge @ Tolarian Terror // Artful Dodge @ Tolarian Terror resolves
+co: Delver of Secrets attacks, Tolarian Terror attacks // hero: Block Delver of Secrets with Stinkweed Imp (HL-5) // opp: Delver of Secrets dies
+m2: Cryptic Serpent // hero: Stinkweed Imp dies
+et:
+[Life H 15 / O 13]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Generous Ent, Malevolent Rumble, Forest, Lotleth Giant, Molten Gatekeeper ★)
+dr: (dredge)
+m1: Stinkweed Imp // Molten Gatekeeper deals 1 damage resolves, Stinkweed Imp // Stinkweed Imp resolves // Molten Gatekeeper deals 1 damage resolves
+co: Molten Gatekeeper attacks (OL-2)
+m2:
+et:
+[Life H 15 / O 9]
+--Opp--
+uk:
+dr: Tolarian Terror
+m1: Tolarian Terror, flashback Sleep of the Dead @ Stinkweed Imp // hero: Stinkweed Imp +1 DNU (1 total) // opp: Exile Delver of Secrets from graveyard, Exile Lórien Revealed from graveyard, Exile Counterspell from graveyard // flashback Sleep of the Dead @ Stinkweed Imp resolves
+co: Tolarian Terror attacks, Cryptic Serpent attacks // hero: Block Tolarian Terror with Stinkweed Imp (HL-6) // opp: Tolarian Terror dies // hero: Stinkweed Imp dies
+m2:
+et:
+[Life H 9 / O 9]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Circle of the Land Druid, Gnaw to the Bone ★, Malevolent Rumble, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Stinkweed Imp -1 DNU (none remaining), Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Molten Gatekeeper, Sac Plant Token, flashback Dread Return (sacrificed Molten Gatekeeper, Molten Gatekeeper, Plant Token) @ Lotleth Giant
+
+End: Opp concedes T8.
+==================
+

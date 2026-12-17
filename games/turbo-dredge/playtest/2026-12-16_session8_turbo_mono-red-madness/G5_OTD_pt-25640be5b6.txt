@@ -1,0 +1,120 @@
+G5 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTD | W
+--0--
+Mull?: 1
+Hand: Circle of the Land Druid, Forest, Satyr Wayfinder, Malevolent Rumble, 2x Winding Way, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Mountain, Faithless Looting, Fiery Temper, Grab the Prize, Highway Robbery, Fireblast
+SEED_H: Holdout Settlement|Holdout Settlement|Town Greeter|Lotleth Giant|Winding Way|Lotleth Giant|Dread Return|Forest|Haunted Mire|Town Greeter|Survivors' Encampment|Satyr Wayfinder|Survivors' Encampment|Wooded Ridgeline|Lotleth Giant|Malevolent Rumble|Dread Return|Khalni Garden|Forest|Survivors' Encampment|Satyr Wayfinder|Town Greeter|Gnaw to the Bone|Winding Way|Scrapwork Mutt|Dread Return|Circle of the Land Druid|Stinkweed Imp|Generous Ent|Scrapwork Mutt|Generous Ent|Gnaw to the Bone|Malevolent Rumble|Forest|Masked Vandal|Satyr Wayfinder|Stinkweed Imp|Forest|Stinkweed Imp|Khalni Garden|Town Greeter|Holdout Settlement|Circle of the Land Druid|Circle of the Land Druid|Scrapwork Mutt|Generous Ent|Khalni Garden|Khalni Garden|Malevolent Rumble|Stinkweed Imp|Lotleth Giant|Scrapwork Mutt|Masked Vandal
+SEED_O: Mountain|Faithless Looting|Mountain|Sneaky Snacker|Mountain|Mountain|Sneaky Snacker|Mountain|Lightning Bolt|Voldaren Epicure|Sneaky Snacker|Faithless Looting|Faithless Looting|Fireblast|Kessig Flamebreather|Voldaren Epicure|Mountain|Mountain|Mountain|Lightning Bolt|Highway Robbery|Mountain|Lava Dart|Voldaren Epicure|Mountain|Grab the Prize|Sneaky Snacker|Mountain|Fiery Temper|Highway Robbery|Guttersnipe|Mountain|Mountain|Kessig Flamebreather|Lava Dart|Kessig Flamebreather|Guttersnipe|Grab the Prize|Fiery Temper|Highway Robbery|Mountain|Voldaren Epicure|Fiery Temper|Mountain|Lightning Bolt|Grab the Prize|Mountain|Kessig Flamebreather|Lava Dart|Fireblast|Lightning Bolt|Lava Dart|Guttersnipe
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Holdout Settlement
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Exile Highway Robbery
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Survivors' Encampment
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Wooded Ridgeline, Forest, Holdout Settlement, Lotleth Giant, Satyr Wayfinder picks Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain, Grab the Prize, Fiery Temper @ Hero // Fiery Temper @ Hero resolves (HL-3) // Grab the Prize resolves (HL-2), draw Mountain, draw Sneaky Snacker
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--T3--
+uk:
+dr: Generous Ent
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Dread Return ★, Lotleth Giant, Malevolent Rumble, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Satyr Wayfinder, Sac Eldrazi Spawn Token, Sac Plant Token, flashback Dread Return (sacrificed Satyr Wayfinder, Eldrazi Spawn Token, Plant Token) @ Generous Ent // flashback Dread Return (sacrificed Satyr Wayfinder, Eldrazi Spawn Token, Plant Token) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: cast Highway Robbery from exile, discard Sneaky Snacker // cast Highway Robbery from exile resolves, draw Mountain, draw Sneaky Snacker // Sneaky Snacker returns resolves, Faithless Looting // Faithless Looting resolves // Opp draws 2 (Mountain, Lightning Bolt), discard Sneaky Snacker, discard Mountain, Faithless Looting // Faithless Looting resolves // Opp draws 2 (Voldaren Epicure, Sneaky Snacker), discard Sneaky Snacker, discard Mountain, Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 14 / O 20]
+--T4--
+uk:
+dr: Circle of the Land Druid
+m1:
+co: Generous Ent attacks (OL-5)
+m2: Holdout Settlement, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Winding Way, Town Greeter, Gnaw to the Bone ★, Forest
+et: Sac Food Token (HL+3)
+[Life H 17 / O 15]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain
+co: Sneaky Snacker attacks (HL-2)
+m2: flashback Faithless Looting // flashback Faithless Looting resolves // Opp draws 2 (Faithless Looting, Fireblast), discard Faithless Looting, discard Faithless Looting // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves
+et:
+[Life H 15 / O 15]
+--T5--
+uk:
+dr: Stinkweed Imp
+m1: Forest, Circle of the Land Druid // Circle of the Land Druid resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Winding Way, Survivors' Encampment, Town Greeter, Generous Ent, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 12 life (6 creatures in GY)
+co:
+m2:
+et:
+[Life H 27 / O 15]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Kessig Flamebreather
+co: Sneaky Snacker attacks, Sneaky Snacker attacks, Sneaky Snacker attacks // hero: Block Sneaky Snacker with Generous Ent (HL-4) // opp: Sneaky Snacker dies, flashback Faithless Looting // Kessig Flamebreather deals 1 damage resolves // flashback Faithless Looting resolves // Opp draws 2 (Voldaren Epicure, Mountain), discard Voldaren Epicure, discard Mountain // Sneaky Snacker returns resolves
+m2:
+et:
+[Life H 22 / O 15]
+--T6--
+uk:
+dr: Town Greeter
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Khalni Garden, Dread Return ★, Scrapwork Mutt ★, Town Greeter picks Khalni Garden, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Forest, Town Greeter, Stinkweed Imp ★, Survivors' Encampment)
+co: Generous Ent attacks // opp: Block Generous Ent with Voldaren Epicure, Voldaren Epicure dies
+m2: Sac Circle of the Land Druid, Sac Circle of the Land Druid, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Scrapwork Mutt) @ Generous Ent // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Scrapwork Mutt) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Survivors' Encampment
+et:
+[Life H 22 / O 15]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Sneaky Snacker attacks, Sneaky Snacker attacks // hero: Block Sneaky Snacker with Generous Ent // opp: Sneaky Snacker dies (HL-2)
+m2: flashback Faithless Looting // Kessig Flamebreather deals 1 damage resolves // flashback Faithless Looting resolves // Opp draws 2 (Mountain, Lightning Bolt), discard Mountain, discard Lightning Bolt // Sneaky Snacker returns resolves
+et: // hero: Sac Food Token (HL+3)
+[Life H 22 / O 15]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Khalni Garden, Stinkweed Imp ★, Circle of the Land Druid, Gnaw to the Bone ★)
+dr: (dredge)
+m1: Winding Way (Creature), Malevolent Rumble to GY, Scrapwork Mutt to hand, Generous Ent to hand, Satyr Wayfinder to hand, Scrapwork Mutt // Winding Way (Creature) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Malevolent Rumble, Dread Return ★, Stinkweed Imp ★, Masked Vandal), Sac Town Greeter, Sac Generous Ent, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Town Greeter, Generous Ent, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Generous Ent, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 18 damage (18 creatures in GY)
+
+End: Opp concedes T7.
+==================

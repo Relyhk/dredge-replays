@@ -1,0 +1,114 @@
+G3 | vs [11.7%] Mono Red Madness | 2026-12-13 | OTP | W
+--0--
+Mull?: 0
+Hand: 2x Generous Ent, Scrapwork Mutt, Wooded Ridgeline, Dread Return, Holdout Settlement, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: Faithless Looting, Highway Robbery, 3x Mountain, Fireblast, Fiery Temper
+SEED_H: Lotleth Giant|Circle of the Land Druid|Survivors' Encampment|Stinkweed Imp|Lotleth Giant|Stinkweed Imp|Dread Return|Gnaw to the Bone|Gnaw to the Bone|Scrapwork Mutt|Forest|Town Greeter|Khalni Garden|Dread Return|Satyr Wayfinder|Molten Gatekeeper|Circle of the Land Druid|Forest|Lotleth Giant|Haunted Mire|Survivors' Encampment|Circle of the Land Druid|Molten Gatekeeper|Town Greeter|Scrapwork Mutt|Satyr Wayfinder|Satyr Wayfinder|Town Greeter|Molten Gatekeeper|Generous Ent|Town Greeter|Stinkweed Imp|Scrapwork Mutt|Holdout Settlement|Khalni Garden|Khalni Garden|Gnaw to the Bone|Malevolent Rumble|Stinkweed Imp|Molten Gatekeeper|Satyr Wayfinder|Lotleth Giant|Forest|Malevolent Rumble|Khalni Garden|Dread Return|Forest|Holdout Settlement|Malevolent Rumble|Generous Ent|Survivors' Encampment|Malevolent Rumble|Forest
+SEED_O: Grab the Prize|Kessig Flamebreather|Fireblast|Lava Dart|Mountain|Fiery Temper|Mountain|Sneaky Snacker|Highway Robbery|Highway Robbery|Voldaren Epicure|Grab the Prize|Kessig Flamebreather|Lava Dart|Grab the Prize|Faithless Looting|Voldaren Epicure|Sneaky Snacker|Guttersnipe|Mountain|Mountain|Lightning Bolt|Fiery Temper|Mountain|Guttersnipe|Sneaky Snacker|Kessig Flamebreather|Faithless Looting|Mountain|Mountain|Lightning Bolt|Mountain|Voldaren Epicure|Lightning Bolt|Voldaren Epicure|Fiery Temper|Guttersnipe|Mountain|Mountain|Mountain|Mountain|Lightning Bolt|Lava Dart|Kessig Flamebreather|Sneaky Snacker|Mountain|Mountain|Lava Dart|Mountain|Grab the Prize|Highway Robbery|Fireblast|Faithless Looting
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Lotleth Giant
+m1: Holdout Settlement, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Circle of the Land Druid, Survivors' Encampment, Stinkweed Imp ★, Lotleth Giant
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Mountain, Kessig Flamebreather
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Dread Return ★, Gnaw to the Bone ★, Gnaw to the Bone ★, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Satyr Wayfinder, Forest, Satyr Wayfinder, Generous Ent)
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Fireblast
+m1: Mountain, Grab the Prize, Fiery Temper @ Hero // Kessig Flamebreather deals 1 damage resolves // Fiery Temper @ Hero resolves (HL-3) // Kessig Flamebreather deals 1 damage resolves // Grab the Prize resolves (HL-2), draw Lava Dart, draw Mountain
+co:
+m2:
+et:
+[Life H 13 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Molten Gatekeeper ★, Circle of the Land Druid, Forest, Stinkweed Imp ★)
+dr: (dredge)
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 26 life (13 creatures in GY)
+co:
+m2:
+et:
+[Life H 39 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Mountain, Highway Robbery // Kessig Flamebreather deals 1 damage resolves // Highway Robbery resolves, draw Mountain, draw Sneaky Snacker, Fiery Temper @ Hero // Kessig Flamebreather deals 1 damage resolves // Fiery Temper @ Hero resolves (HL-3), Lava Dart @ Scrapwork Mutt // Kessig Flamebreather deals 1 damage resolves // Lava Dart @ Scrapwork Mutt resolves // hero: Scrapwork Mutt dies
+co: Kessig Flamebreather attacks (HL-1)
+m2:
+et:
+[Life H 32 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Town Greeter, Scrapwork Mutt ★, Forest, Khalni Garden)
+dr: (dredge), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 32 life (16 creatures in GY)
+m1:
+co:
+m2:
+et:
+[Life H 64 / O 20]
+--Opp--
+uk:
+dr: Highway Robbery
+m1: Highway Robbery // Kessig Flamebreather deals 1 damage resolves // Highway Robbery resolves, discard Sneaky Snacker, draw Highway Robbery, draw Voldaren Epicure // Sneaky Snacker returns resolves, Exile Highway Robbery, Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 62 / O 20]
+--T6--
+uk:
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, Unearth Molten Gatekeeper (haste, exile at EOT) // opp: Mountain dies, Mountain dies, Fireblast @ Molten Gatekeeper // Kessig Flamebreather deals 1 damage resolves // Fireblast @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Molten Gatekeeper deals 1 damage resolves
+co:
+m2:
+et:
+[Life H 61 / O 19]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Grab the Prize, discard Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Grab the Prize resolves, draw Kessig Flamebreather, draw Lava Dart (HL-2)
+co: Sneaky Snacker attacks (HL-2)
+m2:
+et:
+[Life H 56 / O 19]
+--T7--
+uk:
+dr: Town Greeter
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Unearth Scrapwork Mutt (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Haunted Mire, Molten Gatekeeper ★, Gnaw to the Bone ★, Malevolent Rumble, Satyr Wayfinder), Sac Circle of the Land Druid, Sac Molten Gatekeeper, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Circle of the Land Druid, Molten Gatekeeper, Scrapwork Mutt) // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Molten Gatekeeper, Scrapwork Mutt) resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 16 damage (16 creatures in GY)
+
+End: Opp concedes T7.
+Notes: Opp could technically survive that turn but game was effectively over
+==================
+

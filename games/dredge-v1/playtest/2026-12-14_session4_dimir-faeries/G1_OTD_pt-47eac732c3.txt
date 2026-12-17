@@ -1,0 +1,105 @@
+G1 | vs [10.7%] Dimir Faeries | 2026-12-14 | OTD | W
+--0--
+Mull?: 1
+Hand: 2x Forest, Dread Return, Molten Gatekeeper, Stinkweed Imp, Survivors' Encampment, Circle of the Land Druid
+--Opp--
+O.Mull?: 1
+O.Hand: Faerie Seer, Counterspell, Plunder the Trollshaws, 2x Island, Snuff Out, Baleful Strix
+SEED_H: Satyr Wayfinder|Generous Ent|Town Greeter|Dread Return|Forest|Lotleth Giant|Malevolent Rumble|Satyr Wayfinder|Holdout Settlement|Forest|Molten Gatekeeper|Molten Gatekeeper|Town Greeter|Gnaw to the Bone|Gnaw to the Bone|Malevolent Rumble|Wooded Ridgeline|Forest|Stinkweed Imp|Lotleth Giant|Khalni Garden|Scrapwork Mutt|Scrapwork Mutt|Circle of the Land Druid|Lotleth Giant|Gnaw to the Bone|Lotleth Giant|Town Greeter|Generous Ent|Dread Return|Satyr Wayfinder|Generous Ent|Circle of the Land Druid|Dread Return|Malevolent Rumble|Molten Gatekeeper|Circle of the Land Druid|Khalni Garden|Scrapwork Mutt|Khalni Garden|Survivors' Encampment|Scrapwork Mutt|Malevolent Rumble|Town Greeter|Stinkweed Imp|Satyr Wayfinder|Khalni Garden|Haunted Mire|Survivors' Encampment|Holdout Settlement|Generous Ent|Holdout Settlement|Stinkweed Imp
+SEED_O: Lórien Revealed|Island|Island|Dispel|Counterspell|Contaminated Aquifer|Contaminated Aquifer|Augur of Bolas|Island|Brainstorm|Contaminated Aquifer|Baleful Strix|Contaminated Landscape|Contaminated Aquifer|Bojuka Bog|Baleful Strix|Counterspell|Campfire|Ninja of the Deep Hours|Spellstutter Sprite|Brainstorm|Augur of Bolas|Lórien Revealed|Lórien Revealed|Extract a Confession|Spellstutter Sprite|Lórien Revealed|Island|Ninja of the Deep Hours|Dispel|Snuff Out|Augur of Bolas|Island|Thorn of the Black Rose|Cast Down|Bojuka Bog|Island|Counterspell|Swamp|Plunder the Trollshaws|Faerie Seer|Thorn of the Black Rose|Snuff Out|Snuff Out|Island|Baleful Strix|Brainstorm|Faerie Seer|Spellstutter Sprite|Island|Cast Down|Arms of Hadar|Cast Down
+--Opp--
+uk:
+dr:
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Island to top of library
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Satyr Wayfinder
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1:
+co:
+m2: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Town Greeter, Dread Return ★, Forest, Lotleth Giant, Satyr Wayfinder picks Forest
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves, draw Lórien Revealed
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Malevolent Rumble
+m1: Malevolent Rumble // opp: Counterspell // Counterspell resolves, [Malevolent Rumble countered] // hero: Forest
+co: Satyr Wayfinder attacks (OL-1)
+m2:
+et: // opp: Cycle Lórien Revealed, search, Contaminated Aquifer to hand, shuffle library
+[Life H 18 / O 19]
+--Opp--
+uk:
+dr: Contaminated Landscape
+m1: Contaminated Aquifer [tapped]
+co: Faerie Seer attacks (HL-1)
+m2:
+et: // hero: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library
+[Life H 17 / O 19]
+--T4--
+uk:
+dr: Town Greeter
+m1: Molten Gatekeeper, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 17 / O 19]
+--Opp--
+uk:
+dr: Island
+m1: Baleful Strix // Baleful Strix ETB resolves, draw Faerie Seer, Island, Faerie Seer // Faerie Seer ETB resolves, Baleful Strix to bottom of library
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 16 / O 19]
+--T5--
+uk:
+dr: Circle of the Land Druid
+m1: Town Greeter // opp: Snuff Out @ Molten Gatekeeper // hero: Molten Gatekeeper dies (OL-4) // Snuff Out @ Molten Gatekeeper resolves // Town Greeter resolves // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Stinkweed Imp ★, Lotleth Giant, Molten Gatekeeper ★, Forest, Stinkweed Imp
+co: Satyr Wayfinder attacks (OL-1)
+m2:
+et:
+[Life H 16 / O 14]
+--Opp--
+uk:
+dr: Cast Down
+m1: Contaminated Landscape
+co:
+m2:
+et:
+[Life H 16 / O 14]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Dread Return ★, Scrapwork Mutt ★, Gnaw to the Bone ★, Molten Gatekeeper ★)
+dr: (dredge)
+m1: Dread Return @ Lotleth Giant // opp: flashback Plunder the Trollshaws // flashback Plunder the Trollshaws resolves, draw Swamp, draw Augur of Bolas // Dread Return @ Lotleth Giant resolves // hero: Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY), Sac Satyr Wayfinder, Sac Town Greeter, Sac Stinkweed Imp, flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Stinkweed Imp) @ Lotleth Giant
+
+End: Opp concedes T6.
+==================
+

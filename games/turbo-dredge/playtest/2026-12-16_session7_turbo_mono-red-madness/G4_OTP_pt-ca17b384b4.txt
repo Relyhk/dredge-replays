@@ -1,0 +1,128 @@
+G4 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTP | W
+--0--
+Mull?: 0
+Hand: Malevolent Rumble, 2x Town Greeter, 2x Forest, Lotleth Giant, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: Faithless Looting, 2x Mountain, Guttersnipe, Lightning Bolt, Kessig Flamebreather, Fiery Temper
+SEED_H: Gnaw to the Bone|Lotleth Giant|Survivors' Encampment|Dread Return|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder|Winding Way|Winding Way|Wooded Ridgeline|Dread Return|Town Greeter|Malevolent Rumble|Generous Ent|Scrapwork Mutt|Winding Way|Satyr Wayfinder|Winding Way|Town Greeter|Stinkweed Imp|Scrapwork Mutt|Dread Return|Survivors' Encampment|Stinkweed Imp|Stinkweed Imp|Circle of the Land Druid|Malevolent Rumble|Haunted Mire|Holdout Settlement|Generous Ent|Lotleth Giant|Masked Vandal|Stinkweed Imp|Generous Ent|Generous Ent|Khalni Garden|Forest|Malevolent Rumble|Circle of the Land Druid|Survivors' Encampment|Lotleth Giant|Scrapwork Mutt|Forest|Forest|Masked Vandal|Satyr Wayfinder|Circle of the Land Druid|Gnaw to the Bone|Satyr Wayfinder|Khalni Garden|Khalni Garden|Holdout Settlement|Khalni Garden
+SEED_O: Highway Robbery|Sneaky Snacker|Mountain|Voldaren Epicure|Lightning Bolt|Mountain|Mountain|Mountain|Kessig Flamebreather|Mountain|Faithless Looting|Lightning Bolt|Mountain|Fireblast|Lava Dart|Kessig Flamebreather|Grab the Prize|Fiery Temper|Mountain|Lava Dart|Lava Dart|Mountain|Mountain|Guttersnipe|Fireblast|Guttersnipe|Voldaren Epicure|Grab the Prize|Grab the Prize|Voldaren Epicure|Mountain|Voldaren Epicure|Mountain|Highway Robbery|Highway Robbery|Lava Dart|Faithless Looting|Sneaky Snacker|Mountain|Faithless Looting|Kessig Flamebreather|Highway Robbery|Mountain|Lightning Bolt|Sneaky Snacker|Mountain|Sneaky Snacker|Mountain|Fiery Temper|Mountain|Grab the Prize|Fiery Temper|Fireblast
+--T1--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Highway Robbery
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Gnaw to the Bone
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Lotleth Giant, Survivors' Encampment, Dread Return ★, Scrapwork Mutt ★, Town Greeter picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain, Highway Robbery, discard Sneaky Snacker // Highway Robbery resolves, draw Mountain, draw Voldaren Epicure // Sneaky Snacker returns resolves
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Holdout Settlement
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Winding Way, Winding Way, Wooded Ridgeline, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment, Sac Eldrazi Spawn Token, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Town Greeter, Malevolent Rumble, Generous Ent
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lightning Bolt
+m1:
+co: Sneaky Snacker attacks (HL-2)
+m2: Mountain, Guttersnipe
+et:
+[Life H 18 / O 20]
+--T4--
+uk:
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Winding Way, Satyr Wayfinder, Winding Way, Town Greeter, Sac Town Greeter, Sac Town Greeter, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Town Greeter, Town Greeter, Circle of the Land Druid) @ Generous Ent // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Wooded Ridgeline returned to hand // flashback Dread Return (sacrificed Town Greeter, Town Greeter, Circle of the Land Druid) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Faithless Looting // Guttersnipe deals 2 damage resolves // Faithless Looting resolves // Opp draws 2 (Mountain, Mountain), Fiery Temper (Madness) @ Hero, discard Mountain // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3), Kessig Flamebreather // hero: Sac Food Token (HL+3)
+co:
+m2:
+et:
+[Life H 14 / O 20]
+--T5--
+uk:
+dr: Stinkweed Imp
+m1: Wooded Ridgeline [tapped], Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 16 life (8 creatures in GY)
+co:
+m2:
+et:
+[Life H 30 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Kessig Flamebreather, Mountain, flashback Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // flashback Faithless Looting resolves // Opp draws 2 (Mountain, Faithless Looting), discard Voldaren Epicure, discard Faithless Looting
+co:
+m2:
+et:
+[Life H 26 / O 20]
+--T6--
+uk:
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return ★, Survivors' Encampment, Stinkweed Imp ★, Stinkweed Imp ★, Circle of the Land Druid), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY)
+co:
+m2:
+et:
+[Life H 48 / O 20]
+--Opp--
+uk:
+dr: Lightning Bolt, flashback Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // flashback Faithless Looting resolves // Opp draws 2 (Mountain, Fireblast), discard Mountain, discard Mountain
+m1:
+co:
+m2:
+et:
+[Life H 44 / O 20]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Haunted Mire, Holdout Settlement, Generous Ent, Lotleth Giant)
+dr: (dredge)
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Masked Vandal, Stinkweed Imp ★, Generous Ent, Generous Ent, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Khalni Garden), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Scrapwork Mutt, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant // opp: Lightning Bolt @ Plant Token // hero: Plant Token dies // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Plant Token resolves // flashback Dread Return (sacrificed Scrapwork Mutt, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 19 damage (19 creatures in GY)
+co:
+m2:
+et:
+[Life H 40 / O 1]
+--Opp--
+uk:
+dr: Lava Dart
+m1:
+co:
+m2:
+et:
+[Life H 40 / O 1]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Forest, Malevolent Rumble, Circle of the Land Druid, Survivors' Encampment, Lotleth Giant)
+dr: (dredge), Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Forest, Forest, Masked Vandal, Satyr Wayfinder) // opp: Lava Dart @ Scrapwork Mutt // hero: Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield) // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Lava Dart @ Scrapwork Mutt resolves, Stinkweed Imp, Sac Generous Ent, Sac Lotleth Giant, Sac Stinkweed Imp, flashback Dread Return (sacrificed Generous Ent, Lotleth Giant, Stinkweed Imp) @ Lotleth Giant
+
+End: Opp concedes T8.
+==================
+

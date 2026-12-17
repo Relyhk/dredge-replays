@@ -1,0 +1,80 @@
+G3 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTD | L
+--0--
+Mull?: 0
+Hand: Forest, Town Greeter, Generous Ent, Holdout Settlement, Scrapwork Mutt, Malevolent Rumble, Winding Way
+--Opp--
+O.Mull?: 2
+O.Hand: 3x Mountain, Voldaren Epicure, Sneaky Snacker, Lightning Bolt, Kessig Flamebreather
+SEED_H: Town Greeter|Survivors' Encampment|Holdout Settlement|Survivors' Encampment|Scrapwork Mutt|Winding Way|Satyr Wayfinder|Forest|Dread Return|Generous Ent|Circle of the Land Druid|Scrapwork Mutt|Stinkweed Imp|Malevolent Rumble|Survivors' Encampment|Khalni Garden|Forest|Stinkweed Imp|Lotleth Giant|Circle of the Land Druid|Masked Vandal|Khalni Garden|Stinkweed Imp|Town Greeter|Malevolent Rumble|Circle of the Land Druid|Forest|Winding Way|Gnaw to the Bone|Wooded Ridgeline|Dread Return|Dread Return|Stinkweed Imp|Haunted Mire|Holdout Settlement|Forest|Satyr Wayfinder|Lotleth Giant|Town Greeter|Malevolent Rumble|Satyr Wayfinder|Khalni Garden|Winding Way|Scrapwork Mutt|Masked Vandal|Circle of the Land Druid|Khalni Garden|Satyr Wayfinder|Gnaw to the Bone|Lotleth Giant|Generous Ent|Lotleth Giant|Generous Ent
+SEED_O: Fireblast|Kessig Flamebreather|Mountain|Mountain|Faithless Looting|Sneaky Snacker|Faithless Looting|Mountain|Sneaky Snacker|Sneaky Snacker|Fiery Temper|Mountain|Mountain|Highway Robbery|Faithless Looting|Voldaren Epicure|Grab the Prize|Mountain|Mountain|Voldaren Epicure|Lightning Bolt|Fiery Temper|Faithless Looting|Highway Robbery|Grab the Prize|Grab the Prize|Lightning Bolt|Grab the Prize|Lava Dart|Kessig Flamebreather|Voldaren Epicure|Lava Dart|Lightning Bolt|Mountain|Guttersnipe|Fireblast|Mountain|Kessig Flamebreather|Lava Dart|Fireblast|Mountain|Mountain|Highway Robbery|Guttersnipe|Fiery Temper|Mountain|Mountain|Guttersnipe|Highway Robbery|Fiery Temper|Mountain|Mountain|Lava Dart
+--Opp--
+uk:
+dr:
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Town Greeter
+m1: Forest
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Fireblast
+m1: Mountain, Kessig Flamebreather
+co: Voldaren Epicure attacks (HL-1)
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 18 / O 20]
+--T2--
+uk:
+dr: Dread Return
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Winding Way, Khalni Garden, Lotleth Giant, Town Greeter picks Khalni Garden
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Mountain, Kessig Flamebreather
+co: Kessig Flamebreather attacks, Voldaren Epicure attacks // hero: Block Voldaren Epicure with Town Greeter, Town Greeter dies // opp: Voldaren Epicure dies (HL-1)
+m2:
+et:
+[Life H 17 / O 20]
+--T3--
+uk:
+dr: Stinkweed Imp
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Generous Ent, Winding Way, Dread Return ★, Circle of the Land Druid, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Winding Way, Circle of the Land Druid, Survivors' Encampment, Malevolent Rumble, Sac Eldrazi Spawn Token
+co:
+m2:
+et: // opp: Lightning Bolt @ Hero // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Lightning Bolt @ Hero resolves (HL-3)
+[Life H 12 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Sac Blood, discard Sneaky Snacker, draw Mountain, Mountain
+co: Kessig Flamebreather attacks, Kessig Flamebreather attacks (HL-2)
+m2:
+et:
+[Life H 10 / O 20]
+--T4--
+uk:
+dr: Lotleth Giant
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Circle of the Land Druid, Town Greeter, Gnaw to the Bone ★, Stinkweed Imp ★), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Plant Token, flashback Dread Return (sacrificed Circle of the Land Druid, Scrapwork Mutt, Plant Token) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Scrapwork Mutt, Plant Token) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+co:
+m2:
+et:
+[Life H 10 / O 9]
+--Opp--
+uk:
+dr: Faithless Looting, Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Faithless Looting resolves // Opp draws 2 (Sneaky Snacker, Faithless Looting), discard Sneaky Snacker, discard Mountain // Sneaky Snacker returns resolves, Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Faithless Looting resolves // Opp draws 2 (Mountain, Sneaky Snacker), discard Mountain, discard Sneaky Snacker, Fireblast @ Hero
+
+End: Hero concedes T5.
+==================
+

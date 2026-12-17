@@ -1,0 +1,129 @@
+G3 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTP | W
+--0--
+Mull?: 0
+Hand: Survivors' Encampment, Forest, 3x Satyr Wayfinder, Molten Gatekeeper, Khalni Garden
+--Opp--
+O.Mull?: 0
+O.Hand: Brainstorm, Mental Note, Island, Delver of Secrets, Gut Shot, Counterspell, Thought Scour
+SEED_H: Circle of the Land Druid|Satyr Wayfinder|Dread Return|Dread Return|Scrapwork Mutt|Scrapwork Mutt|Forest|Malevolent Rumble|Holdout Settlement|Lotleth Giant|Generous Ent|Malevolent Rumble|Malevolent Rumble|Wooded Ridgeline|Stinkweed Imp|Town Greeter|Molten Gatekeeper|Khalni Garden|Circle of the Land Druid|Stinkweed Imp|Forest|Khalni Garden|Town Greeter|Lotleth Giant|Stinkweed Imp|Dread Return|Malevolent Rumble|Forest|Survivors' Encampment|Molten Gatekeeper|Town Greeter|Haunted Mire|Khalni Garden|Generous Ent|Gnaw to the Bone|Circle of the Land Druid|Lotleth Giant|Town Greeter|Scrapwork Mutt|Generous Ent|Scrapwork Mutt|Gnaw to the Bone|Molten Gatekeeper|Holdout Settlement|Forest|Survivors' Encampment|Generous Ent|Dread Return|Stinkweed Imp|Holdout Settlement|Lotleth Giant|Gnaw to the Bone|Circle of the Land Druid
+SEED_O: Delver of Secrets|Thought Scour|Delver of Secrets|Counterspell|Island|Counterspell|Island|Island|Island|Force Spike|Force Spike|Island|Cryptic Serpent|Tolarian Terror|Tolarian Terror|Gut Shot|Cryptic Serpent|Brainstorm|Brainstorm|Island|Mental Note|Artful Dodge|Island|Tolarian Terror|Lórien Revealed|Cryptic Serpent|Lórien Revealed|Thought Scour|Disrupt|Brainstorm|Island|Delver of Secrets|Sleep of the Dead|Mental Note|Force Spike|Mental Note|Artful Dodge|Cryptic Serpent|Spell Pierce|Lórien Revealed|Thought Scour|Island|Force Spike|Island|Lórien Revealed|Tolarian Terror|Island|Island|Spell Pierce|Island|Island|Counterspell|Island
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Delver of Secrets
+m1: Island, Delver of Secrets
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Circle of the Land Druid
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Dread Return ★, Dread Return ★, Scrapwork Mutt ★
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk: Delver of Secrets +1 Flipped (1 total)
+dr: Thought Scour, Brainstorm, draw Delver of Secrets, draw Counterspell, draw Island, Counterspell to top of library, Counterspell to top of library // Brainstorm resolves
+m1: Island
+co: Delver of Secrets attacks (HL-3)
+m2: Delver of Secrets, Gut Shot @ Satyr Wayfinder // hero: Satyr Wayfinder dies // Gut Shot @ Satyr Wayfinder resolves (OL-2)
+et:
+[Life H 17 / O 18]
+--T3--
+uk:
+dr: Scrapwork Mutt
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Malevolent Rumble, Holdout Settlement, Lotleth Giant, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement
+co:
+m2:
+et:
+[Life H 17 / O 18]
+--Opp--
+uk: Delver of Secrets +1 Flipped (1 total)
+dr: Counterspell
+m1:
+co: Delver of Secrets attacks, Delver of Secrets attacks (HL-6)
+m2:
+et:
+[Life H 11 / O 18]
+--T4--
+uk:
+dr: Generous Ent
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Malevolent Rumble, Malevolent Rumble, Wooded Ridgeline, Stinkweed Imp ★, Satyr Wayfinder picks Wooded Ridgeline, Survivors' Encampment, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Town Greeter, Molten Gatekeeper ★, Khalni Garden, Circle of the Land Druid
+co: Satyr Wayfinder attacks (OL-1)
+m2:
+et: // opp: Thought Scour, Counterspell to GY, Counterspell to GY, draw Island // Thought Scour resolves, Mental Note, Island to GY, Island to GY // Mental Note resolves, draw Force Spike
+[Life H 11 / O 17]
+--Opp--
+uk:
+dr: Force Spike
+m1: Island
+co: Delver of Secrets attacks, Delver of Secrets attacks (HL-6)
+m2:
+et:
+[Life H 5 / O 17]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Forest, Khalni Garden, Town Greeter, Lotleth Giant)
+dr: (dredge)
+m1: Stinkweed Imp // Stinkweed Imp resolves, Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Sac Circle of the Land Druid, Sac Satyr Wayfinder, Sac Plant Token, flashback Dread Return (sacrificed Circle of the Land Druid, Satyr Wayfinder, Plant Token) @ Generous Ent // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // opp: Counterspell // Counterspell resolves, [flashback Dread Return (sacrificed Circle of the Land Druid, Satyr Wayfinder, Plant Token) @ Generous Ent countered]
+co:
+m2:
+et: // opp: Thought Scour, Island to bottom of library, Cryptic Serpent to bottom of library // Thought Scour resolves, draw Tolarian Terror
+[Life H 5 / O 17]
+--Opp--
+uk:
+dr: Tolarian Terror
+m1:
+co: Delver of Secrets attacks, Delver of Secrets attacks // hero: Block Delver of Secrets with Stinkweed Imp // opp: Delver of Secrets dies // hero: Stinkweed Imp dies (HL-3)
+m2: Tolarian Terror, Tolarian Terror
+et:
+[Life H 2 / O 17]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Circle of the Land Druid, Generous Ent, Town Greeter, Gnaw to the Bone ★)
+dr: (dredge), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 32 life (16 creatures in GY)
+m1: Wooded Ridgeline [tapped], Scrapwork Mutt // opp: Force Spike // Force Spike resolves, [Scrapwork Mutt countered]
+co:
+m2:
+et:
+[Life H 34 / O 17]
+--Opp--
+uk:
+dr: Gut Shot
+m1:
+co: Tolarian Terror attacks, Tolarian Terror attacks, Delver of Secrets attacks (HL-13), Gut Shot @ Satyr Wayfinder // hero: Satyr Wayfinder dies // Gut Shot @ Satyr Wayfinder resolves (OL-2)
+m2: Delver of Secrets
+et:
+[Life H 21 / O 15]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Town Greeter, Malevolent Rumble, Scrapwork Mutt ★, Gnaw to the Bone ★, Gnaw to the Bone ★)
+dr: (dredge)
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 38 life (19 creatures in GY), Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 59 / O 15]
+--Opp--
+uk:
+dr: Cryptic Serpent
+m1:
+co: Tolarian Terror attacks, Tolarian Terror attacks, Delver of Secrets attacks (HL-13)
+m2: Cryptic Serpent
+et:
+[Life H 46 / O 15]
+--T8--
+uk:
+dr: Dread Return
+m1: Dread Return @ Lotleth Giant
+
+End: Opp concedes T8.
+==================
+

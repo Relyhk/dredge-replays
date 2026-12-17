@@ -1,0 +1,137 @@
+G1 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Survivors' Encampment, Circle of the Land Druid, 2x Khalni Garden, Town Greeter, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Island, 2x Lórien Revealed, Mental Note, Artful Dodge, Force Spike
+SEED_H: Gnaw to the Bone|Satyr Wayfinder|Circle of the Land Druid|Molten Gatekeeper|Khalni Garden|Forest|Scrapwork Mutt|Generous Ent|Dread Return|Molten Gatekeeper|Malevolent Rumble|Malevolent Rumble|Gnaw to the Bone|Town Greeter|Stinkweed Imp|Stinkweed Imp|Circle of the Land Druid|Town Greeter|Forest|Scrapwork Mutt|Forest|Generous Ent|Malevolent Rumble|Survivors' Encampment|Molten Gatekeeper|Wooded Ridgeline|Stinkweed Imp|Generous Ent|Survivors' Encampment|Lotleth Giant|Lotleth Giant|Stinkweed Imp|Satyr Wayfinder|Holdout Settlement|Dread Return|Lotleth Giant|Molten Gatekeeper|Lotleth Giant|Holdout Settlement|Malevolent Rumble|Town Greeter|Scrapwork Mutt|Scrapwork Mutt|Gnaw to the Bone|Satyr Wayfinder|Forest|Circle of the Land Druid|Dread Return|Generous Ent|Haunted Mire|Forest|Holdout Settlement|Khalni Garden
+SEED_O: Lórien Revealed|Force Spike|Cryptic Serpent|Island|Island|Brainstorm|Delver of Secrets|Tolarian Terror|Island|Island|Delver of Secrets|Force Spike|Tolarian Terror|Mental Note|Counterspell|Brainstorm|Thought Scour|Island|Island|Island|Delver of Secrets|Island|Brainstorm|Sleep of the Dead|Counterspell|Delver of Secrets|Force Spike|Island|Gut Shot|Thought Scour|Thought Scour|Island|Mental Note|Island|Gut Shot|Mental Note|Brainstorm|Disrupt|Cryptic Serpent|Tolarian Terror|Thought Scour|Spell Pierce|Counterspell|Lórien Revealed|Cryptic Serpent|Cryptic Serpent|Island|Tolarian Terror|Island|Island|Spell Pierce|Artful Dodge|Counterspell
+--Opp--
+uk:
+dr:
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Gnaw to the Bone
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: Mental Note, Lórien Revealed to GY, Force Spike to GY // Mental Note resolves, draw Cryptic Serpent
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Satyr Wayfinder
+m1: Survivors' Encampment, Circle of the Land Druid // opp: Force Spike // Force Spike resolves, [Circle of the Land Druid countered]
+co:
+m2:
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Counterspell
+m1: Island
+co:
+m2: Cryptic Serpent
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid // Circle of the Land Druid resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Molten Gatekeeper ★, Khalni Garden, Forest, Scrapwork Mutt ★, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Delver of Secrets
+m1: Island, Delver of Secrets
+co: Cryptic Serpent attacks // hero: Block Cryptic Serpent with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand
+m2:
+et:
+[Life H 20 / O 20]
+--T4--
+uk:
+dr: Generous Ent
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Molten Gatekeeper ★, Malevolent Rumble, Malevolent Rumble, Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Disrupt, Delver of Secrets +1 Flipped (1 total)
+m1:
+co: Cryptic Serpent attacks, Delver of Secrets attacks // hero: Block Cryptic Serpent with Town Greeter (HL-3), Town Greeter dies
+m2:
+et:
+[Life H 17 / O 20]
+--T5--
+uk:
+dr: Survivors' Encampment
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Scrapwork Mutt ★, Gnaw to the Bone ★, Circle of the Land Druid, Town Greeter, Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Generous Ent, Dread Return ★, Forest, Satyr Wayfinder picks Forest
+co:
+m2:
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Mental Note
+m1: Island
+co: Delver of Secrets attacks, Cryptic Serpent attacks // hero: Block Cryptic Serpent with Satyr Wayfinder (HL-3), Satyr Wayfinder dies
+m2: Mental Note, Counterspell to GY, Counterspell to GY // Mental Note resolves, draw Island
+et:
+[Life H 14 / O 20]
+--T6--
+uk:
+dr: Survivors' Encampment
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 14 / O 20]
+--Opp--
+uk:
+dr: Force Spike
+m1: Island, Artful Dodge @ Cryptic Serpent // Artful Dodge @ Cryptic Serpent resolves
+co: Cryptic Serpent attacks, Delver of Secrets attacks (HL-9)
+m2:
+et: // hero: flashback Gnaw to the Bone // opp: Counterspell // Counterspell resolves, [flashback Gnaw to the Bone countered]
+[Life H 5 / O 20]
+--T7--
+uk:
+dr: Circle of the Land Druid
+m1: Survivors' Encampment, Gnaw to the Bone // opp: Disrupt // Disrupt resolves [Hero pays the (1)], draw Cryptic Serpent // Gnaw to the Bone resolves // Gnaw to the Bone: gain 24 life (12 creatures in GY) // hero: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Holdout Settlement, Stinkweed Imp ★, Town Greeter, Lotleth Giant
+co:
+m2:
+et:
+[Life H 29 / O 20]
+--Opp--
+uk:
+dr: Thought Scour
+m1: Thought Scour, Cryptic Serpent to GY, Mental Note to GY // Thought Scour resolves, draw Cryptic Serpent, Cryptic Serpent, Cryptic Serpent
+co: Delver of Secrets attacks, Cryptic Serpent attacks // hero: Block Cryptic Serpent with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand
+m2:
+et:
+[Life H 29 / O 20]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Wooded Ridgeline, Scrapwork Mutt ★, Stinkweed Imp ★, Stinkweed Imp ★)
+dr: (dredge)
+m1: Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT), Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 16 damage (16 creatures in GY), Sac Lotleth Giant, Sac Satyr Wayfinder, Sac Plant Token, flashback Dread Return (sacrificed Lotleth Giant, Satyr Wayfinder, Plant Token) @ Molten Gatekeeper // flashback Dread Return (sacrificed Lotleth Giant, Satyr Wayfinder, Plant Token) @ Molten Gatekeeper resolves, Molten Gatekeeper returns to battlefield // Molten Gatekeeper deals 1 damage resolves, Unearth Scrapwork Mutt (haste, exile at EOT)
+
+End: Opp concedes T8.
+==================
+

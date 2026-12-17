@@ -1,0 +1,137 @@
+G3 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTP | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Survivors' Encampment, 2x Generous Ent, Haunted Mire, Forest, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: Lava Dart, 3x Mountain, Kessig Flamebreather, Voldaren Epicure, Guttersnipe
+SEED_H: Gnaw to the Bone|Winding Way|Khalni Garden|Dread Return|Forest|Lotleth Giant|Forest|Winding Way|Malevolent Rumble|Masked Vandal|Satyr Wayfinder|Holdout Settlement|Winding Way|Forest|Khalni Garden|Circle of the Land Druid|Town Greeter|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder|Wooded Ridgeline|Lotleth Giant|Town Greeter|Stinkweed Imp|Khalni Garden|Generous Ent|Survivors' Encampment|Forest|Dread Return|Winding Way|Dread Return|Circle of the Land Druid|Malevolent Rumble|Town Greeter|Survivors' Encampment|Town Greeter|Stinkweed Imp|Satyr Wayfinder|Satyr Wayfinder|Holdout Settlement|Lotleth Giant|Scrapwork Mutt|Circle of the Land Druid|Khalni Garden|Generous Ent|Gnaw to the Bone|Circle of the Land Druid|Lotleth Giant|Malevolent Rumble|Stinkweed Imp|Scrapwork Mutt|Scrapwork Mutt|Masked Vandal
+SEED_O: Voldaren Epicure|Grab the Prize|Highway Robbery|Fiery Temper|Highway Robbery|Mountain|Grab the Prize|Guttersnipe|Guttersnipe|Mountain|Mountain|Voldaren Epicure|Mountain|Lava Dart|Fiery Temper|Kessig Flamebreather|Lava Dart|Voldaren Epicure|Mountain|Sneaky Snacker|Fireblast|Fireblast|Highway Robbery|Faithless Looting|Faithless Looting|Mountain|Mountain|Fiery Temper|Sneaky Snacker|Kessig Flamebreather|Mountain|Sneaky Snacker|Faithless Looting|Lightning Bolt|Sneaky Snacker|Faithless Looting|Grab the Prize|Mountain|Mountain|Highway Robbery|Grab the Prize|Lightning Bolt|Mountain|Fiery Temper|Fireblast|Mountain|Mountain|Kessig Flamebreather|Lightning Bolt|Mountain|Mountain|Lightning Bolt|Lava Dart
+--T1--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Gnaw to the Bone
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Winding Way, Khalni Garden, Dread Return ★, Forest, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Mountain, Voldaren Epicure // Voldaren Epicure resolves // Voldaren Epicure ETB resolves (HL-1), Blood, Lava Dart @ Eldrazi Spawn Token // hero: Eldrazi Spawn Token dies // Lava Dart @ Eldrazi Spawn Token resolves
+co: Voldaren Epicure attacks (HL-1)
+m2:
+et:
+[Life H 17 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Survivors' Encampment, Stinkweed Imp
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Highway Robbery
+m1: Mountain
+co:
+m2: Guttersnipe
+et:
+[Life H 17 / O 20]
+--T4--
+uk:
+dr: Forest
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Grab the Prize, Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Highway Robbery, draw Mountain, Mountain
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 8 / O 20]
+--T5--
+uk:
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 4 life (2 creatures in GY)
+co:
+m2:
+et:
+[Life H 12 / O 20]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Grab the Prize, discard Highway Robbery // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Guttersnipe, draw Guttersnipe, Highway Robbery // Guttersnipe deals 2 damage resolves // Highway Robbery resolves, discard Guttersnipe, draw Mountain, draw Mountain, Mountain
+co:
+m2:
+et:
+[Life H 6 / O 20]
+--T6--
+uk:
+dr: Town Greeter
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Town Greeter, Generous Ent, Satyr Wayfinder, Masked Vandal, Khalni Garden [tapped] // opp: Sac Mountain, flashback Lava Dart @ Town Greeter // hero: Town Greeter dies // Guttersnipe deals 2 damage resolves // flashback Lava Dart @ Town Greeter resolves // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 14 life (7 creatures in GY)
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: Guttersnipe, Mountain, Kessig Flamebreather
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T7--
+uk:
+dr: Khalni Garden
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Stinkweed Imp, Sac Plant Token, Sac Plant Token, flashback Dread Return (sacrificed Stinkweed Imp, Plant Token, Plant Token) @ Generous Ent // flashback Dread Return (sacrificed Stinkweed Imp, Plant Token, Plant Token) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Sac Food Token (HL+3)
+co:
+m2:
+et:
+[Life H 21 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Sac Blood, discard Mountain, draw Lava Dart, Lava Dart @ Hero // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Lava Dart @ Hero resolves (HL-1), Sac Blood, discard Voldaren Epicure, draw Fiery Temper
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Stinkweed Imp ★, Satyr Wayfinder, Circle of the Land Druid, Town Greeter)
+dr: (dredge)
+m1: Stinkweed Imp
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Kessig Flamebreather, Fiery Temper @ Hero // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Fiery Temper @ Hero resolves (HL-3), Sac Mountain, flashback Lava Dart @ Hero
+
+End: Hero concedes T9.
+==================
+

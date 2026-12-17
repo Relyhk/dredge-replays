@@ -1,0 +1,113 @@
+G4 | vs [11.7%] Mono Red Madness | 2026-12-13 | OTP | W
+--0--
+Mull?: 0
+Hand: Forest, Satyr Wayfinder, Gnaw to the Bone, Lotleth Giant, Malevolent Rumble, Khalni Garden, Survivors' Encampment
+--Opp--
+O.Mull?: 2
+O.Hand: Lightning Bolt, Voldaren Epicure, 2x Mountain, Lava Dart, Sneaky Snacker, Highway Robbery
+SEED_H: Generous Ent|Lotleth Giant|Dread Return|Survivors' Encampment|Molten Gatekeeper|Malevolent Rumble|Town Greeter|Dread Return|Stinkweed Imp|Holdout Settlement|Generous Ent|Scrapwork Mutt|Malevolent Rumble|Stinkweed Imp|Dread Return|Stinkweed Imp|Circle of the Land Druid|Khalni Garden|Circle of the Land Druid|Satyr Wayfinder|Circle of the Land Druid|Forest|Lotleth Giant|Town Greeter|Town Greeter|Forest|Malevolent Rumble|Forest|Stinkweed Imp|Khalni Garden|Molten Gatekeeper|Generous Ent|Forest|Khalni Garden|Survivors' Encampment|Circle of the Land Druid|Scrapwork Mutt|Generous Ent|Town Greeter|Molten Gatekeeper|Dread Return|Gnaw to the Bone|Gnaw to the Bone|Lotleth Giant|Scrapwork Mutt|Haunted Mire|Satyr Wayfinder|Holdout Settlement|Satyr Wayfinder|Holdout Settlement|Wooded Ridgeline|Molten Gatekeeper|Scrapwork Mutt
+SEED_O: Mountain|Guttersnipe|Voldaren Epicure|Mountain|Guttersnipe|Sneaky Snacker|Sneaky Snacker|Voldaren Epicure|Fireblast|Mountain|Mountain|Grab the Prize|Lightning Bolt|Mountain|Kessig Flamebreather|Mountain|Mountain|Grab the Prize|Mountain|Highway Robbery|Fiery Temper|Fiery Temper|Kessig Flamebreather|Voldaren Epicure|Lava Dart|Mountain|Kessig Flamebreather|Mountain|Fiery Temper|Lava Dart|Lava Dart|Lightning Bolt|Fireblast|Mountain|Grab the Prize|Mountain|Faithless Looting|Highway Robbery|Guttersnipe|Mountain|Grab the Prize|Faithless Looting|Mountain|Highway Robbery|Faithless Looting|Fiery Temper|Kessig Flamebreather|Sneaky Snacker|Mountain|Fireblast|Mountain|Lightning Bolt|Faithless Looting
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves, Blood (HL-1)
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Dread Return ★, Survivors' Encampment, Molten Gatekeeper ★, Satyr Wayfinder picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Guttersnipe
+m1: Mountain, Highway Robbery, discard Sneaky Snacker // Highway Robbery resolves, draw Voldaren Epicure, draw Mountain // Sneaky Snacker returns resolves
+co: Voldaren Epicure attacks (HL-1)
+m2:
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Malevolent Rumble
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Town Greeter, Dread Return ★, Stinkweed Imp ★, Holdout Settlement, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment, Sac Eldrazi Spawn Token, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Scrapwork Mutt ★, Malevolent Rumble, Stinkweed Imp ★, Sac Plant Token, Sac Satyr Wayfinder, Sac Town Greeter, flashback Dread Return (sacrificed Plant Token, Satyr Wayfinder, Town Greeter) @ Generous Ent // flashback Dread Return (sacrificed Plant Token, Satyr Wayfinder, Town Greeter) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Guttersnipe
+m1: Mountain, Guttersnipe
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Stinkweed Imp ★, Circle of the Land Druid, Khalni Garden, Circle of the Land Druid)
+dr: (dredge)
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest
+co: Generous Ent attacks // opp: Block Generous Ent with Sneaky Snacker, Sneaky Snacker dies
+m2: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 20 life (10 creatures in GY)
+et:
+[Life H 38 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain, Guttersnipe, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co: Voldaren Epicure attacks, Guttersnipe attacks, Guttersnipe attacks (HL-5)
+m2:
+et:
+[Life H 32 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Wooded Ridgeline, Town Greeter, Khalni Garden, Khalni Garden)
+dr: (dredge)
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Holdout Settlement, Molten Gatekeeper ★, Lotleth Giant, Survivors' Encampment, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement
+co: Generous Ent attacks // opp: Block Generous Ent with Voldaren Epicure, Voldaren Epicure dies // hero: flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 26 life (13 creatures in GY)
+m2:
+et:
+[Life H 58 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1:
+co:
+m2:
+et:
+[Life H 58 / O 20]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Gnaw to the Bone ★, Stinkweed Imp ★, Molten Gatekeeper ★, Molten Gatekeeper ★)
+dr: (dredge)
+m1: Forest, Lotleth Giant, Sac Eldrazi Spawn Token // Lotleth Giant resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 16 damage (16 creatures in GY)
+co: Generous Ent attacks // opp: draw Voldaren Epicure, Block Generous Ent with Voldaren Epicure, Voldaren Epicure dies
+m2:
+et: // opp: Lightning Bolt @ Hero // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Hero resolves (HL-3)
+[Life H 51 / O 4]
+--Opp--
+uk:
+dr: Fireblast
+m1: Voldaren Epicure // Voldaren Epicure ETB resolves, Blood (HL-1)
+co:
+m2:
+et:
+[Life H 50 / O 4]
+--T7--
+uk:
+dr: Generous Ent
+m1: Generous Ent // Generous Ent ETB resolves, Generous Ent creates a Food token, Sac Generous Ent, Sac Lotleth Giant, Sac Generous Ent, flashback Dread Return (sacrificed Generous Ent, Lotleth Giant, Generous Ent) @ Lotleth Giant
+
+End: Opp concedes T7.
+==================
+

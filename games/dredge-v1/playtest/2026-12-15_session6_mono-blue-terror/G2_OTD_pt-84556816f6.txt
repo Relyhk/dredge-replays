@@ -1,0 +1,91 @@
+G2 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTD | W
+--0--
+Mull?: 1
+Hand: Circle of the Land Druid, Malevolent Rumble, 2x Khalni Garden, Generous Ent, Scrapwork Mutt, Molten Gatekeeper
+--Opp--
+O.Mull?: 1
+O.Hand: Thought Scour, Mental Note, 2x Island, Counterspell, Tolarian Terror, Lórien Revealed
+SEED_H: Forest|Stinkweed Imp|Malevolent Rumble|Khalni Garden|Town Greeter|Scrapwork Mutt|Lotleth Giant|Satyr Wayfinder|Stinkweed Imp|Holdout Settlement|Malevolent Rumble|Dread Return|Stinkweed Imp|Holdout Settlement|Forest|Circle of the Land Druid|Stinkweed Imp|Survivors' Encampment|Dread Return|Holdout Settlement|Generous Ent|Gnaw to the Bone|Gnaw to the Bone|Molten Gatekeeper|Scrapwork Mutt|Khalni Garden|Lotleth Giant|Town Greeter|Malevolent Rumble|Circle of the Land Druid|Satyr Wayfinder|Town Greeter|Lotleth Giant|Forest|Molten Gatekeeper|Circle of the Land Druid|Dread Return|Molten Gatekeeper|Town Greeter|Dread Return|Forest|Gnaw to the Bone|Survivors' Encampment|Forest|Generous Ent|Wooded Ridgeline|Satyr Wayfinder|Survivors' Encampment|Lotleth Giant|Scrapwork Mutt|Haunted Mire|Generous Ent|Satyr Wayfinder
+SEED_O: Counterspell|Mental Note|Disrupt|Cryptic Serpent|Force Spike|Brainstorm|Cryptic Serpent|Island|Tolarian Terror|Island|Counterspell|Lórien Revealed|Thought Scour|Tolarian Terror|Thought Scour|Brainstorm|Force Spike|Island|Gut Shot|Lórien Revealed|Mental Note|Island|Tolarian Terror|Brainstorm|Island|Island|Delver of Secrets|Artful Dodge|Artful Dodge|Counterspell|Mental Note|Force Spike|Island|Thought Scour|Island|Delver of Secrets|Island|Island|Island|Lórien Revealed|Force Spike|Delver of Secrets|Island|Sleep of the Dead|Delver of Secrets|Island|Cryptic Serpent|Gut Shot|Spell Pierce|Brainstorm|Cryptic Serpent|Spell Pierce|Island
+--Opp--
+uk:
+dr:
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Forest
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: Mental Note, Counterspell to GY, Mental Note to GY // Mental Note resolves, draw Disrupt
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Cryptic Serpent
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Stinkweed Imp
+m1: Forest, Circle of the Land Druid // Circle of the Land Druid resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Malevolent Rumble, Khalni Garden, Town Greeter, Scrapwork Mutt ★ // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library, Thought Scour @ Opp, Gut Shot to GY, Brainstorm to GY // Thought Scour @ Opp resolves, draw Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Thought Scour
+m1: Island, Cryptic Serpent
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: [I think with stinkweed imp in hand we want our haunted mire but with mutt in bin and gatekeeper also in hand we probably want to look for one of our 6 multicolored sources. Druid didn't get force spiked so we want to play around spell pierce. I think the most mana effecient play would be to scrapwork mutt, discarding stinkweed imp and dredging.], Scrapwork Mutt // opp: Thought Scour, Artful Dodge to GY, Mental Note to GY // Thought Scour resolves, draw Island // Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves // hero: discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Stinkweed Imp ★, Holdout Settlement, Malevolent Rumble, Dread Return ★), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1:
+co: Cryptic Serpent attacks // hero: Block Cryptic Serpent with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand
+m2: Island, Tolarian Terror
+et:
+[Life H 20 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Holdout Settlement, Forest, Circle of the Land Druid, Stinkweed Imp ★)
+dr: (dredge)
+m1: Holdout Settlement, Stinkweed Imp // opp: Counterspell // Counterspell resolves, [Stinkweed Imp countered]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Tolarian Terror attacks, Cryptic Serpent attacks // hero: Block Tolarian Terror with Plant Token (HL-5), Plant Token dies
+m2: Lórien Revealed // Lórien Revealed resolves, draw Brainstorm, draw Counterspell, draw Tolarian Terror [I figured going shields down was better than bluffing because they can not kill us with dread return (yet)]
+et: // hero: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library
+[Life H 15 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Lotleth Giant, Survivors' Encampment, Town Greeter, Holdout Settlement)
+dr: (dredge)
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Generous Ent, Malevolent Rumble, Dread Return ★, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Gnaw to the Bone ★, Lotleth Giant, Dread Return ★, Forest)
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks (OL-4)
+m2: Sac Plant Token, Sac Scrapwork Mutt, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant Token, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant Token, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY), Sac Eldrazi Spawn Token, Sac Plant Token, Sac Lotleth Giant, flashback Dread Return (sacrificed Eldrazi Spawn Token, Plant Token, Lotleth Giant) @ Lotleth Giant // flashback Dread Return (sacrificed Eldrazi Spawn Token, Plant Token, Lotleth Giant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+
+End: Opp concedes T5.
+==================
+

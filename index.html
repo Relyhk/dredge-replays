@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161c">
+<title>Dredge Replays</title>
+<meta name="claude:search" content="A replay viewer for recorded Magic: The Gathering Pauper games. Pick a game from folders sorted by deck version and game type, then step through it one action, one phase or one full turn at a time while the board, hands, graveyards and life totals update. Dark, phone-friendly layout with big step buttons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- LIBRARY -->
+  <section id="library" class="view">
+    <header class="topbar">
+      <h1>Dredge Replays</h1>
+      <span class="sub" id="lib-count"></span>
+    </header>
+    <div class="filters">
+      <div class="filter-row" id="f-deck"></div>
+      <div class="filter-row" id="f-type"></div>
+      <input id="f-search" type="search" placeholder="Search opponent or archetype" autocomplete="off">
+    </div>
+    <div id="lib-list"></div>
+  </section>
+
+  <!-- REPLAY -->
+  <section id="replay" class="view hidden">
+    <header class="topbar">
+      <button class="icon" id="btn-back" aria-label="Back to games">‹</button>
+      <div class="title-wrap"><div id="r-title"></div><div class="sub" id="r-sub"></div></div>
+      <button class="icon" id="btn-info" aria-label="Game info">ⓘ</button>
+    </header>
+    <div id="board">
+      <div class="side opp" id="side-opp"></div>
+      <div id="now"></div>
+      <div class="side hero" id="side-hero"></div>
+    </div>
+    <nav id="controls">
+      <div class="scrub"><input type="range" id="scrub" min="0" value="0"><span id="stepno"></span></div>
+      <div class="btns">
+        <button data-nav="turn-" aria-label="Previous turn">⏮<small>Turn</small></button>
+        <button data-nav="phase-" aria-label="Previous phase">◀<small>Phase</small></button>
+        <button data-nav="step-" aria-label="Previous step">‹<small>Step</small></button>
+        <button data-nav="log" aria-label="Turn log">☰<small>Log</small></button>
+        <button data-nav="step+" aria-label="Next step" class="primary">›<small>Step</small></button>
+        <button data-nav="phase+" aria-label="Next phase">▶<small>Phase</small></button>
+        <button data-nav="turn+" aria-label="Next turn">⏭<small>Turn</small></button>
+      </div>
+    </nav>
+  </section>
+
+  <div id="sheet" class="sheet hidden"><div class="sheet-box"><div class="sheet-head"><b id="sheet-title"></b><button class="icon" id="sheet-close" aria-label="Close">✕</button></div><div id="sheet-body"></div></div></div>
+  <div id="cardview" class="hidden"><img alt=""><div class="cap"></div></div>
+</div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

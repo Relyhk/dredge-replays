@@ -1,0 +1,179 @@
+G1 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Circle of the Land Druid, Stinkweed Imp, Town Greeter, Gnaw to the Bone, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: Counterspell, 2x Island, Gut Shot, Delver of Secrets, Spell Pierce, Cryptic Serpent
+SEED_H: Generous Ent|Circle of the Land Druid|Scrapwork Mutt|Molten Gatekeeper|Town Greeter|Molten Gatekeeper|Molten Gatekeeper|Dread Return|Survivors' Encampment|Satyr Wayfinder|Khalni Garden|Gnaw to the Bone|Town Greeter|Forest|Malevolent Rumble|Molten Gatekeeper|Dread Return|Generous Ent|Forest|Holdout Settlement|Circle of the Land Druid|Generous Ent|Stinkweed Imp|Scrapwork Mutt|Survivors' Encampment|Generous Ent|Holdout Settlement|Malevolent Rumble|Scrapwork Mutt|Lotleth Giant|Forest|Town Greeter|Satyr Wayfinder|Satyr Wayfinder|Lotleth Giant|Haunted Mire|Stinkweed Imp|Khalni Garden|Dread Return|Holdout Settlement|Malevolent Rumble|Dread Return|Circle of the Land Druid|Forest|Malevolent Rumble|Lotleth Giant|Scrapwork Mutt|Survivors' Encampment|Lotleth Giant|Gnaw to the Bone|Stinkweed Imp|Forest|Khalni Garden
+SEED_O: Island|Brainstorm|Counterspell|Lórien Revealed|Artful Dodge|Tolarian Terror|Brainstorm|Delver of Secrets|Tolarian Terror|Mental Note|Lórien Revealed|Counterspell|Island|Force Spike|Brainstorm|Lórien Revealed|Brainstorm|Disrupt|Cryptic Serpent|Force Spike|Island|Island|Force Spike|Island|Lórien Revealed|Sleep of the Dead|Thought Scour|Thought Scour|Spell Pierce|Island|Mental Note|Island|Delver of Secrets|Mental Note|Counterspell|Mental Note|Tolarian Terror|Island|Island|Thought Scour|Island|Island|Island|Island|Island|Force Spike|Cryptic Serpent|Artful Dodge|Tolarian Terror|Delver of Secrets|Gut Shot|Thought Scour|Cryptic Serpent
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island, Delver of Secrets
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk: Brainstorm to top of library, Exile Delver of Secrets, Insectile Abberation
+dr: Brainstorm
+m1: Island
+co: Insectile Abberation attacks (HL-3)
+m2:
+et:
+[Life H 17 / O 20]
+--T3--
+uk:
+dr: Stinkweed Imp
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Circle of the Land Druid // opp: Counterspell // Counterspell resolves, [Circle of the Land Druid countered]
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Counterspell
+m1: Island
+co: Insectile Abberation attacks (HL-3)
+m2:
+et:
+[Life H 14 / O 20]
+--T4--
+uk:
+dr: Scrapwork Mutt
+m1: Stinkweed Imp // opp: Counterspell // Counterspell resolves, [Stinkweed Imp countered]
+co:
+m2:
+et:
+[Life H 14 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Brainstorm, draw Artful Dodge, draw Tolarian Terror, draw Brainstorm, Spell Pierce to top of library, Artful Dodge to top of library // Brainstorm resolves, Cycle Lórien Revealed, search, Island to hand, shuffle library, Island, Gut Shot @ Plant Token (OL-2) // Gut Shot @ Plant Token resolves // hero: Plant Token dies // opp: Tolarian Terror
+co: Insectile Abberation attacks (HL-3)
+m2:
+et:
+[Life H 11 / O 18]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Khalni Garden, Molten Gatekeeper ★, Dread Return ★, Malevolent Rumble, Circle of the Land Druid)
+dr: (dredge)
+m1: Stinkweed Imp
+co:
+m2:
+et:
+[Life H 11 / O 18]
+--Opp--
+uk:
+dr: Mental Note
+m1: Mental Note, Cryptic Serpent to GY, Lórien Revealed to GY // Mental Note resolves, draw Spell Pierce, Cryptic Serpent
+co:
+m2:
+et:
+[Life H 11 / O 18]
+--T6--
+uk:
+dr: Generous Ent
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest
+co:
+m2:
+et:
+[Life H 11 / O 18]
+--Opp--
+uk:
+dr: Spell Pierce
+m1: Brainstorm, draw Thought Scour, draw Island, draw Force Spike, Island to top of library, Thought Scour to top of library // Brainstorm resolves
+co: Insectile Abberation attacks, Tolarian Terror attacks, Cryptic Serpent attacks // hero: Block Cryptic Serpent with Stinkweed Imp (HL-8) // opp: Tolarian Terror dies // hero: Stinkweed Imp dies
+m2:
+et: // hero: Gnaw to the Bone // opp: Spell Pierce // Spell Pierce resolves, [Gnaw to the Bone countered]
+[Life H 3 / O 18]
+--T7--
+uk:
+dr: Forest
+m1: Forest, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 12 life (6 creatures in GY), Town Greeter // opp: Force Spike // Force Spike resolves, [Town Greeter countered]
+co:
+m2:
+et:
+[Life H 15 / O 18]
+--Opp--
+uk:
+dr: Thought Scour
+m1: Thought Scour, Island to GY, Artful Dodge to GY // Thought Scour resolves, draw Mental Note, Mental Note, Delver of Secrets to GY, Island to GY // Mental Note resolves, draw Island
+co: Cryptic Serpent attacks, Insectile Abberation attacks (HL-8)
+m2:
+et:
+[Life H 7 / O 18]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Khalni Garden, Khalni Garden, Stinkweed Imp ★, Town Greeter, Malevolent Rumble)
+dr: (dredge)
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Molten Gatekeeper ★, Holdout Settlement, Generous Ent, Circle of the Land Druid, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement, Stinkweed Imp
+co:
+m2:
+et:
+[Life H 7 / O 18]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island, flashback Artful Dodge @ Cryptic Serpent // flashback Artful Dodge @ Cryptic Serpent resolves
+co: Insectile Abberation attacks, Cryptic Serpent attacks // hero: Block Insectile Abberation with Stinkweed Imp (HL-5), Stinkweed Imp dies
+m2:
+et: Insectile Abberation dies
+[Life H 2 / O 18]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Generous Ent, Holdout Settlement, Scrapwork Mutt ★, Satyr Wayfinder)
+dr: (dredge)
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Gnaw to the Bone ★, Molten Gatekeeper ★, Town Greeter, Survivors' Encampment)
+co:
+m2:
+et:
+[Life H 2 / O 18]
+--Opp--
+uk: // hero: flashback Gnaw to the Bone // opp: Spell Pierce // Spell Pierce resolves, [flashback Gnaw to the Bone countered]
+dr: Mental Note, Cycle Lórien Revealed, search, Island to hand, shuffle library
+m1: Mental Note, Island to GY, Delver of Secrets to GY // Mental Note resolves, draw Gut Shot
+co: Cryptic Serpent attacks // hero: Block Cryptic Serpent with Scrapwork Mutt, Scrapwork Mutt dies
+m2:
+et:
+[Life H 2 / O 18]
+--T10--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Lotleth Giant, Satyr Wayfinder, Gnaw to the Bone ★, Molten Gatekeeper ★)
+dr: (dredge), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 40 life (20 creatures in GY)
+m1: Stinkweed Imp
+co: Satyr Wayfinder attacks (OL-1)
+m2:
+et:
+[Life H 42 / O 17]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Lórien Revealed // Lórien Revealed resolves, draw Island, draw Island, draw Island
+co:
+m2: Island
+et:
+[Life H 42 / O 17]
+--T11--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks, Molten Gatekeeper attacks // opp: Block Molten Gatekeeper with Cryptic Serpent (OL-4) // hero: Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield)
+m2: Sac Satyr Wayfinder, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Satyr Wayfinder, Molten Gatekeeper, Molten Gatekeeper) @ Lotleth Giant
+
+End: Opp concedes T11.
+Notes: Winning line from terror would have been to brainstorm, put back spell pierce and force spike, play land, thought scour self (milling 2, drawing artful dodge), artful dodge + flashback with Pierce backup.  I don't know if a good pilot would give up that many counterspells in that spot so that's why I asked.
+==================

@@ -1,0 +1,146 @@
+G3 | vs [10.7%] Dimir Faeries | 2026-12-16 | OTP | W
+--0--
+Mull?: 0
+Hand: Haunted Mire, Gnaw to the Bone, Satyr Wayfinder, Town Greeter, Forest, Generous Ent, Masked Vandal
+--Opp--
+O.Mull?: 0
+O.Hand: Counterspell, 2x Island, Snuff Out, Contaminated Aquifer, Cast Down, Baleful Strix
+SEED_H: Scrapwork Mutt|Winding Way|Forest|Survivors' Encampment|Malevolent Rumble|Malevolent Rumble|Satyr Wayfinder|Survivors' Encampment|Holdout Settlement|Dread Return|Khalni Garden|Circle of the Land Druid|Generous Ent|Winding Way|Lotleth Giant|Town Greeter|Generous Ent|Satyr Wayfinder|Winding Way|Lotleth Giant|Holdout Settlement|Generous Ent|Stinkweed Imp|Khalni Garden|Forest|Circle of the Land Druid|Dread Return|Town Greeter|Stinkweed Imp|Circle of the Land Druid|Khalni Garden|Masked Vandal|Lotleth Giant|Malevolent Rumble|Stinkweed Imp|Stinkweed Imp|Forest|Dread Return|Malevolent Rumble|Wooded Ridgeline|Khalni Garden|Town Greeter|Forest|Scrapwork Mutt|Scrapwork Mutt|Satyr Wayfinder|Gnaw to the Bone|Winding Way|Scrapwork Mutt|Survivors' Encampment|Holdout Settlement|Lotleth Giant|Circle of the Land Druid
+SEED_O: Thorn of the Black Rose|Island|Island|Lórien Revealed|Plunder the Trollshaws|Augur of Bolas|Spellstutter Sprite|Brainstorm|Bojuka Bog|Lórien Revealed|Bojuka Bog|Arms of Hadar|Island|Island|Extract a Confession|Counterspell|Contaminated Aquifer|Spellstutter Sprite|Ninja of the Deep Hours|Island|Snuff Out|Snuff Out|Cast Down|Augur of Bolas|Lórien Revealed|Baleful Strix|Contaminated Aquifer|Baleful Strix|Brainstorm|Island|Thorn of the Black Rose|Augur of Bolas|Island|Faerie Seer|Contaminated Aquifer|Island|Brainstorm|Lórien Revealed|Faerie Seer|Ninja of the Deep Hours|Spellstutter Sprite|Contaminated Landscape|Swamp|Snuff Out|Faerie Seer|Counterspell|Baleful Strix|Counterspell|Plunder the Trollshaws|Cast Down|Dispel|Campfire|Dispel
+--T1--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Thorn of the Black Rose
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Scrapwork Mutt
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Winding Way, Forest, Survivors' Encampment, Malevolent Rumble, Satyr Wayfinder picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island, Baleful Strix // Baleful Strix ETB resolves, draw Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Malevolent Rumble
+m1:
+co: Satyr Wayfinder attacks (OL-1)
+m2: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Masked Vandal // Masked Vandal ETB resolves, Exile Generous Ent from graveyard // opp: Exile Baleful Strix
+et:
+[Life H 20 / O 19]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1:
+co:
+m2: Island
+et:
+[Life H 20 / O 19]
+--T4--
+uk:
+dr: Khalni Garden
+m1:
+co: Satyr Wayfinder attacks, Masked Vandal attacks (OL-2)
+m2: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Khalni Garden, Town Greeter, Wooded Ridgeline, Dread Return ★, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Masked Vandal, Lotleth Giant, Generous Ent, Circle of the Land Druid
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library, Cast Down @ Masked Vandal // hero: Masked Vandal dies // Cast Down @ Masked Vandal resolves
+[Life H 20 / O 17]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 17]
+--T5--
+uk:
+dr: Lotleth Giant
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Gnaw to the Bone ★, Lotleth Giant, Town Greeter, Generous Ent
+co: Satyr Wayfinder attacks, Town Greeter attacks (OL-2)
+m2: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et: // opp: Snuff Out @ Town Greeter // hero: Town Greeter dies // Snuff Out @ Town Greeter resolves
+[Life H 20 / O 15]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Faerie Seer // Faerie Seer ETB resolves, Bojuka Bog to top of library
+co:
+m2:
+et:
+[Life H 20 / O 15]
+--T6--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement, Sac Eldrazi Spawn Token, Lotleth Giant // opp: Counterspell // Counterspell resolves // Lotleth Giant resolves // hero: Sac Satyr Wayfinder, Sac Town Greeter, Sac Plant Token, flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Plant Token) @ Lotleth Giant // flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Plant Token) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+co:
+m2:
+et:
+[Life H 20 / O 4]
+--Opp--
+uk:
+dr: Bojuka Bog
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (18) to exile // opp: Thorn of the Black Rose // Thorn of the Black Rose ETB resolves, takes Monarch
+co:
+m2: Monarch draw Cast Down
+et:
+[Life H 20 / O 4]
+--T7--
+uk:
+dr: Khalni Garden
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Scrapwork Mutt), Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Khalni Garden // Hero draws 1 (Circle of the Land Druid), Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Forest, Circle of the Land Druid, Lotleth Giant, Town Greeter
+co: Lotleth Giant attacks // opp: Block Lotleth Giant with Thorn of the Black Rose, Thorn of the Black Rose dies // hero: Lotleth Giant dies
+m2:
+et:
+[Life H 20 / O 4]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Island, Brainstorm, draw Counterspell, draw Bojuka Bog, draw Plunder the Trollshaws, Island to top of library, Plunder the Trollshaws to top of library // Brainstorm resolves, Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (7) to exile
+co:
+m2: Monarch draw Plunder the Trollshaws
+et:
+[Life H 20 / O 4]
+--T8--
+uk:
+dr: Survivors' Encampment
+m1:
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Circle of the Land Druid attacks // opp: Cast Down @ Scrapwork Mutt // hero: Scrapwork Mutt dies // Cast Down @ Scrapwork Mutt resolves (OL-3)
+m2:
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves, draw Island
+[Life H 20 / O 1]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island, flashback Plunder the Trollshaws // flashback Plunder the Trollshaws resolves, draw Ninja of the Deep Hours, draw Lórien Revealed
+co:
+m2: Monarch draw Dispel
+et:
+[Life H 20 / O 1]
+--T9--
+uk:
+dr: Winding Way
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Survivors' Encampment // Hero draws 1 (Holdout Settlement)
+co: Scrapwork Mutt attacks, Circle of the Land Druid attacks, Scrapwork Mutt attacks
+
+End: Opp concedes T9.
+==================
+

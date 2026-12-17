@@ -1,0 +1,122 @@
+G4 | vs [10.7%] Dimir Faeries | 2026-12-15 | OTD | W
+--0--
+Mull?: 1
+Hand: Dread Return, 2x Khalni Garden, Survivors' Encampment, 2x Satyr Wayfinder, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Cast Down, Dispel, Bojuka Bog, Spellstutter Sprite, Contaminated Landscape, Augur of Bolas
+SEED_H: Lotleth Giant|Generous Ent|Haunted Mire|Forest|Holdout Settlement|Lotleth Giant|Holdout Settlement|Molten Gatekeeper|Forest|Forest|Survivors' Encampment|Stinkweed Imp|Malevolent Rumble|Wooded Ridgeline|Molten Gatekeeper|Malevolent Rumble|Generous Ent|Circle of the Land Druid|Stinkweed Imp|Molten Gatekeeper|Gnaw to the Bone|Satyr Wayfinder|Scrapwork Mutt|Scrapwork Mutt|Malevolent Rumble|Dread Return|Molten Gatekeeper|Circle of the Land Druid|Stinkweed Imp|Gnaw to the Bone|Scrapwork Mutt|Town Greeter|Khalni Garden|Generous Ent|Generous Ent|Holdout Settlement|Forest|Dread Return|Survivors' Encampment|Town Greeter|Gnaw to the Bone|Stinkweed Imp|Khalni Garden|Circle of the Land Druid|Town Greeter|Circle of the Land Druid|Forest|Lotleth Giant|Scrapwork Mutt|Town Greeter|Satyr Wayfinder|Dread Return|Lotleth Giant
+SEED_O: Island|Counterspell|Island|Extract a Confession|Dispel|Lórien Revealed|Faerie Seer|Baleful Strix|Snuff Out|Augur of Bolas|Bojuka Bog|Brainstorm|Counterspell|Lórien Revealed|Cast Down|Snuff Out|Spellstutter Sprite|Counterspell|Swamp|Contaminated Aquifer|Counterspell|Plunder the Trollshaws|Island|Lórien Revealed|Ninja of the Deep Hours|Lórien Revealed|Island|Baleful Strix|Ninja of the Deep Hours|Spellstutter Sprite|Contaminated Aquifer|Campfire|Baleful Strix|Island|Brainstorm|Brainstorm|Thorn of the Black Rose|Island|Island|Baleful Strix|Island|Arms of Hadar|Plunder the Trollshaws|Augur of Bolas|Contaminated Aquifer|Island|Snuff Out|Island|Faerie Seer|Snuff Out|Thorn of the Black Rose|Faerie Seer|Contaminated Aquifer
+--Opp--
+uk:
+dr:
+m1: Contaminated Landscape
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Lotleth Giant
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: Sac Contaminated Landscape, search, Island, shuffle library
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Haunted Mire, Forest, Holdout Settlement, Lotleth Giant, Satyr Wayfinder picks Holdout Settlement, reveal Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Counterspell
+m1: Augur of Bolas // Augur of Bolas ETB resolves, Brainstorm to hand, Contaminated Aquifer to bottom of library, Contaminated Aquifer to bottom of library
+co:
+m2: Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (3) to exile
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Holdout Settlement
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Forest, Forest, Survivors' Encampment, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Sac Eldrazi Spawn Token, Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Brainstorm, draw Island, draw Thorn of the Black Rose, draw Lórien Revealed, Thorn of the Black Rose to top of library, Dispel to top of library // Brainstorm resolves, Cycle Lórien Revealed, search, Contaminated Aquifer to hand, shuffle library, reveal Contaminated Aquifer, Island
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T4--
+uk:
+dr: Scrapwork Mutt
+m1: Molten Gatekeeper // Molten Gatekeeper resolves, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Molten Gatekeeper triggered // Molten Gatekeeper triggered resolves (OL-1)
+co:
+m2: // opp: Brainstorm, draw Dispel, draw Counterspell, draw Island, Dispel to top of library, Contaminated Aquifer to top of library // Brainstorm resolves
+et:
+[Life H 20 / O 19]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 19]
+--T5--
+uk:
+dr: Stinkweed Imp
+m1: Satyr Wayfinder // opp: Cast Down @ Molten Gatekeeper // hero: Molten Gatekeeper dies // Cast Down @ Molten Gatekeeper resolves // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Holdout Settlement, Dread Return ★, Lotleth Giant, Satyr Wayfinder picks Holdout Settlement, reveal Holdout Settlement, Holdout Settlement, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Gnaw to the Bone ★, Forest, Scrapwork Mutt ★, Generous Ent)
+co:
+m2:
+et:
+[Life H 20 / O 19]
+--Opp--
+uk:
+dr: Dispel
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 19]
+--T6--
+uk:
+dr: Gnaw to the Bone
+m1: Holdout Settlement, Lotleth Giant // Lotleth Giant resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 7 damage (7 creatures in GY)
+co:
+m2:
+et: // opp: Cast Down @ Lotleth Giant // hero: Lotleth Giant dies // Cast Down @ Lotleth Giant resolves
+[Life H 20 / O 12]
+--Opp--
+uk:
+dr: Thorn of the Black Rose
+m1:
+co:
+m2:
+et:
+[Life H 20 / O 12]
+--T7--
+uk:
+dr: Malevolent Rumble
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Gnaw to the Bone ★, Molten Gatekeeper ★, Molten Gatekeeper ★, Circle of the Land Druid), Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves, Holdout Settlement, Sac Scrapwork Mutt, Sac Plant Token, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Scrapwork Mutt, Plant Token, Satyr Wayfinder) @ Lotleth Giant // opp: Counterspell // Counterspell resolves, [flashback Dread Return (sacrificed Scrapwork Mutt, Plant Token, Satyr Wayfinder) @ Lotleth Giant countered] // hero: Unearth Scrapwork Mutt (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Stinkweed Imp)
+co: Satyr Wayfinder attacks, Molten Gatekeeper attacks, Scrapwork Mutt attacks, Molten Gatekeeper attacks, Molten Gatekeeper attacks, Scrapwork Mutt attacks
+
+End: Opp concedes T7.
+==================
+

@@ -1,0 +1,137 @@
+G3 | vs [07.8%] Mono Blue Terror | 2026-12-15 | OTD | L
+--0--
+Mull?: 1
+Hand: Khalni Garden, Malevolent Rumble, 2x Stinkweed Imp, Molten Gatekeeper, Forest, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: Lórien Revealed, Disrupt, Delver of Secrets, Brainstorm, Island, Mental Note, Artful Dodge
+SEED_H: Scrapwork Mutt|Haunted Mire|Lotleth Giant|Malevolent Rumble|Lotleth Giant|Generous Ent|Satyr Wayfinder|Gnaw to the Bone|Scrapwork Mutt|Lotleth Giant|Khalni Garden|Molten Gatekeeper|Survivors' Encampment|Stinkweed Imp|Town Greeter|Malevolent Rumble|Circle of the Land Druid|Dread Return|Khalni Garden|Wooded Ridgeline|Dread Return|Forest|Molten Gatekeeper|Survivors' Encampment|Molten Gatekeeper|Town Greeter|Survivors' Encampment|Dread Return|Town Greeter|Holdout Settlement|Gnaw to the Bone|Satyr Wayfinder|Gnaw to the Bone|Circle of the Land Druid|Circle of the Land Druid|Stinkweed Imp|Satyr Wayfinder|Generous Ent|Holdout Settlement|Generous Ent|Generous Ent|Forest|Lotleth Giant|Khalni Garden|Satyr Wayfinder|Forest|Holdout Settlement|Circle of the Land Druid|Forest|Scrapwork Mutt|Dread Return|Scrapwork Mutt|Malevolent Rumble
+SEED_O: Island|Island|Spell Pierce|Force Spike|Island|Island|Island|Counterspell|Island|Cryptic Serpent|Mental Note|Cryptic Serpent|Island|Brainstorm|Cryptic Serpent|Tolarian Terror|Artful Dodge|Force Spike|Delver of Secrets|Delver of Secrets|Tolarian Terror|Force Spike|Cryptic Serpent|Spell Pierce|Force Spike|Island|Thought Scour|Island|Island|Mental Note|Tolarian Terror|Counterspell|Island|Delver of Secrets|Brainstorm|Lórien Revealed|Thought Scour|Thought Scour|Lórien Revealed|Island|Counterspell|Island|Island|Gut Shot|Lórien Revealed|Mental Note|Gut Shot|Island|Counterspell|Sleep of the Dead|Tolarian Terror|Thought Scour|Brainstorm
+--Opp--
+uk:
+dr:
+m1: Island, Delver of Secrets
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Scrapwork Mutt
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Delver of Secrets attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Haunted Mire
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Lotleth Giant, Malevolent Rumble, Lotleth Giant, Generous Ent
+co:
+m2:
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library, Brainstorm, draw Thought Scour, draw Brainstorm, draw Lórien Revealed, Artful Dodge to top of library, Thought Scour to top of library // Brainstorm resolves
+[Life H 19 / O 20]
+--Opp--
+uk: Thought Scour to top of library
+dr: Thought Scour, reveal Thought Scour
+m1: Island
+co: Delver of Secrets +1 Flipped (1 total), Delver of Secrets attacks (HL-3)
+m2: Brainstorm, draw Artful Dodge, draw Artful Dodge, draw Tolarian Terror, Artful Dodge to top of library, Artful Dodge to top of library, Thought Scour // Brainstorm resolves, Artful Dodge to GY, Artful Dodge to GY // Thought Scour resolves, draw Lórien Revealed, Tolarian Terror
+et:
+[Life H 16 / O 20]
+--T3--
+uk:
+dr: Satyr Wayfinder
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Gnaw to the Bone ★, Scrapwork Mutt ★, Lotleth Giant, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Gut Shot
+m1: Gut Shot @ Eldrazi Spawn Token (OL-2) // Gut Shot @ Eldrazi Spawn Token resolves // hero: Eldrazi Spawn Token dies
+co: Delver of Secrets attacks, Tolarian Terror attacks // hero: Block Tolarian Terror with Town Greeter (HL-3), Town Greeter dies
+m2: Cycle Lórien Revealed, search, Island to hand, shuffle library, Mental Note, Tolarian Terror to GY, Island to GY // Mental Note resolves, draw Tolarian Terror, Island, Tolarian Terror
+et:
+[Life H 13 / O 18]
+--T4--
+uk:
+dr: Molten Gatekeeper
+m1: Stinkweed Imp, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 13 / O 18]
+--Opp--
+uk:
+dr: Gut Shot, flashback Artful Dodge @ Tolarian Terror, flashback Artful Dodge @ Tolarian Terror // flashback Artful Dodge @ Tolarian Terror resolves // flashback Artful Dodge @ Tolarian Terror resolves
+m1:
+co: Tolarian Terror attacks, Tolarian Terror attacks (HL-10)
+m2:
+et:
+[Life H 3 / O 18]
+--T5--
+uk:
+dr: Survivors' Encampment
+m1: Survivors' Encampment, flashback Gnaw to the Bone // opp: Disrupt // Disrupt resolves [Hero pays the (1)], draw Delver of Secrets // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 12 life (6 creatures in GY)
+co:
+m2:
+et:
+[Life H 15 / O 18]
+--Opp--
+uk:
+dr: Counterspell
+m1: Delver of Secrets
+co:
+m2:
+et:
+[Life H 15 / O 18]
+--T6--
+uk:
+dr: Stinkweed Imp
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Town Greeter, Malevolent Rumble, Circle of the Land Druid, Dread Return ★, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Wooded Ridgeline, Dread Return ★, Forest, Molten Gatekeeper ★)
+co:
+m2:
+et:
+[Life H 15 / O 18]
+--Opp--
+uk:
+dr: Counterspell
+m1: Delver of Secrets +1 Flipped (1 total), Gut Shot @ Satyr Wayfinder // hero: Satyr Wayfinder dies // Gut Shot @ Satyr Wayfinder resolves
+co: Delver of Secrets attacks, Tolarian Terror attacks, Tolarian Terror attacks, Delver of Secrets attacks // hero: Block Delver of Secrets with Stinkweed Imp, Block Tolarian Terror with Scrapwork Mutt (HL-8) // opp: Delver of Secrets dies // hero: Stinkweed Imp dies, Scrapwork Mutt dies
+m2:
+et:
+[Life H 7 / O 18]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Molten Gatekeeper ★, Town Greeter, Survivors' Encampment, Dread Return ★)
+dr: (dredge), Stinkweed Imp // opp: Counterspell // Counterspell resolves, [Stinkweed Imp countered]
+m1:
+co:
+m2:
+et:
+[Life H 7 / O 18]
+--Opp--
+uk:
+dr: Island
+m1:
+co: Tolarian Terror attacks, Tolarian Terror attacks, Delver of Secrets attacks // hero: Block Tolarian Terror with Plant Token, Block Tolarian Terror with Plant Token (HL-3), Plant Token dies, Plant Token dies
+m2:
+et:
+[Life H 4 / O 18]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Town Greeter, Holdout Settlement, Gnaw to the Bone ★, Satyr Wayfinder, Gnaw to the Bone ★)
+dr: (dredge), flashback Gnaw to the Bone // opp: Counterspell
+
+End: Hero concedes T8.
+Notes: Hero probably misplayed.
+==================
+

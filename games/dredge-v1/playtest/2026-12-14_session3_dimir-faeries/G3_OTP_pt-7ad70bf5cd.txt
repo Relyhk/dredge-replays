@@ -1,0 +1,98 @@
+G3 | vs [10.7%] Dimir Faeries | 2026-12-14 | OTP | W
+--0--
+Mull?: 0
+Hand: Lotleth Giant, 3x Malevolent Rumble, 2x Khalni Garden, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: Island, Thorn of the Black Rose, Snuff Out, Contaminated Landscape, Campfire, Lórien Revealed, Cast Down
+SEED_H: Circle of the Land Druid|Lotleth Giant|Dread Return|Gnaw to the Bone|Generous Ent|Holdout Settlement|Satyr Wayfinder|Molten Gatekeeper|Satyr Wayfinder|Lotleth Giant|Town Greeter|Gnaw to the Bone|Survivors' Encampment|Molten Gatekeeper|Haunted Mire|Circle of the Land Druid|Molten Gatekeeper|Wooded Ridgeline|Scrapwork Mutt|Molten Gatekeeper|Holdout Settlement|Stinkweed Imp|Survivors' Encampment|Satyr Wayfinder|Dread Return|Generous Ent|Khalni Garden|Scrapwork Mutt|Circle of the Land Druid|Generous Ent|Malevolent Rumble|Survivors' Encampment|Forest|Forest|Holdout Settlement|Town Greeter|Forest|Stinkweed Imp|Lotleth Giant|Generous Ent|Scrapwork Mutt|Circle of the Land Druid|Town Greeter|Gnaw to the Bone|Town Greeter|Dread Return|Stinkweed Imp|Forest|Satyr Wayfinder|Khalni Garden|Stinkweed Imp|Forest|Scrapwork Mutt
+SEED_O: Spellstutter Sprite|Ninja of the Deep Hours|Contaminated Aquifer|Counterspell|Extract a Confession|Thorn of the Black Rose|Bojuka Bog|Brainstorm|Island|Swamp|Spellstutter Sprite|Cast Down|Contaminated Aquifer|Counterspell|Dispel|Augur of Bolas|Counterspell|Snuff Out|Counterspell|Augur of Bolas|Contaminated Aquifer|Island|Baleful Strix|Spellstutter Sprite|Island|Cast Down|Brainstorm|Bojuka Bog|Faerie Seer|Baleful Strix|Island|Baleful Strix|Arms of Hadar|Ninja of the Deep Hours|Lórien Revealed|Plunder the Trollshaws|Island|Lórien Revealed|Baleful Strix|Lórien Revealed|Island|Contaminated Aquifer|Plunder the Trollshaws|Island|Island|Snuff Out|Faerie Seer|Snuff Out|Faerie Seer|Island|Augur of Bolas|Dispel|Brainstorm
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Island, Campfire
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Circle of the Land Druid
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Ninja of the Deep Hours
+m1: Contaminated Landscape
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Dread Return ★, Gnaw to the Bone ★, Generous Ent, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Sac Eldrazi Spawn Token, Circle of the Land Druid // Circle of the Land Druid resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Satyr Wayfinder, Molten Gatekeeper ★, Satyr Wayfinder, Lotleth Giant
+co:
+m2:
+et: // opp: Campfire activated // Campfire activated resolves (OL+2), Cycle Lórien Revealed, search, Island to hand, shuffle library
+[Life H 20 / O 22]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Island
+co:
+m2:
+et:
+[Life H 20 / O 22]
+--T4--
+uk:
+dr: Town Greeter
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Gnaw to the Bone ★, Survivors' Encampment, Molten Gatekeeper ★, Haunted Mire, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment, Sac Eldrazi Spawn Token, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Circle of the Land Druid, Molten Gatekeeper ★, Wooded Ridgeline, Scrapwork Mutt ★, Town Greeter picks Wooded Ridgeline
+co: Circle of the Land Druid attacks (OL-1)
+m2:
+et: // opp: Campfire activated (OL+2), Sac Contaminated Landscape, search, Island, shuffle library
+[Life H 20 / O 23]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 23]
+--T5--
+uk:
+dr: Molten Gatekeeper
+m1: Wooded Ridgeline [tapped]
+co: Circle of the Land Druid attacks, Town Greeter attacks (OL-2)
+m2: Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY) // opp: Campfire activated (OL+2), Cycle Lórien Revealed, search, Contaminated Aquifer to hand, shuffle library // Campfire activated resolves
+et:
+[Life H 20 / O 15]
+--Opp--
+uk:
+dr: Counterspell
+m1: Contaminated Aquifer [tapped], Cast Down @ Lotleth Giant // hero: Lotleth Giant dies // Cast Down @ Lotleth Giant resolves
+co:
+m2:
+et:
+[Life H 20 / O 15]
+--T6--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves, Molten Gatekeeper
+
+End: Opp concedes T6.
+Notes: Lethal is unescapable. If we counter gatekeeper we take 7 from attack and can't stop dread return on giant.  If we let it through we take 3 from it, 7 from attack, and can't stop 2 dread returns.
+==================
+

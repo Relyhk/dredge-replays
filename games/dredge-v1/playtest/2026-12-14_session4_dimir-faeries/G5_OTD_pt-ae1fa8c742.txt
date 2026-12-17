@@ -1,0 +1,107 @@
+G5 | vs [10.7%] Dimir Faeries | 2026-12-15 | OTD | W
+--0--
+Mull?: 0
+Hand: 2x Malevolent Rumble, Khalni Garden, Holdout Settlement, Generous Ent, Town Greeter, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: Faerie Seer, Baleful Strix, 2x Snuff Out, Plunder the Trollshaws, Island, Contaminated Aquifer
+SEED_H: Dread Return|Stinkweed Imp|Holdout Settlement|Gnaw to the Bone|Gnaw to the Bone|Dread Return|Survivors' Encampment|Gnaw to the Bone|Scrapwork Mutt|Lotleth Giant|Lotleth Giant|Survivors' Encampment|Scrapwork Mutt|Forest|Dread Return|Malevolent Rumble|Generous Ent|Town Greeter|Forest|Stinkweed Imp|Circle of the Land Druid|Satyr Wayfinder|Haunted Mire|Generous Ent|Molten Gatekeeper|Circle of the Land Druid|Satyr Wayfinder|Dread Return|Forest|Scrapwork Mutt|Satyr Wayfinder|Circle of the Land Druid|Forest|Generous Ent|Stinkweed Imp|Khalni Garden|Survivors' Encampment|Lotleth Giant|Malevolent Rumble|Khalni Garden|Scrapwork Mutt|Satyr Wayfinder|Town Greeter|Lotleth Giant|Stinkweed Imp|Town Greeter|Forest|Molten Gatekeeper|Holdout Settlement|Circle of the Land Druid|Wooded Ridgeline|Khalni Garden|Molten Gatekeeper
+SEED_O: Snuff Out|Ninja of the Deep Hours|Campfire|Spellstutter Sprite|Island|Cast Down|Contaminated Aquifer|Dispel|Island|Contaminated Landscape|Contaminated Aquifer|Baleful Strix|Bojuka Bog|Plunder the Trollshaws|Counterspell|Brainstorm|Spellstutter Sprite|Arms of Hadar|Cast Down|Island|Augur of Bolas|Cast Down|Baleful Strix|Island|Ninja of the Deep Hours|Lórien Revealed|Thorn of the Black Rose|Extract a Confession|Brainstorm|Counterspell|Thorn of the Black Rose|Bojuka Bog|Faerie Seer|Swamp|Counterspell|Island|Lórien Revealed|Lórien Revealed|Island|Lórien Revealed|Augur of Bolas|Brainstorm|Island|Dispel|Counterspell|Baleful Strix|Contaminated Aquifer|Island|Augur of Bolas|Island|Faerie Seer|Snuff Out|Spellstutter Sprite
+--Opp--
+uk:
+dr:
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Dread Return
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Snuff Out
+m1: Island, Baleful Strix // Baleful Strix ETB resolves, draw Ninja of the Deep Hours
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Stinkweed Imp
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Holdout Settlement, Gnaw to the Bone ★, Gnaw to the Bone ★, Dread Return ★, Town Greeter picks Holdout Settlement, reveal Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Campfire
+m1: Faerie Seer // Faerie Seer ETB resolves, Island to top of library, Campfire
+co: Baleful Strix attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk:
+dr: Survivors' Encampment
+m1:
+co: Town Greeter attacks (OL-1)
+m2: Holdout Settlement, Molten Gatekeeper
+et:
+[Life H 19 / O 19]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Baleful Strix attacks, Faerie Seer attacks (HL-2)
+m2:
+et:
+[Life H 17 / O 19]
+--T4--
+uk:
+dr: Gnaw to the Bone
+m1:
+co: Molten Gatekeeper attacks, Town Greeter attacks // opp: Snuff Out @ Molten Gatekeeper // hero: Molten Gatekeeper dies // Snuff Out @ Molten Gatekeeper resolves (OL-5)
+m2: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Scrapwork Mutt ★, Lotleth Giant, Lotleth Giant, Survivors' Encampment, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, reveal Scrapwork Mutt, Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+et: // opp: Campfire activated // Campfire activated resolves (OL+2)
+[Life H 17 / O 16]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1:
+co: Baleful Strix attacks, Faerie Seer attacks (HL-2)
+m2:
+et:
+[Life H 15 / O 16]
+--T5--
+uk:
+dr: Scrapwork Mutt
+m1: Malevolent Rumble // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Malevolent Rumble countered] // hero: Survivors' Encampment, Sac Eldrazi Spawn Token, Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 3 damage (3 creatures in GY)
+co: Town Greeter attacks (OL-1)
+m2:
+et: // opp: Campfire activated // Campfire activated resolves (OL+2)
+[Life H 15 / O 14]
+--Opp--
+uk:
+dr: Cast Down
+m1: Cast Down @ Lotleth Giant // hero: Lotleth Giant dies // Cast Down @ Lotleth Giant resolves // opp: Campfire activated // Campfire activated resolves (OL+2)
+co: Baleful Strix attacks, Faerie Seer attacks, Spellstutter Sprite attacks (HL-3)
+m2:
+et:
+[Life H 12 / O 16]
+--T6--
+uk:
+dr: Forest
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Scrapwork Mutt // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return ★, Town Greeter, Survivors' Encampment, Scrapwork Mutt ★, Circle of the Land Druid), Scrapwork Mutt // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Khalni Garden, Stinkweed Imp ★, Scrapwork Mutt ★, Circle of the Land Druid)
+co: Molten Gatekeeper attacks, Town Greeter attacks (OL-3)
+m2: Sac Scrapwork Mutt, Sac Scrapwork Mutt, Sac Town Greeter, flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Town Greeter) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Town Greeter) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 12 damage (12 creatures in GY)
+
+End: Opp concedes T6.
+Notes: Faerie plan was to race with campfire and removal.  Didn't work out.
+==================

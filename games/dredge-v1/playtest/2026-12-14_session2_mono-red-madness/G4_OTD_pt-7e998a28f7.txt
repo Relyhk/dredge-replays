@@ -1,0 +1,80 @@
+G4 | vs [11.7%] Mono Red Madness | 2026-12-14 | OTD | L
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Circle of the Land Druid, Survivors' Encampment, Holdout Settlement, Khalni Garden, Molten Gatekeeper, Lotleth Giant
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Mountain, 2x Grab the Prize, Lava Dart, Highway Robbery, Kessig Flamebreather
+SEED_H: Malevolent Rumble|Generous Ent|Malevolent Rumble|Stinkweed Imp|Satyr Wayfinder|Khalni Garden|Circle of the Land Druid|Scrapwork Mutt|Survivors' Encampment|Satyr Wayfinder|Molten Gatekeeper|Town Greeter|Lotleth Giant|Holdout Settlement|Stinkweed Imp|Survivors' Encampment|Holdout Settlement|Malevolent Rumble|Generous Ent|Generous Ent|Forest|Forest|Generous Ent|Circle of the Land Druid|Dread Return|Town Greeter|Forest|Malevolent Rumble|Wooded Ridgeline|Town Greeter|Scrapwork Mutt|Stinkweed Imp|Dread Return|Khalni Garden|Haunted Mire|Forest|Lotleth Giant|Khalni Garden|Scrapwork Mutt|Dread Return|Town Greeter|Scrapwork Mutt|Molten Gatekeeper|Dread Return|Forest|Molten Gatekeeper|Stinkweed Imp|Satyr Wayfinder|Circle of the Land Druid|Gnaw to the Bone|Lotleth Giant|Gnaw to the Bone|Gnaw to the Bone
+SEED_O: Voldaren Epicure|Kessig Flamebreather|Mountain|Highway Robbery|Fiery Temper|Mountain|Mountain|Fireblast|Kessig Flamebreather|Mountain|Faithless Looting|Mountain|Fiery Temper|Mountain|Lightning Bolt|Voldaren Epicure|Guttersnipe|Fiery Temper|Kessig Flamebreather|Faithless Looting|Lava Dart|Voldaren Epicure|Mountain|Guttersnipe|Sneaky Snacker|Sneaky Snacker|Mountain|Fireblast|Lava Dart|Grab the Prize|Mountain|Highway Robbery|Lava Dart|Faithless Looting|Mountain|Fireblast|Mountain|Sneaky Snacker|Guttersnipe|Mountain|Sneaky Snacker|Lightning Bolt|Lightning Bolt|Mountain|Mountain|Mountain|Voldaren Epicure|Grab the Prize|Lightning Bolt|Faithless Looting|Highway Robbery|Mountain|Fiery Temper
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Malevolent Rumble
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1:
+co:
+m2: Mountain, Kessig Flamebreather
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Malevolent Rumble, Stinkweed Imp ★, Satyr Wayfinder, Khalni Garden, Satyr Wayfinder picks Khalni Garden
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Grab the Prize // Kessig Flamebreather deals 1 damage resolves, discard Voldaren Epicure // Grab the Prize resolves (HL-2), draw Mountain, draw Highway Robbery, Mountain
+co: Kessig Flamebreather attacks (HL-1)
+m2:
+et:
+[Life H 16 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Scrapwork Mutt ★, Survivors' Encampment, Satyr Wayfinder, Molten Gatekeeper ★)
+dr: (dredge)
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Town Greeter, Lotleth Giant, Holdout Settlement, Stinkweed Imp ★, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Sac Eldrazi Spawn Token, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Survivors' Encampment, Holdout Settlement, Malevolent Rumble, Generous Ent
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Grab the Prize, Fiery Temper (Madness) @ Hero // Kessig Flamebreather deals 1 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Kessig Flamebreather deals 1 damage resolves // Grab the Prize resolves (HL-2), draw Mountain, draw Mountain, Mountain
+co:
+m2:
+et:
+[Life H 9 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Generous Ent, Forest, Forest, Generous Ent, Circle of the Land Druid)
+dr: (dredge)
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Town Greeter, Forest, Malevolent Rumble, Town Greeter picks Forest, Forest, Sac Circle of the Land Druid, Sac Satyr Wayfinder, Sac Town Greeter, flashback Dread Return (sacrificed Circle of the Land Druid, Satyr Wayfinder, Town Greeter) @ Generous Ent // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Satyr Wayfinder, Town Greeter) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Sac Food Token (HL+3)
+co:
+m2:
+et:
+[Life H 12 / O 20]
+--Opp--
+uk:
+dr: Fireblast
+m1: Mountain, Kessig Flamebreather, Lava Dart @ Hero // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Lava Dart @ Hero resolves (HL-1), Sac Mountain, Sac Mountain, Fireblast @ Hero // Kessig Flamebreather deals 1 damage resolves // Kessig Flamebreather deals 1 damage resolves // Fireblast @ Hero resolves (HL-4)
+
+End: Hero concedes T5.
+==================

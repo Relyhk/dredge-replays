@@ -1,0 +1,122 @@
+G5 | vs [11.7%] Mono Red Madness | 2026-12-13 | OTP | L
+--0--
+Mull?: 2
+Hand: Generous Ent, 2x Forest, Gnaw to the Bone, 2x Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: Faithless Looting, 3x Mountain, Lightning Bolt, Highway Robbery, Guttersnipe
+SEED_H: Circle of the Land Druid|Haunted Mire|Dread Return|Circle of the Land Druid|Holdout Settlement|Dread Return|Town Greeter|Town Greeter|Satyr Wayfinder|Forest|Dread Return|Scrapwork Mutt|Holdout Settlement|Generous Ent|Malevolent Rumble|Stinkweed Imp|Satyr Wayfinder|Town Greeter|Scrapwork Mutt|Khalni Garden|Gnaw to the Bone|Town Greeter|Malevolent Rumble|Khalni Garden|Survivors' Encampment|Lotleth Giant|Stinkweed Imp|Gnaw to the Bone|Lotleth Giant|Scrapwork Mutt|Khalni Garden|Molten Gatekeeper|Survivors' Encampment|Dread Return|Satyr Wayfinder|Circle of the Land Druid|Generous Ent|Malevolent Rumble|Lotleth Giant|Molten Gatekeeper|Forest|Stinkweed Imp|Satyr Wayfinder|Forest|Generous Ent|Scrapwork Mutt|Stinkweed Imp|Lotleth Giant|Holdout Settlement|Survivors' Encampment|Circle of the Land Druid|Wooded Ridgeline|Khalni Garden
+SEED_O: Mountain|Highway Robbery|Faithless Looting|Grab the Prize|Fiery Temper|Lightning Bolt|Kessig Flamebreather|Fiery Temper|Mountain|Mountain|Fiery Temper|Guttersnipe|Fiery Temper|Mountain|Mountain|Grab the Prize|Mountain|Sneaky Snacker|Mountain|Voldaren Epicure|Mountain|Sneaky Snacker|Voldaren Epicure|Mountain|Lightning Bolt|Lava Dart|Lightning Bolt|Guttersnipe|Kessig Flamebreather|Highway Robbery|Sneaky Snacker|Mountain|Kessig Flamebreather|Fireblast|Faithless Looting|Lava Dart|Mountain|Fireblast|Sneaky Snacker|Grab the Prize|Voldaren Epicure|Mountain|Lava Dart|Fireblast|Mountain|Mountain|Mountain|Kessig Flamebreather|Voldaren Epicure|Faithless Looting|Highway Robbery|Grab the Prize|Lava Dart
+--T1--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Circle of the Land Druid
+m1: Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Highway Robbery
+m1: Mountain, Exile Highway Robbery
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Gnaw to the Bone
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Stinkweed Imp ★, Stinkweed Imp ★, Dread Return ★, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Sac Eldrazi Spawn Token, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Lotleth Giant, Satyr Wayfinder, Lotleth Giant
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain, Guttersnipe
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Malevolent Rumble, Survivors' Encampment, Forest, Survivors' Encampment)
+dr: (dredge)
+m1: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 12 life (6 creatures in GY)
+co:
+m2:
+et:
+[Life H 32 / O 20]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Mountain, Grab the Prize, discard Faithless Looting // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Fiery Temper, draw Lightning Bolt, cast Highway Robbery from exile, Fiery Temper @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves // cast Highway Robbery from exile resolves, draw Kessig Flamebreather, draw Fiery Temper, Kessig Flamebreather
+co: Guttersnipe attacks (HL-2)
+m2:
+et:
+[Life H 19 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Stinkweed Imp ★, Scrapwork Mutt ★, Survivors' Encampment, Khalni Garden)
+dr: (dredge), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 16 life (8 creatures in GY)
+m1:
+co:
+m2:
+et:
+[Life H 35 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Highway Robbery // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Highway Robbery resolves, Fiery Temper @ Hero // Fiery Temper @ Hero resolves (HL-3), draw Mountain, draw Fiery Temper, Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Faithless Looting resolves // Opp draws 2 (Guttersnipe, Fiery Temper), Fiery Temper (Madness) @ Hero, discard Mountain // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3)
+co: Guttersnipe attacks, Kessig Flamebreather attacks (HL-3)
+m2:
+et:
+[Life H 17 / O 20]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Khalni Garden, Forest, Haunted Mire, Holdout Settlement)
+dr: (dredge), Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 16 life (8 creatures in GY)
+m1:
+co:
+m2:
+et:
+[Life H 33 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Guttersnipe, Blood
+co: Guttersnipe attacks, Kessig Flamebreather attacks (HL-3)
+m2:
+et:
+[Life H 30 / O 20]
+--T7--
+uk:
+dr: Lotleth Giant
+m1: Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 30 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: flashback Faithless Looting // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // flashback Faithless Looting resolves // Opp draws 2 (Grab the Prize, Mountain), Fiery Temper (Madness) @ Hero, discard Mountain // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3)
+co: Guttersnipe attacks, Kessig Flamebreather attacks, Guttersnipe attacks // hero: Block Guttersnipe with Molten Gatekeeper, Block Guttersnipe with Satyr Wayfinder // opp: Lightning Bolt @ Hero, Lightning Bolt @ Hero // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Hero resolves (HL-3) // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Hero resolves (HL-3)
+
+End: Hero concedes T8.
+Notes: Needed to prioritize hitting land drops over dredging imps
+==================

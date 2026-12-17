@@ -1,0 +1,80 @@
+G4 | vs [11.7%] Mono Red Madness | 2026-12-16 | OTD | L
+--0--
+Mull?: 0
+Hand: Lotleth Giant, Stinkweed Imp, Holdout Settlement, Masked Vandal, 2x Khalni Garden, Winding Way
+--Opp--
+O.Mull?: 5
+O.Hand: Grab the Prize, 2x Lightning Bolt, 3x Mountain, Sneaky Snacker
+SEED_H: Survivors' Encampment|Holdout Settlement|Town Greeter|Forest|Generous Ent|Forest|Scrapwork Mutt|Satyr Wayfinder|Lotleth Giant|Forest|Scrapwork Mutt|Town Greeter|Survivors' Encampment|Lotleth Giant|Generous Ent|Malevolent Rumble|Forest|Holdout Settlement|Stinkweed Imp|Winding Way|Survivors' Encampment|Malevolent Rumble|Scrapwork Mutt|Gnaw to the Bone|Satyr Wayfinder|Wooded Ridgeline|Khalni Garden|Generous Ent|Circle of the Land Druid|Circle of the Land Druid|Town Greeter|Scrapwork Mutt|Dread Return|Masked Vandal|Dread Return|Circle of the Land Druid|Haunted Mire|Stinkweed Imp|Satyr Wayfinder|Forest|Dread Return|Generous Ent|Satyr Wayfinder|Khalni Garden|Lotleth Giant|Malevolent Rumble|Circle of the Land Druid|Malevolent Rumble|Town Greeter|Winding Way|Stinkweed Imp|Winding Way|Gnaw to the Bone
+SEED_O: Kessig Flamebreather|Lava Dart|Guttersnipe|Sneaky Snacker|Lightning Bolt|Sneaky Snacker|Mountain|Kessig Flamebreather|Mountain|Kessig Flamebreather|Fiery Temper|Highway Robbery|Voldaren Epicure|Grab the Prize|Mountain|Kessig Flamebreather|Lightning Bolt|Grab the Prize|Faithless Looting|Fiery Temper|Mountain|Lava Dart|Mountain|Mountain|Highway Robbery|Voldaren Epicure|Fiery Temper|Fireblast|Guttersnipe|Faithless Looting|Highway Robbery|Guttersnipe|Mountain|Fiery Temper|Faithless Looting|Fireblast|Mountain|Highway Robbery|Mountain|Voldaren Epicure|Fireblast|Mountain|Mountain|Faithless Looting|Sneaky Snacker|Mountain|Mountain|Mountain|Lava Dart|Lava Dart|Voldaren Epicure|Mountain|Grab the Prize
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Survivors' Encampment
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Kessig Flamebreather
+m1: Mountain, Grab the Prize, discard Sneaky Snacker // Grab the Prize resolves (HL-2), draw Lava Dart, draw Guttersnipe // Sneaky Snacker returns resolves
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T2--
+uk:
+dr: Holdout Settlement
+m1: Survivors' Encampment, Winding Way (creature), Town Greeter to hand, Generous Ent to hand, Forest to GY, Forest to GY // Winding Way (creature) resolves
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain
+co: Sneaky Snacker attacks (HL-2)
+m2: Kessig Flamebreather, Lava Dart @ Plant Token // hero: Plant Token dies // Kessig Flamebreather deals 1 damage resolves // Lava Dart @ Plant Token resolves
+et:
+[Life H 15 / O 20]
+--T3--
+uk:
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Lotleth Giant, Forest, Scrapwork Mutt ★, Town Greeter), Holdout Settlement, Cycle Generous Ent, search, Forest to hand, shuffle library
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Lightning Bolt
+m1:
+co: Sneaky Snacker attacks, Kessig Flamebreather attacks (HL-3)
+m2: Guttersnipe
+et:
+[Life H 12 / O 20]
+--T4--
+uk:
+dr: Dread Return
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Dread Return ★, Town Greeter, Satyr Wayfinder, Forest, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Wooded Ridgeline, Dread Return ★, Gnaw to the Bone ★, Scrapwork Mutt ★), Sac Scrapwork Mutt, Sac Town Greeter, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Town Greeter, Scrapwork Mutt) @ Generous Ent // flashback Dread Return (sacrificed Scrapwork Mutt, Town Greeter, Scrapwork Mutt) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 12 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker, Lightning Bolt @ Hero, Lightning Bolt @ Hero, Lightning Bolt @ Hero // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Hero resolves (HL-3) // Kessig Flamebreather deals 1 damage resolves // Guttersnipe deals 2 damage resolves // Lightning Bolt @ Hero resolves (HL-3)
+
+End: Hero concedes T5.
+==================
+
