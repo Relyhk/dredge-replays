@@ -263,6 +263,7 @@
       ${g.grades ? `<dt>Grades</dt><dd>${esc(g.grades)}</dd>` : ''}
       ${g.problems ? `<dt>Problems</dt><dd>${esc(g.problems)}</dd>` : ''}
       ${g.notes ? `<dt>Notes</dt><dd>${esc(g.notes)}</dd>` : ''}
+      ${m.review ? `<dt>Claude's review</dt><dd>${esc(m.review)}</dd>` : ''}
       <dt>Your list (${esc(m.deckLabel)})</dt><dd><pre>${esc(dl)}</pre></dd>
       <dt>Raw log</dt><dd><a class="gbtn" href="games/${esc(m.path)}" target="_blank" rel="noopener">Open text file</a></dd>
       <dt>Note</dt><dd class="sub">Board state is rebuilt from the log text. Library counts are estimates, and MTGO imports only give life totals at the end of each turn.</dd>

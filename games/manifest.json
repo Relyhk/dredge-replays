@@ -18,7 +18,8 @@
    "matchResult": "W-2-0",
    "code": "C0001",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-217159853a",
@@ -38,7 +39,8 @@
    "matchResult": "W-2-0",
    "code": "C0001",
    "notes": "Imported from MTGO log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Gnaw to the Bone, 3x Rotten Reunion, 2x Satyr Wayfinder, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-0c880900e9",
@@ -58,7 +60,8 @@
    "matchResult": "W-2-0",
    "code": "C0002",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-a683c60240",
@@ -78,7 +81,8 @@
    "matchResult": "W-2-0",
    "code": "C0002",
    "notes": "Imported from MTGO log",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-ddd11cb9e3",
@@ -98,7 +102,8 @@
    "matchResult": "L-1-2",
    "code": "C0003",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-f8d37aafee",
@@ -118,7 +123,8 @@
    "matchResult": "L-1-2",
    "code": "C0003",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Forest, Lotleth Giant, Rotten Reunion, Circle of the Land Druid, Dread Return, Malevolent Rumble, Town Greeter. Bottomed: Generous Ent. Sideboard: 4x Ancient Grudge, 4x Molten Gatekeeper, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-9355954226",
@@ -138,7 +144,8 @@
    "matchResult": "L-1-2",
    "code": "C0003",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 4x Molten Gatekeeper, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw capture mismatch (log shows 5 cards drawn, game log has 6 draws) - draws left unknown.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-c44b05435f",
@@ -158,7 +165,8 @@
    "matchResult": "L-1-2",
    "code": "C0004",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-fd77270286",
@@ -178,7 +186,8 @@
    "matchResult": "L-1-2",
    "code": "C0004",
    "notes": "Imported from MTGO log. Sideboard: 2x Circle of the Land Druid, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Dread Return. Draw capture mismatch (log shows 11 cards drawn, game log has 12 draws) - draws left unknown.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-9ed30fb10c",
@@ -198,7 +207,8 @@
    "matchResult": "L-1-2",
    "code": "C0004",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Ancient Grudge, Lotleth Giant, Scrapwork Mutt, Generous Ent, Generous Ent, Malevolent Rumble. Bottomed: Lotleth Giant. Sideboard: 1x Circle of the Land Druid, 1x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Dread Return",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-5b5567069f",
@@ -218,7 +228,8 @@
    "matchResult": "W-2-0",
    "code": "C0005",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-f3dd254160",
@@ -238,7 +249,8 @@
    "matchResult": "W-2-0",
    "code": "C0005",
    "notes": "Imported from MTGO log. Sideboard: 4x Molten Gatekeeper, 4x Ancient Grudge, 1x Gnaw to the Bone, 1x Dread Return, 2x Lotleth Giant, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-1789a9a3af",
@@ -258,7 +270,8 @@
    "matchResult": "W-2-1",
    "code": "C0006",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Khalni Garden, Scrapwork Mutt, Dread Return, Dread Return, Molten Gatekeeper, Town Greeter. Mulligan 2 hand: Gnaw to the Bone, Lotleth Giant, Lotleth Giant, Lotleth Giant, Scrapwork Mutt, Molten Gatekeeper, Malevolent Rumble. Bottomed: Dread Return, Dread Return. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dr",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-05bdb09079",
@@ -278,7 +291,8 @@
    "matchResult": "W-2-1",
    "code": "C0006",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Satyr Wayfinder, Fang Dragon, Scrapwork Mutt, Scrapwork Mutt, Generous Ent, Molten Gatekeeper, Malevolent Rumble. Bottomed: Lotleth Giant. Sideboard: 4x Ancient Grudge, 2x Gnaw to the Bone, 3x Rotten Reunion, 2x Circle of the Land Druid, 2x Ray of Revelation, 2x Molten Gatekeeper",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e30ffe9667",
@@ -298,7 +312,8 @@
    "matchResult": "W-2-1",
    "code": "C0006",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Flaring Pain, Stinkweed Imp, Holdout Settlement, Lotleth Giant, Haunted Mire, Dread Return, Molten Gatekeeper. Bottomed: Lotleth Giant. Sideboard: 4x Ancient Grudge, 2x Gnaw to the Bone, 3x Rotten Reunion, 2x Circle of the Land Druid, 2x Ray of Revelation, 2x Molten Gatekeeper",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-529de304d5",
@@ -318,7 +333,8 @@
    "matchResult": "W-2-0",
    "code": "C0007",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-7fdda75263",
@@ -338,7 +354,8 @@
    "matchResult": "W-2-0",
    "code": "C0007",
    "notes": "Imported from MTGO log. Sideboard: 1x Dread Return, 1x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-9f8e1e82a4",
@@ -358,7 +375,8 @@
    "matchResult": "W-2-1",
    "code": "C0008",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Satyr Wayfinder, Forest, Scrapwork Mutt, Scrapwork Mutt, Molten Gatekeeper. Bottomed: Dread Return. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-96f39c0e85",
@@ -378,7 +396,8 @@
    "matchResult": "W-2-1",
    "code": "C0008",
    "notes": "Imported from MTGO log. Sideboard: 3x Circle of the Land Druid, 1x Dread Return, 1x Flaring Pain, 2x Gnaw to the Bone, 3x Rotten Reunion, 1x Stinkweed Imp, 2x Ray of Revelation, 2x Lotleth Giant",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-3dbf933011",
@@ -398,7 +417,8 @@
    "matchResult": "W-2-1",
    "code": "C0008",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Gnaw to the Bone, Forest, Lotleth Giant, Scrapwork Mutt, Generous Ent, Dread Return, Molten Gatekeeper. Bottomed: Stinkweed Imp. Sideboard: 4x Ancient Grudge, 1x Dread Return, 1x Flaring Pain, 2x Circle of the Land Druid, 3x Rotten Reunion, 1x Gnaw to the Bone, 2x Ray of Revelation, 1x Lotleth Giant. Draw capture mismatch (log shows 4 cards drawn, game log ",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-49aec68072",
@@ -418,7 +438,8 @@
    "matchResult": "W-1-0",
    "code": "C0009",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": true
+   "excluded": true,
+   "review": ""
   },
   {
    "id": "mo-7c4a42a7d2",
@@ -438,7 +459,8 @@
    "matchResult": "L-0-2",
    "code": "C0010",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Molten Gatekeeper, Town Greeter. Bottomed: Stinkweed Imp. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-979299a513",
@@ -458,7 +480,8 @@
    "matchResult": "L-0-2",
    "code": "C0010",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 4x Gnaw to the Bone, 1x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-ebd785b5db",
@@ -478,7 +501,8 @@
    "matchResult": "W-2-0",
    "code": "C0011",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-d78e7799e3",
@@ -498,7 +522,8 @@
    "matchResult": "W-2-0",
    "code": "C0011",
    "notes": "Imported from MTGO log. Sideboard: 2x Fang Dragon, 3x Ancient Grudge, 4x Circle of the Land Druid, 2x Lotleth Giant, 1x Dread Return, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-d96aeb63fa",
@@ -518,7 +543,8 @@
    "matchResult": "W-1-0",
    "code": "C0012",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Satyr Wayfinder, Satyr Wayfinder, Survivors' Encampment, Survivors' Encampment, Lotleth Giant, Circle of the Land Druid, Molten Gatekeeper. Bottomed: Lotleth Giant. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-6260d2e92e",
@@ -538,7 +564,8 @@
    "matchResult": "W-2-0",
    "code": "C0013",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Lotleth Giant, Generous Ent, Dread Return, Town Greeter. Bottomed: Khalni Garden. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-05f27aca60",
@@ -558,7 +585,8 @@
    "matchResult": "W-2-0",
    "code": "C0013",
    "notes": "Imported from MTGO log. Sideboard: 2x Circle of the Land Druid, 1x Lotleth Giant, 1x Dread Return, 3x Gnaw to the Bone, 1x Ancient Grudge, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-8de369b917",
@@ -578,7 +606,8 @@
    "matchResult": "W-2-1",
    "code": "C0014",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-2390194eaa",
@@ -598,7 +627,8 @@
    "matchResult": "W-2-1",
    "code": "C0014",
    "notes": "Imported from MTGO log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Holdout Settlement, Forest, Forest, Dread Return, Dread Return. Bottomed: Molten Gatekeeper. Sideboard: 4x Ancient Grudge, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Flaring Pain. Draw capture mismatch (log shows 6 cards drawn, game log has 5 draws) - draws left unknown.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-4a491ef7cc",
@@ -618,7 +648,8 @@
    "matchResult": "W-2-1",
    "code": "C0014",
    "notes": "Imported from MTGO log. Sideboard: 4x Ancient Grudge, 4x Malevolent Rumble, 3x Rotten Reunion, 3x Circle of the Land Druid, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-bfa533e940",
@@ -638,7 +669,8 @@
    "matchResult": "W-2-1",
    "code": "C0015",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-68ee5cb158",
@@ -658,7 +690,8 @@
    "matchResult": "W-2-1",
    "code": "C0015",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | Jeff: no SB guide up, feeling the matchup out (Food Gardens). Jeff: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-b688573d16",
@@ -678,7 +711,8 @@
    "matchResult": "W-2-1",
    "code": "C0015",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | Jeff: no SB guide up, feeling the matchup out (Food Gardens). Jeff: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-6af350ed89",
@@ -698,7 +732,8 @@
    "matchResult": "L-1-2",
    "code": "C0016",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-3e0eceb4c5",
@@ -718,7 +753,8 @@
    "matchResult": "L-1-2",
    "code": "C0016",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 2x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Jeff: misplayed; didn't have the SB guide up, ignore these s",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-60dec97320",
@@ -738,7 +774,8 @@
    "matchResult": "L-1-2",
    "code": "C0016",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Dread Return, Town Greeter, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain | Jeff: misplayed; didn't have the SB guide",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-723173e80c",
@@ -758,7 +795,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-7f3043fcb0",
@@ -778,7 +816,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Mulligan 1 hand: Lotleth Giant, Lotleth Giant, Rotten Reunion, Scrapwork Mutt, Malevolent Rumble, Town Greeter, Town Greeter. Bottomed: Molten Gatekeeper. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 1x Gnaw to the Bone, 1x Lotleth Giant, 4x Fang Dragon, 2x Ray of Revelation, 1x Fla",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-3a1c58b5e1",
@@ -798,7 +837,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 2x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | Jeff: didn't have the SB guide up; would have preferred siding out Molten Gatekeeper per plan. Jeff: G3 win was lucky.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-71be448009",
@@ -818,7 +858,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Dread Return. Bottomed: Gnaw to the Bone. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-1154e9be08",
@@ -838,7 +879,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-dd36513985",
@@ -858,7 +900,8 @@
    "matchResult": "W-2-1",
    "code": "L1-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 2x Gnaw to the Bone, 2x Ray of Revelation, 1x Flaring Pain | Jeff: brought Molten Gatekeeper back in on the draw (2/3 blocker vs this 2/2-heavy version); chose not to board Ancient Grudge vs their GY hate (Relic), worked this time",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e88304588c",
@@ -878,7 +921,8 @@
    "matchResult": "W-2-0",
    "code": "L1-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T3, T4, T6, Opp turn after T8, T9, T10). Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-af04bf61ca",
@@ -898,7 +942,8 @@
    "matchResult": "W-2-0",
    "code": "L1-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2). Sideboard: 1x Circle of the Land Druid, 1x Dread Return, 1x Lotleth Giant, 2x Ancient Grudge, 2x Gnaw to the Bone, 1x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e0b77a7a98",
@@ -918,7 +963,8 @@
    "matchResult": "L-0-2",
    "code": "L1-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-1cfaec667a",
@@ -938,7 +984,8 @@
    "matchResult": "L-0-2",
    "code": "L1-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2, T3, T6, T7, Opp turn after T7, T13). Sideboard: 2x Circle of the Land Druid, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Forktail Sweep, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-129451125c",
@@ -958,7 +1005,8 @@
    "matchResult": "L-0-2",
    "code": "L1-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). Jeff confirmed 0-2 (2026-12-18).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-98b1ceeba3",
@@ -978,7 +1026,8 @@
    "matchResult": "L-0-2",
    "code": "L1-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Ancient Grudge, 1x Circle of the Land Druid, 3x Rotten Reunion, 2x Malevolent Rumble, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). Jeff confirmed 0-2 (2026-12-18).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-88b3603f0c",
@@ -998,7 +1047,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-34b354cfda",
@@ -1018,7 +1068,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-3fe68fb5f3",
@@ -1038,7 +1089,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Opp could technically survive that turn but game was effectively over",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-9e68412ade",
@@ -1058,7 +1110,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-e9ff45b854",
@@ -1078,7 +1131,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Needed to prioritize hitting land drops over dredging imps",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-ae6a745f6d",
@@ -1098,7 +1152,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-acc5e8fe6d",
@@ -1118,7 +1173,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-d0279e2100",
@@ -1138,7 +1194,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-7e998a28f7",
@@ -1158,7 +1215,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-ca21d9be81",
@@ -1178,7 +1236,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-b23d120d5c",
@@ -1198,7 +1257,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-1e5879959f",
@@ -1218,7 +1278,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Dredge misplayed a bit because I forgot campfire could stop opponent from decking. Jeff: conceded because no Dread Returns or Giants left; Campfire shuffling the graveyard back would have changed his line had he remembered it earlier.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-7ad70bf5cd",
@@ -1238,7 +1299,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Lethal is unescapable. If we counter gatekeeper we take 7 from attack and can't stop dread return on giant.  If we let it through we take 3 from it, 7 from attack, and can't stop 2 dread returns.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-0d4116e8ff",
@@ -1258,7 +1320,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-613e4eb083",
@@ -1278,7 +1341,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Faeries stumbling on land isn't going to happen every time but I felt pretty cozy with Gatekeeper in play.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-47eac732c3",
@@ -1298,7 +1362,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-b7f14fe18d",
@@ -1318,7 +1383,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-2812a4f22a",
@@ -1338,7 +1404,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-dd3e7b4d4f",
@@ -1358,7 +1425,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-ae1fa8c742",
@@ -1378,7 +1446,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Faerie plan was to race with campfire and removal.  Didn't work out.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-4f834ec193",
@@ -1398,7 +1467,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Winning line from terror would have been to brainstorm, put back spell pierce and force spike, play land, thought scour self (milling 2, drawing artful dodge), artful dodge + flashback with Pierce backup.  I don't know if a good pilot would give up that many counterspells in that spot so that's why I asked.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-04ca38d388",
@@ -1418,7 +1488,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-e122582c14",
@@ -1438,7 +1509,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-f1f7bd6c1d",
@@ -1458,7 +1530,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-3082078e77",
@@ -1478,7 +1551,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-59eee9dd55",
@@ -1498,7 +1572,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-84556816f6",
@@ -1518,7 +1593,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-9ac4e775ff",
@@ -1538,7 +1614,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Hero probably misplayed.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-d8944fbf99",
@@ -1558,7 +1635,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-8eb11b4bc7",
@@ -1578,7 +1656,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Did I miss a lethal line from U Terror?",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-bed525a575",
@@ -1598,7 +1677,8 @@
    "matchResult": "W-2-1",
    "code": "C0017",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Circle of the Land Druid, Scrapwork Mutt, Malevolent Rumble, Wooded Ridgeline, Town Greeter. Bottomed: Dread Return. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Death Spark, 1x Flaring Pain",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-0e64cb159e",
@@ -1618,7 +1698,8 @@
    "matchResult": "W-2-1",
    "code": "C0017",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Masked Vandal, 3x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown) | Jeff: the misregistered sideboard (3 Grudge/4 Fang) could have mattered in game 2. Jeff: punted by sacrifi",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-eb2c84014e",
@@ -1638,7 +1719,8 @@
    "matchResult": "W-2-1",
    "code": "C0017",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Fang Dragon, 1x Death Spark, 4x Masked Vandal, 1x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain | Jeff: won purely because opponent kept a hand with many graveyard-exile cards and no other action. Counts as a normal win; caution: games vs multiple GY-hate spells won't usually ",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e1b0b8e663",
@@ -1658,7 +1740,8 @@
    "matchResult": "W-2-1",
    "code": "C0018",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1). Sideboard: 2x Masked Vandal, 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain",
-   "excluded": true
+   "excluded": true,
+   "review": ""
   },
   {
    "id": "mo-51ccf32327",
@@ -1678,7 +1761,8 @@
    "matchResult": "W-2-1",
    "code": "C0018",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T2). Sideboard: 3x Molten Gatekeeper, 4x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | Jeff: artifact hate (Masked Vandal exiling Refurbished Familiar) kept us in it instead of letting them re-bounce Familiar; much closer than it would have b",
-   "excluded": true
+   "excluded": true,
+   "review": ""
   },
   {
    "id": "mo-2d49d424f6",
@@ -1698,7 +1782,8 @@
    "matchResult": "W-2-1",
    "code": "C0018",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Circle of the Land Druid, 3x Molten Gatekeeper, 3x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | Jeff (hindsight): should have Grudged Cryogen Relic in response to Glint Hawk, forcing them to bounce an artifact land before drawing (no metalcraft that turn). Even if they exile Lotl",
-   "excluded": true
+   "excluded": true,
+   "review": ""
   },
   {
    "id": "pt-ffb8fe57d9",
@@ -1718,7 +1803,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules: opp turn 5 Snuff Out was paid with 4 life, but they had no Swamp (4 Islands + Bojuka Bog). Hard-casting it would have left no mana for the Ninja that turn."
   },
   {
    "id": "pt-77614f1972",
@@ -1738,7 +1824,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-d1cfaa4b16",
@@ -1758,7 +1845,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-84b18dff55",
@@ -1778,7 +1866,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Stalled out after bog. We probably wanted to lighten up on milling after giant was in play. | If we are going to try to do a reanimator gameplan then we need to protect our backup plan. We used all mill effects and ran into a single piece of removal and hate. Vs faeries we are probably ok to just wait instead of animating early",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules: your turn 11, the FIRST Spellstutter Sprite counter on Dread Return was illegal: they had 3 Faeries (2 Seers + that Sprite) vs Dread Return's mana value 4. That Dread Return should have resolved at 9 vs 10 life. The second Sprite (4 Faeries) was legal. Play: turn 3 Dread Return on Giant for only 3, then milling into Bog, is the line you already flagged."
   },
   {
    "id": "pt-b61644225e",
@@ -1798,7 +1887,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-7a8ea7b0fc",
@@ -1818,7 +1908,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Clean game, no rules slips found. Winding Way did its job twice: creature mode after Sprite countered Wayfinder and Bog exiled 7 (found Mutt, Greeter, Druid), then later found 2 Giants + Imp. Opp: Bog on turn 4 for 7 cards was early."
   },
   {
    "id": "pt-6e4ba8604f",
@@ -1838,7 +1929,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules: on your turn 6 opp had only 2 mana open (they spent 3 on their own turn 5: Brainstorm, Lórien cycle, Faerie Seer) but cast Counterspell AND Cast Down. The Cast Down on Giant was not affordable. Opp: Bog on their turn 2 for 4 cards did nothing. Your play: Dread Return from hand first to draw the Counterspell, then flashback for 10 was right."
   },
   {
    "id": "pt-06bb83b3f8",
@@ -1858,7 +1950,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules: your turn 5 Snuff Out on Gatekeeper was free with no life paid (opp had 2 mana left after Baleful Strix). They should be 4 life lower for the rest of the game. Play: you won through two Bogs (11 and 13) with Greeter/Druid/Mutt beats and no Giant, which is the fair plan working."
   },
   {
    "id": "pt-12047fc160",
@@ -1878,7 +1971,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules (helped you): turn 9 you hard-cast Lotleth Giant with 6 lands; it costs 7 ({6}{B}). It drew a Counterspell they would otherwise have had for the turn 10 flashback Dread Return. Turn 11: flashback Dread Return was cast while the second Winding Way was still on the stack (sorcery timing, no real impact). Opp choices a strong pilot would change: turn 3 Cast Down on Gatekeeper (it unearths later) left nothing for Ent, which dealt 15; they let Ent resolve with 2 Counterspells up; chump-blocked Ent with Augurs twice at 18-19 life; no attacks turns 8-10 while holding Ninja and 2 fliers. Your good plays: Mutt discarding Dread Return (flashback), baiting counters with hard casts before the flashback."
   },
   {
    "id": "pt-fb56aabfa7",
@@ -1898,7 +1992,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": "Rules: turn 2 you forestcycled Ent in your upkeep and then cast Wayfinder: 3 mana from 2 lands. Legal if the cycle happens at opp's turn 1 end step instead (Forest was unused). Opp turn 6 spent 7 mana with 6 lands (Extract + Brainstorm + Thorn), and Thorn was cast with Brainstorm still on the stack (creature, no flash). Opp choices were mostly sound: Snuff Out on Wayfinder left you short of 3 creatures to sacrifice for Dread Return; Dispel on Gnaw is the only target Dispel has in our deck."
   },
   {
    "id": "mo-8392b76fbe",
@@ -1918,7 +2013,8 @@
    "matchResult": "W-2-1",
    "code": "C0019",
    "notes": "Imported from MTGO log. Exporter v2",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-ee8f6bcb99",
@@ -1938,7 +2034,8 @@
    "matchResult": "W-2-1",
    "code": "C0019",
    "notes": "Imported from MTGO log. Exporter v2",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-a1b374b3ff",
@@ -1958,7 +2055,8 @@
    "matchResult": "W-2-1",
    "code": "C0019",
    "notes": "Imported from MTGO log. Exporter v2",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-6f5bf6bc33",
@@ -1978,7 +2076,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Winding Way, Winding Way, Scrapwork Mutt, Generous Ent. Bottomed: Khalni Garden. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read fro",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-705156be08",
@@ -1998,7 +2097,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Mulligan 1 hand: Stinkweed Imp, Holdout Settlement, Lotleth Giant, Winding Way, Circle of the Land Druid, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder, Forest, Winding Way, Winding Way, Dread Return. Bottomed: Satyr Wayfinder, Town Greeter. Sideboard: 2x Anc",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-218ecb820d",
@@ -2018,7 +2118,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 2x Lotleth Giant, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Dread Return, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDre",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-ef9ff3a6c4",
@@ -2038,7 +2139,8 @@
    "matchResult": "L-0-2",
    "code": "L2-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Holdout Settlement, Forest, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Wooded Ridgeline. Bottomed: Holdout Settlement. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read fr",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-d1fb7bf50b",
@@ -2058,7 +2160,8 @@
    "matchResult": "L-0-2",
    "code": "L2-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 4x Gnaw to the Bone, 1x Lotleth Giant, 2x Circle of the Land Druid. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-1",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e18e8756bb",
@@ -2078,7 +2181,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Forest, Winding Way, Masked Vandal, Malevolent Rumble, Town Greeter, Town Greeter. Bottomed: Dread Return. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/T",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-de287c4db8",
@@ -2098,7 +2202,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 2x Lotleth Giant, 1x Circle of the Land Druid, 4x Winding Way, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-48c25dc3ca",
@@ -2118,7 +2223,8 @@
    "matchResult": "L-1-2",
    "code": "L2-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 2x Fang Dragon, 1x Circle of the Land Druid, 4x Winding Way, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-15804a4c66",
@@ -2138,7 +2244,8 @@
    "matchResult": "L-0-2",
    "code": "L2-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-e60f062f43",
@@ -2158,7 +2265,8 @@
    "matchResult": "L-0-2",
    "code": "L2-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 3x Gnaw to the Bone, 4x Circle of the Land Druid, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-267658e654",
@@ -2178,7 +2286,8 @@
    "matchResult": "W-2-0",
    "code": "L2-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "mo-cf21797d31",
@@ -2198,7 +2307,8 @@
    "matchResult": "W-2-0",
    "code": "L2-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 2x Ancient Grudge, 1x Flaring Pain, 4x Winding Way, 3x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre | Turbo Dredge league run (league 2), went 1-4. SB from G1 notes (decklists/TurboDredge_league_2026-12-17.txt).",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-47c974c393",
@@ -2218,7 +2328,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Fun game.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-374134e90c",
@@ -2238,7 +2349,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-b768b7d65b",
@@ -2258,7 +2370,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-1e5d207d4a",
@@ -2278,7 +2391,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-ca17b384b4",
@@ -2298,7 +2412,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-3e981e5288",
@@ -2318,7 +2433,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-dd204b2152",
@@ -2338,7 +2454,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-5dbcc63b48",
@@ -2358,7 +2475,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-8f385d56e9",
@@ -2378,7 +2496,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-d6c7bf1a2a",
@@ -2398,7 +2517,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-25640be5b6",
@@ -2418,7 +2538,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-fdfc49f4ac",
@@ -2438,7 +2559,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-263cb1fd53",
@@ -2458,7 +2580,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-26b020e237",
@@ -2478,7 +2601,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-2919576eea",
@@ -2498,7 +2622,8 @@
    "matchResult": "",
    "code": "",
    "notes": "That was a bad keep by us.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-b25646e49b",
@@ -2518,7 +2643,8 @@
    "matchResult": "",
    "code": "",
    "notes": "Jeff: a thorough beating by Faeries; draws like that are hard for any deck to beat.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-0a462011eb",
@@ -2538,7 +2664,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-6e81a35283",
@@ -2558,7 +2685,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-182afe03e0",
@@ -2578,7 +2706,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-9c9c578ee9",
@@ -2598,7 +2727,8 @@
    "matchResult": "",
    "code": "",
    "notes": "I probably made this game way harder on myself than I had to.",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-6b1b614427",
@@ -2618,7 +2748,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-22440e0a86",
@@ -2638,7 +2769,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-dbf98b81c8",
@@ -2658,7 +2790,8 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false
+   "excluded": false,
+   "review": ""
   }
  ],
  "decklists": {
