@@ -1,0 +1,96 @@
+G2 | vs L2-M2 | 2026-12-17 | OTP | L
+--0--
+Mull?: 0
+Hand: Khalni Garden, Survivors' Encampment, Lotleth Giant, Winding Way, Generous Ent, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine, Giant's Boulder
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Stinkweed Imp
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Khalni Garden, Town Greeter, Faerie Macabre, Town Greeter picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower, Candy Trail, Soul-Guide Lantern
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Holdout Settlement
+m1: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Holdout Settlement, Stinkweed Imp, Town Greeter, Circle of the Land Druid, Khalni Garden, Khalni Garden creates a Plant token
+co: Town Greeter attacks, discard Stinkweed Imp
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Crystal Grotto, Expedition Map
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Holdout Settlement, Town Greeter, // opp: Soul-Guide Lantern dies, // opp: Candy Trail dies, Town Greeter mills 4: Scrapwork Mutt, Holdout Settlement, Khalni Garden, Masked Vandal, Town Greeter picks Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Activate Soul-Guide Lantern
+co: Town Greeter attacks, // opp: Activate Candy Trail
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Power Plant, Mulldrifter
+[Life H 20 / O 21]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Masked Vandal, Generous Ent, Satyr Wayfinder, Malevolent Rumble, Circle of the Land Druid, Circle of the Land Druid mills 4: Forest, Scrapwork Mutt, Dread Return, Winding Way, flashback Dread Return, Sac Circle of the Land Druid, Sac Plant token, Sac Plant token, Generous Ent returns to battlefield, Return Forest to hand, Generous Ent creates a Food token, Forest, // opp: Expedition Map dies, // opp: Activate Expedition Map
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, Expedition Map
+[Life H 20 / O 21]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Holdout Settlement
+co: Generous Ent attacks, Satyr Wayfinder attacks, Town Greeter attacks, Town Greeter attacks, Block Generous Ent with Mulldrifter, // opp: Ghostly Flicker
+m2: Generous Ent, // opp: Expedition Map dies, Generous Ent creates a Food token, // opp: Activate Expedition Map
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower, Bramble Wurm
+[Life H 20 / O 23]
+--T7--
+uk: 
+dr: Generous Ent
+m1: Generous Ent, Generous Ent creates a Food token
+[Life H 20 / O 23]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine, Barrels of Blasting Jelly, Mulldrifter, Expedition Map, Bramble Wurm
+[Life H 20 / O 28]
+--T8--
+uk: 
+dr: Masked Vandal
+m1: Stinkweed Imp, Stinkweed Imp
+[Life H 20 / O 28]
+--Opp--
+uk: 
+dr: 
+m1: Breath Weapon, Mulldrifter dies, Mulldrifter dies, // hero: Satyr Wayfinder dies, // hero: Stinkweed Imp dies, // hero: Stinkweed Imp dies, // hero: Town Greeter dies, // hero: Town Greeter dies
+[Life H 20 / O 28]
+End: Hero concedes T8.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 4x Gnaw to the Bone, 1x Lotleth Giant, 2x Circle of the Land Druid. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

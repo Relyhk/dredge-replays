@@ -1,0 +1,92 @@
+G1 | vs L2-M1 | 2026-12-17 | OTD | W
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, Winding Way, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine, Giant's Boulder
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Forest
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Stirrings, Urza's Tower, Giant's Boulder
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Town Greeter, Town Greeter mills 4: Circle of the Land Druid, Survivors' Encampment, Generous Ent, Holdout Settlement, Town Greeter picks Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Stirrings, Expedition Map
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Haunted Mire
+m1: 
+co: Town Greeter attacks
+m2: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Gnaw to the Bone, Malevolent Rumble, Forest, Satyr Wayfinder picks Forest, Wooded Ridgeline, // opp: Food token dies
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Activate Expedition Map, Urza's Power Plant, Plunder the Trollshaws
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Scrapwork Mutt, Satyr Wayfinder, Stinkweed Imp, Winding Way, Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Forest, Dread Return, Winding Way, Circle of the Land Druid)
+co: Satyr Wayfinder attacks, Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower, Maelstrom Colossus, Plunder the Trollshaws without paying its mana cost, Expedition Map
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Holdout Settlement, Generous Ent, Khalni Garden, Forest), Survivors' Encampment
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Town Greeter attacks, Block Scrapwork Mutt with Maelstrom Colossus, Scrapwork Mutt dies
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Bramble Wurm, Food token dies
+co: Maelstrom Colossus attacks, Activate Expedition Map
+m2: Bojuka Bog, // hero: flashback Gnaw to the Bone
+[Life H 27 / O 20]
+--T6--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Satyr Wayfinder, Stinkweed Imp, Dread Return, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Generous Ent, Holdout Settlement, Masked Vandal, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement, Circle of the Land Druid, Circle of the Land Druid mills 4: Winding Way, Lotleth Giant, Masked Vandal, Circle of the Land Druid
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Town Greeter attacks, Block Scrapwork Mutt with Bramble Wurm, Scrapwork Mutt dies
+[Life H 27 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Generous Ent, Generous Ent creates a Food token, Giant's Boulder
+co: Bramble Wurm attacks, Maelstrom Colossus attacks
+[Life H 13 / O 18]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Malevolent Rumble, Survivors' Encampment, Forest, Lotleth Giant)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Khalni Garden, Town Greeter, Lotleth Giant, Scrapwork Mutt), Unearth Scrapwork Mutt (haste, exile at EOT), discard Haunted Mire
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Circle of the Land Druid attacks, Satyr Wayfinder attacks, Town Greeter attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Generous Ent, Scrapwork Mutt is exiled
+m2: flashback Dread Return, // opp: Food token dies, Sac Circle of the Land Druid, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, // opp: Activate Food Token, Return Khalni Garden to hand, Lotleth Giant trigger, Town Greeter, Town Greeter mills 3: Dread Return, Generous Ent, Khalni Garden, flashback Dread Return, Sac Town Greeter, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield
+[Life H 13 / O 2]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Winding Way, Winding Way, Scrapwork Mutt, Generous Ent. Bottomed: Khalni Garden. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Masked Vandal, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

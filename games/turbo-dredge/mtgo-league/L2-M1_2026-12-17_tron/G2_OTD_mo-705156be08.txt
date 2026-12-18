@@ -1,0 +1,58 @@
+G2 | vs L2-M1 | 2026-12-17 | OTD | L
+--0--
+Mull?: 2
+Hand: Khalni Garden, Survivors' Encampment, Winding Way, Haunted Mire, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Stinkweed Imp
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine, Prophetic Prism
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Khalni Garden, Scrapwork Mutt, Ancient Grudge, Generous Ent, Town Greeter picks Khalni Garden
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Power Plant, Bramble Wurm
+[Life H 20 / O 25]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: Khalni Garden, Khalni Garden creates a Plant token, Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Stinkweed Imp, Circle of the Land Druid, Circle of the Land Druid
+[Life H 20 / O 25]
+--Opp--
+uk: 
+dr: 
+m1: Conduit Pylons, Plunder the Trollshaws, Relic of Progenitus, Relic of Progenitus, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+co: Bramble Wurm attacks
+[Life H 13 / O 25]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Forest, Dread Return, Holdout Settlement, Khalni Garden, flashback Dread Return, Sac Satyr Wayfinder, Sac Plant token, Sac Plant token, Generous Ent returns to battlefield, Exile Relic of Progenitus, // opp: Activate Relic of Progenitus, flashback Ancient Grudge, Exile Relic of Progenitus, // opp: Activate Relic of Progenitus
+[Life H 13 / O 25]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower, Giant's Boulder, Maelstrom Colossus, Ancient Stirrings without paying its mana cost
+[Life H 13 / O 25]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Mulligan 1 hand: Stinkweed Imp, Holdout Settlement, Lotleth Giant, Winding Way, Circle of the Land Druid, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder, Forest, Winding Way, Winding Way, Dread Return. Bottomed: Satyr Wayfinder, Town Greeter. Sideboard: 2x Ancient Grudge, 1x Flaring Pain, 4x Fang Dragon, 3x Gnaw to the Bone, 2x Circle of the Land Druid, 3x Faerie Macabre
+==================

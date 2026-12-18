@@ -1,0 +1,84 @@
+G2 | vs L2-M3 | 2026-12-17 | OTD | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Survivors' Encampment, Forest, Forest, Scrapwork Mutt, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Satyr Wayfinder
+m1: Wooded Ridgeline
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Burning-Tree Emissary, Rally at the Hornburg
+co: Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Voldaren Epicure attacks
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest, Town Greeter, Town Greeter mills 4: Stinkweed Imp, Stinkweed Imp, Holdout Settlement, Generous Ent, Town Greeter picks Holdout Settlement
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Clockwork Percussionist with Experimental Synthesizer, Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Voldaren Epicure attacks, Block Voldaren Epicure with Town Greeter, Voldaren Epicure dies, // hero: Town Greeter dies
+[Life H 8 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Satyr Wayfinder, Khalni Garden, Malevolent Rumble, Lotleth Giant)
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Gnaw to the Bone, Masked Vandal, Dread Return, Malevolent Rumble
+[Life H 8 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Rally at the Hornburg with Experimental Synthesizer
+co: Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Block Burning-Tree Emissary with Satyr Wayfinder, // hero: Satyr Wayfinder dies
+[Life H 2 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Holdout Settlement, Malevolent Rumble, Dread Return, Circle of the Land Druid)
+m1: Survivors' Encampment, flashback Gnaw to the Bone
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Activate Experimental Synthesizer, Experimental Synthesizer dies, Experimental Synthesizer creates a Samurai token, Great Furnace, Clockwork Percussionist
+co: Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks
+[Life H 18 / O 20]
+--T5--
+uk: 
+dr: Dread Return
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Gnaw to the Bone, Fang Dragon, Circle of the Land Druid, Holdout Settlement, flashback Gnaw to the Bone
+[Life H 29 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Activate Experimental Synthesizer, Experimental Synthesizer dies, Experimental Synthesizer creates a Samurai token, Great Furnace, Relic of Progenitus with Experimental Synthesizer
+co: Clockwork Percussionist attacks, Samurai Token attacks, Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, // hero: Exile Relic of Progenitus, Activate Relic of Progenitus
+[Life H 18 / O 20]
+--T6--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Masked Vandal, Circle of the Land Druid, Stinkweed Imp, Fang Dragon), Stinkweed Imp
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, token dies, Galvanic Blast with Experimental Synthesizer, discard Mountain, Activate Blood Token, End the Festivities, // hero: Satyr Wayfinder dies, // hero: Scrapwork Mutt dies
+co: Samurai Token attacks, Clockwork Percussionist attacks, Samurai Token attacks, Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Block Burning-Tree Emissary with Stinkweed Imp, // hero: Stinkweed Imp dies
+m2: Lightning Bolt
+[Life H -1 / O 20]
+End: Hero concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 2x Lotleth Giant, 1x Circle of the Land Druid, 4x Winding Way, 3x Faerie Macabre
+==================

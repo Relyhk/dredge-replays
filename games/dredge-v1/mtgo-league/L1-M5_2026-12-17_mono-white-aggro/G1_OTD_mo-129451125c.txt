@@ -1,0 +1,56 @@
+G1 | vs L1-M5 | 2026-12-17 | OTD | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Satyr Wayfinder, Forest, Circle of the Land Druid, Generous Ent, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Plains, Thraben Inspector, Thraben Inspector creates a Clue token
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plains
+co: Thraben Inspector attacks
+m2: Mechanized Ninja Cavalry, Mechanized Ninja Cavalry creates a Robot token, // hero: Cycle Generous Ent
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Holdout Settlement, Molten Gatekeeper, Khalni Garden, Satyr Wayfinder picks Holdout Settlement
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Clowning Around, Clowning Around creates a Clown Robot token, Salt Road Packbeast
+co: Robot Token attacks, Mechanized Ninja Cavalry attacks, Thraben Inspector attacks, Block Mechanized Ninja Cavalry with Satyr Wayfinder
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Holdout Settlement
+m1: Malevolent Rumble, Satyr Wayfinder dies, // opp: Mechanized Ninja Cavalry dies, Malevolent Rumble reveals Lotleth Giant, Forest, Holdout Settlement, Malevolent Rumble, Malevolent Rumble picks Forest, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Eldrazi Spawn token dies, Circle of the Land Druid, Circle of the Land Druid mills 4: Satyr Wayfinder, Town Greeter, Generous Ent, Circle of the Land Druid
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Activate Clue Token, Clue token dies, Plains, Thraben Inspector, Thraben Inspector creates a Clue token, Dispatch, // hero: Circle of the Land Druid is exiled, Ramosian Rally by tap an untapped creature you control
+co: Salt Road Packbeast attacks, Clown Robot Token attacks, Clown Robot Token attacks, Clown Robot Token attacks, Robot Token attacks, Thraben Inspector attacks
+[Life H 17 / O 20]
+--T4--
+uk: 
+dr: Survivors' Encampment
+m1: 
+[Life H 2 / O 20]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain
+==================

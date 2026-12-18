@@ -1,0 +1,54 @@
+G2 | vs L2-M4 | 2026-12-17 | OTP | L
+--0--
+Mull?: 0
+Hand: Khalni Garden, Khalni Garden, Holdout Settlement, Forest, Masked Vandal, Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Fyndhorn Elves
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Forest, Town Greeter, Town Greeter mills 4: Generous Ent, Survivors' Encampment, Winding Way, Generous Ent, Town Greeter picks Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Roost Seek, Priest of Titania
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Forest
+m1: Town Greeter, Town Greeter mills 4: Forest, Masked Vandal, Generous Ent, Fang Dragon, Town Greeter picks Forest, Khalni Garden, Khalni Garden creates a Plant token
+co: Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Lead the Stampede, Lead the Stampede reveals Avenging Hunter, Masked Vandal, Quirion Ranger, Quirion Ranger, Quirion Ranger, Quirion Ranger, Masked Vandal, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Priest of Titania, Avenging Hunter, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Priest of Titania, Nyxborn Hydra with Bestow
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Winding Way, Fang Dragon, Stinkweed Imp, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment, Masked Vandal, // opp: Nyxborn Hydra is exiled
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Priest of Titania, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Priest of Titania, Nyxborn Hydra with Bestow
+co: Avenging Hunter attacks, Masked Vandal attacks, Quirion Ranger attacks, Quirion Ranger attacks
+[Life H 20 / O 19]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 3x Gnaw to the Bone, 4x Circle of the Land Druid, 3x Faerie Macabre
+==================

@@ -1,0 +1,101 @@
+G3 | vs L2-M3 | 2026-12-17 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Gnaw to the Bone, Satyr Wayfinder, Holdout Settlement, Forest, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Relic of Progenitus
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Wooded Ridgeline
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Scrapwork Mutt, Scrapwork Mutt, Forest, Satyr Wayfinder picks Survivors' Encampment, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Relic of Progenitus, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment, Stinkweed Imp
+co: Satyr Wayfinder attacks, // opp: Galvanic Blast, Stinkweed Imp dies
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Mountain, Goblin Tomb Raider
+co: Goblin Tomb Raider attacks
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Wooded Ridgeline, Stinkweed Imp
+co: Satyr Wayfinder attacks, // opp: Lightning Bolt, Stinkweed Imp dies, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Experimental Synthesizer, Mountain, // hero: Satyr Wayfinder dies, Lightning Bolt with Experimental Synthesizer, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+co: Goblin Tomb Raider attacks
+[Life H 18 / O 18]
+--T5--
+uk: 
+dr: Forest
+m1: Forest, Scrapwork Mutt, discard Dread Return, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 16 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Goblin Tomb Raider attacks, Experimental Synthesizer dies, Block Goblin Tomb Raider with Scrapwork Mutt, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Activate Experimental Synthesizer, Experimental Synthesizer creates a Samurai token, Goblin Tomb Raider dies, // hero: Scrapwork Mutt dies
+m2: Mountain, Goblin Tomb Raider
+[Life H 16 / O 18]
+--T6--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Circle of the Land Druid, Gnaw to the Bone, Lotleth Giant, Malevolent Rumble picks Lotleth Giant, Malevolent Rumble creates a Eldrazi Spawn token, Forest, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, flashback Gnaw to the Bone
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Goblin Bushwhacker with kicker
+co: Goblin Bushwhacker attacks, Goblin Tomb Raider attacks, Samurai Token attacks
+[Life H 20 / O 18]
+--T7--
+uk: 
+dr: Circle of the Land Druid
+m1: Forest, Lotleth Giant, Exile Relic of Progenitus, // opp: Activate Relic of Progenitus
+[Life H 12 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Burning-Tree Emissary, End the Festivities, // hero: Eldrazi Spawn token dies, // hero: Plant token dies, Goblin Bushwhacker with kicker
+co: Goblin Bushwhacker attacks, Burning-Tree Emissary attacks, Goblin Bushwhacker attacks, Goblin Tomb Raider attacks, Samurai Token attacks, Block Samurai Token with Lotleth Giant
+[Life H 11 / O 18]
+--T8--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid, // opp: Samurai token dies, Circle of the Land Druid mills 4: Town Greeter, Fang Dragon, Generous Ent, Dread Return, Circle of the Land Druid, Circle of the Land Druid mills 4: Haunted Mire, Gnaw to the Bone, Survivors' Encampment, Khalni Garden, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 1 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Clockwork Percussionist
+co: Clockwork Percussionist attacks, Goblin Bushwhacker attacks, Burning-Tree Emissary attacks, Goblin Bushwhacker attacks, Goblin Tomb Raider attacks
+[Life H 1 / O 18]
+End: Hero concedes T8.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Flaring Pain, 2x Fang Dragon, 1x Circle of the Land Druid, 4x Winding Way, 3x Faerie Macabre
+==================

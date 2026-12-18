@@ -1,0 +1,113 @@
+G3 | vs L2-M1 | 2026-12-17 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Survivors' Encampment, Forest, Masked Vandal, Scrapwork Mutt, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Forest, Town Greeter, Town Greeter mills 4: Holdout Settlement, Haunted Mire, Satyr Wayfinder, Khalni Garden, Town Greeter picks Holdout Settlement, // opp: Cycle Generous Ent
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Power Plant, Prophetic Prism
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Winding Way
+m1: Holdout Settlement, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Ancient Grudge, Forest, Generous Ent, Khalni Garden, Malevolent Rumble)
+co: Town Greeter attacks
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Masked Vandal
+m1: Masked Vandal, Plant token dies, Town Greeter dies, // opp: Prophetic Prism is exiled, // opp: Breath Weapon, Survivors' Encampment, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Winding Way, Gnaw to the Bone, Town Greeter, Generous Ent, Circle of the Land Druid)
+co: Scrapwork Mutt attacks, Scrapwork Mutt dies
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, // hero: Scrapwork Mutt is exiled
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Satyr Wayfinder, Ancient Grudge, Stinkweed Imp, Lotleth Giant, Cycle Generous Ent, Forest
+co: Masked Vandal attacks
+m2: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Stinkweed Imp, Lotleth Giant, Scrapwork Mutt, Dread Return
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Giant's Boulder, Annoyed Altisaur, Relic of Progenitus without paying its mana cost, Exile Relic of Progenitus, Activate Relic of Progenitus
+[Life H 20 / O 16]
+--T6--
+uk: 
+dr: Dread Return
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Khalni Garden, Malevolent Rumble, Survivors' Encampment, Ancient Grudge), Stinkweed Imp
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Urza's Tower, Maelstrom Colossus, Relic of Progenitus without paying its mana cost, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 20 / O 16]
+--T7--
+uk: 
+dr: Ancient Grudge
+m1: flashback Ancient Grudge, // opp: Exile Relic of Progenitus, // opp: Activate Relic of Progenitus
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Giant's Boulder, Maelstrom Colossus, Boarding Party without paying its mana cost, Boarding Party reveals Annoyed Altisaur, Expedition Map, Expedition Map without paying its mana cost, Ancient Stirrings, Giant's Boulder
+[Life H 20 / O 16]
+--T8--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Generous Ent, Town Greeter, Masked Vandal, Masked Vandal, // opp: Maelstrom Colossus is exiled
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Breath Weapon, // hero: Scrapwork Mutt dies, // hero: Stinkweed Imp dies, // hero: Satyr Wayfinder dies, // hero: Satyr Wayfinder dies, Maelstrom Colossus
+co: Boarding Party attacks, Maelstrom Colossus attacks, Annoyed Altisaur attacks, Block Boarding Party with Masked Vandal, Boarding Party dies, // hero: Masked Vandal dies
+[Life H 7 / O 16]
+--T9--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Town Greeter, Winding Way, Holdout Settlement, Scrapwork Mutt, Circle of the Land Druid)
+m1: // opp: Crop Rotation, // opp: Bojuka Bog dies
+[Life H 7 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Activate Expedition Map, token dies, Urza's Power Plant, Giant's Boulder dies, Activate Giant's Boulder (Destroy target permanent.) targeting Masked Vandal, // hero: Ancient Grudge, // hero: Masked Vandal dies
+co: Maelstrom Colossus attacks, Annoyed Altisaur attacks, // hero: flashback Ancient Grudge, Maelstrom Colossus dies, Maelstrom Colossus dies
+[Life H 1 / O 16]
+--T10--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Wooded Ridgeline, Survivors' Encampment, Forest, Malevolent Rumble
+[Life H 1 / O 16]
+End: Hero concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 2x Lotleth Giant, 1x Flaring Pain, 4x Fang Dragon, 2x Gnaw to the Bone, 1x Dread Return, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================
