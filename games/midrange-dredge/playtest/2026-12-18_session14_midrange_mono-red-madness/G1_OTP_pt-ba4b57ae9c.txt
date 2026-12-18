@@ -1,0 +1,98 @@
+G1 | vs [12.7%] Mono Red Madness | 2026-12-18 | OTP | W
+--0--
+Mull?: 1
+Hand: 2x Khalni Garden, Malevolent Rumble, Circle of the Land Druid, Lotleth Giant, Wooded Ridgeline, Satyr Wayfinder
+--Opp--
+O.Mull?: 1
+O.Hand: 4x Mountain, Highway Robbery, Grab the Prize, Melded Moxite
+SEED_H: Forest|Winding Way|Stinkweed Imp|Circle of the Land Druid|Forest|Scrapwork Mutt|Stinkweed Imp|Satyr Wayfinder|Holdout Settlement|Dread Return|Lotleth Giant|Malevolent Rumble|Lotleth Giant|Holdout Settlement|Generous Ent|Molten Gatekeeper|Khalni Garden|Dread Return|Town Greeter|Stinkweed Imp|Forest|Generous Ent|Forest|Circle of the Land Druid|Town Greeter|Dread Return|Survivors' Encampment|Lotleth Giant|Malevolent Rumble|Satyr Wayfinder|Khalni Garden|Gnaw to the Bone|Survivors' Encampment|Satyr Wayfinder|Survivors' Encampment|Holdout Settlement|Generous Ent|Haunted Mire|Malevolent Rumble|Stinkweed Imp|Generous Ent|Scrapwork Mutt|Gnaw to the Bone|Scrapwork Mutt|Molten Gatekeeper|Molten Gatekeeper|Dread Return|Town Greeter|Forest|Winding Way|Town Greeter|Scrapwork Mutt|Molten Gatekeeper
+SEED_O: Voldaren Epicure|Sneaky Snacker|Guttersnipe|Fireblast|Sneaky Snacker|Lightning Bolt|Guttersnipe|Mountain|Mountain|Voldaren Epicure|Grab the Prize|Mountain|Voldaren Epicure|Lava Dart|Mountain|Grab the Prize|Lava Dart|Lava Dart|Sneaky Snacker|Sneaky Snacker|Mountain|Mountain|Lightning Bolt|Lightning Bolt|Mountain|Guttersnipe|Highway Robbery|Lava Dart|Faithless Looting|Mountain|Fiery Temper|Fiery Temper|Faithless Looting|Mountain|Mountain|Fiery Temper|Faithless Looting|Fiery Temper|Lightning Bolt|Fireblast|Highway Robbery|Voldaren Epicure|Mountain|Mountain|Grab the Prize|Mountain|Fireblast|Mountain|Highway Robbery|Fireblast|Mountain|Melded Moxite|Guttersnipe
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Forest
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Winding Way, Stinkweed Imp ★, Circle of the Land Druid, Forest, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain, Grab the Prize, discard Sneaky Snacker // Grab the Prize resolves (HL-2), draw Guttersnipe, draw Fireblast // Sneaky Snacker returns resolves
+co: Voldaren Epicure attacks (HL-1)
+m2:
+et:
+[Life H 16 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Stinkweed Imp ★, Satyr Wayfinder, Holdout Settlement, Dread Return ★)
+dr: (dredge)
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Malevolent Rumble, Lotleth Giant, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement, Sac Eldrazi Spawn Token, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Generous Ent, Molten Gatekeeper ★, Khalni Garden, Dread Return ★
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain
+co: Sneaky Snacker attacks, Voldaren Epicure attacks // hero: Block Voldaren Epicure with Circle of the Land Druid (HL-2) // opp: Voldaren Epicure dies // hero: Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand
+m2: Guttersnipe
+et:
+[Life H 14 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Town Greeter, Stinkweed Imp ★, Forest, Generous Ent, Forest)
+dr: (dredge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Molten Gatekeeper triggered // Molten Gatekeeper triggered resolves (OL-1)
+co: Molten Gatekeeper attacks (OL-2)
+m2: Sac Satyr Wayfinder, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Plant Token, flashback Dread Return (sacrificed Satyr Wayfinder, Molten Gatekeeper, Plant Token) @ Generous Ent // flashback Dread Return (sacrificed Satyr Wayfinder, Molten Gatekeeper, Plant Token) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Sac Food Token (HL+3)
+et:
+[Life H 17 / O 17]
+--Opp--
+uk:
+dr: Lightning Bolt
+m1: Highway Robbery // Guttersnipe deals 2 damage resolves // Highway Robbery resolves, discard Sneaky Snacker, draw Guttersnipe, draw Mountain // Sneaky Snacker returns resolves, Mountain, Melded Moxite // Melded Moxite ETB resolves, discard Mountain // Opp draws 2 (Mountain, Voldaren Epicure)
+co:
+m2:
+et:
+[Life H 15 / O 17]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Town Greeter, Dread Return ★, Survivors' Encampment, Lotleth Giant)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Satyr Wayfinder, Khalni Garden, Gnaw to the Bone ★, Survivors' Encampment)
+co: Scrapwork Mutt attacks (OL-2)
+m2: Holdout Settlement, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY) // Scrapwork Mutt exiled (unearth end step)
+et:
+[Life H 37 / O 15]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: Mountain, Guttersnipe, Grab the Prize // Guttersnipe deals 2 damage resolves // Guttersnipe deals 2 damage resolves, discard Voldaren Epicure (HL-2) // Grab the Prize resolves, draw Mountain, draw Voldaren Epicure
+co:
+m2:
+et:
+[Life H 31 / O 15]
+--T6--
+uk:
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Survivors' Encampment, Holdout Settlement, Generous Ent, Haunted Mire, Satyr Wayfinder picks Survivors' Encampment, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Malevolent Rumble, Stinkweed Imp ★, Generous Ent, Scrapwork Mutt ★, Sac Generous Ent, Sac Satyr Wayfinder, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Generous Ent, Satyr Wayfinder, Circle of the Land Druid) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Generous Ent, Satyr Wayfinder, Circle of the Land Druid) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 17 damage (17 creatures in GY)
+
+End: Opp concedes T6.
+Notes: [Logged by Claude: log ended without a result; Giant dealt 17 to an opponent at 15, so recorded as W T6.]
+==================
+

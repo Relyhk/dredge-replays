@@ -1,0 +1,73 @@
+G3 | vs [12.7%] Mono Red Madness | 2026-12-18 | OTP | L
+--0--
+Mull?: 0
+Hand: Town Greeter, 2x Generous Ent, Satyr Wayfinder, Forest, Lotleth Giant, Haunted Mire
+--Opp--
+O.Mull?: 1
+O.Hand: Lava Dart, Guttersnipe, 2x Grab the Prize, 3x Mountain
+SEED_H: Holdout Settlement|Holdout Settlement|Scrapwork Mutt|Scrapwork Mutt|Khalni Garden|Stinkweed Imp|Malevolent Rumble|Winding Way|Lotleth Giant|Generous Ent|Dread Return|Scrapwork Mutt|Molten Gatekeeper|Satyr Wayfinder|Molten Gatekeeper|Town Greeter|Forest|Dread Return|Malevolent Rumble|Lotleth Giant|Town Greeter|Winding Way|Stinkweed Imp|Holdout Settlement|Survivors' Encampment|Town Greeter|Khalni Garden|Gnaw to the Bone|Survivors' Encampment|Malevolent Rumble|Scrapwork Mutt|Khalni Garden|Forest|Malevolent Rumble|Khalni Garden|Lotleth Giant|Molten Gatekeeper|Forest|Forest|Circle of the Land Druid|Stinkweed Imp|Dread Return|Wooded Ridgeline|Circle of the Land Druid|Circle of the Land Druid|Survivors' Encampment|Dread Return|Molten Gatekeeper|Stinkweed Imp|Generous Ent|Satyr Wayfinder|Satyr Wayfinder|Gnaw to the Bone
+SEED_O: Lava Dart|Fiery Temper|Lightning Bolt|Lava Dart|Mountain|Melded Moxite|Fireblast|Lava Dart|Sneaky Snacker|Mountain|Highway Robbery|Lightning Bolt|Lightning Bolt|Mountain|Guttersnipe|Grab the Prize|Mountain|Voldaren Epicure|Fiery Temper|Grab the Prize|Mountain|Voldaren Epicure|Sneaky Snacker|Mountain|Fireblast|Highway Robbery|Mountain|Faithless Looting|Mountain|Faithless Looting|Highway Robbery|Fireblast|Mountain|Fiery Temper|Sneaky Snacker|Mountain|Guttersnipe|Mountain|Highway Robbery|Mountain|Mountain|Voldaren Epicure|Melded Moxite|Sneaky Snacker|Mountain|Voldaren Epicure|Guttersnipe|Lightning Bolt|Mountain|Fiery Temper|Mountain|Fireblast|Faithless Looting
+--T1--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lava Dart
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Holdout Settlement
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Holdout Settlement, Scrapwork Mutt ★, Scrapwork Mutt ★, Khalni Garden, Satyr Wayfinder picks Khalni Garden
+co:
+m2:
+et: // opp: Lava Dart @ Satyr Wayfinder // hero: Satyr Wayfinder dies // Lava Dart @ Satyr Wayfinder resolves
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Mountain, Grab the Prize, discard Lava Dart // Grab the Prize resolves (HL-2), draw Lightning Bolt, draw Lava Dart
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Stinkweed Imp
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Malevolent Rumble, Winding Way, Lotleth Giant, Generous Ent, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Guttersnipe
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T4--
+uk:
+dr: Dread Return
+m1: Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Scrapwork Mutt), Sac Town Greeter, Sac Plant Token, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Town Greeter, Plant Token, Scrapwork Mutt) @ Generous Ent // flashback Dread Return (sacrificed Town Greeter, Plant Token, Scrapwork Mutt) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Satyr Wayfinder, Molten Gatekeeper ★, Town Greeter, Forest)
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Melded Moxite
+m1: Mountain, Grab the Prize, Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Fireblast, draw Lava Dart, Lava Dart @ Hero // Guttersnipe deals 2 damage resolves // Lava Dart @ Hero resolves (HL-1), Sac Mountain, Sac Mountain, Fireblast @ Hero
+
+End: Hero concedes T5.
+==================
+
