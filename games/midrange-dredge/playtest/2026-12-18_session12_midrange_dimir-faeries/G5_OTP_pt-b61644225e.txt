@@ -1,0 +1,144 @@
+G5 | vs [13.0%] Dimir Faeries | 2026-12-18 | OTP | W
+--0--
+Mull?: 1
+Hand: Survivors' Encampment, Winding Way, Holdout Settlement, Generous Ent, Town Greeter, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Island, Spellstutter Sprite, Cast Down, Faerie Seer, Thorn of the Black Rose, Snuff Out
+SEED_H: Stinkweed Imp|Town Greeter|Forest|Stinkweed Imp|Malevolent Rumble|Holdout Settlement|Dread Return|Khalni Garden|Forest|Wooded Ridgeline|Malevolent Rumble|Scrapwork Mutt|Winding Way|Lotleth Giant|Stinkweed Imp|Molten Gatekeeper|Generous Ent|Satyr Wayfinder|Generous Ent|Dread Return|Satyr Wayfinder|Circle of the Land Druid|Dread Return|Satyr Wayfinder|Lotleth Giant|Gnaw to the Bone|Satyr Wayfinder|Forest|Forest|Generous Ent|Circle of the Land Druid|Khalni Garden|Town Greeter|Dread Return|Scrapwork Mutt|Molten Gatekeeper|Town Greeter|Molten Gatekeeper|Scrapwork Mutt|Malevolent Rumble|Haunted Mire|Gnaw to the Bone|Lotleth Giant|Stinkweed Imp|Survivors' Encampment|Khalni Garden|Lotleth Giant|Circle of the Land Druid|Molten Gatekeeper|Khalni Garden|Holdout Settlement|Forest|Survivors' Encampment
+SEED_O: Lórien Revealed|Spellstutter Sprite|Arms of Hadar|Bojuka Bog|Swamp|Mukotai Ambusher|Contaminated Aquifer|Island|Snuff Out|Cast Down|Extract a Confession|Faerie Seer|Counterspell|Plunder the Trollshaws|Augur of Bolas|Contaminated Aquifer|Baleful Strix|Island|Snuff Out|Island|Island|Lórien Revealed|Faerie Seer|Island|Plunder the Trollshaws|Baleful Strix|Dispel|Cast Down|Counterspell|Bojuka Bog|Augur of Bolas|Contaminated Landscape|Ninja of the Deep Hours|Counterspell|Lórien Revealed|Counterspell|Brainstorm|Spellstutter Sprite|Baleful Strix|Baleful Strix|Contaminated Aquifer|Ninja of the Deep Hours|Island|Snuff Out|Island|Dispel|Augur of Bolas|Thorn of the Black Rose|Island|Contaminated Aquifer|Lórien Revealed|Brainstorm|Brainstorm
+--T1--
+uk:
+dr:
+m1: Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Arms of Hadar to bottom of library
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Forest
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Malevolent Rumble, Circle of the Land Druid, Stinkweed Imp ★, Holdout Settlement, Town Greeter picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Island
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Khalni Garden, Town Greeter, Khalni Garden, Satyr Wayfinder)
+dr: (dredge)
+m1: Holdout Settlement, Stinkweed Imp // opp: Cycle Lórien Revealed, search, Contaminated Aquifer to hand, shuffle library
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Forest, Town Greeter, Survivors' Encampment, Satyr Wayfinder)
+dr: (dredge)
+m1:
+co: Town Greeter attacks (OL-1)
+m2: Malevolent Rumble // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Malevolent Rumble countered] // hero: Forest, Winding Way (Creature), Malevolent Rumble to GY, Scrapwork Mutt to hand, Molten Gatekeeper to hand, Circle of the Land Druid to hand // Winding Way (Creature) resolves, reveal Circle of the Land Druid, reveal Molten Gatekeeper, reveal Scrapwork Mutt, reveal Stinkweed Imp
+et:
+[Life H 19 / O 19]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Cycle Lórien Revealed, search, Island to hand, shuffle library, Island, Faerie Seer // Faerie Seer ETB resolves, Lórien Revealed to bottom of library, Augur of Bolas to bottom of library
+co:
+m2:
+et:
+[Life H 19 / O 19]
+--T5--
+uk:
+dr: Dread Return
+m1: Molten Gatekeeper // Molten Gatekeeper resolves, Holdout Settlement, Scrapwork Mutt // opp: Snuff Out @ Molten Gatekeeper (OL-4) // Snuff Out @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies // Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Haunted Mire, Khalni Garden, Lotleth Giant, Generous Ent, Dread Return ★)
+co:
+m2:
+et:
+[Life H 19 / O 15]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 19 / O 15]
+--T6--
+uk:
+dr: Dread Return
+m1:
+co:
+m2: Stinkweed Imp
+et:
+[Life H 19 / O 15]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 19 / O 15]
+--T7--
+uk:
+dr: Stinkweed Imp
+m1: Stinkweed Imp
+co: Stinkweed Imp attacks, Stinkweed Imp attacks // opp: Faerie Seer and Faerie Seer block Stinkweed Imp // hero: Stinkweed Imp dies // opp: Faerie Seer dies (OL-1)
+m2:
+et:
+[Life H 19 / O 14]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Brainstorm, draw Island, draw Baleful Strix, draw Augur of Bolas, Cast Down to top of library, Thorn of the Black Rose to top of library // Brainstorm resolves, Augur of Bolas // Augur of Bolas ETB resolves, Brainstorm to hand, Thorn of the Black Rose to bottom of library, Cast Down to bottom of library, Brainstorm, draw Spellstutter Sprite, draw Ninja of the Deep Hours, draw Bojuka Bog, Ninja of the Deep Hours to top of library, Baleful Strix to top of library // Brainstorm resolves, Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (22) to exile
+co:
+m2:
+et:
+[Life H 19 / O 14]
+--T8--
+uk:
+dr: Survivors' Encampment
+m1: Circle of the Land Druid // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Circle of the Land Druid countered] // hero: Survivors' Encampment, Dread Return @ Circle of the Land Druid // Dread Return @ Circle of the Land Druid resolves, Circle of the Land Druid returns to battlefield // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Generous Ent, Stinkweed Imp ★, Wooded Ridgeline, Malevolent Rumble
+co:
+m2:
+et:
+[Life H 19 / O 14]
+--Opp--
+uk:
+dr: Baleful Strix
+m1: Baleful Strix // Baleful Strix ETB resolves, draw Ninja of the Deep Hours
+co:
+m2:
+et:
+[Life H 19 / O 14]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Town Greeter, Khalni Garden, Gnaw to the Bone ★, Lotleth Giant)
+dr: (dredge)
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Lotleth Giant, Satyr Wayfinder, Forest, Molten Gatekeeper ★), Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Circle of the Land Druid, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [flashback Dread Return (sacrificed Circle of the Land Druid, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant countered] // Circle of the Land Druid dies — return a land from GY to hand resolves // hero: Natural Recovery: Khalni Garden returned to hand, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY), Sac Town Greeter, Sac Lotleth Giant, Sac Plant Token, flashback Dread Return (sacrificed Town Greeter, Lotleth Giant, Plant Token) @ Lotleth Giant
+
+End: Opp concedes T9.
+==================

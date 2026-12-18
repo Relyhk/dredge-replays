@@ -1,0 +1,187 @@
+G4 | vs [13.0%] Dimir Faeries | 2026-12-18 | OTP | L
+--0--
+Mull?: 1
+Hand: 2x Circle of the Land Druid, Forest, Khalni Garden, Generous Ent, Holdout Settlement, Gnaw to the Bone
+--Opp--
+O.Mull?: 1
+O.Hand: Counterspell, Contaminated Landscape, Baleful Strix, Bojuka Bog, Ninja of the Deep Hours, Faerie Seer, Island
+SEED_H: Satyr Wayfinder|Town Greeter|Haunted Mire|Malevolent Rumble|Holdout Settlement|Dread Return|Forest|Lotleth Giant|Khalni Garden|Dread Return|Lotleth Giant|Generous Ent|Molten Gatekeeper|Survivors' Encampment|Town Greeter|Stinkweed Imp|Khalni Garden|Satyr Wayfinder|Molten Gatekeeper|Town Greeter|Generous Ent|Gnaw to the Bone|Town Greeter|Wooded Ridgeline|Lotleth Giant|Scrapwork Mutt|Stinkweed Imp|Forest|Generous Ent|Scrapwork Mutt|Stinkweed Imp|Scrapwork Mutt|Survivors' Encampment|Dread Return|Molten Gatekeeper|Stinkweed Imp|Khalni Garden|Holdout Settlement|Satyr Wayfinder|Circle of the Land Druid|Lotleth Giant|Survivors' Encampment|Winding Way|Molten Gatekeeper|Satyr Wayfinder|Malevolent Rumble|Dread Return|Scrapwork Mutt|Malevolent Rumble|Malevolent Rumble|Winding Way|Forest|Forest
+SEED_O: Island|Ninja of the Deep Hours|Lórien Revealed|Island|Faerie Seer|Baleful Strix|Snuff Out|Island|Island|Plunder the Trollshaws|Faerie Seer|Cast Down|Spellstutter Sprite|Contaminated Aquifer|Snuff Out|Spellstutter Sprite|Cast Down|Thorn of the Black Rose|Lórien Revealed|Augur of Bolas|Mukotai Ambusher|Bojuka Bog|Brainstorm|Swamp|Cast Down|Contaminated Aquifer|Arms of Hadar|Augur of Bolas|Snuff Out|Extract a Confession|Island|Augur of Bolas|Baleful Strix|Dispel|Plunder the Trollshaws|Island|Lórien Revealed|Island|Brainstorm|Snuff Out|Thorn of the Black Rose|Brainstorm|Island|Counterspell|Baleful Strix|Counterspell|Contaminated Aquifer|Spellstutter Sprite|Island|Lórien Revealed|Contaminated Aquifer|Dispel|Counterspell
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Ninja of the Deep Hours to bottom of library
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Town Greeter, Haunted Mire, Malevolent Rumble, Holdout Settlement, Satyr Wayfinder picks Haunted Mire
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1: Island
+co: Faerie Seer attacks, Ninja of the Deep Hours [put into play], Faerie Seer returns to hand (HL-2), draw Island
+m2:
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Dread Return
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Forest, Lotleth Giant, Khalni Garden, Dread Return ★, Haunted Mire [tapped]
+co: Satyr Wayfinder attacks (OL-1), Sac Plant Token, Sac Satyr Wayfinder, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Plant Token, Satyr Wayfinder, Circle of the Land Druid) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Plant Token, Satyr Wayfinder, Circle of the Land Druid) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 3 damage (3 creatures in GY)
+m2:
+et:
+[Life H 18 / O 16]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Cycle Lórien Revealed, search, Island to hand, shuffle library, Faerie Seer // Faerie Seer ETB resolves, Arms of Hadar to bottom of library, Contaminated Aquifer to bottom of library, Contaminated Landscape
+co:
+m2:
+et:
+[Life H 18 / O 16]
+--T4--
+uk:
+dr: Lotleth Giant
+m1:
+co: Lotleth Giant attacks (OL-6)
+m2: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Generous Ent, Molten Gatekeeper ★, Survivors' Encampment, Town Greeter, Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+et: // opp: Sac Contaminated Landscape, search, Swamp, shuffle library
+[Life H 18 / O 10]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Island, Baleful Strix // Baleful Strix ETB resolves, draw Plunder the Trollshaws
+co: Ninja of the Deep Hours attacks, Faerie Seer attacks // hero: Block Ninja of the Deep Hours with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand
+m2:
+et:
+[Life H 18 / O 10]
+--T5--
+uk:
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Stinkweed Imp ★, Town Greeter, Winding Way, Molten Gatekeeper ★, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves, draw Baleful Strix
+[Life H 18 / O 10]
+--Opp--
+uk:
+dr: Island
+m1: Bojuka Bog [tapped] [put into play] // Bojuka Bog ETB resolves // hero: all graveyard (15) to exile
+co:
+m2:
+et:
+[Life H 18 / O 10]
+--T6--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement
+co:
+m2:
+et:
+[Life H 18 / O 10]
+--Opp--
+uk:
+dr: Ninja of the Deep Hours
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Island to bottom of library, Snuff Out to bottom of library
+co: Faerie Seer attacks (HL-1)
+m2:
+et:
+[Life H 17 / O 10]
+--T7--
+uk:
+dr: Gnaw to the Bone
+m1: Holdout Settlement
+co:
+m2: Lotleth Giant // Lotleth Giant resolves // Lotleth Giant ETB resolves // Lotleth Giant: no creatures in graveyard
+et: // opp: flashback Plunder the Trollshaws // flashback Plunder the Trollshaws resolves, draw Island, draw Lórien Revealed
+[Life H 17 / O 10]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Island, Baleful Strix // Baleful Strix ETB resolves, draw Spellstutter Sprite
+co: Faerie Seer attacks, Faerie Seer attacks (HL-2)
+m2:
+et:
+[Life H 15 / O 10]
+--T8--
+uk:
+dr: Forest
+m1: Forest
+co:
+m2:
+et:
+[Life H 15 / O 10]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1:
+co: Faerie Seer attacks, Faerie Seer attacks (HL-2)
+m2: Contaminated Aquifer [tapped]
+et:
+[Life H 13 / O 10]
+--T9--
+uk:
+dr: Dread Return
+m1:
+co:
+m2:
+et:
+[Life H 13 / O 10]
+--Opp--
+uk:
+dr: Thorn of the Black Rose
+m1: Island, Thorn of the Black Rose // Thorn of the Black Rose ETB resolves, takes Monarch
+co: Faerie Seer attacks, Faerie Seer attacks (HL-2)
+m2: Monarch draw Lórien Revealed
+et:
+[Life H 11 / O 10]
+--T10--
+uk:
+dr: Khalni Garden
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 11 / O 10]
+--Opp--
+uk:
+dr: Cast Down
+m1:
+co: Faerie Seer attacks, Faerie Seer attacks (HL-2)
+m2: Monarch draw Dispel
+et:
+[Life H 9 / O 10]
+--T11--
+uk:
+dr: Forest
+m1: Forest
+co: Lotleth Giant attacks, Lotleth Giant attacks // opp: Block Lotleth Giant with Thorn of the Black Rose, Block Lotleth Giant with Baleful Strix, Baleful Strix dies, discard Lórien Revealed, discard Lórien Revealed, Thorn of the Black Rose dies // hero: Lotleth Giant dies, Lotleth Giant dies
+m2: Dread Return @ Lotleth Giant // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Dread Return @ Lotleth Giant countered] // hero: Dread Return @ Lotleth Giant // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Dread Return @ Lotleth Giant countered]
+et:
+[Life H 9 / O 10]
+--Opp--
+uk:
+dr: Plunder the Trollshaws
+m1:
+co: Faerie Seer attacks, Baleful Strix attacks, Faerie Seer attacks, Spellstutter Sprite attacks, Spellstutter Sprite attacks, Ninja of the Deep Hours [put into play], Spellstutter Sprite returns to hand
+
+End: Hero concedes T12.
+Notes: Stalled out after bog. We probably wanted to lighten up on milling after giant was in play. | If we are going to try to do a reanimator gameplan then we need to protect our backup plan. We used all mill effects and ran into a single piece of removal and hate. Vs faeries we are probably ok to just wait instead of animating early
+==================
+
