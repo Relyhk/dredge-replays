@@ -1,0 +1,201 @@
+G4 | vs [13.0%] Dimir Faeries | 2026-12-18 | OTD | W
+--0--
+Mull?: 0
+Hand: Molten Gatekeeper, Winding Way, Forest, Stinkweed Imp, Town Greeter, Generous Ent, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: Counterspell, Cast Down, Augur of Bolas, Contaminated Aquifer, Island, Spellstutter Sprite, Ninja of the Deep Hours
+SEED_H: Generous Ent|Forest|Stinkweed Imp|Dread Return|Scrapwork Mutt|Generous Ent|Forest|Khalni Garden|Lotleth Giant|Scrapwork Mutt|Generous Ent|Satyr Wayfinder|Gnaw to the Bone|Holdout Settlement|Khalni Garden|Winding Way|Stinkweed Imp|Dread Return|Holdout Settlement|Molten Gatekeeper|Malevolent Rumble|Circle of the Land Druid|Satyr Wayfinder|Khalni Garden|Satyr Wayfinder|Town Greeter|Malevolent Rumble|Forest|Wooded Ridgeline|Lotleth Giant|Molten Gatekeeper|Circle of the Land Druid|Town Greeter|Scrapwork Mutt|Malevolent Rumble|Lotleth Giant|Survivors' Encampment|Scrapwork Mutt|Molten Gatekeeper|Haunted Mire|Stinkweed Imp|Satyr Wayfinder|Dread Return|Survivors' Encampment|Khalni Garden|Town Greeter|Circle of the Land Druid|Lotleth Giant|Malevolent Rumble|Forest|Holdout Settlement|Survivors' Encampment|Gnaw to the Bone
+SEED_O: Augur of Bolas|Island|Spellstutter Sprite|Brainstorm|Swamp|Island|Augur of Bolas|Counterspell|Island|Thorn of the Black Rose|Island|Plunder the Trollshaws|Cast Down|Baleful Strix|Counterspell|Lórien Revealed|Counterspell|Mukotai Ambusher|Baleful Strix|Extract a Confession|Brainstorm|Lórien Revealed|Snuff Out|Ninja of the Deep Hours|Lórien Revealed|Spellstutter Sprite|Lórien Revealed|Snuff Out|Baleful Strix|Cast Down|Thorn of the Black Rose|Bojuka Bog|Dispel|Island|Arms of Hadar|Faerie Seer|Plunder the Trollshaws|Faerie Seer|Island|Bojuka Bog|Faerie Seer|Island|Baleful Strix|Snuff Out|Contaminated Aquifer|Contaminated Aquifer|Island|Island|Contaminated Aquifer|Dispel|Brainstorm|Snuff Out|Contaminated Landscape
+--Opp--
+uk:
+dr:
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Generous Ent
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Augur of Bolas
+m1: Island, Augur of Bolas // Augur of Bolas ETB resolves, Brainstorm to hand, Island to bottom of library, Spellstutter Sprite to bottom of library // hero: shuffle library
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Winding Way
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Holdout Settlement, Satyr Wayfinder, Gnaw to the Bone ★, Holdout Settlement, Town Greeter picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Swamp
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Town Greeter
+m1: Holdout Settlement, Molten Gatekeeper // Molten Gatekeeper resolves
+co: // opp: Cast Down @ Molten Gatekeeper // hero: Molten Gatekeeper dies // Cast Down @ Molten Gatekeeper resolves // opp: Brainstorm, draw Island, draw Augur of Bolas, draw Counterspell, Ninja of the Deep Hours to top of library, Augur of Bolas to top of library // Brainstorm resolves
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Augur of Bolas
+m1: Island, Augur of Bolas // Augur of Bolas ETB resolves, Ninja of the Deep Hours to bottom of library, Island to bottom of library, Thorn of the Black Rose to bottom of library
+co: Augur of Bolas attacks (HL-1)
+m2:
+et:
+[Life H 19 / O 20]
+--T4--
+uk:
+dr: Generous Ent
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Circle of the Land Druid, Forest, Malevolent Rumble, Town Greeter picks Forest, Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island, Augur of Bolas // Augur of Bolas ETB resolves, Plunder the Trollshaws to hand, Cast Down to bottom of library, Baleful Strix to bottom of library
+co: Augur of Bolas attacks (HL-1)
+m2:
+et:
+[Life H 18 / O 20]
+--T5--
+uk:
+dr: Khalni Garden
+m1: Stinkweed Imp, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves, draw Counterspell
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Lórien Revealed
+m1:
+co: Cycle Lórien Revealed, search, Island to hand, shuffle library
+m2: Island
+et:
+[Life H 18 / O 20]
+--T6--
+uk:
+dr: Stinkweed Imp
+m1: Forest
+co: Stinkweed Imp attacks (OL-1)
+m2: Generous Ent // opp: flashback Plunder the Trollshaws // flashback Plunder the Trollshaws resolves, draw Faerie Seer, draw Island // Generous Ent resolves // Generous Ent ETB resolves // hero: Generous Ent creates a Food token
+et:
+[Life H 18 / O 19]
+--Opp--
+uk:
+dr: Counterspell
+m1: Island, Faerie Seer // Faerie Seer ETB resolves
+co:
+m2:
+et:
+[Life H 18 / O 19]
+--T7--
+uk:
+dr: Malevolent Rumble
+m1:
+co: Stinkweed Imp attacks, Generous Ent attacks // opp: Block Generous Ent with Augur of Bolas, Augur of Bolas dies (OL-1)
+m2: Malevolent Rumble // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Malevolent Rumble countered] // hero: Stinkweed Imp // opp: Counterspell // Counterspell resolves, [Stinkweed Imp countered]
+et:
+[Life H 18 / O 18]
+--Opp--
+uk:
+dr: Bojuka Bog
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves // hero: all graveyard (11) to exile
+co:
+m2:
+et:
+[Life H 18 / O 18]
+--T8--
+uk:
+dr: Scrapwork Mutt
+m1:
+co: Generous Ent attacks // opp: Block Generous Ent with Augur of Bolas, Augur of Bolas dies
+m2: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Malevolent Rumble), Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Malevolent Rumble, Lotleth Giant, Survivors' Encampment, Town Greeter, Malevolent Rumble picks Lotleth Giant, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+et:
+[Life H 18 / O 18]
+--Opp--
+uk:
+dr: Ninja of the Deep Hours
+m1:
+co:
+m2:
+et: // hero: Sac Food Token (HL+3)
+[Life H 21 / O 18]
+--T9--
+uk:
+dr: Dread Return
+m1:
+co: Generous Ent attacks (OL-5)
+m2: Lotleth Giant // opp: Counterspell // Counterspell resolves, [Lotleth Giant countered]
+et:
+[Life H 21 / O 13]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co:
+m2:
+et:
+[Life H 21 / O 13]
+--T10--
+uk:
+dr: Survivors' Encampment
+m1: Dread Return @ Lotleth Giant // opp: Counterspell // Counterspell resolves, [Dread Return @ Lotleth Giant countered]
+co: Generous Ent attacks (OL-5)
+m2: Sac Town Greeter, Sac Town Greeter, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Town Greeter, Town Greeter, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Town Greeter, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 4 damage (4 creatures in GY)
+et:
+[Life H 21 / O 4]
+--Opp--
+uk:
+dr: Ninja of the Deep Hours
+m1: Ninja of the Deep Hours
+co:
+m2:
+et:
+[Life H 21 / O 4]
+--T11--
+uk:
+dr: Scrapwork Mutt
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Scrapwork Mutt // Hero draws 1 (Holdout Settlement), Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Survivors' Encampment // Hero draws 1 (Forest)
+co: Generous Ent attacks, Lotleth Giant attacks, Scrapwork Mutt attacks, Scrapwork Mutt attacks // opp: Block Generous Ent with Faerie Seer, Block Lotleth Giant with Spellstutter Sprite, Block Scrapwork Mutt with Augur of Bolas (OL-2) // hero: Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield) // opp: Spellstutter Sprite dies, Faerie Seer dies
+m2: Winding Way, Satyr Wayfinder to hand, Khalni Garden to GY, Forest to GY, Khalni Garden to GY // Winding Way resolves, Sac Eldrazi Spawn Token, Winding Way, Lotleth Giant to hand, Molten Gatekeeper to hand, Gnaw to the Bone to GY, Dread Return to GY, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Lotleth Giant, Sac Plant Token, flashback Dread Return (sacrificed Scrapwork Mutt, Lotleth Giant, Plant Token) @ Town Greeter // Winding Way resolves // flashback Dread Return (sacrificed Scrapwork Mutt, Lotleth Giant, Plant Token) @ Town Greeter resolves, Town Greeter returns to battlefield // Town Greeter ETB resolves // Town Greeter mills 4: Circle of the Land Druid, Survivors' Encampment, Molten Gatekeeper ★, Molten Gatekeeper ★, Town Greeter picks Survivors' Encampment, Sac Stinkweed Imp, Sac Generous Ent, Sac Town Greeter, flashback Dread Return (sacrificed Stinkweed Imp, Generous Ent, Town Greeter) @ Lotleth Giant // opp: Counterspell // Counterspell resolves, [flashback Dread Return (sacrificed Stinkweed Imp, Generous Ent, Town Greeter) @ Lotleth Giant countered]
+et:
+[Life H 21 / O 2]
+--Opp--
+uk:
+dr: Snuff Out
+m1:
+co: Ninja of the Deep Hours attacks, Augur of Bolas attacks, Ninja of the Deep Hours [put into play], Augur of Bolas returns to hand (HL-4), draw Island, draw Spellstutter Sprite
+m2: Augur of Bolas // Augur of Bolas ETB resolves, Brainstorm to hand, Extract a Confession to bottom of library, Bojuka Bog to bottom of library, Island
+et:
+[Life H 17 / O 2]
+--T12--
+uk:
+dr: Dread Return
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Stinkweed Imp ★, Wooded Ridgeline, Stinkweed Imp ★, Town Greeter, Satyr Wayfinder picks Wooded Ridgeline, Survivors' Encampment, Molten Gatekeeper, Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT)
+
+End: Opp concedes T12.
+==================
+

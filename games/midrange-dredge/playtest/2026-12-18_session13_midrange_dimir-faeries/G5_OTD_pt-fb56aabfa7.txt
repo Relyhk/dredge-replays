@@ -1,0 +1,120 @@
+G5 | vs [13.0%] Dimir Faeries | 2026-12-18 | OTD | W
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Circle of the Land Druid, Holdout Settlement, Winding Way, Generous Ent, Lotleth Giant, Forest
+--Opp--
+O.Mull?: 0
+O.Hand: Augur of Bolas, Lórien Revealed, Faerie Seer, Extract a Confession, Counterspell, 2x Island
+SEED_H: Lotleth Giant|Molten Gatekeeper|Satyr Wayfinder|Survivors' Encampment|Satyr Wayfinder|Dread Return|Khalni Garden|Scrapwork Mutt|Winding Way|Forest|Scrapwork Mutt|Satyr Wayfinder|Town Greeter|Malevolent Rumble|Survivors' Encampment|Generous Ent|Generous Ent|Molten Gatekeeper|Haunted Mire|Lotleth Giant|Stinkweed Imp|Satyr Wayfinder|Town Greeter|Town Greeter|Forest|Dread Return|Circle of the Land Druid|Circle of the Land Druid|Molten Gatekeeper|Forest|Khalni Garden|Malevolent Rumble|Holdout Settlement|Generous Ent|Dread Return|Dread Return|Khalni Garden|Stinkweed Imp|Stinkweed Imp|Survivors' Encampment|Stinkweed Imp|Gnaw to the Bone|Wooded Ridgeline|Scrapwork Mutt|Khalni Garden|Malevolent Rumble|Town Greeter|Scrapwork Mutt|Malevolent Rumble|Molten Gatekeeper|Holdout Settlement|Forest|Lotleth Giant
+SEED_O: Snuff Out|Contaminated Aquifer|Dispel|Island|Snuff Out|Mukotai Ambusher|Lórien Revealed|Dispel|Cast Down|Augur of Bolas|Lórien Revealed|Plunder the Trollshaws|Spellstutter Sprite|Island|Brainstorm|Counterspell|Thorn of the Black Rose|Cast Down|Island|Brainstorm|Swamp|Contaminated Landscape|Baleful Strix|Snuff Out|Ninja of the Deep Hours|Counterspell|Island|Baleful Strix|Snuff Out|Contaminated Aquifer|Spellstutter Sprite|Faerie Seer|Island|Faerie Seer|Baleful Strix|Plunder the Trollshaws|Brainstorm|Bojuka Bog|Bojuka Bog|Island|Ninja of the Deep Hours|Contaminated Aquifer|Contaminated Aquifer|Augur of Bolas|Lórien Revealed|Spellstutter Sprite|Arms of Hadar|Thorn of the Black Rose|Cast Down|Counterspell|Island|Baleful Strix|Island
+--Opp--
+uk:
+dr:
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, Contaminated Aquifer to top of library
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Lotleth Giant
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1:
+co: Faerie Seer attacks (HL-1)
+m2: Island, Augur of Bolas // Augur of Bolas resolves // Augur of Bolas ETB resolves, Snuff Out to hand, Island to bottom of library, Dispel to bottom of library, reveal Snuff Out
+et:
+[Life H 19 / O 20]
+--T2--
+uk: Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Holdout Settlement, Town Greeter, Stinkweed Imp ★, Satyr Wayfinder picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Snuff Out
+m1: Contaminated Aquifer [tapped]
+co: Faerie Seer attacks, Augur of Bolas attacks (HL-2)
+m2:
+et:
+[Life H 17 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Dread Return ★, Circle of the Land Druid, Molten Gatekeeper ★, Satyr Wayfinder)
+dr: (dredge), Wooded Ridgeline [tapped]
+m1: Circle of the Land Druid, reveal Holdout Settlement // Circle of the Land Druid resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble, Town Greeter
+co: Satyr Wayfinder attacks (OL-1)
+m2:
+et: // opp: Cycle Lórien Revealed, search, Island to hand, shuffle library
+[Life H 17 / O 19]
+--Opp--
+uk:
+dr: Brainstorm
+m1: Island
+co: Faerie Seer attacks, Augur of Bolas attacks (HL-2)
+m2:
+et:
+[Life H 15 / O 19]
+--T4--
+uk:
+dr: Generous Ent
+m1: Holdout Settlement, Stinkweed Imp // Stinkweed Imp resolves
+co:
+m2:
+et:
+[Life H 15 / O 19]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library
+[Life H 15 / O 19]
+--T5--
+uk:
+dr: Winding Way
+m1: Haunted Mire [tapped]
+co:
+m2:
+et: // opp: Snuff Out @ Satyr Wayfinder // hero: Satyr Wayfinder dies // Snuff Out @ Satyr Wayfinder resolves
+[Life H 15 / O 19]
+--Opp--
+uk:
+dr: Dispel
+m1:
+co:
+m2:
+et: // hero: Gnaw to the Bone // opp: Dispel // Dispel resolves, [Gnaw to the Bone countered]
+[Life H 15 / O 19]
+--T6--
+uk:
+dr: Survivors' Encampment
+m1: Winding Way // opp: Counterspell // Counterspell resolves, [Winding Way countered] // hero: Winding Way, Scrapwork Mutt to hand, Molten Gatekeeper to hand, Circle of the Land Druid to hand, Stinkweed Imp to hand, Survivors' Encampment, Circle of the Land Druid // Winding Way resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Dread Return ★, Molten Gatekeeper ★, Scrapwork Mutt ★, Khalni Garden, Sac Circle of the Land Druid, Sac Stinkweed Imp, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Circle of the Land Druid, Stinkweed Imp, Circle of the Land Druid) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Stinkweed Imp, Circle of the Land Druid) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 14 damage (14 creatures in GY)
+co:
+m2:
+et:
+[Life H 15 / O 5]
+--Opp--
+uk:
+dr: Dispel
+m1: Extract a Confession // Extract a Confession resolves // hero: Sac Lotleth Giant
+co: Faerie Seer attacks, Augur of Bolas attacks (HL-2)
+m2: Brainstorm, draw Brainstorm, draw Island, draw Thorn of the Black Rose, Snuff Out to top of library, Brainstorm to top of library, Thorn of the Black Rose, Island // Thorn of the Black Rose ETB resolves, takes Monarch // Brainstorm resolves, Monarch draw Brainstorm
+et:
+[Life H 13 / O 5]
+--T7--
+uk:
+dr: Stinkweed Imp
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves, Khalni Garden [tapped]
+
+End: Opp concedes T7.
+==================
