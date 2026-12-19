@@ -1,0 +1,97 @@
+G1 | vs L3-M2 | 2026-12-18 | OTP | W
+--0--
+Mull?: 0
+Hand: Survivors' Encampment, Survivors' Encampment, Forest, Scrapwork Mutt, Generous Ent, Malevolent Rumble, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Winding Way, Holdout Settlement, Dread Return, Malevolent Rumble, Forest)
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 18]
+--T3--
+uk: 
+dr: (unknown)
+m1: 
+co: Scrapwork Mutt attacks
+m2: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered], Haunted Mire
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Landscape
+[Life H 20 / O 16]
+--T4--
+uk: 
+dr: (unknown)
+m1: 
+co: Scrapwork Mutt attacks
+m2: Survivors' Encampment, // opp: Contaminated Landscape dies, Stinkweed Imp, // opp: Activate Contaminated Landscape
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix
+[Life H 20 / O 16]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Stinkweed Imp attacks, Scrapwork Mutt attacks, Block Scrapwork Mutt with Baleful Strix, // opp: Baleful Strix dies, Scrapwork Mutt dies
+m2: Stinkweed Imp, Survivors' Encampment
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed, Island
+[Life H 20 / O 13]
+--T6--
+uk: 
+dr: (unknown)
+m1: 
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: Holdout Settlement, Generous Ent, // opp: Cast Down, Generous Ent creates a Food token
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 13]
+--T7--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: Scrapwork Mutt, // opp: Spellstutter Sprite, // opp: Spellstutter Sprite, [Scrapwork Mutt countered]
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed, Island, Thorn of the Black Rose, // hero: Activate Food Token, // hero: Food token dies
+[Life H 23 / O 11]
+--T8--
+uk: 
+dr: (unknown)
+m1: Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Circle of the Land Druid, Satyr Wayfinder, Lotleth Giant
+[Life H 23 / O 11]
+End: Opp concedes T8.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T2, Opp turn after T2, Opp turn after T3, Opp turn after T5, Opp turn after T7). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (5 still unknown)
+==================

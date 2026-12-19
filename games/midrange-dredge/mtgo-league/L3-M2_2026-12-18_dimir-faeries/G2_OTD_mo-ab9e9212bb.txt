@@ -1,0 +1,75 @@
+G2 | vs L3-M2 | 2026-12-18 | OTD | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Satyr Wayfinder, Haunted Mire, Generous Ent, Town Greeter, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Baleful Strix
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix
+co: Baleful Strix attacks, // hero: Cycle Generous Ent
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Forest, Stinkweed Imp
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cast Down, Bojuka Bog, // hero: Stinkweed Imp is exiled
+co: Baleful Strix attacks, Baleful Strix attacks
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Winding Way
+m1: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed, Faerie Seer, Island, Augur of Bolas
+[Life H 17 / O 20]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: Town Greeter, Town Greeter mills 4: Lotleth Giant, Molten Gatekeeper, Satyr Wayfinder, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Town Greeter, Town Greeter mills 4: Generous Ent, Lotleth Giant, Forest, Masked Vandal, Town Greeter picks Forest, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Thorn of the Black Rose
+[Life H 17 / O 20]
+--T6--
+uk: 
+dr: (unknown)
+m1: Winding Way, // opp: Baleful Strix dies, // opp: Baleful Strix dies, // opp: Faerie Seer dies, Winding Way picks creature for Winding Way, Winding Way reveals Scrapwork Mutt, Satyr Wayfinder, Generous Ent, Fang Dragon, Forktail Sweep
+co: Stinkweed Imp attacks
+[Life H 17 / O 20]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, Opp turn after T2, T3, T4). Sideboard: 3x Circle of the Land Druid, 2x Mesmeric Fiend, 2x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 1x Scrapwork Mutt, 1x Faerie Macabre, 1x Lotleth Giant. Draw counts differ between the logs, so turn-start draws were read from the snapshots (4 still unknown)
+==================
