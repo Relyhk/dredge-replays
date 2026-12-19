@@ -171,3 +171,7 @@ button { font: inherit; color: inherit; }
 #cs-bar button { min-width: 44px; min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); font-size: 18px; cursor: pointer; }
 #cs-bar button:disabled { opacity: .35; }
 #cs-bar .rv-x { border: 0; background: none; min-width: 36px; }
+.cs-origins { margin-top: 10px; }
+.cs-origins .filter-row { flex-wrap: wrap; margin-top: 6px; }
+.cs-origins small { opacity: .75; }
+.cs-o { color: var(--gold); }
