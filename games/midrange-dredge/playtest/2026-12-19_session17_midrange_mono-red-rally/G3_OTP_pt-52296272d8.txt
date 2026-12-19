@@ -1,0 +1,97 @@
+G3 | vs [06.1%] Mono Red Rally | 2026-12-19 | OTP | W
+--0--
+Mull?: 0
+Hand: Generous Ent, Gnaw to the Bone, Scrapwork Mutt, Dread Return, Malevolent Rumble, Survivors' Encampment, Khalni Garden
+--Opp--
+O.Mull?: 2
+O.Hand: Lightning Bolt, Great Furnace, 3x Mountain, Voldaren Epicure, Clockwork Percussionist
+SEED_H: Forest|Molten Gatekeeper|Generous Ent|Circle of the Land Druid|Lotleth Giant|Winding Way|Wooded Ridgeline|Scrapwork Mutt|Malevolent Rumble|Lotleth Giant|Satyr Wayfinder|Holdout Settlement|Dread Return|Khalni Garden|Lotleth Giant|Circle of the Land Druid|Khalni Garden|Forest|Scrapwork Mutt|Scrapwork Mutt|Holdout Settlement|Circle of the Land Druid|Stinkweed Imp|Molten Gatekeeper|Holdout Settlement|Satyr Wayfinder|Satyr Wayfinder|Dread Return|Forest|Stinkweed Imp|Molten Gatekeeper|Satyr Wayfinder|Stinkweed Imp|Generous Ent|Winding Way|Forest|Forest|Stinkweed Imp|Town Greeter|Haunted Mire|Khalni Garden|Generous Ent|Molten Gatekeeper|Town Greeter|Survivors' Encampment|Lotleth Giant|Dread Return|Town Greeter|Gnaw to the Bone|Town Greeter|Malevolent Rumble|Malevolent Rumble|Survivors' Encampment
+SEED_O: Goblin Bushwhacker|Goblin Bushwhacker|Clockwork Percussionist|Mountain|Mountain|Experimental Synthesizer|Rally at the Hornburg|Experimental Synthesizer|Chain Lightning|Rally at the Hornburg|Lightning Bolt|Experimental Synthesizer|Wrenn's Resolve|Lightning Bolt|Rally at the Hornburg|Galvanic Blast|Goblin Tomb Raider|Mountain|Goblin Tomb Raider|Chain Lightning|Mountain|Mountain|Mountain|Rally at the Hornburg|Wrenn's Resolve|Goblin Bushwhacker|Mountain|Great Furnace|Voldaren Epicure|Goblin Tomb Raider|Burning-Tree Emissary|Burning-Tree Emissary|End the Festivities|Lightning Bolt|Wrenn's Resolve|Galvanic Blast|Burning-Tree Emissary|Burning-Tree Emissary|Goblin Bushwhacker|Wrenn's Resolve|Mountain|Mountain|Clockwork Percussionist|Great Furnace|Galvanic Blast|Mountain|Great Furnace|Goblin Tomb Raider|Galvanic Blast|Voldaren Epicure|Voldaren Epicure|Mountain|Clockwork Percussionist
+--T1--
+uk:
+dr:
+m1: Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Circle of the Land Druid
+m1: Forest, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Stinkweed Imp ★, Khalni Garden, Scrapwork Mutt ★, Molten Gatekeeper ★
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Mountain, Clockwork Percussionist
+co: Clockwork Percussionist attacks // hero: Block Clockwork Percussionist with Circle of the Land Druid // opp: Clockwork Percussionist dies // hero: Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // opp: Clockwork Percussionist to exile, cast Clockwork Percussionist from exile // cast Clockwork Percussionist from exile resolves
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Malevolent Rumble, Malevolent Rumble, Circle of the Land Druid, Satyr Wayfinder)
+dr: (dredge)
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return ★, Molten Gatekeeper ★, Scrapwork Mutt ★, Generous Ent, Gnaw to the Bone ★), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Great Furnace, Lightning Bolt @ Scrapwork Mutt // hero: Scrapwork Mutt dies // Lightning Bolt @ Scrapwork Mutt resolves // opp: Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Voldaren Epicure attacks, Clockwork Percussionist attacks, Goblin Bushwhacker attacks (HL-6)
+m2:
+et:
+[Life H 13 / O 20]
+--T4--
+uk:
+dr: Stinkweed Imp
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Town Greeter, Lotleth Giant, Town Greeter, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment
+co:
+m2:
+et:
+[Life H 13 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Sac Blood, discard Mountain, draw Experimental Synthesizer, Experimental Synthesizer // Experimental Synthesizer ETB resolves, Rally at the Hornburg to exile, Mountain, cast Rally at the Hornburg from exile // cast Rally at the Hornburg from exile resolves, 2x Human Soldier
+co: Voldaren Epicure attacks, Clockwork Percussionist attacks, Goblin Bushwhacker attacks, Human Soldier attacks, Human Soldier attacks // hero: Block Clockwork Percussionist with Eldrazi Spawn Token, Sac Eldrazi Spawn Token, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 28 life (14 creatures in GY)
+m2:
+et:
+[Life H 41 / O 20]
+--T5--
+uk:
+dr: Generous Ent
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Dread Return ★, Scrapwork Mutt ★, Circle of the Land Druid, Satyr Wayfinder), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Molten Gatekeeper ★, Malevolent Rumble, Lotleth Giant, Town Greeter), Sac Plant Token, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant Token, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant Token, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 19 damage (19 creatures in GY), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 41 / O 1]
+--Opp--
+uk:
+dr: Experimental Synthesizer
+m1: Experimental Synthesizer // Experimental Synthesizer ETB resolves, Chain Lightning to exile, cast Chain Lightning from exile @ Hero // cast Chain Lightning from exile @ Hero resolves (HL-3), Mountain
+co:
+m2:
+et:
+[Life H 38 / O 1]
+--T6--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves
+
+End: Opp concedes T6.
+==================
+
