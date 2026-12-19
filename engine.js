@@ -238,7 +238,7 @@
           /^takes /i.test(a) || /library empty/i.test(a) || /chose not to mill/i.test(a) || / enchants /i.test(a) ||
           /^.+: gain \d+ life/i.test(a) || /^(Mulligan|Keep)/i.test(a)) return { kind: 'skip' };
 
-      if ((m = a.match(/^(.+?) exiled \(unearth/i)) || (m = a.match(/^(.+?) is exiled$/i))) {
+      if ((m = a.match(/^(.+?) exiled \(unearth/i)) || (m = a.match(/^(.+?) (?:is exiled|to exile)$/i))) {
         const n = m[1].trim();
         if (st._ueExiled === n) { st._ueExiled = null; return { kind: 'ok' }; } // already exiled when it left play
         let f = null;
@@ -256,7 +256,7 @@
         if (!f) toGy(me, n);
         return { kind: 'ok' };
       }
-      if ((m = a.match(/^(.+?) (dies|leaves the battlefield|is destroyed|is put into (?:the |a )?graveyard)$/i))) {
+      if ((m = a.match(/^(.+?) (dies|leaves the battlefield|is destroyed|is put into (?:the |a )?graveyard|to graveyard|to another zone)$/i))) {
         leaveBf(m[1].trim(), false);
         return { kind: 'ok' };
       }
@@ -341,6 +341,7 @@
         libOut(me, milled.length, milled); return { kind: 'ok', milled };
       }
       if ((m = a.match(/^Cycle (.+?)$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
+      if (/ picks (?:non)?creature for /i.test(a)) return { kind: 'skip' }; // Winding Way mode choice, not a card
       if ((m = a.match(/^.+? picks (.+?)$/i))) { const n = clean(m[1]); const s = sideWith('gy', n) || me; rm(s.gy, n); handAdd(s, n); return { kind: 'ok' }; }
       if ((m = a.match(/^Unearth (.+?)(?:\s*\(.*\))?$/i))) {
         const n = m[1].trim(); const s = sideWith('gy', n) || me; fromGy(s, n); s.bf.push(card(n, { unearthed: true, zone: 'creature' })); return { kind: 'ok' };
@@ -435,7 +436,7 @@
           // show who really acted when an MTGO "// opp:" run carried on into our own actions
           const ch = { hero: before.hero !== JSON.stringify(zonesOf(st.hero)), opp: before.opp !== JSON.stringify(zonesOf(st.opp)) };
           const other = ev.actor === 'hero' ? 'opp' : 'hero';
-          if (ch[other] && !ch[ev.actor] && !/dies$|leaves the battlefield$|countered\]$/i.test(ev.text)) ev.actor = other;
+          if (ch[other] && !ch[ev.actor] && !/dies$|leaves the battlefield$|to graveyard$|to exile$|to another zone$|countered\]$/i.test(ev.text)) ev.actor = other;
           if (r.kind === 'skip' && /^(search|shuffle( library)?|\(dredge\))$/i.test(ev.text)) continue;
           if (r.kind === 'unknown') unknown.push(ev.text);
           push({ kind: r.kind === 'note' ? 'note' : 'action', sec: si, who: sec.who, phase: ev.phase, actor: ev.actor,

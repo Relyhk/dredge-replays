@@ -29,7 +29,7 @@ m1: Wooded Ridgeline
 uk: 
 dr: 
 m1: Baleful Strix
-co: Baleful Strix attacks, // hero: Cycle Generous Ent
+co: Baleful Strix attacks, // hero: Cycle Generous Ent //
 [Life H 19 / O 20]
 --T3--
 uk: 
@@ -39,7 +39,7 @@ m1: Forest, Stinkweed Imp
 --Opp--
 uk: 
 dr: 
-m1: Cast Down, Bojuka Bog, // hero: Stinkweed Imp is exiled
+m1: Cast Down, Bojuka Bog, // hero: Stinkweed Imp to exile //
 co: Baleful Strix attacks, Baleful Strix attacks
 [Life H 19 / O 20]
 --T4--
@@ -65,7 +65,7 @@ m1: Thorn of the Black Rose
 --T6--
 uk: 
 dr: (unknown)
-m1: Winding Way, // opp: Baleful Strix dies, // opp: Baleful Strix dies, // opp: Faerie Seer dies, Winding Way picks creature for Winding Way, Winding Way reveals Scrapwork Mutt, Satyr Wayfinder, Generous Ent, Fang Dragon, Forktail Sweep
+m1: Winding Way, Winding Way picks creature for Winding Way, Winding Way reveals Scrapwork Mutt, Satyr Wayfinder, Generous Ent, Fang Dragon, Forktail Sweep, // opp: Baleful Strix to graveyard, Baleful Strix to graveyard, Faerie Seer to graveyard //
 co: Stinkweed Imp attacks
 [Life H 17 / O 20]
 End: Opp concedes T6.

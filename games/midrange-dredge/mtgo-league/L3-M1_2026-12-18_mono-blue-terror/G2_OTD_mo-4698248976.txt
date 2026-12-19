@@ -36,7 +36,7 @@ co: Delver of Secrets attacks
 --T3--
 uk: 
 dr: Stinkweed Imp
-m1: Forest, Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered]
+m1: Forest, Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered] //
 [Life H 18 / O 20]
 --Opp--
 uk: 
@@ -52,7 +52,7 @@ m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Khalni Gard
 --Opp--
 uk: 
 dr: 
-m1: Island, // hero: Stinkweed Imp leaves the battlefield, Deem Inferior
+m1: Island, Deem Inferior, // hero: Stinkweed Imp to another zone //
 co: Delver of Secrets attacks
 [Life H 16 / O 20]
 --T5--

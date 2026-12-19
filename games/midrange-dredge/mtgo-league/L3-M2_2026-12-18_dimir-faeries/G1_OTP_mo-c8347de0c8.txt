@@ -30,7 +30,7 @@ uk:
 dr: (unknown)
 m1: 
 co: Scrapwork Mutt attacks
-m2: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered], Haunted Mire
+m2: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered] //, Haunted Mire
 [Life H 20 / O 18]
 --Opp--
 uk: 
@@ -42,7 +42,7 @@ uk:
 dr: (unknown)
 m1: 
 co: Scrapwork Mutt attacks
-m2: Survivors' Encampment, // opp: Contaminated Landscape dies, Stinkweed Imp, // opp: Activate Contaminated Landscape
+m2: Survivors' Encampment, Stinkweed Imp, // opp: Contaminated Landscape to graveyard, Activate Contaminated Landscape //
 [Life H 20 / O 16]
 --Opp--
 uk: 
@@ -53,7 +53,7 @@ m1: Baleful Strix
 uk: 
 dr: Stinkweed Imp
 m1: 
-co: Stinkweed Imp attacks, Scrapwork Mutt attacks, Block Scrapwork Mutt with Baleful Strix, // opp: Baleful Strix dies, Scrapwork Mutt dies
+co: Stinkweed Imp attacks, Scrapwork Mutt attacks, Block Scrapwork Mutt with Baleful Strix, // opp: Baleful Strix to graveyard //, Scrapwork Mutt to graveyard
 m2: Stinkweed Imp, Survivors' Encampment
 [Life H 20 / O 15]
 --Opp--
@@ -66,7 +66,7 @@ uk:
 dr: (unknown)
 m1: 
 co: Stinkweed Imp attacks, Stinkweed Imp attacks
-m2: Holdout Settlement, Generous Ent, // opp: Cast Down, Generous Ent creates a Food token
+m2: Holdout Settlement, Generous Ent, // opp: Cast Down //, Generous Ent creates a Food token
 [Life H 20 / O 13]
 --Opp--
 uk: 
@@ -78,12 +78,12 @@ uk:
 dr: Scrapwork Mutt
 m1: 
 co: Stinkweed Imp attacks, Stinkweed Imp attacks
-m2: Scrapwork Mutt, // opp: Spellstutter Sprite, // opp: Spellstutter Sprite, [Scrapwork Mutt countered]
+m2: Scrapwork Mutt, // opp: Spellstutter Sprite, Spellstutter Sprite, [Scrapwork Mutt countered] //
 [Life H 20 / O 11]
 --Opp--
 uk: 
 dr: 
-m1: Cycle Lórien Revealed, Island, Thorn of the Black Rose, // hero: Activate Food Token, // hero: Food token dies
+m1: Cycle Lórien Revealed, Island, Thorn of the Black Rose, // hero: Activate Food Token, Food token to graveyard //
 [Life H 23 / O 11]
 --T8--
 uk: 
