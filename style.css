@@ -150,3 +150,24 @@ button { font: inherit; color: inherit; }
 .rv-pending-h { margin-top: 12px; font-size: 12px; font-weight: 700; color: var(--gold); }
 .rv-pending { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
 .rv-pending a { color: var(--gold); }
+/* card search */
+#cs-lib { padding: 0 12px; }
+.cs-card { margin: 8px 0; padding: 10px 12px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); }
+.cs-row { display: flex; gap: 8px; margin-top: 8px; }
+.cs-row input { flex: 1; min-width: 0; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); font-size: 16px; }
+.cs-row button { padding: 10px 14px; min-height: 44px; border-radius: 10px; border: 1px solid var(--gold); background: var(--gold); color: #111; font-weight: 700; cursor: pointer; }
+.cs-sides { margin-top: 8px; align-items: center; flex-wrap: wrap; }
+.cs-first { font-size: 13px; color: var(--dim); display: flex; align-items: center; gap: 6px; }
+.cs-sum { margin-top: 10px; font-size: 14px; }
+.cs-list { margin-top: 8px; max-height: 55vh; overflow: auto; }
+.cs-game { padding: 8px 0; border-top: 1px solid var(--line); font-size: 13px; }
+.cs-game .r { font-weight: 700; }
+.cs-m { display: block; margin-top: 4px; padding: 6px 8px; border-radius: 8px; background: var(--panel2); color: var(--text); text-decoration: none; font-size: 13px; }
+.cs-m .a, #cs-bar .a { font-size: 11px; font-weight: 700; margin-right: 4px; }
+.cs-m .a.hero { color: var(--hero); } .cs-m .a.opp { color: var(--opp); }
+#cs-bar { display: flex; align-items: center; gap: 8px; padding: 6px 10px; background: var(--panel); border-bottom: 1px solid var(--gold); font-size: 13px; }
+#cs-bar.hidden { display: none; }
+#cs-bar .cs-bar-t { flex: 1; text-align: center; }
+#cs-bar button { min-width: 44px; min-height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); font-size: 18px; cursor: pointer; }
+#cs-bar button:disabled { opacity: .35; }
+#cs-bar .rv-x { border: 0; background: none; min-width: 36px; }

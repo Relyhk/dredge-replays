@@ -1,9 +1,1 @@
-[
-  {
-    "id": "ww-vs-gatekeeper",
-    "label": "Winding Way or Molten Gatekeeper?",
-    "prompt": "You just saw one of these. Which would you rather have had here?",
-    "cards": ["Winding Way", "Molten Gatekeeper"],
-    "options": ["Winding Way", "Molten Gatekeeper", "No difference"]
-  }
-]
+[]
