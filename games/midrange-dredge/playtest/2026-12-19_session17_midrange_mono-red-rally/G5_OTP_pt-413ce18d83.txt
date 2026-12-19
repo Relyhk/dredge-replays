@@ -1,0 +1,80 @@
+G5 | vs [06.1%] Mono Red Rally | 2026-12-19 | OTP | W
+--0--
+Mull?: 1
+Hand: Forest, Generous Ent, Wooded Ridgeline, Scrapwork Mutt, 2x Satyr Wayfinder, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: Goblin Bushwhacker, 3x Mountain, Wrenn's Resolve, Goblin Tomb Raider, Great Furnace
+SEED_H: Gnaw to the Bone|Winding Way|Dread Return|Molten Gatekeeper|Survivors' Encampment|Forest|Khalni Garden|Survivors' Encampment|Dread Return|Stinkweed Imp|Molten Gatekeeper|Scrapwork Mutt|Stinkweed Imp|Lotleth Giant|Malevolent Rumble|Circle of the Land Druid|Town Greeter|Forest|Winding Way|Khalni Garden|Scrapwork Mutt|Stinkweed Imp|Town Greeter|Dread Return|Dread Return|Khalni Garden|Generous Ent|Malevolent Rumble|Malevolent Rumble|Gnaw to the Bone|Haunted Mire|Forest|Lotleth Giant|Town Greeter|Holdout Settlement|Satyr Wayfinder|Lotleth Giant|Holdout Settlement|Generous Ent|Stinkweed Imp|Circle of the Land Druid|Generous Ent|Circle of the Land Druid|Scrapwork Mutt|Lotleth Giant|Satyr Wayfinder|Molten Gatekeeper|Town Greeter|Holdout Settlement|Khalni Garden|Survivors' Encampment|Malevolent Rumble|Forest
+SEED_O: Clockwork Percussionist|Rally at the Hornburg|Burning-Tree Emissary|Rally at the Hornburg|Wrenn's Resolve|Mountain|Mountain|Mountain|Burning-Tree Emissary|Experimental Synthesizer|Mountain|Burning-Tree Emissary|Great Furnace|Mountain|Goblin Bushwhacker|Mountain|Lightning Bolt|Galvanic Blast|Wrenn's Resolve|Chain Lightning|End the Festivities|Lightning Bolt|Clockwork Percussionist|Galvanic Blast|Goblin Tomb Raider|Rally at the Hornburg|Voldaren Epicure|Mountain|Galvanic Blast|Lightning Bolt|Rally at the Hornburg|Mountain|Mountain|Goblin Tomb Raider|Voldaren Epicure|Great Furnace|Wrenn's Resolve|Great Furnace|Clockwork Percussionist|Experimental Synthesizer|Experimental Synthesizer|Goblin Bushwhacker|Clockwork Percussionist|Voldaren Epicure|Chain Lightning|Galvanic Blast|Mountain|Goblin Tomb Raider|Mountain|Lightning Bolt|Voldaren Epicure|Goblin Bushwhacker|Burning-Tree Emissary
+--T1--
+uk:
+dr:
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Clockwork Percussionist
+m1: Great Furnace, Goblin Tomb Raider
+co: Goblin Tomb Raider attacks (HL-2)
+m2:
+et:
+[Life H 18 / O 20]
+--T2--
+uk:
+dr: Gnaw to the Bone
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Winding Way, Dread Return ★, Molten Gatekeeper ★, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Rally at the Hornburg
+m1: Mountain, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Goblin Tomb Raider attacks, Human Soldier attacks, Human Soldier attacks // hero: Block Human Soldier with Satyr Wayfinder, Satyr Wayfinder dies // opp: Human Soldier dies
+m2:
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Forest
+m1: Survivors' Encampment, Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Burning-Tree Emissary
+m1: Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Wrenn's Resolve // Wrenn's Resolve resolves, Rally at the Hornburg to exile, Wrenn's Resolve to exile, Mountain, Clockwork Percussionist
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--T4--
+uk:
+dr: Khalni Garden
+m1: Satyr Wayfinder // Molten Gatekeeper deals 1 damage resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Survivors' Encampment, Dread Return ★, Stinkweed Imp ★, Molten Gatekeeper ★, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment, Scrapwork Mutt // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Forest, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Stinkweed Imp ★, Lotleth Giant, Malevolent Rumble, Circle of the Land Druid)
+co:
+m2:
+et:
+[Life H 18 / O 18]
+--Opp--
+uk:
+dr: Mountain
+m1: cast Wrenn's Resolve from exile // cast Wrenn's Resolve from exile resolves, Mountain to exile, Mountain to exile, Mountain returns to battlefield from exile, cast Rally at the Hornburg from exile // cast Rally at the Hornburg from exile resolves, 2x Human Soldier
+co:
+m2:
+et:
+[Life H 18 / O 18]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Town Greeter, Forest, Winding Way, Khalni Garden, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves, Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp ★, Town Greeter, Dread Return ★, Dread Return ★, Khalni Garden), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Molten Gatekeeper triggered, Molten Gatekeeper triggered, Molten Gatekeeper triggered // Molten Gatekeeper triggered resolves (OL-1) // Molten Gatekeeper triggered resolves (OL-1) // Molten Gatekeeper triggered resolves (OL-1), Sac Satyr Wayfinder, Sac Scrapwork Mutt, Sac Plant Token, flashback Dread Return (sacrificed Satyr Wayfinder, Scrapwork Mutt, Plant Token) @ Lotleth Giant // flashback Dread Return (sacrificed Satyr Wayfinder, Scrapwork Mutt, Plant Token) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY)
+
+End: Opp concedes T5.
+==================

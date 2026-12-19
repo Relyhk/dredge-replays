@@ -1,0 +1,84 @@
+G4 | vs [06.1%] Mono Red Rally | 2026-12-19 | OTP | W
+--0--
+Mull?: 2
+Hand: Khalni Garden, 2x Survivors' Encampment, 2x Malevolent Rumble, Town Greeter, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: Clockwork Percussionist, 3x Mountain, Experimental Synthesizer, Rally at the Hornburg, Voldaren Epicure
+SEED_H: Forest|Lotleth Giant|Satyr Wayfinder|Lotleth Giant|Dread Return|Generous Ent|Lotleth Giant|Scrapwork Mutt|Khalni Garden|Holdout Settlement|Satyr Wayfinder|Forest|Forest|Molten Gatekeeper|Circle of the Land Druid|Dread Return|Khalni Garden|Circle of the Land Druid|Lotleth Giant|Holdout Settlement|Generous Ent|Circle of the Land Druid|Scrapwork Mutt|Scrapwork Mutt|Town Greeter|Forest|Winding Way|Town Greeter|Haunted Mire|Generous Ent|Satyr Wayfinder|Stinkweed Imp|Stinkweed Imp|Khalni Garden|Gnaw to the Bone|Wooded Ridgeline|Dread Return|Stinkweed Imp|Stinkweed Imp|Forest|Satyr Wayfinder|Holdout Settlement|Molten Gatekeeper|Survivors' Encampment|Town Greeter|Molten Gatekeeper|Gnaw to the Bone|Malevolent Rumble|Malevolent Rumble|Winding Way|Molten Gatekeeper|Dread Return|Generous Ent
+SEED_O: Burning-Tree Emissary|Mountain|Burning-Tree Emissary|Wrenn's Resolve|Goblin Tomb Raider|Mountain|Goblin Bushwhacker|Goblin Bushwhacker|Mountain|Lightning Bolt|Voldaren Epicure|Rally at the Hornburg|Rally at the Hornburg|Experimental Synthesizer|Mountain|Wrenn's Resolve|Galvanic Blast|Wrenn's Resolve|Wrenn's Resolve|Galvanic Blast|Voldaren Epicure|Great Furnace|Mountain|Mountain|Great Furnace|Clockwork Percussionist|Goblin Tomb Raider|Chain Lightning|Mountain|Mountain|Lightning Bolt|Lightning Bolt|Goblin Bushwhacker|Goblin Tomb Raider|Clockwork Percussionist|Clockwork Percussionist|Goblin Tomb Raider|Galvanic Blast|Experimental Synthesizer|Great Furnace|Chain Lightning|Mountain|Mountain|Galvanic Blast|Voldaren Epicure|Lightning Bolt|Great Furnace|Burning-Tree Emissary|Rally at the Hornburg|Burning-Tree Emissary|End the Festivities|Goblin Bushwhacker|Mountain
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Burning-Tree Emissary
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Forest
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Lotleth Giant, Satyr Wayfinder, Lotleth Giant, Dread Return ★
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Voldaren Epicure attacks, Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks // hero: Block Voldaren Epicure with Town Greeter, Town Greeter dies // opp: Voldaren Epicure dies (HL-4)
+m2:
+et:
+[Life H 15 / O 20]
+--T3--
+uk:
+dr: Generous Ent
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Lotleth Giant, Scrapwork Mutt ★, Khalni Garden, Holdout Settlement, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Sac Eldrazi Spawn Token, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Scrapwork Mutt // Hero draws 1 (Satyr Wayfinder)
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Burning-Tree Emissary
+m1: Mountain, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Experimental Synthesizer // Experimental Synthesizer ETB resolves, Wrenn's Resolve to exile, cast Wrenn's Resolve from exile // cast Wrenn's Resolve from exile resolves, Goblin Tomb Raider to exile, Mountain to exile
+co: Human Soldier attacks, Human Soldier attacks (HL-2)
+m2:
+et:
+[Life H 13 / O 20]
+--T4--
+uk:
+dr: Forest
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Molten Gatekeeper ★, Circle of the Land Druid, Dread Return ★, Satyr Wayfinder picks Forest, Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Khalni Garden, Circle of the Land Druid, Lotleth Giant, Holdout Settlement, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 13 / O 20]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Mountain returns to battlefield from exile, cast Goblin Tomb Raider from exile // cast Goblin Tomb Raider from exile resolves, Clockwork Percussionist, Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks, Burning-Tree Emissary attacks, Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Goblin Bushwhacker attacks // hero: Block Burning-Tree Emissary with Eldrazi Spawn Token, Block Burning-Tree Emissary with Scrapwork Mutt, Sac Eldrazi Spawn Token, Cycle Generous Ent, search, Forest to hand, shuffle library, Scrapwork Mutt dies // opp: Burning-Tree Emissary dies (HL-11)
+m2:
+et:
+[Life H 2 / O 20]
+--T5--
+uk:
+dr: Town Greeter
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves
+co: Satyr Wayfinder attacks, Molten Gatekeeper attacks (OL-3)
+m2: Circle of the Land Druid // Molten Gatekeeper deals 1 damage resolves // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Malevolent Rumble, Stinkweed Imp ★, Dread Return ★, Generous Ent, Sac Satyr Wayfinder, Sac Plant Token, Sac Circle of the Land Druid, flashback Dread Return (sacrificed Satyr Wayfinder, Plant Token, Circle of the Land Druid) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Satyr Wayfinder, Plant Token, Circle of the Land Druid) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Lotleth Giant, Sac Plant Token, flashback Dread Return (sacrificed Molten Gatekeeper, Lotleth Giant, Plant Token) @ Lotleth Giant // flashback Dread Return (sacrificed Molten Gatekeeper, Lotleth Giant, Plant Token) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY) [Lesson learned - quick reanimation vs them is much worse than having blockers. We die if we reanimate Ent on turn 4.]
+
+End: Opp concedes T5.
+Notes: [Logged by Claude: log ended without a result or End line; attack 3, Gatekeeper pings 2 and two Giant triggers of 13 exceed the opponent's 20, so recorded as W T5.]
+==================
+
