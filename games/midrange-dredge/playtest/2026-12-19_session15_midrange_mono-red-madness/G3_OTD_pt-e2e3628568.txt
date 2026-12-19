@@ -1,0 +1,64 @@
+G3 | vs [12.7%] Mono Red Madness | 2026-12-19 | OTD | L
+--0--
+Mull?: 2
+Hand: Forest, Town Greeter, 2x Stinkweed Imp, Dread Return, Generous Ent, Holdout Settlement
+--Opp--
+O.Mull?: 0
+O.Hand: 3x Mountain, Guttersnipe, Lightning Bolt, Melded Moxite, Fireblast
+SEED_H: Town Greeter|Lotleth Giant|Gnaw to the Bone|Khalni Garden|Forest|Satyr Wayfinder|Stinkweed Imp|Satyr Wayfinder|Generous Ent|Winding Way|Gnaw to the Bone|Forest|Molten Gatekeeper|Khalni Garden|Satyr Wayfinder|Lotleth Giant|Generous Ent|Molten Gatekeeper|Scrapwork Mutt|Wooded Ridgeline|Satyr Wayfinder|Forest|Khalni Garden|Town Greeter|Stinkweed Imp|Lotleth Giant|Molten Gatekeeper|Malevolent Rumble|Holdout Settlement|Survivors' Encampment|Scrapwork Mutt|Holdout Settlement|Generous Ent|Circle of the Land Druid|Winding Way|Malevolent Rumble|Haunted Mire|Dread Return|Circle of the Land Druid|Dread Return|Dread Return|Malevolent Rumble|Survivors' Encampment|Scrapwork Mutt|Malevolent Rumble|Town Greeter|Forest|Circle of the Land Druid|Khalni Garden|Survivors' Encampment|Scrapwork Mutt|Molten Gatekeeper|Lotleth Giant
+SEED_O: Faithless Looting|Grab the Prize|Fiery Temper|Highway Robbery|Lava Dart|Mountain|Mountain|Mountain|Fiery Temper|Guttersnipe|Mountain|Guttersnipe|Mountain|Lightning Bolt|Mountain|Grab the Prize|Highway Robbery|Mountain|Mountain|Highway Robbery|Mountain|Grab the Prize|Mountain|Voldaren Epicure|Mountain|Mountain|Mountain|Lava Dart|Fireblast|Mountain|Fiery Temper|Fiery Temper|Voldaren Epicure|Voldaren Epicure|Guttersnipe|Highway Robbery|Sneaky Snacker|Faithless Looting|Lava Dart|Fireblast|Mountain|Lightning Bolt|Sneaky Snacker|Sneaky Snacker|Lightning Bolt|Fireblast|Grab the Prize|Melded Moxite|Sneaky Snacker|Mountain|Faithless Looting|Lava Dart|Voldaren Epicure
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Town Greeter
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Faithless Looting
+m1: Mountain, Melded Moxite // Melded Moxite ETB resolves, discard Faithless Looting // Opp draws 2 (Grab the Prize, Fiery Temper)
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Wooded Ridgeline, Satyr Wayfinder, Molten Gatekeeper ★, Forest, Town Greeter picks Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Highway Robbery
+m1: Mountain, Guttersnipe
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Stinkweed Imp ★, Town Greeter, Circle of the Land Druid, Dread Return ★, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Lava Dart, Grab the Prize, Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Mountain, draw Mountain, Mountain, Lava Dart @ Hero // Guttersnipe deals 2 damage resolves // Lava Dart @ Hero resolves, flashback Lava Dart @ Hero, Sac Mountain, Fireblast @ Hero, Sac Mountain, Sac Mountain
+
+End: Hero concedes T4.
+==================
+

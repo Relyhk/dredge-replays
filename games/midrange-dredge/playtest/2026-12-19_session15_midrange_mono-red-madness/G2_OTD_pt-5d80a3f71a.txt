@@ -1,0 +1,83 @@
+G2 | vs [12.7%] Mono Red Madness | 2026-12-19 | OTD | L
+--0--
+Mull?: 0
+Hand: Malevolent Rumble, 2x Circle of the Land Druid, Scrapwork Mutt, Molten Gatekeeper, Survivors' Encampment, Forest
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Mountain, Highway Robbery, 2x Sneaky Snacker, 2x Lava Dart
+SEED_H: Dread Return|Malevolent Rumble|Khalni Garden|Winding Way|Satyr Wayfinder|Dread Return|Lotleth Giant|Wooded Ridgeline|Forest|Lotleth Giant|Haunted Mire|Malevolent Rumble|Winding Way|Stinkweed Imp|Molten Gatekeeper|Dread Return|Forest|Stinkweed Imp|Scrapwork Mutt|Gnaw to the Bone|Survivors' Encampment|Generous Ent|Lotleth Giant|Stinkweed Imp|Holdout Settlement|Town Greeter|Forest|Scrapwork Mutt|Town Greeter|Holdout Settlement|Dread Return|Stinkweed Imp|Khalni Garden|Town Greeter|Generous Ent|Generous Ent|Khalni Garden|Satyr Wayfinder|Scrapwork Mutt|Molten Gatekeeper|Town Greeter|Survivors' Encampment|Holdout Settlement|Lotleth Giant|Satyr Wayfinder|Molten Gatekeeper|Gnaw to the Bone|Forest|Khalni Garden|Malevolent Rumble|Circle of the Land Druid|Satyr Wayfinder|Generous Ent
+SEED_O: Mountain|Guttersnipe|Lightning Bolt|Melded Moxite|Grab the Prize|Fiery Temper|Mountain|Melded Moxite|Mountain|Fiery Temper|Mountain|Mountain|Voldaren Epicure|Mountain|Guttersnipe|Faithless Looting|Mountain|Mountain|Grab the Prize|Grab the Prize|Mountain|Faithless Looting|Highway Robbery|Lava Dart|Lightning Bolt|Voldaren Epicure|Lava Dart|Voldaren Epicure|Mountain|Guttersnipe|Mountain|Fireblast|Fireblast|Mountain|Lightning Bolt|Sneaky Snacker|Fireblast|Lightning Bolt|Mountain|Faithless Looting|Highway Robbery|Mountain|Mountain|Fiery Temper|Fiery Temper|Mountain|Sneaky Snacker|Voldaren Epicure|Fireblast|Grab the Prize|Highway Robbery|Mountain|Guttersnipe
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Dread Return
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Highway Robbery, discard Sneaky Snacker // Highway Robbery resolves, draw Guttersnipe, draw Lightning Bolt // Sneaky Snacker returns resolves
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Malevolent Rumble
+m1: Survivors' Encampment, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Khalni Garden, Winding Way, Satyr Wayfinder, Dread Return ★, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Melded Moxite
+m1:
+co: Sneaky Snacker attacks (HL-2)
+m2: Lava Dart @ Eldrazi Spawn Token // hero: Eldrazi Spawn Token dies // opp: Mountain, Melded Moxite // Lava Dart @ Eldrazi Spawn Token resolves // Melded Moxite ETB resolves, discard Sneaky Snacker // Opp draws 2 (Grab the Prize, Fiery Temper) // Sneaky Snacker returns resolves
+et:
+[Life H 18 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Wooded Ridgeline, Forest, Lotleth Giant, Haunted Mire, Malevolent Rumble picks Forest, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Sac Eldrazi Spawn Token, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Malevolent Rumble, Winding Way, Stinkweed Imp ★, Molten Gatekeeper ★
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Sneaky Snacker attacks, Sneaky Snacker attacks (HL-4)
+m2: Guttersnipe
+et:
+[Life H 14 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Forest, Stinkweed Imp ★, Scrapwork Mutt ★, Gnaw to the Bone ★)
+dr: (dredge)
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 10 life (5 creatures in GY)
+co:
+m2:
+et: // opp: Lava Dart @ Plant Token // Guttersnipe deals 2 damage resolves // Lava Dart @ Plant Token resolves // hero: Plant Token dies
+[Life H 22 / O 20]
+--Opp--
+uk:
+dr: Melded Moxite
+m1:
+co: Sneaky Snacker attacks, Sneaky Snacker attacks, Guttersnipe attacks // hero: Block Guttersnipe with Circle of the Land Druid, Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Forest returned to hand (HL-4)
+m2: Grab the Prize, Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves // Fiery Temper (Madness) @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves // Grab the Prize resolves (HL-2), draw Mountain, draw Fiery Temper, Mountain, Lightning Bolt @ Hero
+
+End: Hero concedes T5.
+==================
+
