@@ -1,0 +1,113 @@
+G1 | vs [06.1%] Mono Red Rally | 2026-12-19 | OTP | W
+--0--
+Mull?: 0
+Hand: Dread Return, 2x Forest, Stinkweed Imp, Survivors' Encampment, Gnaw to the Bone, Scrapwork Mutt
+--Opp--
+O.Mull?: 1
+O.Hand: Clockwork Percussionist, Rally at the Hornburg, Wrenn's Resolve, Mountain, Great Furnace, Voldaren Epicure, Goblin Tomb Raider
+SEED_H: Satyr Wayfinder|Town Greeter|Forest|Dread Return|Stinkweed Imp|Forest|Lotleth Giant|Malevolent Rumble|Khalni Garden|Forest|Circle of the Land Druid|Khalni Garden|Satyr Wayfinder|Generous Ent|Survivors' Encampment|Winding Way|Town Greeter|Stinkweed Imp|Lotleth Giant|Stinkweed Imp|Generous Ent|Town Greeter|Satyr Wayfinder|Circle of the Land Druid|Khalni Garden|Malevolent Rumble|Holdout Settlement|Holdout Settlement|Scrapwork Mutt|Malevolent Rumble|Haunted Mire|Wooded Ridgeline|Molten Gatekeeper|Lotleth Giant|Circle of the Land Druid|Malevolent Rumble|Khalni Garden|Lotleth Giant|Town Greeter|Molten Gatekeeper|Satyr Wayfinder|Molten Gatekeeper|Molten Gatekeeper|Holdout Settlement|Generous Ent|Scrapwork Mutt|Generous Ent|Dread Return|Survivors' Encampment|Scrapwork Mutt|Dread Return|Winding Way|Gnaw to the Bone
+SEED_O: Mountain|Mountain|Rally at the Hornburg|Burning-Tree Emissary|Clockwork Percussionist|Mountain|Lightning Bolt|Mountain|Goblin Bushwhacker|Voldaren Epicure|Experimental Synthesizer|Great Furnace|Voldaren Epicure|Galvanic Blast|Burning-Tree Emissary|Goblin Tomb Raider|Wrenn's Resolve|Experimental Synthesizer|Lightning Bolt|Great Furnace|Goblin Tomb Raider|Mountain|Mountain|Galvanic Blast|Mountain|Rally at the Hornburg|Goblin Bushwhacker|Great Furnace|Chain Lightning|Rally at the Hornburg|Galvanic Blast|Lightning Bolt|Wrenn's Resolve|Experimental Synthesizer|Mountain|Mountain|Clockwork Percussionist|Goblin Bushwhacker|Lightning Bolt|End the Festivities|Clockwork Percussionist|Mountain|Mountain|Mountain|Galvanic Blast|Voldaren Epicure|Wrenn's Resolve|Burning-Tree Emissary|Goblin Bushwhacker|Mountain|Chain Lightning|Burning-Tree Emissary|Goblin Tomb Raider
+--T1--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Great Furnace, Goblin Tomb Raider
+co: Goblin Tomb Raider attacks (HL-2)
+m2:
+et:
+[Life H 18 / O 20]
+--T2--
+uk:
+dr: Satyr Wayfinder
+m1: Forest, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Forest, Dread Return ★, Stinkweed Imp ★, Forest)
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co:
+m2: Wrenn's Resolve // Wrenn's Resolve resolves, Rally at the Hornburg to exile, Burning-Tree Emissary to exile
+et:
+[Life H 18 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Malevolent Rumble, Khalni Garden, Forest, Circle of the Land Druid)
+dr: (dredge)
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Khalni Garden, Satyr Wayfinder, Generous Ent, Survivors' Encampment, Satyr Wayfinder picks Khalni Garden, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Sac Plant Token, flashback Dread Return (sacrificed Scrapwork Mutt, Satyr Wayfinder, Plant Token) @ Generous Ent // flashback Dread Return (sacrificed Scrapwork Mutt, Satyr Wayfinder, Plant Token) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Clockwork Percussionist
+m1: Mountain, cast Burning-Tree Emissary from exile // cast Burning-Tree Emissary from exile resolves // Burning-Tree Emissary ETB resolves, cast Rally at the Hornburg from exile // cast Rally at the Hornburg from exile resolves, 2x Human Soldier, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co: Goblin Tomb Raider attacks, Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks, Voldaren Epicure attacks // hero: Block Burning-Tree Emissary with Generous Ent // opp: Burning-Tree Emissary dies (HL-5)
+m2:
+et:
+[Life H 12 / O 20]
+--T4--
+uk:
+dr: Winding Way
+m1: Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Town Greeter, Stinkweed Imp, Lotleth Giant, Stinkweed Imp → hand: Town Greeter, Stinkweed Imp, Lotleth Giant, Stinkweed Imp, GY: (none), Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Town Greeter, Satyr Wayfinder, Circle of the Land Druid
+co:
+m2:
+et:
+[Life H 12 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Clockwork Percussionist, Mountain, Clockwork Percussionist, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Goblin Tomb Raider attacks, Human Soldier attacks, Human Soldier attacks, Voldaren Epicure attacks, Clockwork Percussionist attacks // hero: Block Goblin Tomb Raider with Generous Ent, Block Voldaren Epicure with Town Greeter // opp: Clockwork Percussionist attacks, Human Soldier attacks, Human Soldier attacks (HL-6) // hero: Town Greeter dies // opp: Voldaren Epicure dies, Goblin Tomb Raider dies
+m2:
+et:
+[Life H 6 / O 20]
+--T5--
+uk:
+dr: Khalni Garden
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY)
+co:
+m2:
+et:
+[Life H 28 / O 20]
+--Opp--
+uk:
+dr: Lightning Bolt
+m1: discard Mountain, Sac Blood, draw Mountain
+co:
+m2:
+et:
+[Life H 28 / O 20]
+--T6--
+uk:
+dr: Malevolent Rumble
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Holdout Settlement, Holdout Settlement, Scrapwork Mutt ★, Malevolent Rumble, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Haunted Mire, Wooded Ridgeline, Molten Gatekeeper ★, Lotleth Giant, Circle of the Land Druid)
+co: Scrapwork Mutt attacks (OL-2)
+m2: Scrapwork Mutt exiled (unearth end step)
+et:
+[Life H 28 / O 18]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Mountain, Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Human Soldier attacks, Human Soldier attacks, Clockwork Percussionist attacks, Clockwork Percussionist attacks, Human Soldier attacks, Human Soldier attacks, Goblin Bushwhacker attacks // hero: Block Goblin Bushwhacker with Generous Ent (HL-12) // opp: Goblin Bushwhacker dies
+m2:
+et: // hero: Sac Food Token (HL+3)
+[Life H 19 / O 18]
+--T7--
+uk:
+dr: Malevolent Rumble
+m1: Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY), Sac Plant Token, Sac Eldrazi Spawn Token, Sac Lotleth Giant, flashback Dread Return (sacrificed Plant Token, Eldrazi Spawn Token, Lotleth Giant) @ Lotleth Giant // flashback Dread Return (sacrificed Plant Token, Eldrazi Spawn Token, Lotleth Giant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+
+End: Opp concedes T7.
+==================
+

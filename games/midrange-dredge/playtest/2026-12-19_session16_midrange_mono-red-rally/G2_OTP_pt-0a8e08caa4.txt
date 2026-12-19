@@ -1,0 +1,97 @@
+G2 | vs [06.1%] Mono Red Rally | 2026-12-19 | OTP | W
+--0--
+Mull?: 0
+Hand: Town Greeter, Khalni Garden, Forest, Satyr Wayfinder, Stinkweed Imp, Lotleth Giant, Circle of the Land Druid
+--Opp--
+O.Mull?: 1
+O.Hand: Clockwork Percussionist, Lightning Bolt, Chain Lightning, Great Furnace, Rally at the Hornburg, Mountain, Voldaren Epicure
+SEED_H: Town Greeter|Winding Way|Khalni Garden|Stinkweed Imp|Forest|Malevolent Rumble|Molten Gatekeeper|Generous Ent|Town Greeter|Wooded Ridgeline|Molten Gatekeeper|Satyr Wayfinder|Generous Ent|Lotleth Giant|Khalni Garden|Circle of the Land Druid|Haunted Mire|Generous Ent|Scrapwork Mutt|Lotleth Giant|Satyr Wayfinder|Holdout Settlement|Molten Gatekeeper|Holdout Settlement|Gnaw to the Bone|Malevolent Rumble|Town Greeter|Scrapwork Mutt|Generous Ent|Satyr Wayfinder|Winding Way|Circle of the Land Druid|Molten Gatekeeper|Khalni Garden|Survivors' Encampment|Forest|Dread Return|Dread Return|Malevolent Rumble|Dread Return|Survivors' Encampment|Survivors' Encampment|Stinkweed Imp|Scrapwork Mutt|Stinkweed Imp|Gnaw to the Bone|Scrapwork Mutt|Lotleth Giant|Forest|Malevolent Rumble|Forest|Dread Return|Holdout Settlement
+SEED_O: Burning-Tree Emissary|Mountain|Galvanic Blast|Goblin Tomb Raider|Goblin Bushwhacker|Great Furnace|Mountain|Mountain|Mountain|Rally at the Hornburg|Mountain|Wrenn's Resolve|Lightning Bolt|Galvanic Blast|Voldaren Epicure|Mountain|Experimental Synthesizer|Mountain|Mountain|Mountain|Galvanic Blast|Great Furnace|Mountain|Goblin Tomb Raider|Experimental Synthesizer|Clockwork Percussionist|Clockwork Percussionist|End the Festivities|Wrenn's Resolve|Clockwork Percussionist|Voldaren Epicure|Goblin Tomb Raider|Experimental Synthesizer|Lightning Bolt|Mountain|Goblin Tomb Raider|Goblin Bushwhacker|Voldaren Epicure|Goblin Bushwhacker|Rally at the Hornburg|Burning-Tree Emissary|Wrenn's Resolve|Lightning Bolt|Burning-Tree Emissary|Wrenn's Resolve|Chain Lightning|Galvanic Blast|Rally at the Hornburg|Mountain|Goblin Bushwhacker|Great Furnace|Burning-Tree Emissary|Mountain
+--T1--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Burning-Tree Emissary
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Blood
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Town Greeter
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Winding Way, Khalni Garden, Stinkweed Imp ★, Forest, Town Greeter picks Khalni Garden
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Great Furnace, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Voldaren Epicure attacks, Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks // hero: Block Voldaren Epicure with Town Greeter, Town Greeter dies // opp: Voldaren Epicure dies (HL-4)
+m2:
+et:
+[Life H 15 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Molten Gatekeeper ★, Generous Ent, Town Greeter, Wooded Ridgeline)
+dr: (dredge)
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Molten Gatekeeper ★, Satyr Wayfinder, Generous Ent, Lotleth Giant
+co:
+m2:
+et:
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Galvanic Blast
+m1: Mountain, Galvanic Blast @ Circle of the Land Druid // Galvanic Blast @ Circle of the Land Druid resolves // hero: Circle of the Land Druid dies // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Forest returned to hand // opp: Clockwork Percussionist
+co: Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks, Clockwork Percussionist attacks (HL-5)
+m2:
+et:
+[Life H 10 / O 20]
+--T4--
+uk:
+dr: Khalni Garden
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Circle of the Land Druid, Haunted Mire, Generous Ent, Scrapwork Mutt ★, Town Greeter picks Haunted Mire, Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Satyr Wayfinder, Holdout Settlement, Molten Gatekeeper ★, Satyr Wayfinder picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 10 / O 20]
+--Opp--
+uk:
+dr: Goblin Tomb Raider
+m1: Goblin Tomb Raider
+co: Burning-Tree Emissary attacks, Human Soldier attacks, Human Soldier attacks, Clockwork Percussionist attacks, Goblin Tomb Raider attacks // hero: Block Human Soldier with Town Greeter, Block Human Soldier with Satyr Wayfinder, Block Burning-Tree Emissary with Plant Token, Plant Token dies, Town Greeter dies, Satyr Wayfinder dies // opp: Human Soldier dies, Human Soldier dies (HL-3)
+m2:
+et:
+[Life H 7 / O 20]
+--T5--
+uk:
+dr: Holdout Settlement
+m1: Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Malevolent Rumble, Town Greeter, Scrapwork Mutt ★, Generous Ent), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 38 life (19 creatures in GY)
+co: Scrapwork Mutt attacks (OL-2)
+m2: Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield)
+et:
+[Life H 45 / O 18]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Burning-Tree Emissary attacks, Clockwork Percussionist attacks, Goblin Tomb Raider attacks, Goblin Bushwhacker attacks (HL-10)
+m2:
+et:
+[Life H 35 / O 18]
+--T6--
+uk:
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Winding Way, Circle of the Land Druid, Molten Gatekeeper ★, Khalni Garden, Satyr Wayfinder picks Khalni Garden, Unearth Scrapwork Mutt (haste, exile at EOT) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Forest, Dread Return ★, Dread Return ★, Malevolent Rumble), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Plant Token, Sac Satyr Wayfinder, Sac Plant Token, flashback Dread Return (sacrificed Plant Token, Satyr Wayfinder, Plant Token) @ Lotleth Giant
+
+End: Opp concedes T6.
+Notes: Would a rally pilot have bolted the plant token?
+==================
