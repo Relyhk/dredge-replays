@@ -1888,7 +1888,7 @@
    "code": "L3-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2, Opp turn after T5, T8). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still un",
    "excluded": false,
-   "review": ""
+   "review": "Play: Scrapwork Mutt was in your yard from turn 2 and you held two Stinkweed Imps, but the first Mutt-discards-Imp dredge came on turn 9. From turn 4 (Ent/Druid/Plant on board to tap Holdout for red) you could unearth Mutt, discard an Imp and turn every later draw into dredge 5, while they were only playing Spider Manifestation and Mystic. Turn 5 you passed with 5 mana and hand-cast Gnaw at 17 life on their turn; vs control that mana was better as Mutt + Imp, and Gnaw is better saved (its flashback later gained 49). Ent attacked into a Bird chump five turns running; tapping it for red/black was worth more. Judgment call: turn 3 Dread Return on Giant (5 creatures in yard) instead of Ent would have dealt 5 right away, and they finished at 5. You flagged: conceded with a Giant still in the library."
   },
   {
    "id": "mo-29e8d68cba",
@@ -1909,7 +1909,7 @@
    "code": "L3-M3",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T6). Sideboard: 2x Circle of the Land Druid, 2x Masked Vandal, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Midrange Dredge lea",
    "excluded": false,
-   "review": ""
+   "review": "Play: you held Lotleth Giant from turn 9 to turn 13. Turn 10, after the Imp attack, they were at 8 with 12 creature cards in your yard, and you had 6 untapped lands + Eldrazi Spawn (Haunted Mire for black) = 7 mana, so a hard-cast Giant was lethal by 4 (you cast an Imp instead). Turn 11 (14 life vs 14 creatures) and turn 12 (12 vs 15) were lethal too. They could have had Counterspell (they countered Gatekeeper on 11), but Giant is the spell to make them have it. Small: turn 2 Rumble was castable (Mire for green + Holdout). You flagged: Mutt discard with an empty library."
   },
   {
    "id": "mo-006c2f5f65",
@@ -1930,7 +1930,7 @@
    "code": "L3-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | Midrange Dredge league run (league 3). SB per Jeff (decklists/MidrangeDredge_league_2026-12-18.txt).",
    "excluded": false,
-   "review": ""
+   "review": "Nothing to fix: they assembled the combo on turn 3 on the draw and the main deck has no interaction. The 6-card keep with 1 land + Ent worked out for mana."
   },
   {
    "id": "mo-5ba8cb1361",
@@ -1951,7 +1951,7 @@
    "code": "L3-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 3x Fang Dragon, 3x Winding Way | Midrange Dredge league run (league 3). SB per Jeff (decklists/MidrangeDr",
    "excluded": false,
-   "review": ""
+   "review": "Good game. Turn 4 flashback Dread Return on Mesmeric Fiend to strip a card was a smart use vs combo. Turn 5 Mutt dredge first, then hand-cast Dread Return on Giant turn 6, grew the hit to 12."
   },
   {
    "id": "mo-3f26dae33b",
@@ -1972,7 +1972,7 @@
    "code": "L3-M4",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Haunted Mire, Generous Ent, Generous Ent, Malevolent Rumble, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Stinkweed Imp, Survivors' Encampment, Dread Return, Malevolent Rumble, Town Greeter, Town Greeter. Bottomed: Stinkweed Imp, Dread Return. Sideboard: 2x Masked Vandal, 3x Ancient ",
    "excluded": false,
-   "review": ""
+   "review": "Turn 4 flashback Dread Return was fizzled by their Faerie Macabre (Giant exiled in response; they stayed at 19), and it cost Druid, Mutt and your only Imp. Spy pilots board Macabre: post-board, flash back Dread Return only when losing the 3 sacrificed creatures is OK. Holding your own Macabre for their Spy turn won the game: exactly right."
   },
   {
    "id": "mo-b0d0224f4a",
@@ -1993,7 +1993,7 @@
    "code": "L3-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T4, T5). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown) | Mi",
    "excluded": false,
-   "review": ""
+   "review": "Clean game: Gatekeeper down first so Mutt and Greeter ping, attack before Dread Return on Giant, lethal on turn 6. Nothing to change."
   },
   {
    "id": "mo-d94e8d0d3e",
@@ -2014,7 +2014,7 @@
    "code": "L3-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T3, T12, T14, Opp turn after T14, T17, T18). Sideboard: 3x Circle of the Land Druid, 1x Lotleth Giant, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Scrapwork Mutt. Draw counts differ between the logs, so turn-sta",
    "excluded": false,
-   "review": ""
+   "review": "Lost to their life gain + graveyard hate (Campfire, 3 Nihil, Macabre, Crypt Rats + Toxin Analysis lifelink). Play: turn 14 you hard-cast Giant into an empty yard (Nihil on turn 12), so it was a 7-mana 6/5 into Cast Down. Giant is your reach vs their life gain; keep it until the yard refills. From turn 6 the Imps were cast as 1/2s (one into Defile) instead of discarded to Mutt for dredge. Unearthing Gatekeeper into a ready Nihil (turns 6 and 12) was fine bait. Sideboard (improvised): cutting a Giant and a Mutt lowered threats, and Forktail Sweep (Fang Dragon) kills Crypt Rats, their key card."
   },
   {
    "id": "mo-7923904fd2",
@@ -2035,7 +2035,7 @@
    "code": "L3-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T3, T10, Opp turn after T10). Sideboard: 3x Circle of the Land Druid, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 2x Mesmeric Fiend. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown) | Midrange ",
    "excluded": false,
-   "review": ""
+   "review": "Mostly variance: lots of lands in draws and mills, then Crypt Rats + Toxin Analysis gained them 48. Turn 5 you used both Dread Returns on Ents (good pressure: they were at 7 on turn 6) but it left no Dread Return for a Giant as reach. Turn 10 you committed Gatekeeper and swung with everything into a likely Crypt Rats (seen twice in G2); vs Rats, keep one threat in hand to rebuild. Small: unearth Gatekeepers before casting creatures so every ETB pings."
   },
   {
    "id": "pt-ffb8fe57d9",
