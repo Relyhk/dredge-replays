@@ -1,0 +1,178 @@
+G2 | vs L3-M3 | 2026-12-19 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Stinkweed Imp, Holdout Settlement, Haunted Mire, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Mountain, Relic of Progenitus
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Survivors' Encampment
+m1: Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Bountiful Landscape
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment, Malevolent Rumble, // opp: Bountiful Landscape to graveyard //, Malevolent Rumble reveals Ancient Grudge, Satyr Wayfinder, Malevolent Rumble, Forest, Malevolent Rumble picks Satyr Wayfinder to hand, Malevolent Rumble creates a Eldrazi Spawn token, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Activate Bountiful Landscape //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ponder, Snow-Covered Island, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Spider Manifestation, Relic of Progenitus to graveyard, // hero: flashback Ancient Grudge //
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Mesmeric Fiend
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Lotleth Giant, Forest, Dread Return, Mesmeric Fiend (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest to hand, Forest, Stinkweed Imp, Eldrazi Spawn token to graveyard
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Mountain, Lórien Revealed
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Cycle Generous Ent to graveyard, Forest
+co: Stinkweed Imp attacks
+m2: Dread Return, Generous Ent returns to battlefield, // opp: Cycle Lórien Revealed to graveyard //, Generous Ent creates a Food token
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Island, Murmuring Mystic
+[Life H 20 / O 19]
+--T6--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Dread Return, Dread Return, Holdout Settlement (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement to hand, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Town Greeter, Scrapwork Mutt, Khalni Garden, Stinkweed Imp, Forest), Holdout Settlement, Mesmeric Fiend
+co: Scrapwork Mutt attacks, Generous Ent attacks, Stinkweed Imp attacks, Block Scrapwork Mutt with Murmuring Mystic, // opp: Brainstorm, Murmuring Mystic creates a Bird Illusion token //, Scrapwork Mutt to exile
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Writhing Chrysalis, Relic of Progenitus, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero
+[Life H 20 / O 13]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Molten Gatekeeper, Circle of the Land Druid, Forest, Malevolent Rumble, Town Greeter), // opp: Bird Illusion token to graveyard //
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Generous Ent attacks, Stinkweed Imp attacks, Block Molten Gatekeeper with Writhing Chrysalis, Block Generous Ent with Bird Illusion Token, // opp: Exile Relic of Progenitus, Activate Relic of Progenitus //, Activate Food Token, Molten Gatekeeper to exile, Stinkweed Imp to graveyard, Scrapwork Mutt to exile, // opp: Spider Manifestation to graveyard //, Food token to graveyard
+[Life H 23 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 23 / O 12]
+--T8--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Molten Gatekeeper, Khalni Garden, Holdout Settlement, Winding Way, Town Greeter picks Khalni Garden to hand, Town Greeter, Town Greeter mills 4 to graveyard: Ancient Grudge, Survivors' Encampment, Wooded Ridgeline, Generous Ent, Town Greeter picks Survivors' Encampment to hand, Survivors' Encampment, Stinkweed Imp, Mesmeric Fiend to graveyard, // opp: Lightning Bolt, Murmuring Mystic creates a Bird Illusion token //
+[Life H 23 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Volatile Fjord
+[Life H 23 / O 12]
+--T9--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Lotleth Giant, Generous Ent, Satyr Wayfinder, Malevolent Rumble picks Lotleth Giant to hand, Malevolent Rumble creates a Eldrazi Spawn token
+co: Stinkweed Imp attacks, Town Greeter attacks, Town Greeter attacks, Satyr Wayfinder attacks, Generous Ent attacks, Satyr Wayfinder attacks, // opp: Skred, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Murmuring Mystic creates a Bird Illusion token, Block Satyr Wayfinder with Murmuring Mystic, Block Generous Ent with Bird Illusion Token, Block Satyr Wayfinder with Writhing Chrysalis, Block Town Greeter with Bird Illusion Token //, Generous Ent to graveyard, Satyr Wayfinder to graveyard, Satyr Wayfinder to graveyard, Town Greeter to graveyard
+m2: Stinkweed Imp
+[Life H 23 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Bountiful Landscape
+[Life H 23 / O 10]
+--T10--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: Stinkweed Imp, // opp: Activate Bountiful Landscape //
+[Life H 23 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Pulse of Murasa, Murmuring Mystic creates a Bird Illusion token, Return Bountiful Landscape to hand, Bountiful Landscape
+[Life H 23 / O 14]
+--T11--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, // opp: Counterspell, Bird Illusion token to graveyard, Bountiful Landscape to graveyard, Murmuring Mystic creates a Bird Illusion token, [Molten Gatekeeper countered] //
+co: Stinkweed Imp attacks, Stinkweed Imp attacks, Stinkweed Imp attacks, Block Stinkweed Imp with Bird Illusion Token, Block Stinkweed Imp with Bird Illusion Token, // opp: Activate Bountiful Landscape //, Stinkweed Imp to graveyard
+[Life H 23 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Forest, Azure Fleet Admiral
+[Life H 23 / O 12]
+--T12--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks, Stinkweed Imp attacks, Block Stinkweed Imp with Writhing Chrysalis, Stinkweed Imp to graveyard, // opp: Writhing Chrysalis to graveyard //
+[Life H 23 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Writhing Chrysalis
+[Life H 23 / O 11]
+--T13--
+uk: 
+dr: Scrapwork Mutt
+m1: Lotleth Giant, // opp: Lose Focus, Bird Illusion token to graveyard, Murmuring Mystic creates a Bird Illusion token //, Lotleth Giant trigger, // opp: Weather the Storm, Murmuring Mystic creates a Bird Illusion token //
+[Life H 23 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Lórien Revealed, Murmuring Mystic creates a Bird Illusion token, Snow-Covered Mountain, Bird Illusion token to graveyard, Bird Illusion token to graveyard
+[Life H 23 / O 7]
+--T14--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, // opp: Skred, Murmuring Mystic creates a Bird Illusion token //, Molten Gatekeeper to graveyard
+[Life H 23 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 23 / O 7]
+--T15--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant, // opp: Counterspell, Murmuring Mystic creates a Bird Illusion token, [Lotleth Giant countered], Fiery Cannonade, Murmuring Mystic creates a Bird Illusion token //, Stinkweed Imp to graveyard, // opp: Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard //, Town Greeter to graveyard, Plant token to graveyard, Plant token to graveyard, Eldrazi Spawn token to graveyard
+[Life H 23 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Spider Manifestation
+co: Azure Fleet Admiral attacks
+[Life H 20 / O 7]
+--T16--
+uk: 
+dr: Winding Way
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Lightning Bolt, Murmuring Mystic creates a Bird Illusion token //, Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, Satyr Wayfinder, Molten Gatekeeper trigger, Scrapwork Mutt, // opp: Counterspell, Murmuring Mystic creates a Bird Illusion token, [Scrapwork Mutt countered] //, Scrapwork Mutt, Molten Gatekeeper trigger, discard Khalni Garden to graveyard
+[Life H 20 / O 7]
+End: Hero concedes T16.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T6). Sideboard: 2x Circle of the Land Druid, 2x Masked Vandal, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

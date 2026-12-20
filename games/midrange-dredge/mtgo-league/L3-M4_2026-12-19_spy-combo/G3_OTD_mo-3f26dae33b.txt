@@ -1,0 +1,64 @@
+G3 | vs L3-M4 | 2026-12-19 | OTD | W
+--0--
+Mull?: 2
+Hand: Stinkweed Imp, Holdout Settlement, Survivors' Encampment, Forest, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Roost Seek
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Circle of the Land Druid
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Wall of Roots, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Lotleth Giant, Town Greeter, Dread Return, Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mesmeric Fiend, Nyxborn Hydra.(X is 0.)
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Faerie Macabre
+m1: Holdout Settlement, Stinkweed Imp
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Roost Seek, Forest
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Forest to graveyard
+co: Stinkweed Imp attacks
+m2: flashback Dread Return, Sac Circle of the Land Druid to graveyard, Sac Scrapwork Mutt to graveyard, Sac Stinkweed Imp to graveyard, Lotleth Giant returns to battlefield, // opp: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Stinkweed Imp //, Return Wooded Ridgeline to hand, Wooded Ridgeline
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Balustrade Spy, Balustrade Spy reveals Lotleth Giant, Sagu Wildling, Generous Ent, Mesmeric Fiend, Land Grant, Generous Ent, Winding Way, Land Grant, Gatecreeper Vine, Balustrade Spy, flashback Dread Return, Mesmeric Fiend to graveyard, Sac Nyxborn Hydra to graveyard, Sac Balustrade Spy to graveyard, Sac Mesmeric Fiend to graveyard, Lotleth Giant returns to battlefield, // hero: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Lotleth Giant //
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Town Greeter
+[Life H 20 / O 19]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Haunted Mire, Generous Ent, Generous Ent, Malevolent Rumble, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Stinkweed Imp, Survivors' Encampment, Dread Return, Malevolent Rumble, Town Greeter, Town Greeter. Bottomed: Stinkweed Imp, Dread Return. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 3x Fang Dragon, 3x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

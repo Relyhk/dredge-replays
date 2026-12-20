@@ -1,0 +1,42 @@
+G1 | vs L3-M4 | 2026-12-19 | OTP | L
+--0--
+Mull?: 1
+Hand: Survivors' Encampment, Generous Ent, Dread Return, Molten Gatekeeper, Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Roost Seek, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Molten Gatekeeper, Forest, Winding Way, Forest, Malevolent Rumble picks Forest to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Overgrown Battlement
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, Molten Gatekeeper
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Wall of Roots, Saruli Caretaker, Quirion Ranger, Cycle Generous Ent to graveyard, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Overgrown Battlement, Lead the Stampede, Lead the Stampede reveals Generous Ent, Masked Vandal, Saruli Caretaker, Balustrade Spy
+[Life H 20 / O 20]
+End: Hero concedes T3.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way
+==================

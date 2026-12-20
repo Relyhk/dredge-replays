@@ -1,0 +1,158 @@
+G1 | vs L3-M3 | 2026-12-19 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Stinkweed Imp, Gnaw to the Bone, Holdout Settlement, Forest, Circle of the Land Druid, Generous Ent
+--Opp--
+O.Mull?: 2
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rimewood Falls, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Holdout Settlement, Survivors' Encampment, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Island, Spider Manifestation
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Survivors' Encampment, Forest, Dread Return, Lotleth Giant, Khalni Garden, Satyr Wayfinder to graveyard, Khalni Garden creates a Plant token, flashback Dread Return, Generous Ent returns to battlefield, Return Holdout Settlement to hand, Generous Ent creates a Food token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Forest, Murmuring Mystic
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Dread Return, Dread Return, Molten Gatekeeper, Malevolent Rumble picks Molten Gatekeeper to hand, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Molten Gatekeeper, Molten Gatekeeper to graveyard, // opp: Bird Illusion token to graveyard //
+co: Generous Ent attacks, // opp: Skred, Murmuring Mystic creates a Bird Illusion token, Block Generous Ent with Bird Illusion Token //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed to graveyard, Snow-Covered Island, Ponder, Murmuring Mystic creates a Bird Illusion token
+co: Murmuring Mystic attacks, Spider Manifestation attacks
+[Life H 17 / O 20]
+--T5--
+uk: 
+dr: Lotleth Giant
+m1: Haunted Mire, // opp: Bird Illusion token to graveyard //
+co: Generous Ent attacks, Block Generous Ent with Bird Illusion Token
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Plunder the Trollshaws, Murmuring Mystic creates a Bird Illusion token, Volatile Fjord
+co: Murmuring Mystic attacks, Spider Manifestation attacks, // hero: Gnaw to the Bone //
+[Life H 26 / O 20]
+--T6--
+uk: 
+dr: (unknown)
+m1: Stinkweed Imp, Wooded Ridgeline, // opp: Bird Illusion token to graveyard //
+co: Generous Ent attacks, Block Generous Ent with Bird Illusion Token
+[Life H 26 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 26 / O 20]
+--T7--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Generous Ent attacks, // opp: flashback Plunder the Trollshaws, Murmuring Mystic creates a Bird Illusion token, Block Generous Ent with Bird Illusion Token //
+m2: Survivors' Encampment, Lotleth Giant, // opp: Bird Illusion token to graveyard, Counterspell, Murmuring Mystic creates a Bird Illusion token, [Lotleth Giant countered] //
+[Life H 26 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Snow-Covered Island
+[Life H 26 / O 20]
+--T8--
+uk: 
+dr: Generous Ent
+m1: 
+co: Generous Ent attacks, Block Generous Ent with Bird Illusion Token, Generous Ent to graveyard
+m2: Generous Ent, // opp: Bird Illusion token to graveyard //, Generous Ent creates a Food token, // opp: Skred, Murmuring Mystic creates a Bird Illusion token, Cycle Bountiful Landscape to graveyard //
+[Life H 26 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Brainstorm, Murmuring Mystic creates a Bird Illusion token, Cycle Violent Impact to graveyard, Snow-Covered Mountain
+[Life H 26 / O 20]
+--T9--
+uk: 
+dr: Survivors' Encampment
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Town Greeter, Circle of the Land Druid, Malevolent Rumble, Dread Return, Holdout Settlement), Stinkweed Imp, Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Lotleth Giant returns to battlefield, // opp: Pulse of Murasa, Murmuring Mystic creates a Bird Illusion token, Return Lotleth Giant to hand //
+[Life H 26 / O 26]
+--Opp--
+uk: 
+dr: 
+m1: Spider Manifestation, // hero: token to graveyard, Activate Food Token //
+[Life H 29 / O 26]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Lotleth Giant, Generous Ent, Winding Way, Town Greeter, Scrapwork Mutt)
+m1: Lotleth Giant, Survivors' Encampment
+[Life H 29 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 29 / O 14]
+--T11--
+uk: 
+dr: Forest
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Generous Ent to graveyard, Lotleth Giant to graveyard, Stinkweed Imp to graveyard, Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Molten Gatekeeper, Malevolent Rumble, Stinkweed Imp, Town Greeter, Stinkweed Imp), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, flashback Dread Return, // opp: Counterspell, Murmuring Mystic creates a Bird Illusion token, [Dread Return countered] //, flashback Dread Return, // opp: Counterspell, Murmuring Mystic creates a Bird Illusion token, [Dread Return countered] //, flashback Gnaw to the Bone
+[Life H 61 / O 12]
+--Opp--
+uk: // hero: Activate Food Token //
+dr: 
+m1: Snow-Covered Mountain, // hero: token to graveyard //
+co: Bird Illusion Token attacks, Bird Illusion Token attacks, Spider Manifestation attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Bird Illusion Token attacks, Murmuring Mystic attacks, Spider Manifestation attacks
+[Life H 54 / O 12]
+--T12--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Scrapwork Mutt, Scrapwork Mutt, Generous Ent, Molten Gatekeeper, Satyr Wayfinder)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Stinkweed Imp, Molten Gatekeeper trigger, Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Malevolent Rumble, Molten Gatekeeper, Satyr Wayfinder, Winding Way, Forest), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper trigger, Forest, Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, // opp: Fiery Cannonade, Spider Manifestation to graveyard, Spider Manifestation to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Bird Illusion token to graveyard, Murmuring Mystic creates a Bird Illusion token //
+co: Molten Gatekeeper attacks, Molten Gatekeeper to exile, Molten Gatekeeper to exile
+[Life H 54 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 54 / O 5]
+--T13--
+uk: 
+dr: Gnaw to the Bone
+m1: Stinkweed Imp
+[Life H 54 / O 5]
+--Opp--
+uk: 
+dr: 
+m1: Lórien Revealed, Murmuring Mystic creates a Bird Illusion token, Snow-Covered Island
+[Life H 54 / O 5]
+--T14--
+uk: 
+dr: Forest
+m1: Forest, // opp: Plunder the Trollshaws, Murmuring Mystic creates a Bird Illusion token //
+[Life H 54 / O 5]
+End: Hero concedes T14.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2, Opp turn after T5, T8). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================

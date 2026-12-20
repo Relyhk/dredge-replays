@@ -1,0 +1,76 @@
+G2 | vs L3-M4 | 2026-12-19 | OTP | W
+--0--
+Mull?: 1
+Hand: Khalni Garden, Satyr Wayfinder, Haunted Mire, Generous Ent, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 2
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Cycle Generous Ent to graveyard, Wooded Ridgeline, // opp: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Overgrown Battlement
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Stinkweed Imp
+m1: Malevolent Rumble, Malevolent Rumble reveals Mesmeric Fiend, Malevolent Rumble, Faerie Macabre, Holdout Settlement, Malevolent Rumble picks Holdout Settlement to hand, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Satyr Wayfinder, Eldrazi Spawn token to graveyard, Satyr Wayfinder reveals Circle of the Land Druid, Dread Return, Stinkweed Imp, Gnaw to the Bone (a land may go to hand, rest to graveyard)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Generous Ent to graveyard, Forest, Saruli Caretaker, Winding Way, Winding Way chooses creature, Winding Way reveals Lead the Stampede, Sagu Wildling, Sagu Wildling, Winding Way (creature cards to hand, rest to graveyard), Roost Seek
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Scrapwork Mutt, Forest, Scrapwork Mutt, Forest, Town Greeter)
+m1: Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Malevolent Rumble, Khalni Garden, Gnaw to the Bone, Stinkweed Imp, Forest)
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Saruli Caretaker
+m2: flashback Dread Return, Sac Scrapwork Mutt (unearthed) to exile, Sac Satyr Wayfinder to graveyard, Sac Plant token to graveyard, Mesmeric Fiend returns to battlefield
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Jaspera Sentinel, Dread Return, Food token to graveyard, Generous Ent returns to battlefield, Generous Ent creates a Food token, Activate Food Token
+[Life H 20 / O 22]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Rotten Reunion, Rotten Reunion, Lotleth Giant, Survivors' Encampment, Satyr Wayfinder)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Forest, Stinkweed Imp, Generous Ent, Town Greeter, Mesmeric Fiend), Scrapwork Mutt to exile
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Generous Ent attacks, Jaspera Sentinel attacks
+m2: Sagu Wildling, // hero: flashback Rotten Reunion, Rotten Reunion creates a Zombie token //
+[Life H 14 / O 25]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Lotleth Giant, Town Greeter)
+m1: Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 14 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Winding Way, Winding Way chooses creature, Winding Way reveals Masked Vandal, Nyxborn Hydra, Mesmeric Fiend, Mesmeric Fiend (creature cards to hand, rest to graveyard)
+[Life H 14 / O 13]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 3x Fang Dragon, 3x Winding Way
+==================

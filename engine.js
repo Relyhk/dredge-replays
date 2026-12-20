@@ -65,7 +65,7 @@
           const am = seg.match(/^(hero|opp):\s*/i);
           if (am) { actor = am[1].toLowerCase(); seg = seg.slice(am[0].length); }
           if (!seg) continue;
-          for (const a of groupActions(splitTop(seg))) sec.phases.push({ phase: pm[1], actor, text: a });
+          for (const a of groupActions(splitTop(seg).map(normItem).filter(Boolean))) sec.phases.push({ phase: pm[1], actor, text: a });
         }
       } else if (/^\[.*\]$/.test(line)) {
         sec.phases.push({ phase: 'et', actor: sec.who, text: line });
@@ -74,6 +74,16 @@
     return g;
   }
 
+  // translator v3 wording -> the older wording the rules below know
+  function normItem(a) {
+    a = a.trim();
+    if (/ chooses (non)?creature$/i.test(a) || /\((non)?creature cards to hand, rest to graveyard\)$/i.test(a)) return '';
+    return a.replace(/^(Dredge .+?) to hand \(mill (\d+) to graveyard: /i, '$1 (mill $2: ')
+      .replace(/ mills (\d+) to graveyard: /i, ' mills $1: ')
+      .replace(/^(Cycle|discard|Sac) (.+?) to graveyard$/i, '$1 $2')
+      .replace(/ picks (.+?) to hand$/i, ' picks $1')
+      .replace(/\.\((.*)\)$/, ' ($1)');
+  }
   // comma split that ignores commas inside () and []
   function splitTop(text) {
     const out = []; let depth = 0, cur = '';
