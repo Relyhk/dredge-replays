@@ -1,0 +1,127 @@
+G3 | vs L3-M5 | 2026-12-19 | OTP | L
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Survivors' Encampment, Generous Ent, Malevolent Rumble, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Winding Way, Generous Ent, Molten Gatekeeper, Malevolent Rumble picks Molten Gatekeeper to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Molten Gatekeeper, Khalni Garden, // opp: Eviscerator's Insight //, Khalni Garden creates a Plant token, Molten Gatekeeper trigger
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Campfire, // hero: Eldrazi Spawn token to graveyard //, Plant token to graveyard
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble, Malevolent Rumble reveals Forest, Holdout Settlement, Winding Way, Generous Ent, Malevolent Rumble picks Holdout Settlement to hand, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper trigger, Holdout Settlement, Town Greeter, Molten Gatekeeper trigger, Molten Gatekeeper mills 4 to graveyard: Holdout Settlement, Molten Gatekeeper, Molten Gatekeeper, Town Greeter, Town Greeter picks Holdout Settlement to hand
+co: Molten Gatekeeper attacks, // opp: Activate Campfire //
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Campfire
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: Forest
+m1: Dread Return, Generous Ent returns to battlefield, Molten Gatekeeper trigger, // opp: Defile //, Molten Gatekeeper to graveyard, Generous Ent creates a Food token
+co: Town Greeter attacks, Town Greeter to graveyard
+m2: Forest, Eldrazi Spawn token to graveyard, Plant token to graveyard, flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token, // opp: Activate Campfire, Activate Campfire //
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Snuff Out by paying 4 life, Khalni Garden, // hero: Generous Ent to graveyard //, Khalni Garden creates a Plant token
+[Life H 20 / O 15]
+--T6--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Satyr Wayfinder, Forest, Survivors' Encampment, Generous Ent (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment to hand, Survivors' Encampment, Unearth Molten Gatekeeper (haste, exile at EOT), Town Greeter, Molten Gatekeeper trigger, Molten Gatekeeper mills 4 to graveyard: Forest, Masked Vandal, Lotleth Giant, Stinkweed Imp, Town Greeter picks Forest to hand, Unearth Molten Gatekeeper (haste, exile at EOT), // opp: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Molten Gatekeeper and Lotleth Giant //
+co: Molten Gatekeeper attacks, Generous Ent attacks, // opp: Activate Campfire, Activate Campfire //
+[Life H 20 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Nihil Spellbomb, // hero: Molten Gatekeeper to exile //
+[Life H 20 / O 11]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Haunted Mire, Scrapwork Mutt, Khalni Garden, Masked Vandal, Lotleth Giant)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero //, Stinkweed Imp, Forest, // opp: Nihil Spellbomb to graveyard //
+co: Generous Ent attacks, // opp: Activate Campfire, Activate Campfire //
+[Life H 20 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Ichor Wellspring, Heaped Harvest, Forest
+[Life H 20 / O 10]
+--T8--
+uk: 
+dr: Ancient Grudge
+m1: 
+co: Stinkweed Imp attacks, Town Greeter attacks, Generous Ent attacks, Block Generous Ent with Plant Token
+m2: Ancient Grudge, // opp: Plant token to graveyard, Activate Campfire //, flashback Ancient Grudge, // opp: Activate Campfire //, Activate Food Token, Activate Food Token
+[Life H 20 / O 8]
+--Opp--
+uk: 
+dr: 
+m1: Reckoner's Bargain, // hero: Food token to graveyard, Food token to graveyard //, Campfire to graveyard, Campfire to graveyard, Khalni Garden, Heaped Harvest to graveyard, Khalni Garden creates a Plant token
+[Life H 26 / O 15]
+--T9--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Stinkweed Imp attacks, Town Greeter attacks, Generous Ent attacks, Block Generous Ent with Plant Token, // opp: Ichor Wellspring to graveyard //
+m2: Stinkweed Imp, // opp: Plant token to graveyard, flashback Eviscerator's Insight //
+[Life H 26 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Lembas, Swamp, Mycosynth Wellspring, Fanatical Offering, Fanatical Offering creates a Map token, Nihil Spellbomb
+[Life H 26 / O 13]
+--T10--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Generous Ent to exile, // opp: Nihil Spellbomb to graveyard //, Malevolent Rumble reveals Molten Gatekeeper, Ancient Grudge, Stinkweed Imp, Winding Way, Malevolent Rumble picks Molten Gatekeeper to hand, Malevolent Rumble creates a Eldrazi Spawn token, flashback Ancient Grudge, // opp: Defile, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero //, Molten Gatekeeper
+co: Stinkweed Imp attacks, Stinkweed Imp attacks, Town Greeter attacks, Satyr Wayfinder attacks, // opp: Reckoner's Bargain, Lembas to another zone //
+[Life H 26 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Crypt Rats, // hero: Molten Gatekeeper to graveyard, Stinkweed Imp to graveyard, Stinkweed Imp to graveyard, Town Greeter to graveyard, Satyr Wayfinder to graveyard, Eldrazi Spawn token to graveyard //, Toxin Analysis, Toxin Analysis creates a Clue token, Activate Crypt Rats, Ichor Wellspring
+[Life H 20 / O 59]
+--T11--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 59]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T3, T10, Opp turn after T10). Sideboard: 3x Circle of the Land Druid, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 2x Mesmeric Fiend. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

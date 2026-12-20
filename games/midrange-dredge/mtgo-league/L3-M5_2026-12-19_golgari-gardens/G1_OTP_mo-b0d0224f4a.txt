@@ -1,0 +1,72 @@
+G1 | vs L3-M5 | 2026-12-19 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Survivors' Encampment, Survivors' Encampment, Dread Return, Molten Gatekeeper, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Scrapwork Mutt, Khalni Garden, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Mycosynth Wellspring
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Holdout Settlement, Molten Gatekeeper
+co: Satyr Wayfinder attacks
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper trigger, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Lotleth Giant, Generous Ent, Town Greeter, Gnaw to the Bone, Generous Ent), Survivors' Encampment, Town Greeter, // opp: Mycosynth Wellspring to graveyard, Plant token to graveyard //, Molten Gatekeeper trigger, Molten Gatekeeper mills 4 to graveyard: Survivors' Encampment, Malevolent Rumble, Scrapwork Mutt, Forest, Town Greeter picks Forest to hand, // opp: Fanatical Offering, Fanatical Offering creates a Map token //
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Satyr Wayfinder attacks, Block Molten Gatekeeper with Plant Token, Scrapwork Mutt to exile
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Lembas, discard Khalni Garden to graveyard, discard Desert to graveyard
+[Life H 20 / O 14]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger
+co: Town Greeter attacks, Molten Gatekeeper attacks, Satyr Wayfinder attacks
+m2: Dread Return, Lotleth Giant returns to battlefield, // opp: Reckoner's Bargain //, Lotleth Giant trigger, // opp: Lembas to another zone //, Molten Gatekeeper trigger
+[Life H 20 / O 6]
+--Opp--
+uk: 
+dr: 
+m1: Eviscerator's Insight, Swamp, Nihil Spellbomb, Map token to graveyard, discard Forest to graveyard
+[Life H 20 / O 6]
+--T6--
+uk: 
+dr: Forest
+m1: Forest, Malevolent Rumble, // opp: Nihil Spellbomb to graveyard //, Malevolent Rumble reveals Holdout Settlement, Winding Way, Generous Ent, Stinkweed Imp, Malevolent Rumble picks Generous Ent to hand, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper trigger, Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero //
+co: Lotleth Giant attacks, Town Greeter attacks, Molten Gatekeeper attacks, Satyr Wayfinder attacks, // opp: Defile //
+[Life H 20 / O -1]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T4, T5). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

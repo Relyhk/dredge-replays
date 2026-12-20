@@ -1,0 +1,208 @@
+G2 | vs L3-M5 | 2026-12-19 | OTD | L
+--0--
+Mull?: 0
+Hand: Mesmeric Fiend, Khalni Garden, Masked Vandal, Generous Ent, Dread Return, Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Campfire
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Forest, Satyr Wayfinder, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder to hand, Malevolent Rumble creates a Eldrazi Spawn token, // opp: Activate Campfire //
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 22]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Holdout Settlement, Dread Return, Generous Ent, Town Greeter, Winding Way)
+m1: Molten Gatekeeper, Khalni Garden, Eldrazi Spawn token to graveyard, Khalni Garden creates a Plant token, Molten Gatekeeper trigger, // opp: Activate Campfire //
+[Life H 20 / O 23]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Defile
+[Life H 20 / O 23]
+--T4--
+uk: 
+dr: (unknown)
+m1: Masked Vandal, // opp: Activate Campfire, Reckoner's Bargain //, Holdout Settlement, Scrapwork Mutt, // opp: Campfire to graveyard //, Molten Gatekeeper to graveyard, Plant token to graveyard, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Satyr Wayfinder, Stinkweed Imp, Ancient Grudge, Forest, Stinkweed Imp), flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 20 / O 26]
+--Opp--
+uk: 
+dr: 
+m1: Lembas, Fanatical Offering, Fanatical Offering creates a Map token
+[Life H 20 / O 26]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Winding Way, Haunted Mire, Town Greeter, Forest, Malevolent Rumble)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Khalni Garden, Molten Gatekeeper, Town Greeter (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Mesmeric Fiend, Khalni Garden, Khalni Garden creates a Plant token
+co: Generous Ent attacks
+[Life H 20 / O 26]
+--Opp--
+uk: 
+dr: 
+m1: Mycosynth Wellspring, Swamp, Nihil Spellbomb
+[Life H 20 / O 21]
+--T6--
+uk: 
+dr: Generous Ent
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Map token to graveyard, Nihil Spellbomb to graveyard, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero //, flashback Ancient Grudge
+co: Mesmeric Fiend attacks, Satyr Wayfinder attacks, Generous Ent attacks, // opp: Eviscerator's Insight, Mycosynth Wellspring to graveyard //
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Cast Down, // hero: Generous Ent to graveyard //, Crypt Rats, // hero: Activate Food Token //
+[Life H 20 / O 14]
+--T7--
+uk: 
+dr: Masked Vandal
+m1: // opp: Activate Crypt Rats //, Masked Vandal, Food token to graveyard, Satyr Wayfinder to graveyard, Mesmeric Fiend to graveyard, // opp: Crypt Rats to graveyard //, Plant token to graveyard, Stinkweed Imp
+[Life H 22 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb
+[Life H 22 / O 13]
+--T8--
+uk: 
+dr: Lotleth Giant
+m1: Stinkweed Imp
+co: Stinkweed Imp attacks, // opp: Defile //, Stinkweed Imp to graveyard
+[Life H 22 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Campfire
+[Life H 22 / O 13]
+--T9--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper
+co: Stinkweed Imp attacks, // opp: Activate Campfire //
+[Life H 22 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 22 / O 14]
+--T10--
+uk: 
+dr: Holdout Settlement
+m1: 
+co: Molten Gatekeeper attacks, Stinkweed Imp attacks, Masked Vandal attacks, Block Molten Gatekeeper with Plant Token, // opp: flashback Eviscerator's Insight //
+m2: Holdout Settlement, Generous Ent, // opp: Plant token to graveyard //, Molten Gatekeeper trigger, // opp: Activate Campfire //, Generous Ent creates a Food token
+[Life H 22 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 22 / O 13]
+--T11--
+uk: 
+dr: Mesmeric Fiend
+m1: Mesmeric Fiend, Molten Gatekeeper trigger
+co: Generous Ent attacks, Molten Gatekeeper attacks, Stinkweed Imp attacks, // opp: Cast Down, Activate Campfire //, Generous Ent to graveyard
+[Life H 22 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Crypt Rats, // hero: Molten Gatekeeper to graveyard, Masked Vandal to graveyard, Stinkweed Imp to graveyard, Mesmeric Fiend to graveyard, Food token to graveyard //, Activate Crypt Rats, // hero: Activate Food Token //
+[Life H 22 / O 8]
+--T12--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, // opp: Nihil Spellbomb to graveyard //, Khalni Garden creates a Plant token, Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero, Activate Campfire //
+[Life H 22 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Desert, Nihil Spellbomb
+[Life H 22 / O 10]
+--T13--
+uk: 
+dr: Ancient Grudge
+m1: // opp: Activate Campfire //
+[Life H 22 / O 12]
+--Opp--
+uk: 
+dr: 
+m1: // hero: Ancient Grudge //, Eviscerator's Insight, // hero: flashback Ancient Grudge //, Campfire to graveyard, Nihil Spellbomb to graveyard, Activate Campfire, discard Swamp to graveyard
+[Life H 22 / O 14]
+--T14--
+uk: 
+dr: Stinkweed Imp
+m1: Lotleth Giant
+[Life H 22 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, // hero: Lotleth Giant to graveyard //
+[Life H 22 / O 14]
+--T15--
+uk: 
+dr: (unknown)
+m1: 
+co: Lotleth Giant attacks, // opp: Cast Down //
+m2: Scrapwork Mutt, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Generous Ent, Satyr Wayfinder, Winding Way, Survivors' Encampment, Molten Gatekeeper), Dread Return, Lotleth Giant returns to battlefield, // opp: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Molten Gatekeeper //
+[Life H 22 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Desert, Crypt Rats
+[Life H 22 / O 14]
+--T16--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant
+co: Scrapwork Mutt attacks, // opp: Activate Desert (This land deals 1 damage to target attacking creature.) targeting Scrapwork Mutt //, Scrapwork Mutt to graveyard
+[Life H 22 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb
+[Life H 22 / O 10]
+--T17--
+uk: 
+dr: Dread Return
+m1: Unearth Scrapwork Mutt (haste, exile at EOT)
+co: Scrapwork Mutt attacks, Lotleth Giant attacks, // opp: Cast Down, Crypt Rats to graveyard //, Plant token to graveyard, // opp: Activate Crypt Rats, Fanatical Offering, Fanatical Offering creates a Map token, Eviscerator's Insight //, Lotleth Giant to graveyard, Scrapwork Mutt to exile, // opp: Map token to graveyard //
+[Life H 21 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Ichor Wellspring, Crypt Rats, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 21 / O 9]
+--T18--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Wooded Ridgeline, Scrapwork Mutt, Malevolent Rumble, Forest, Malevolent Rumble picks Scrapwork Mutt to hand, Malevolent Rumble creates a Eldrazi Spawn token, Scrapwork Mutt, Lotleth Giant to graveyard, // opp: Plant token to graveyard, Crypt Rats to graveyard //, Scrapwork Mutt to graveyard, Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger, // opp: Toxin Analysis, Toxin Analysis creates a Clue token, Activate Crypt Rats //
+[Life H 17 / O 27]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 17 / O 27]
+End: Hero concedes T18.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T3, T12, T14, Opp turn after T14, T17, T18). Sideboard: 3x Circle of the Land Druid, 1x Lotleth Giant, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Scrapwork Mutt. Draw counts differ between the logs, so turn-start draws were read from the snapshots (4 still unknown)
+==================
