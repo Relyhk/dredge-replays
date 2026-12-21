@@ -2605,6 +2605,27 @@
    "review": "No rules slips. They threw back 4 hands and still built a wide board with two kicked Bushwhackers. Key choice: we never chump-blocked with the Plant, taking 9 and then 11, to keep it as Dread Return fodder. Two Gnaws (18 and 24) paid for that, and on turn 6 Gatekeeper and Mutt unearths plus Greeter and a new Plant gave 4 pings and the bodies for Giant's 18. Their Chain Lightning on a Mutt that had already used its ETB was low value. Older Rally list (see G1 note)."
   },
   {
+   "id": "pt-97175cd9df",
+   "path": "midrange-dredge/playtest/2026-12-21_session19_midrange_mono-red-rally/G1_OTD_pt-97175cd9df.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "playtest",
+   "typeLabel": "Self Playtest",
+   "match": "2026-12-21_session19_midrange_mono-red-rally",
+   "date": "2026-12-21",
+   "game": 1,
+   "playDraw": "OTD",
+   "result": "W",
+   "endTurn": "7",
+   "opponent": "",
+   "archetype": "Mono Red Rally",
+   "matchResult": "",
+   "code": "",
+   "notes": "[Logged by Claude: log ended without a result; Lotleth Giant dealt 21 to an opponent at 18, so recorded as W T7.]",
+   "excluded": false,
+   "review": "No rules slips (combat damage now logs automatically). Log had no result; Giant dealt 21 into 18, so recorded as W T7. Their start was strong: two Tomb Raiders, Rally and End the Festivities had us at 5 by turn 4. Chump-blocking with Plants and Druid early, then Gnaw for 24, 30 and 34 (Druid mills and Imp dredges found the flashback copy) took us from 5 to 79. Their side: they held Lightning Bolt from turn 4 on. With us far out of burn range, the best use was killing Druid or Imp in response to Mutt's trigger on turn 7, leaving only 2 bodies for the Dread Return flashback. That would only have delayed the kill a turn or two."
+  },
+  {
    "id": "mo-8392b76fbe",
    "path": "turbo-dredge/mtgo-casual/C0019_2026-12-16_boros-robots/G1_OTP_mo-8392b76fbe.txt",
    "deck": "turbo-dredge",

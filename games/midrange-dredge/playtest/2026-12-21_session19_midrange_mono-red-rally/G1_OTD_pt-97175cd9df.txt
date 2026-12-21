@@ -1,0 +1,121 @@
+G1 | vs [06.1%] Mono Red Rally | 2026-12-21 | OTD | W
+--0--
+Mull?: 0
+Hand: Forest, Gnaw to the Bone, Haunted Mire, 2x Khalni Garden, Town Greeter, Circle of the Land Druid
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Mountain, Rally at the Hornburg, 2x Goblin Tomb Raider, End the Festivities, Clockwork Percussionist
+SEED_H: Dread Return|Circle of the Land Druid|Stinkweed Imp|Molten Gatekeeper|Satyr Wayfinder|Winding Way|Stinkweed Imp|Malevolent Rumble|Satyr Wayfinder|Scrapwork Mutt|Stinkweed Imp|Gnaw to the Bone|Town Greeter|Molten Gatekeeper|Holdout Settlement|Generous Ent|Satyr Wayfinder|Holdout Settlement|Town Greeter|Forest|Generous Ent|Khalni Garden|Scrapwork Mutt|Forest|Survivors' Encampment|Forest|Scrapwork Mutt|Malevolent Rumble|Satyr Wayfinder|Molten Gatekeeper|Lotleth Giant|Survivors' Encampment|Generous Ent|Winding Way|Stinkweed Imp|Dread Return|Lotleth Giant|Lotleth Giant|Generous Ent|Survivors' Encampment|Town Greeter|Dread Return|Forest|Holdout Settlement|Khalni Garden|Molten Gatekeeper|Scrapwork Mutt|Dread Return|Wooded Ridgeline|Malevolent Rumble|Circle of the Land Druid|Malevolent Rumble|Lotleth Giant
+SEED_O: Great Furnace|Mountain|Mountain|Lightning Bolt|Mountain|Clockwork Percussionist|Goblin Bushwhacker|Goblin Bushwhacker|Mountain|Voldaren Epicure|Galvanic Blast|Lightning Bolt|Galvanic Blast|Clockwork Percussionist|Galvanic Blast|Burning-Tree Emissary|Chain Lightning|Burning-Tree Emissary|Mountain|Goblin Tomb Raider|Experimental Synthesizer|Great Furnace|Voldaren Epicure|Wrenn's Resolve|Burning-Tree Emissary|Wrenn's Resolve|Chain Lightning|Rally at the Hornburg|Mountain|Burning-Tree Emissary|Mountain|Experimental Synthesizer|Rally at the Hornburg|Goblin Bushwhacker|Voldaren Epicure|Voldaren Epicure|Mountain|Mountain|Rally at the Hornburg|Goblin Tomb Raider|Experimental Synthesizer|Clockwork Percussionist|Galvanic Blast|Wrenn's Resolve|Mountain|Mountain|Great Furnace|Goblin Bushwhacker|Mountain|Lightning Bolt|Lightning Bolt|Great Furnace|Wrenn's Resolve
+--Opp--
+uk:
+dr:
+m1: Mountain, Clockwork Percussionist
+co: Clockwork Percussionist attack, Combat damage: 1 to Hero (Clockwork Percussionist)
+m2:
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Dread Return
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Great Furnace
+m1: Great Furnace, Goblin Tomb Raider, Goblin Tomb Raider
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider attack // hero: Block Goblin Tomb Raider with Plant, Combat damage: 3 to Hero (Clockwork Percussionist, Goblin Tomb Raider) // hero: Plant dies in combat
+m2:
+et:
+[Life H 16 / O 20]
+--T2--
+uk:
+dr: Circle of the Land Druid
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Stinkweed Imp, Molten Gatekeeper ★, Satyr Wayfinder, Winding Way
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier, End the Festivities // End the Festivities resolves (HL-1) // hero: Town Greeter dies
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier attack, Combat damage: 7 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier)
+m2:
+et:
+[Life H 8 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Malevolent Rumble, Satyr Wayfinder, Scrapwork Mutt ★, Stinkweed Imp)
+dr: (dredge)
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Gnaw to the Bone ★, Town Greeter, Molten Gatekeeper ★, Holdout Settlement
+co:
+m2:
+et:
+[Life H 8 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier attack // hero: Block Goblin Tomb Raider with Circle of the Land Druid, Block Goblin Tomb Raider with Plant, Combat damage: 3 to Hero (Clockwork Percussionist, Human Soldier, Human Soldier) // hero: Circle of the Land Druid dies in combat, Plant dies in combat
+m2: Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand
+et:
+[Life H 5 / O 20]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Generous Ent, Satyr Wayfinder, Holdout Settlement, Town Greeter, Forest)
+dr: (dredge)
+m1: Haunted Mire [tapped], flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 24 life (12 creatures in GY)
+co:
+m2:
+et:
+[Life H 29 / O 20]
+--Opp--
+uk:
+dr: Lightning Bolt
+m1:
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier attack, Combat damage: 7 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier)
+m2:
+et:
+[Life H 22 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Generous Ent, Khalni Garden, Scrapwork Mutt ★, Forest, Survivors' Encampment)
+dr: (dredge)
+m1: Holdout Settlement, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Forest, Scrapwork Mutt ★, Malevolent Rumble, Satyr Wayfinder
+co:
+m2:
+et:
+[Life H 22 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier attack, Combat damage: 7 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier)
+m2:
+et: // hero: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 30 life (15 creatures in GY)
+[Life H 45 / O 20]
+--T6--
+uk:
+dr: Molten Gatekeeper
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Survivors' Encampment, Generous Ent, Winding Way, Stinkweed Imp), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 34 life (17 creatures in GY)
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2:
+et:
+[Life H 79 / O 18]
+--Opp--
+uk: Unearth exile — Scrapwork Mutt resolves // Scrapwork Mutt exiled (unearth end step)
+dr: Clockwork Percussionist
+m1: Clockwork Percussionist
+co: Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier, Clockwork Percussionist attack, Combat damage: 8 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Goblin Tomb Raider, Human Soldier, Human Soldier, Clockwork Percussionist)
+m2:
+et:
+[Life H 71 / O 18]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return ★, Lotleth Giant, Lotleth Giant, Generous Ent, Survivors' Encampment)
+dr: (dredge)
+m1: Stinkweed Imp, flashback Scrapwork Mutt // flashback Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Dread Return ★, Forest, Holdout Settlement, Khalni Garden), Sac Circle of the Land Druid, Sac Stinkweed Imp, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Circle of the Land Druid, Stinkweed Imp, Scrapwork Mutt) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Stinkweed Imp, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 21 damage (21 creatures in GY)
+
+End: Opp concedes T7.
+Notes: [Logged by Claude: log ended without a result; Lotleth Giant dealt 21 to an opponent at 18, so recorded as W T7.]
+==================
