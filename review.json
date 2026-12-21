@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "gatekeeper-vs-eel",
+    "label": "Molten Gatekeeper or Ceti Eel?",
+    "prompt": "You just saw one of these. Which would you rather have had here?",
+    "cards": ["Molten Gatekeeper", "Ceti Eel"],
+    "options": ["Molten Gatekeeper", "Ceti Eel", "No difference"]
+  }
+]
