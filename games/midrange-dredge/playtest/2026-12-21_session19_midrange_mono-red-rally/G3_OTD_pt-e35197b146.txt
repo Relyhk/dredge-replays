@@ -1,0 +1,67 @@
+G3 | vs [06.1%] Mono Red Rally | 2026-12-21 | OTD | L
+--0--
+Mull?: 0
+Hand: Molten Gatekeeper, Lotleth Giant, Holdout Settlement, Malevolent Rumble, Generous Ent, Stinkweed Imp, Winding Way
+--Opp--
+O.Mull?: 1
+O.Hand: 3x Goblin Tomb Raider, Goblin Bushwhacker, Voldaren Epicure, 2x Mountain
+SEED_H: Lotleth Giant|Dread Return|Satyr Wayfinder|Circle of the Land Druid|Generous Ent|Lotleth Giant|Satyr Wayfinder|Holdout Settlement|Molten Gatekeeper|Stinkweed Imp|Survivors' Encampment|Haunted Mire|Wooded Ridgeline|Dread Return|Scrapwork Mutt|Khalni Garden|Khalni Garden|Circle of the Land Druid|Forest|Forest|Circle of the Land Druid|Stinkweed Imp|Forest|Scrapwork Mutt|Molten Gatekeeper|Molten Gatekeeper|Forest|Forest|Dread Return|Lotleth Giant|Survivors' Encampment|Malevolent Rumble|Scrapwork Mutt|Town Greeter|Town Greeter|Satyr Wayfinder|Dread Return|Generous Ent|Winding Way|Generous Ent|Scrapwork Mutt|Malevolent Rumble|Survivors' Encampment|Malevolent Rumble|Town Greeter|Holdout Settlement|Gnaw to the Bone|Town Greeter|Stinkweed Imp|Satyr Wayfinder|Khalni Garden|Gnaw to the Bone|Khalni Garden
+SEED_O: Goblin Bushwhacker|Burning-Tree Emissary|Galvanic Blast|Mountain|Voldaren Epicure|Mountain|Mountain|Galvanic Blast|Galvanic Blast|Burning-Tree Emissary|Goblin Bushwhacker|Mountain|Lightning Bolt|Rally at the Hornburg|Mountain|Voldaren Epicure|Clockwork Percussionist|Wrenn's Resolve|Galvanic Blast|Goblin Tomb Raider|Goblin Bushwhacker|End the Festivities|Chain Lightning|Clockwork Percussionist|Rally at the Hornburg|Mountain|Clockwork Percussionist|Chain Lightning|Lightning Bolt|Great Furnace|Great Furnace|Experimental Synthesizer|Burning-Tree Emissary|Lightning Bolt|Rally at the Hornburg|Mountain|Great Furnace|Experimental Synthesizer|Rally at the Hornburg|Wrenn's Resolve|Burning-Tree Emissary|Mountain|Lightning Bolt|Great Furnace|Mountain|Mountain|Wrenn's Resolve|Mountain|Mountain|Wrenn's Resolve|Clockwork Percussionist|Experimental Synthesizer|Voldaren Epicure
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Voldaren Epicure: opp loses 1 life, create Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T1--
+uk: 
+dr: Lotleth Giant, Holdout Settlement, Cycle Generous Ent, search, Forest to hand, shuffle library
+m1: 
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Goblin Bushwhacker
+m1: Mountain, Goblin Tomb Raider, Goblin Tomb Raider
+co: Voldaren Epicure, Goblin Tomb Raider, Goblin Tomb Raider attack, Combat damage: 5 to Hero (Voldaren Epicure, Goblin Tomb Raider, Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 14 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Wooded Ridgeline, Generous Ent, Satyr Wayfinder, Stinkweed Imp, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: Burning-Tree Emissary
+m1: Burning-Tree Emissary, Goblin Tomb Raider
+co: Voldaren Epicure attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Combat damage: 7 to Hero (Voldaren Epicure, Goblin Tomb Raider, Goblin Tomb Raider, Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 7 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Scrapwork Mutt ★, Scrapwork Mutt ★, Khalni Garden, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Khalni Garden, Molten Gatekeeper ★, Holdout Settlement, Satyr Wayfinder picks Khalni Garden, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 7 / O 20]
+--Opp--
+uk: 
+dr: Galvanic Blast
+m1: Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Voldaren Epicure, Goblin Tomb Raider, Goblin Tomb Raider, Burning-Tree Emissary, Goblin Tomb Raider, Goblin Bushwhacker attack // hero: Block Goblin Tomb Raider with Eldrazi Spawn, Block Goblin Tomb Raider with Satyr Wayfinder, Block Goblin Tomb Raider with Plant, Combat damage: 7 to Hero (Voldaren Epicure, Burning-Tree Emissary, Goblin Bushwhacker) // hero: Eldrazi Spawn dies in combat, Satyr Wayfinder dies in combat, Plant dies in combat
+m2: 
+
+End: Hero dies T4.
+Notes: [Logged by Claude: log ended mid-turn after 7 combat damage took us from 7 to 0, so recorded as L T4.]
+==================
