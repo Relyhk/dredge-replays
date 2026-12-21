@@ -2626,6 +2626,27 @@
    "review": "No rules slips (combat damage now logs automatically). Log had no result; Giant dealt 21 into 18, so recorded as W T7. Their start was strong: two Tomb Raiders, Rally and End the Festivities had us at 5 by turn 4. Chump-blocking with Plants and Druid early, then Gnaw for 24, 30 and 34 (Druid mills and Imp dredges found the flashback copy) took us from 5 to 79. Their side: they held Lightning Bolt from turn 4 on. With us far out of burn range, the best use was killing Druid or Imp in response to Mutt's trigger on turn 7, leaving only 2 bodies for the Dread Return flashback. That would only have delayed the kill a turn or two."
   },
   {
+   "id": "pt-2252afe884",
+   "path": "midrange-dredge/playtest/2026-12-21_session19_midrange_mono-red-rally/G2_OTD_pt-2252afe884.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "playtest",
+   "typeLabel": "Self Playtest",
+   "match": "2026-12-21_session19_midrange_mono-red-rally",
+   "date": "2026-12-21",
+   "game": 2,
+   "playDraw": "OTD",
+   "result": "L",
+   "endTurn": "4",
+   "opponent": "",
+   "archetype": "Mono Red Rally",
+   "matchResult": "",
+   "code": "",
+   "notes": "",
+   "excluded": false,
+   "review": "No rules slips. Their near-perfect curve: Epicure, then Burning-Tree into Rally on turn 2, then Bolt on our only blocker plus a kicked Bushwhacker for 11 on turn 3, leaving us at 5. Nothing on our turn 3 survives their turn 4: Holdout plus Gnaw flashback was only +4 (2 creatures in the yard), and their kicked Bushwhacker plus Galvanic Blast was about 10 through two chump blockers. Our keep (2 Giants, Druid, Rumble, 3 lands) is slow on the draw against Rally: no early blocker that survives and no turn 2-3 lifegain."
+  },
+  {
    "id": "mo-8392b76fbe",
    "path": "turbo-dredge/mtgo-casual/C0019_2026-12-16_boros-robots/G1_OTP_mo-8392b76fbe.txt",
    "deck": "turbo-dredge",
