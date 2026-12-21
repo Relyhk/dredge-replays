@@ -1,0 +1,97 @@
+G4 | vs [06.1%] Mono Red Rally | 2026-12-21 | OTD | L
+--0--
+Mull?: 2
+Hand: Khalni Garden, Survivors' Encampment, 2x Forest, Lotleth Giant, Satyr Wayfinder, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: Goblin Bushwhacker, 2x Mountain, Chain Lightning, End the Festivities, Goblin Tomb Raider, Lightning Bolt
+SEED_H: Wooded Ridgeline|Scrapwork Mutt|Generous Ent|Khalni Garden|Generous Ent|Holdout Settlement|Molten Gatekeeper|Town Greeter|Scrapwork Mutt|Forest|Malevolent Rumble|Winding Way|Malevolent Rumble|Town Greeter|Satyr Wayfinder|Dread Return|Scrapwork Mutt|Survivors' Encampment|Holdout Settlement|Stinkweed Imp|Molten Gatekeeper|Dread Return|Gnaw to the Bone|Scrapwork Mutt|Town Greeter|Forest|Gnaw to the Bone|Lotleth Giant|Circle of the Land Druid|Dread Return|Stinkweed Imp|Lotleth Giant|Molten Gatekeeper|Haunted Mire|Winding Way|Malevolent Rumble|Forest|Dread Return|Khalni Garden|Circle of the Land Druid|Circle of the Land Druid|Survivors' Encampment|Town Greeter|Malevolent Rumble|Stinkweed Imp|Molten Gatekeeper|Generous Ent|Khalni Garden|Satyr Wayfinder|Stinkweed Imp|Holdout Settlement|Lotleth Giant|Satyr Wayfinder
+SEED_O: Experimental Synthesizer|Goblin Bushwhacker|Clockwork Percussionist|Mountain|Great Furnace|Rally at the Hornburg|Lightning Bolt|Voldaren Epicure|Wrenn's Resolve|Galvanic Blast|Great Furnace|Goblin Tomb Raider|Rally at the Hornburg|Mountain|Mountain|Lightning Bolt|Wrenn's Resolve|Clockwork Percussionist|Experimental Synthesizer|Goblin Bushwhacker|Wrenn's Resolve|Voldaren Epicure|Burning-Tree Emissary|Mountain|Chain Lightning|Great Furnace|Galvanic Blast|Voldaren Epicure|Goblin Bushwhacker|Mountain|Wrenn's Resolve|Mountain|Mountain|Mountain|Burning-Tree Emissary|Rally at the Hornburg|Burning-Tree Emissary|Goblin Tomb Raider|Rally at the Hornburg|Mountain|Burning-Tree Emissary|Experimental Synthesizer|Goblin Tomb Raider|Clockwork Percussionist|Mountain|Voldaren Epicure|Clockwork Percussionist|Galvanic Blast|Great Furnace|Mountain|Galvanic Blast|Mountain|Lightning Bolt
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Goblin Tomb Raider
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Wooded Ridgeline
+m1: Wooded Ridgeline [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Experimental Synthesizer
+m1: Experimental Synthesizer // Experimental Synthesizer ETB resolves, Goblin Bushwhacker to exile, Mountain, cast Goblin Bushwhacker from exile // cast Goblin Bushwhacker from exile resolves
+co: Goblin Tomb Raider attacks, Combat damage: 1 to Hero (Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Khalni Garden, Generous Ent, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Clockwork Percussionist
+m1: Clockwork Percussionist, End the Festivities // End the Festivities resolves // hero: Satyr Wayfinder dies (HL-1)
+co: Goblin Tomb Raider, Goblin Bushwhacker, Clockwork Percussionist attack, Combat damage: 4 to Hero (Goblin Tomb Raider, Goblin Bushwhacker, Clockwork Percussionist)
+m2: 
+et: 
+[Life H 14 / O 20]
+--T3--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Chain Lightning @ Molten Gatekeeper // Chain Lightning @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies // opp: Mountain, Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Goblin Tomb Raider, Goblin Bushwhacker, Clockwork Percussionist, Goblin Bushwhacker attack, Combat damage: 9 to Hero (Goblin Tomb Raider, Goblin Bushwhacker, Clockwork Percussionist, Goblin Bushwhacker)
+m2: 
+et: 
+[Life H 5 / O 20]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Forest, Malevolent Rumble, Winding Way, Town Greeter picks Forest, Survivors' Encampment, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Malevolent Rumble)
+co: 
+m2: 
+et: 
+[Life H 5 / O 20]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Lightning Bolt @ Scrapwork Mutt // Lightning Bolt @ Scrapwork Mutt resolves // hero: Scrapwork Mutt dies
+co: Goblin Tomb Raider, Goblin Bushwhacker, Clockwork Percussionist, Goblin Bushwhacker attack // hero: Block Goblin Bushwhacker with Town Greeter, Combat damage: 4 to Hero (Goblin Tomb Raider, Clockwork Percussionist, Goblin Bushwhacker) // hero: Town Greeter dies in combat // opp: Goblin Bushwhacker dies in combat
+m2: 
+et: 
+[Life H 1 / O 20]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Dread Return ★, Scrapwork Mutt ★, Survivors' Encampment, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Holdout Settlement, Stinkweed Imp, Molten Gatekeeper ★, Dread Return ★, Town Greeter picks Holdout Settlement, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 1 / O 20]
+--Opp--
+uk: 
+dr: Rally at the Hornburg
+m1: Rally at the Hornburg
+
+End: Hero concedes T6.
+Notes: [Logged by Claude: app header said G1; Jeff labelled it G4.]
+==================
