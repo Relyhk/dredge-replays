@@ -2580,7 +2580,7 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false,
+   "excluded": true,
    "review": "No rules slips (Galvanic Blast correctly did 2 without metalcraft). Their draw was close to ideal: Tomb Raider on turn 1, then Galvanic Blasts on Wayfinder and Mutt so we never kept a body, and 13 damage by their turn 4. Our keep had no red source, so Molten Gatekeeper (the one card that blocks well here) was stuck in hand, and the two Giants were dead weight on the draw. Gnaw only appeared after Ent's forestcycling shuffled the library, with no mana left to cast it. Note: this is the older Rally list (Reckless Impulse, no Wrenn's Resolve), not the stock list used for the games on the play."
   },
   {
@@ -2601,7 +2601,7 @@
    "matchResult": "",
    "code": "",
    "notes": "",
-   "excluded": false,
+   "excluded": true,
    "review": "No rules slips. They threw back 4 hands and still built a wide board with two kicked Bushwhackers. Key choice: we never chump-blocked with the Plant, taking 9 and then 11, to keep it as Dread Return fodder. Two Gnaws (18 and 24) paid for that, and on turn 6 Gatekeeper and Mutt unearths plus Greeter and a new Plant gave 4 pings and the bodies for Giant's 18. Their Chain Lightning on a Mutt that had already used its ETB was low value. Older Rally list (see G1 note)."
   },
   {
