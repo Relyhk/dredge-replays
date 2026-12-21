@@ -1,0 +1,64 @@
+G2 | vs [06.1%] Mono Red Rally | 2026-12-21 | OTD | L
+--0--
+Mull?: 0
+Hand: 2x Lotleth Giant, Circle of the Land Druid, Forest, Malevolent Rumble, Holdout Settlement, Khalni Garden
+--Opp--
+O.Mull?: 0
+O.Hand: Voldaren Epicure, Lightning Bolt, Mountain, Great Furnace, Burning-Tree Emissary, Rally at the Hornburg, Goblin Bushwhacker
+SEED_H: Town Greeter|Stinkweed Imp|Scrapwork Mutt|Winding Way|Gnaw to the Bone|Forest|Stinkweed Imp|Generous Ent|Khalni Garden|Lotleth Giant|Generous Ent|Scrapwork Mutt|Stinkweed Imp|Wooded Ridgeline|Molten Gatekeeper|Malevolent Rumble|Circle of the Land Druid|Holdout Settlement|Satyr Wayfinder|Circle of the Land Druid|Generous Ent|Holdout Settlement|Forest|Forest|Generous Ent|Satyr Wayfinder|Khalni Garden|Stinkweed Imp|Lotleth Giant|Dread Return|Scrapwork Mutt|Malevolent Rumble|Satyr Wayfinder|Molten Gatekeeper|Gnaw to the Bone|Malevolent Rumble|Haunted Mire|Town Greeter|Town Greeter|Town Greeter|Khalni Garden|Dread Return|Molten Gatekeeper|Survivors' Encampment|Dread Return|Dread Return|Survivors' Encampment|Scrapwork Mutt|Forest|Molten Gatekeeper|Satyr Wayfinder|Winding Way|Survivors' Encampment
+SEED_O: Goblin Bushwhacker|Mountain|Galvanic Blast|Clockwork Percussionist|Goblin Tomb Raider|Galvanic Blast|Goblin Tomb Raider|Lightning Bolt|Mountain|Goblin Tomb Raider|Mountain|Rally at the Hornburg|Goblin Bushwhacker|Mountain|Mountain|Mountain|Mountain|Lightning Bolt|Voldaren Epicure|Clockwork Percussionist|End the Festivities|Rally at the Hornburg|Mountain|Mountain|Experimental Synthesizer|Voldaren Epicure|Chain Lightning|Goblin Bushwhacker|Mountain|Rally at the Hornburg|Experimental Synthesizer|Clockwork Percussionist|Experimental Synthesizer|Wrenn's Resolve|Voldaren Epicure|Galvanic Blast|Mountain|Galvanic Blast|Burning-Tree Emissary|Clockwork Percussionist|Wrenn's Resolve|Wrenn's Resolve|Great Furnace|Lightning Bolt|Mountain|Mountain|Goblin Tomb Raider|Chain Lightning|Burning-Tree Emissary|Burning-Tree Emissary|Great Furnace|Great Furnace|Wrenn's Resolve
+--Opp--
+uk:
+dr:
+m1: Great Furnace, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Voldaren Epicure: opp loses 1 life, create Blood token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Town Greeter
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Mountain, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Burning-Tree Emissary adds {R}{G}, Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Voldaren Epicure, Burning-Tree Emissary, Human Soldier, Human Soldier attack // hero: Block Burning-Tree Emissary with Plant, Combat damage: 3 to Hero (Voldaren Epicure, Human Soldier, Human Soldier) // hero: Plant dies in combat
+m2:
+et:
+[Life H 16 / O 20]
+--T2--
+uk:
+dr: Stinkweed Imp
+m1: Forest, Town Greeter // Town Greeter resolves // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Winding Way, Gnaw to the Bone ★, Forest, Town Greeter picks Forest
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain [put into play], Lightning Bolt @ Town Greeter // hero: Town Greeter dies // Lightning Bolt @ Town Greeter resolves // opp: Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Voldaren Epicure, Burning-Tree Emissary, Human Soldier, Human Soldier, Goblin Bushwhacker attack, Combat damage: 11 to Hero (Voldaren Epicure, Burning-Tree Emissary, Human Soldier, Human Soldier, Goblin Bushwhacker)
+m2:
+et:
+[Life H 5 / O 20]
+--T3--
+uk:
+dr: Stinkweed Imp
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Generous Ent, Khalni Garden, Lotleth Giant, Generous Ent, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 5 / O 20]
+--Opp--
+uk:
+dr: Galvanic Blast
+m1: Goblin Bushwhacker
+
+End: Hero concedes T4.
+==================
