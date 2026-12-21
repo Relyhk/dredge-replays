@@ -2668,6 +2668,27 @@
    "review": "Rules error that decided the game: Goblin Tomb Raider only gets +1/+0 and haste while its controller has an artifact, and they had only Mountains. The Raiders attacked the turn they were cast (their turns 2 and 3) as 2/1s, for 8 illegal damage. Correctly we'd be at 15 before their turn 4 and survive that swing at 8. Our side: on turn 3 at 7 life, flashing back Gnaw (Holdout, Forest and the Spawn, 5 creatures in the yard = +10) beat Wayfinder plus Garden. That puts us at 17, so even the logged turn 4 swing (7 through, maybe 3 more with one blocker fewer) leaves us alive. When their board power is at or above our life, Gnaw first. Excluded from stats pending Jeff's call."
   },
   {
+   "id": "pt-a1b75a994a",
+   "path": "midrange-dredge/playtest/2026-12-21_session19_midrange_mono-red-rally/G4_OTD_pt-a1b75a994a.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "playtest",
+   "typeLabel": "Self Playtest",
+   "match": "2026-12-21_session19_midrange_mono-red-rally",
+   "date": "2026-12-21",
+   "game": 4,
+   "playDraw": "OTD",
+   "result": "L",
+   "endTurn": "6",
+   "opponent": "",
+   "archetype": "Mono Red Rally",
+   "matchResult": "",
+   "code": "",
+   "notes": "[Logged by Claude: app header said G1; Jeff labelled it G4.]",
+   "excluded": false,
+   "review": "Rules and mana check out this time: the Synthesizer turned the Tomb Raider on, so its haste and +1/+0 were legal (it was even under-logged by 1 on their turn 2). This was Rally's nut curve: Synthesizer into Bushwhacker on 2, Percussionist plus End the Festivities on 3 (killing Wayfinder), and kicked Bushwhacker with Chain Lightning on Gatekeeper on 4 for 9. That's 14 damage over their turns 3 and 4 with removal for each of our blockers. Our play was fine. Wayfinder on 2 and Gatekeeper on 3 were the only plays, and the hand had no Gnaw or Imp to stabilise. At 5 life on turn 4, Greeter plus Mutt gave two blockers against exactly 5 power, and they had the Bolt. Conceding at 1 into Rally (two hasty tokens plus 3 attackers against 3 small blockers) was right. Their pilot was sharp: removal went on blockers every turn, and they never wasted burn on our face."
+  },
+  {
    "id": "mo-8392b76fbe",
    "path": "turbo-dredge/mtgo-casual/C0019_2026-12-16_boros-robots/G1_OTP_mo-8392b76fbe.txt",
    "deck": "turbo-dredge",
