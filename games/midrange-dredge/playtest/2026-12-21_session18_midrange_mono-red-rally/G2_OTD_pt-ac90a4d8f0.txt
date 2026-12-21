@@ -1,0 +1,104 @@
+G2 | vs [04.6%] Mono Red Rally | 2026-12-21 | OTD | W
+--0--
+Mull?: 0
+Hand: Gnaw to the Bone, 2x Dread Return, Town Greeter, Holdout Settlement, Stinkweed Imp, Forest
+--Opp--
+O.Mull?: 4
+O.Hand: Great Furnace, Clockwork Percussionist, Mountain, 2x Experimental Synthesizer, Goblin Bushwhacker, Chain Lightning
+SEED_H: Holdout Settlement|Scrapwork Mutt|Forest|Generous Ent|Forest|Circle of the Land Druid|Khalni Garden|Generous Ent|Molten Gatekeeper|Satyr Wayfinder|Gnaw to the Bone|Malevolent Rumble|Malevolent Rumble|Malevolent Rumble|Town Greeter|Generous Ent|Scrapwork Mutt|Town Greeter|Scrapwork Mutt|Khalni Garden|Lotleth Giant|Winding Way|Stinkweed Imp|Circle of the Land Druid|Stinkweed Imp|Satyr Wayfinder|Stinkweed Imp|Town Greeter|Khalni Garden|Dread Return|Scrapwork Mutt|Malevolent Rumble|Lotleth Giant|Survivors' Encampment|Molten Gatekeeper|Dread Return|Winding Way|Lotleth Giant|Lotleth Giant|Satyr Wayfinder|Generous Ent|Forest|Holdout Settlement|Wooded Ridgeline|Survivors' Encampment|Survivors' Encampment|Satyr Wayfinder|Molten Gatekeeper|Forest|Khalni Garden|Molten Gatekeeper|Haunted Mire|Circle of the Land Druid
+SEED_O: Voldaren Epicure|Clockwork Percussionist|Galvanic Blast|Mountain|Lightning Bolt|Goblin Tomb Raider|Goblin Bushwhacker|Mountain|Voldaren Epicure|Galvanic Blast|Rally at the Hornburg|Mountain|Goblin Tomb Raider|Burning-Tree Emissary|Mountain|Mountain|Clockwork Percussionist|Galvanic Blast|Rally at the Hornburg|Great Furnace|Voldaren Epicure|Mountain|Mountain|Mountain|Rally at the Hornburg|Lightning Bolt|Great Furnace|Lightning Bolt|End the Festivities|Burning-Tree Emissary|Mountain|Chain Lightning|Mountain|Mountain|Goblin Tomb Raider|Great Furnace|Reckless Impulse|Burning-Tree Emissary|Burning-Tree Emissary|Mountain|Lightning Bolt|Rally at the Hornburg|Reckless Impulse|Clockwork Percussionist|Goblin Bushwhacker|Reckless Impulse|Goblin Tomb Raider|End the Festivities|Goblin Bushwhacker|Experimental Synthesizer|Galvanic Blast|Mountain|Voldaren Epicure
+--Opp--
+uk:
+dr:
+m1: Great Furnace, Clockwork Percussionist
+co: Clockwork Percussionist attack, Combat damage: 1 to Hero (Clockwork Percussionist)
+m2:
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Holdout Settlement
+m1: Forest
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: Experimental Synthesizer // Experimental Synthesizer ETB resolves, Clockwork Percussionist to exile, Mountain, cast Clockwork Percussionist from exile // cast Clockwork Percussionist from exile resolves
+co: Clockwork Percussionist, Clockwork Percussionist attack, Combat damage: 2 to Hero (Clockwork Percussionist, Clockwork Percussionist)
+m2:
+et:
+[Life H 17 / O 20]
+--T2--
+uk:
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Forest, Generous Ent, Forest, Circle of the Land Druid, Town Greeter picks Forest
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Galvanic Blast
+m1: Experimental Synthesizer // Experimental Synthesizer ETB resolves, Mountain to exile, Mountain returns to battlefield from exile
+co: Clockwork Percussionist, Clockwork Percussionist attack // hero: Block Clockwork Percussionist with Town Greeter, Combat damage: 1 to Hero (Clockwork Percussionist) // hero: Town Greeter dies in combat // opp: Clockwork Percussionist dies in combat
+m2: Clockwork Percussionist dies resolves, Lightning Bolt to exile, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), Voldaren Epicure: opp loses 1 life, create Blood token
+et:
+[Life H 15 / O 20]
+--T3--
+uk:
+dr: Khalni Garden
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Molten Gatekeeper ★, Satyr Wayfinder, Gnaw to the Bone ★, Malevolent Rumble), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et: // opp: cast Lightning Bolt from exile @ Scrapwork Mutt // cast Lightning Bolt from exile @ Scrapwork Mutt resolves // hero: Scrapwork Mutt dies
+[Life H 15 / O 20]
+--Opp--
+uk:
+dr: Goblin Tomb Raider
+m1: Goblin Tomb Raider, Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker attack, Combat damage: 9 to Hero (Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker)
+m2:
+et:
+[Life H 6 / O 20]
+--T4--
+uk:
+dr: Malevolent Rumble
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Malevolent Rumble, Town Greeter, Generous Ent, Scrapwork Mutt ★, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Sac Eldrazi Spawn, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 18 life (9 creatures in GY)
+co:
+m2:
+et:
+[Life H 24 / O 20]
+--Opp--
+uk:
+dr: Goblin Bushwhacker
+m1: Goblin Bushwhacker // Goblin Bushwhacker ETB resolves
+co: Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker, Goblin Bushwhacker attack, Combat damage: 11 to Hero (Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker, Goblin Bushwhacker)
+m2:
+et:
+[Life H 13 / O 20]
+--T5--
+uk:
+dr: Town Greeter
+m1: Forest, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Khalni Garden, Lotleth Giant, Winding Way, Stinkweed Imp)
+co:
+m2:
+et: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 24 life (12 creatures in GY)
+[Life H 37 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Chain Lightning @ Scrapwork Mutt // hero: Scrapwork Mutt dies // Chain Lightning @ Scrapwork Mutt resolves
+co: Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker, Goblin Bushwhacker attack, Combat damage: 6 to Hero (Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider, Goblin Bushwhacker, Goblin Bushwhacker)
+m2:
+et:
+[Life H 31 / O 20]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Stinkweed Imp, Satyr Wayfinder, Stinkweed Imp, Town Greeter)
+dr: (dredge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Town Greeter // Molten Gatekeeper deals 1 damage resolves (OL-1) // Town Greeter ETB resolves // Town Greeter mills 4: Khalni Garden, Dread Return ★, Scrapwork Mutt ★, Malevolent Rumble, Town Greeter picks Khalni Garden, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Survivors' Encampment, Molten Gatekeeper ★, Dread Return ★, Winding Way), Sac Plant, Sac Town Greeter, Sac Plant, flashback Dread Return (sacrificed Plant, Town Greeter, Plant) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Town Greeter, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 18 damage (18 creatures in GY)
+
+End: Opp concedes T6.
+==================
