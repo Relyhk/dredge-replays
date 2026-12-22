@@ -14,17 +14,19 @@
       return ` <a class="p-ref" href="index.html#/g/${id}" aria-label="Replay: ${g.result === 'W' ? 'win' : 'loss'} on turn ${esc(g.endTurn)}">▶ <b class="${esc(g.result)}">${esc(g.result)}</b> T${esc(g.endTurn)}</a>`;
     }).replace(/(<\/a>)([.,])/g, '$1');
   }
-  const tally = (gs) => `${gs.filter(g => g.result === 'W').length}-${gs.filter(g => g.result === 'L').length}`;
-  // win-loss counts MTGO games only; self-playtest results stay out
+  // one entry per match; matchResult looks like "W-2-1" from our side
+  const matches = (gs) => [...new Map(gs.map(g => [`${g.deck}/${g.type}/${g.match}`, g])).values()];
+  const tally = (ms) => `${ms.filter(g => g.matchResult[0] === 'W').length}-${ms.filter(g => g.matchResult[0] === 'L').length}`;
+  // match win-loss, MTGO only; self-playtest results stay out
   function record(m) {
     const all = games.filter(g => m.archetypes.includes(g.archetype) && !g.excluded);
-    const mtgo = all.filter(g => g.type !== 'playtest');
+    const mtgo = matches(all.filter(g => g.type !== 'playtest'));
     if (!all.length) return 'No counted games yet. Based on decklists.';
-    if (!mtgo.length) return 'No MTGO games yet. Based on playtests.';
+    if (!mtgo.length) return 'No MTGO matches yet. Based on playtests.';
     const parts = [
-      ['MTGO', mtgo.filter(g => g.deck !== 'turbo-dredge')], ['MTGO, Turbo list', mtgo.filter(g => g.deck === 'turbo-dredge')],
-    ].filter(p => p[1].length).map(p => `${p[0]} ${tally(p[1])}`);
-    return parts.join(' · ') + (mtgo.length < 8 ? ' · small sample' : '');
+      ['', mtgo.filter(g => g.deck !== 'turbo-dredge')], ['Turbo list', mtgo.filter(g => g.deck === 'turbo-dredge')],
+    ].filter(p => p[1].length).map(p => `${p[0]} ${tally(p[1])}`.trim());
+    return 'MTGO matches: ' + parts.join(' · ') + (mtgo.length < 3 ? ' · small sample' : '');
   }
   function sideboard(m) {
     const sb = P.sideboard, plan = sb.published && sb.plans[m.id];
