@@ -1,0 +1,167 @@
+G3 | vs [05.8%] Boros Moxite | 2026-12-22 | OTP | L
+--0--
+Mull?: 2
+Hand: Haunted Mire, Town Greeter, Stinkweed Imp, Generous Ent, Survivors' Encampment, Scrapwork Mutt, Satyr Wayfinder
+--Opp--
+O.Mull?: 0
+O.Hand: Wind-Scarred Crag, Dispatch, Sneaky Snacker, Lightning Bolt, Plains, Glint Hawk, Ragged Short Spear
+SEED_H: Malevolent Rumble|Satyr Wayfinder|Circle of the Land Druid|Dread Return|Molten Gatekeeper|Survivors' Encampment|Circle of the Land Druid|Generous Ent|Stinkweed Imp|Town Greeter|Town Greeter|Dread Return|Holdout Settlement|Circle of the Land Druid|Satyr Wayfinder|Khalni Garden|Lotleth Giant|Gnaw to the Bone|Malevolent Rumble|Lotleth Giant|Generous Ent|Dread Return|Dread Return|Holdout Settlement|Scrapwork Mutt|Molten Gatekeeper|Town Greeter|Holdout Settlement|Lotleth Giant|Khalni Garden|Scrapwork Mutt|Stinkweed Imp|Satyr Wayfinder|Stinkweed Imp|Lotleth Giant|Scrapwork Mutt|Gnaw to the Bone|Forest|Circle of the Land Druid|Gnaw to the Bone|Malevolent Rumble|Forest|Forest|Generous Ent|Malevolent Rumble|Khalni Garden|Forest|Survivors' Encampment|Khalni Garden|Molten Gatekeeper|Wooded Ridgeline|Molten Gatekeeper|Forest
+SEED_O: Great Furnace|Pursue the Past|Wind-Scarred Crag|Kor Skyfisher|Mountain|Bojuka Bog|Melded Moxite|Great Furnace|Makeshift Munitions|Great Furnace|Thraben Charm|Ragged Short Spear|Boros Garrison|Galvanic Blast|Kor Skyfisher|Kor Skyfisher|Dispatch|Galvanic Blast|Sneaky Snacker|Lembas|Ancient Den|Sneaky Snacker|Ancient Den|Melded Moxite|Ancient Den|Pursue the Past|Glint Hawk|Rustvale Bridge|Ragged Short Spear|Prismatic Strands|Mountain|Plains|Dispatch|Sneaky Snacker|Great Furnace|Rustvale Bridge|Galvanic Blast|Glint Hawk|Boros Garrison|Melded Moxite|Wind-Scarred Crag|Glint Hawk|Galvanic Blast|Prismatic Strands|Kor Skyfisher|Pursue the Past|Lembas|Pursue the Past|Thraben Charm|Rustvale Bridge|Melded Moxite|Dispatch|Lightning Bolt
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Circle of the Land Druid, Dread Return ★, Molten Gatekeeper ★
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: Pursue the Past
+m1: Plains, Ragged Short Spear // Ragged Short Spear ETB resolves, discard Sneaky Snacker // Opp draws 2 (Wind-Scarred Crag, Kor Skyfisher) // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Circle of the Land Druid, Generous Ent, Stinkweed Imp, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1), Kor Skyfisher // Kor Skyfisher ETB resolves, Ragged Short Spear returns to hand
+co: Sneaky Snacker attacks, Combat damage: 2 to Hero (Sneaky Snacker)
+m2: 
+et: 
+[Life H 18 / O 21]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Town Greeter, Dread Return ★, Holdout Settlement, Circle of the Land Druid, Satyr Wayfinder)
+dr: (dredge)
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Khalni Garden, Lotleth Giant, Gnaw to the Bone ★, Malevolent Rumble, Town Greeter picks Khalni Garden, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Eldrazi Spawn, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Generous Ent, Dread Return ★, Dread Return ★, Holdout Settlement), Sac Satyr Wayfinder, Sac Town Greeter, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+co: 
+m2: 
+et: 
+[Life H 18 / O 8]
+--Opp--
+uk: 
+dr: Bojuka Bog
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (21 cards), Ragged Short Spear // Ragged Short Spear resolves // Ragged Short Spear ETB resolves, discard Mountain // Opp draws 2 (Melded Moxite, Great Furnace)
+co: Kor Skyfisher attacks, Combat damage: 2 to Hero (Kor Skyfisher)
+m2: 
+et: 
+[Life H 16 / O 8]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Lotleth Giant attacks // opp: Block Lotleth Giant with Sneaky Snacker // opp: Sneaky Snacker dies in combat
+m2: // hero: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Molten Gatekeeper ★, Town Greeter, Holdout Settlement, Lotleth Giant, Town Greeter picks Holdout Settlement, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Scrapwork Mutt ★, Stinkweed Imp, Satyr Wayfinder, Stinkweed Imp), Holdout Settlement
+et: 
+[Life H 16 / O 8]
+--Opp--
+uk: 
+dr: Makeshift Munitions
+m1: Great Furnace, Melded Moxite // Melded Moxite ETB resolves, discard Pursue the Past // Opp draws 2 (Great Furnace, Thraben Charm) // Sneaky Snacker returns resolves, Dispatch @ Lotleth Giant // Dispatch @ Lotleth Giant resolves // hero: Exile Lotleth Giant // opp: Thraben Charm @ Hero // Thraben Charm @ Hero resolves // hero: all graveyard (8) to exile
+co: 
+m2: 
+et: 
+[Life H 16 / O 8]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 16 / O 8]
+--Opp--
+uk: 
+dr: Ragged Short Spear
+m1: flashback Pursue the Past // flashback Pursue the Past resolves, discard Great Furnace, draw Boros Garrison, draw Galvanic Blast (OL+2), Boros Garrison [tapped] // Boros Garrison ETB resolves, Bojuka Bog returns to hand
+co: 
+m2: 
+et: 
+[Life H 16 / O 10]
+--T7--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: 
+m2: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Forest, Circle of the Land Druid, Gnaw to the Bone ★, Malevolent Rumble), flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 2 life (1 creatures in GY)
+et: 
+[Life H 18 / O 10]
+--Opp--
+uk: 
+dr: Kor Skyfisher
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (4 cards), Kor Skyfisher // Kor Skyfisher ETB resolves, Bojuka Bog returns to hand
+co: 
+m2: 
+et: 
+[Life H 18 / O 10]
+--T8--
+uk: 
+dr: Forest
+m1: Forest, Generous Ent // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: 
+m2: 
+et: // opp: Sac Melded Moxite, Robot
+[Life H 18 / O 10]
+--Opp--
+uk: 
+dr: Kor Skyfisher
+m1: Great Furnace
+co: Sneaky Snacker attacks, Combat damage: 2 to Hero (Sneaky Snacker)
+m2: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Makeshift Munitions // Opp draws 2 (Dispatch, Galvanic Blast), Dispatch @ Generous Ent // hero: Exile Generous Ent // Dispatch @ Generous Ent resolves
+et: 
+[Life H 16 / O 10]
+--T9--
+uk: 
+dr: Forest
+m1: Forest
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Combat damage: 4 to Opp (Scrapwork Mutt, Scrapwork Mutt)
+m2: Stinkweed Imp
+et: 
+[Life H 16 / O 6]
+--Opp--
+uk: 
+dr: Sneaky Snacker
+m1: Glint Hawk // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, Ragged Short Spear // Ragged Short Spear ETB resolves, discard Sneaky Snacker // Opp draws 2 (Lembas, Ancient Den), Ancient Den // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 16 / O 6]
+--T10--
+uk: 
+dr: Generous Ent
+m1: 
+co: Scrapwork Mutt attacks, Stinkweed Imp attacks, Scrapwork Mutt attacks, Stinkweed Imp attacks // opp: Block Scrapwork Mutt with Kor Skyfisher, Block Scrapwork Mutt with Kor Skyfisher, Block Stinkweed Imp with Sneaky Snacker, Combat damage: 1 to Opp (Stinkweed Imp), Scrapwork Mutt dies in combat, Scrapwork Mutt dies in combat // opp: Sneaky Snacker dies in combat // hero: Stinkweed Imp dies in combat
+m2: Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+et: 
+[Life H 16 / O 5]
+--Opp--
+uk: 
+dr: Sneaky Snacker, Bojuka Bog [tapped]
+
+End: Hero concedes T11.
+==================

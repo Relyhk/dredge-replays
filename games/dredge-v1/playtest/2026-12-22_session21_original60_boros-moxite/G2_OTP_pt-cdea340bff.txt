@@ -1,0 +1,123 @@
+G2 | vs [05.8%] Boros Moxite | 2026-12-22 | OTP | L
+--0--
+Mull?: 1
+Hand: 2x Stinkweed Imp, Town Greeter, Satyr Wayfinder, Haunted Mire, Lotleth Giant, Forest
+--Opp--
+O.Mull?: 1
+O.Hand: 2x Galvanic Blast, Ancient Den, Bojuka Bog, Thraben Charm, Boros Garrison, Sneaky Snacker
+SEED_H: Forest|Town Greeter|Malevolent Rumble|Scrapwork Mutt|Holdout Settlement|Survivors' Encampment|Dread Return|Lotleth Giant|Dread Return|Gnaw to the Bone|Holdout Settlement|Circle of the Land Druid|Gnaw to the Bone|Scrapwork Mutt|Scrapwork Mutt|Malevolent Rumble|Survivors' Encampment|Dread Return|Khalni Garden|Khalni Garden|Molten Gatekeeper|Khalni Garden|Generous Ent|Khalni Garden|Survivors' Encampment|Satyr Wayfinder|Molten Gatekeeper|Dread Return|Wooded Ridgeline|Circle of the Land Druid|Satyr Wayfinder|Circle of the Land Druid|Generous Ent|Lotleth Giant|Malevolent Rumble|Malevolent Rumble|Molten Gatekeeper|Forest|Forest|Holdout Settlement|Stinkweed Imp|Gnaw to the Bone|Circle of the Land Druid|Scrapwork Mutt|Lotleth Giant|Generous Ent|Molten Gatekeeper|Town Greeter|Satyr Wayfinder|Stinkweed Imp|Generous Ent|Forest|Town Greeter
+SEED_O: Kor Skyfisher|Melded Moxite|Great Furnace|Kor Skyfisher|Boros Garrison|Sneaky Snacker|Glint Hawk|Plains|Dispatch|Rustvale Bridge|Dispatch|Pursue the Past|Lightning Bolt|Lightning Bolt|Mountain|Galvanic Blast|Kor Skyfisher|Thraben Charm|Mountain|Sneaky Snacker|Pursue the Past|Dispatch|Great Furnace|Lembas|Glint Hawk|Melded Moxite|Ancient Den|Pursue the Past|Melded Moxite|Wind-Scarred Crag|Melded Moxite|Dispatch|Sneaky Snacker|Ragged Short Spear|Prismatic Strands|Ragged Short Spear|Wind-Scarred Crag|Glint Hawk|Glint Hawk|Prismatic Strands|Plains|Lembas|Great Furnace|Galvanic Blast|Kor Skyfisher|Wind-Scarred Crag|Rustvale Bridge|Rustvale Bridge|Ragged Short Spear|Makeshift Munitions|Great Furnace|Pursue the Past|Ancient Den
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Kor Skyfisher
+m1: Ancient Den
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Town Greeter, Malevolent Rumble, Scrapwork Mutt ★, Holdout Settlement, Town Greeter picks Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Melded Moxite, Galvanic Blast @ Town Greeter // Galvanic Blast @ Town Greeter resolves // Galvanic Blast deals 2 damage to Town Greeter // hero: Town Greeter dies
+m1: Boros Garrison [tapped] // Boros Garrison ETB resolves, Ancient Den returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Lotleth Giant, Dread Return ★, Gnaw to the Bone ★, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Great Furnace, Galvanic Blast @ Satyr Wayfinder // Galvanic Blast @ Satyr Wayfinder resolves // Galvanic Blast deals 2 damage to Satyr Wayfinder // hero: Satyr Wayfinder dies // opp: Melded Moxite // Melded Moxite ETB resolves, discard Sneaky Snacker // Opp draws 2 (Kor Skyfisher, Boros Garrison) // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Holdout Settlement
+m1: Stinkweed Imp, Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Sneaky Snacker
+m1: 
+co: Sneaky Snacker attacks // hero: Block Sneaky Snacker with Stinkweed Imp // hero: Stinkweed Imp dies in combat // opp: Sneaky Snacker dies in combat
+m2: Ancient Den, Kor Skyfisher // Kor Skyfisher ETB resolves, Melded Moxite returns to hand, Thraben Charm @ Hero // Thraben Charm @ Hero resolves // hero: all graveyard (10) to exile
+et: 
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Gnaw to the Bone ★, Scrapwork Mutt ★, Scrapwork Mutt ★, Malevolent Rumble, Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Dread Return ★, Khalni Garden, Khalni Garden, Molten Gatekeeper ★), Forest
+co: 
+m2: 
+et: Unearth exile — Scrapwork Mutt resolves // Scrapwork Mutt exiled (unearth end step)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Glint Hawk
+m1: Melded Moxite // Melded Moxite ETB resolves, discard Sneaky Snacker // Opp draws 2 (Plains, Dispatch) // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves, Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (8 cards)
+co: Kor Skyfisher attacks, Combat damage: 2 to Hero (Kor Skyfisher)
+m2: 
+et: 
+[Life H 18 / O 20]
+--T6--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Rustvale Bridge, Dispatch @ Stinkweed Imp // Dispatch @ Stinkweed Imp resolves // hero: Exile Stinkweed Imp
+m1: 
+co: Kor Skyfisher, Sneaky Snacker, Sneaky Snacker attack, Combat damage: 6 to Hero (Kor Skyfisher, Sneaky Snacker, Sneaky Snacker)
+m2: Kor Skyfisher // Kor Skyfisher ETB resolves, Melded Moxite returns to hand, Melded Moxite // Melded Moxite ETB resolves, discard Rustvale Bridge // Opp draws 2 (Dispatch, Pursue the Past), Boros Garrison [tapped] // Boros Garrison ETB resolves, Bojuka Bog returns to hand
+et: 
+[Life H 12 / O 20]
+--T7--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Generous Ent // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 12 / O 20]
+--Opp--
+uk: 
+dr: Lightning Bolt, Dispatch @ Generous Ent // Dispatch @ Generous Ent resolves // hero: Exile Generous Ent
+m1: Pursue the Past // Pursue the Past resolves, discard Plains, draw Lightning Bolt, draw Mountain
+co: Kor Skyfisher, Sneaky Snacker, Sneaky Snacker, Kor Skyfisher attack, Combat damage: 8 to Hero (Kor Skyfisher, Sneaky Snacker, Sneaky Snacker, Kor Skyfisher)
+m2: Lightning Bolt @ Hero, Lightning Bolt @ Hero
+
+End: Hero concedes T8.
+==================
+

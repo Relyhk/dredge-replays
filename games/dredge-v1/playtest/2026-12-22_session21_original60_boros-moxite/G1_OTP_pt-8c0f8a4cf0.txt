@@ -1,0 +1,171 @@
+G1 | vs [05.8%] Boros Moxite | 2026-12-22 | OTP | L
+--0--
+Mull?: 0
+Hand: Malevolent Rumble, Khalni Garden, Forest, Lotleth Giant, Gnaw to the Bone, Stinkweed Imp, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: Lightning Bolt, Prismatic Strands, Mountain, Wind-Scarred Crag, Pursue the Past, Thraben Charm, Melded Moxite
+SEED_H: Lotleth Giant|Haunted Mire|Malevolent Rumble|Molten Gatekeeper|Forest|Survivors' Encampment|Dread Return|Scrapwork Mutt|Holdout Settlement|Malevolent Rumble|Molten Gatekeeper|Satyr Wayfinder|Stinkweed Imp|Gnaw to the Bone|Wooded Ridgeline|Town Greeter|Khalni Garden|Gnaw to the Bone|Scrapwork Mutt|Molten Gatekeeper|Lotleth Giant|Khalni Garden|Dread Return|Town Greeter|Forest|Scrapwork Mutt|Holdout Settlement|Forest|Town Greeter|Survivors' Encampment|Scrapwork Mutt|Satyr Wayfinder|Molten Gatekeeper|Generous Ent|Dread Return|Circle of the Land Druid|Generous Ent|Circle of the Land Druid|Dread Return|Stinkweed Imp|Malevolent Rumble|Satyr Wayfinder|Satyr Wayfinder|Circle of the Land Druid|Holdout Settlement|Forest|Stinkweed Imp|Survivors' Encampment|Generous Ent|Circle of the Land Druid|Lotleth Giant|Generous Ent|Khalni Garden
+SEED_O: Great Furnace|Great Furnace|Wind-Scarred Crag|Plains|Ragged Short Spear|Ancient Den|Galvanic Blast|Glint Hawk|Sneaky Snacker|Pursue the Past|Pursue the Past|Lembas|Galvanic Blast|Kor Skyfisher|Melded Moxite|Rustvale Bridge|Lightning Bolt|Glint Hawk|Rustvale Bridge|Great Furnace|Lembas|Mountain|Dispatch|Ragged Short Spear|Kor Skyfisher|Glint Hawk|Bojuka Bog|Galvanic Blast|Wind-Scarred Crag|Makeshift Munitions|Glint Hawk|Rustvale Bridge|Prismatic Strands|Thraben Charm|Pursue the Past|Ancient Den|Galvanic Blast|Sneaky Snacker|Dispatch|Kor Skyfisher|Ragged Short Spear|Boros Garrison|Plains|Dispatch|Sneaky Snacker|Great Furnace|Melded Moxite|Dispatch|Ancient Den|Kor Skyfisher|Sneaky Snacker|Melded Moxite|Boros Garrison
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Lotleth Giant
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Haunted Mire, Malevolent Rumble, Molten Gatekeeper ★, Forest, Town Greeter picks Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Great Furnace, Melded Moxite // Melded Moxite ETB resolves, discard Pursue the Past // Opp draws 2 (Wind-Scarred Crag, Plains)
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Haunted Mire [tapped], Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Dread Return ★, Scrapwork Mutt ★, Holdout Settlement, Malevolent Rumble, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Ragged Short Spear
+m1: Great Furnace
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Molten Gatekeeper
+m1: Survivors' Encampment, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Stinkweed Imp, Gnaw to the Bone ★, Wooded Ridgeline, Town Greeter), Sac Eldrazi Spawn, Molten Gatekeeper
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2: 
+et: // opp: Lightning Bolt @ Molten Gatekeeper // hero: Molten Gatekeeper dies // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt: Molten Gatekeeper is gone // opp: Thraben Charm @ Hero // Thraben Charm @ Hero resolves, all graveyard (13) to exile
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Ancient Den
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Scrapwork Mutt attacks, Town Greeter attacks, Combat damage: 3 to Opp (Scrapwork Mutt, Town Greeter)
+m2: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Stinkweed Imp
+et: // opp: Melded Moxite activated, Sac Melded Moxite, Melded Moxite activated // Melded Moxite activated resolves // opp: Robot
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Galvanic Blast
+m1: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Mountain // Opp draws 2 (Glint Hawk, Sneaky Snacker), Ancient Den, Glint Hawk, Ragged Short Spear returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T6--
+uk: 
+dr: Gnaw to the Bone
+m1: 
+co: Scrapwork Mutt attacks, Stinkweed Imp attacks, Combat damage: 3 to Opp (Scrapwork Mutt, Stinkweed Imp)
+m2: 
+et: 
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: Pursue the Past
+m1: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Sneaky Snacker // Opp draws 2 (Pursue the Past, Lembas) // Sneaky Snacker returns resolves, Plains, Lembas // Lembas ETB resolves, scry 1 (Galvanic Blast to bottom), draw Kor Skyfisher (Lembas), Kor Skyfisher // Kor Skyfisher ETB resolves, Ragged Short Spear returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 14]
+--T7--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Stinkweed Imp attacks, Combat damage: 1 to Opp (Stinkweed Imp)
+m2: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Molten Gatekeeper), Molten Gatekeeper // opp: Galvanic Blast @ Molten Gatekeeper // Galvanic Blast @ Molten Gatekeeper resolves // Galvanic Blast deals 4 damage to Molten Gatekeeper, Molten Gatekeeper dies
+et: 
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: Melded Moxite
+m1: flashback Pursue the Past, discard Pursue the Past // flashback Pursue the Past resolves, draw Rustvale Bridge, draw Lightning Bolt (OL+2), Rustvale Bridge [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T8--
+uk: 
+dr: Lotleth Giant
+m1: 
+co: Stinkweed Imp attacks // opp: Block Stinkweed Imp with Sneaky Snacker // opp: Sneaky Snacker dies in combat // hero: Stinkweed Imp dies in combat
+m2: flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 4 life (2 creatures in GY)
+et: 
+[Life H 24 / O 15]
+--Opp--
+uk: 
+dr: Glint Hawk
+m1: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Pursue the Past // Opp draws 2 (Rustvale Bridge, Great Furnace), Rustvale Bridge [tapped] // Sneaky Snacker returns resolves
+co: Glint Hawk attacks, Combat damage: 2 to Hero (Glint Hawk)
+m2: Glint Hawk // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, Ragged Short Spear // Ragged Short Spear ETB resolves, discard Great Furnace // Opp draws 2 (Lembas, Mountain)
+et: 
+[Life H 22 / O 15]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Khalni Garden, Dread Return ★, Town Greeter, Forest, Scrapwork Mutt ★)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Holdout Settlement), Holdout Settlement, Stinkweed Imp, Sac Stinkweed Imp, Sac Scrapwork Mutt, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Stinkweed Imp, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Stinkweed Imp, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 5 damage (5 creatures in GY)
+co: 
+m2: 
+et: Unearth exile — Scrapwork Mutt resolves // Scrapwork Mutt exiled (unearth end step) // opp: Sac Lembas // Lembas to graveyard resolves // opp: shuffle Lembas into library (OL+3)
+[Life H 22 / O 13]
+--Opp--
+uk: 
+dr: Thraben Charm
+m1: Mountain, Thraben Charm @ Hero // Thraben Charm @ Hero resolves // hero: all graveyard (7) to exile
+co: Glint Hawk attacks, Kor Skyfisher attacks, Glint Hawk attacks, Combat damage: 6 to Hero (Glint Hawk, Kor Skyfisher, Glint Hawk)
+m2: Lembas // Lembas ETB resolves, scry 1 (Galvanic Blast on top), draw Galvanic Blast (Lembas)
+et: 
+[Life H 16 / O 13]
+--T10--
+uk: 
+dr: Forest
+m1: Forest
+co: Lotleth Giant attacks, Town Greeter attacks // opp: Block Lotleth Giant with Sneaky Snacker, Combat damage: 1 to Opp (Town Greeter) // opp: Sneaky Snacker dies in combat
+m2: // hero: Lotleth Giant // Lotleth Giant ETB resolves // Lotleth Giant: no creatures in graveyard
+et: // opp: Sac Lembas // Lembas to graveyard resolves // opp: shuffle Lembas into library (OL+3), Galvanic Blast @ Hero // Galvanic Blast @ Hero resolves (HL-4) // opp: Lightning Bolt @ Hero // Lightning Bolt @ Hero resolves (HL-3)
+[Life H 9 / O 15]
+--Opp--
+uk: 
+dr: Galvanic Blast, Ragged Short Spear enchants Kor Skyfisher
+m1: 
+co: Glint Hawk attacks, Kor Skyfisher attacks, Glint Hawk attacks, Combat damage: 8 to Hero (Glint Hawk, Kor Skyfisher, Glint Hawk)
+m2: Galvanic Blast @ Hero
+
+End: Hero concedes T11.
+==================
+
