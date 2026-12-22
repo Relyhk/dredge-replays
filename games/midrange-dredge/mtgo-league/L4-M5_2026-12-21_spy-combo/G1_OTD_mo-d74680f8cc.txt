@@ -1,0 +1,67 @@
+G1 | vs L4-M5 | 2026-12-21 | OTD | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Forest, Forest, Scrapwork Mutt, Generous Ent, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, // opp: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Overgrown Battlement, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Gnaw to the Bone, Generous Ent, Molten Gatekeeper, Malevolent Rumble, Lotleth Giant)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Roost Seek, Forest, Winding Way, Winding Way chooses creature, Winding Way reveals Jaspera Sentinel, Land Grant, Jaspera Sentinel, Lead the Stampede (creature cards to hand, rest to graveyard), Jaspera Sentinel
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Malevolent Rumble, Malevolent Rumble reveals Dread Return, Haunted Mire, Khalni Garden, Khalni Garden, Malevolent Rumble picks Khalni Garden to hand, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Scrapwork Mutt, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Winding Way, Survivors' Encampment, Lotleth Giant, Forest, Stinkweed Imp)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Jaspera Sentinel, Overgrown Battlement, // hero: Scrapwork Mutt to exile //, Masked Vandal
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Scrapwork Mutt, Holdout Settlement, Dread Return, Town Greeter, Circle of the Land Druid)
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Stinkweed Imp, Scrapwork Mutt, Satyr Wayfinder, Circle of the Land Druid, Khalni Garden, Scrapwork Mutt to graveyard, Khalni Garden creates a Plant token, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Mesmeric Fiend
+[Life H 20 / O 7]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, flashback Gnaw to the Bone
+[Life H 46 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Winding Way, Winding Way chooses creature, Winding Way reveals Sagu Wildling, Masked Vandal, Balustrade Spy, Saruli Caretaker (creature cards to hand, rest to graveyard), Land Grant by revealing your hand, Forest, Saruli Caretaker, Masked Vandal, Masked Vandal, Balustrade Spy, Balustrade Spy reveals Lotleth Giant, Nyxborn Hydra, Winding Way, Overgrown Battlement, Saruli Caretaker, Generous Ent, Land Grant, Sagu Wildling, Land Grant, Wall of Roots, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 46 / O 7]
+End: Hero concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

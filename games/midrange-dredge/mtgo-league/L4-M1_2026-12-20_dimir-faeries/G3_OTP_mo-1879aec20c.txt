@@ -1,0 +1,121 @@
+G3 | vs L4-M1 | 2026-12-20 | OTP | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Survivors' Encampment, Lotleth Giant, Fang Dragon, Forktail Sweep, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Faerie Seer
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Town Greeter, Town Greeter mills 4 to graveyard: Ancient Grudge, Malevolent Rumble, Molten Gatekeeper, Generous Ent
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Faerie Seer attacks
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment, Molten Gatekeeper, // opp: Counterspell, [Molten Gatekeeper countered] //
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Faerie Seer attacks
+m2: Bojuka Bog
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Stinkweed Imp
+co: Town Greeter attacks, // opp: Brainstorm //
+[Life H 18 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Island, Baleful Strix
+[Life H 18 / O 19]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: 
+co: Town Greeter attacks, Block Town Greeter with Faerie Seer, Town Greeter to graveyard, // opp: Faerie Seer to graveyard //
+m2: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Wooded Ridgeline, Forest, Forest, Dread Return, Holdout Settlement
+[Life H 18 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Baleful Strix attacks, Block Baleful Strix with Stinkweed Imp, // hero: Stinkweed Imp to graveyard //, Baleful Strix to graveyard
+m2: Island, Relic of Progenitus, // hero: Exile Relic of Progenitus //, Activate Relic of Progenitus
+[Life H 18 / O 18]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered] //
+co: Circle of the Land Druid attacks
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Lórien Revealed, Contaminated Aquifer
+[Life H 18 / O 17]
+--T7--
+uk: 
+dr: (unknown)
+m1: Stinkweed Imp
+co: Circle of the Land Druid attacks
+[Life H 18 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Augur of Bolas, Swamp, Lórien Revealed, discard Contaminated Aquifer to graveyard
+[Life H 18 / O 17]
+--T8--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Forest, Khalni Garden, Winding Way (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks
+[Life H 18 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Arms of Hadar, // hero: Return Survivors' Encampment to hand //, Bojuka Bog, // hero: Circle of the Land Druid to exile, Stinkweed Imp to exile, Plant token to graveyard, Satyr Wayfinder to exile //
+co: Augur of Bolas attacks, Return Augur of Bolas to hand
+[Life H 16 / O 16]
+--T9--
+uk: 
+dr: Molten Gatekeeper
+m1: Survivors' Encampment
+[Life H 16 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Landscape
+co: Ninja of the Deep Hours attacks
+m2: Augur of Bolas, Spellstutter Sprite
+[Life H 14 / O 16]
+--T10--
+uk: 
+dr: Lotleth Giant
+m1: 
+[Life H 14 / O 16]
+End: Hero concedes T10.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T4, Opp turn after T6). Mulligan 1 hand: Stinkweed Imp, Survivors' Encampment, Forest, Fang Dragon, Forktail Sweep, Haunted Mire, Town Greeter. Bottomed: Forest, Town Greeter. Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 2x Dread Return, 1x Faerie Macabre, 2x Lotleth Giant. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

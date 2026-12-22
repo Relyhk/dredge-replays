@@ -77,7 +77,7 @@
   // translator v3 wording -> the older wording the rules below know
   function normItem(a) {
     a = a.trim();
-    if (/ chooses (non)?creature$/i.test(a) || /\((non)?creature cards to hand, rest to graveyard\)$/i.test(a)) return '';
+    if (/^[^()]+ chooses [^()]+$/i.test(a) || /\((non)?creature cards to hand, rest to graveyard\)$/i.test(a)) return '';
     return a.replace(/^(Dredge .+?) to hand \(mill (\d+) to graveyard: /i, '$1 (mill $2: ')
       .replace(/ mills (\d+) to graveyard: /i, ' mills $1: ')
       .replace(/^(Cycle|discard|Sac) (.+?) to graveyard$/i, '$1 $2')

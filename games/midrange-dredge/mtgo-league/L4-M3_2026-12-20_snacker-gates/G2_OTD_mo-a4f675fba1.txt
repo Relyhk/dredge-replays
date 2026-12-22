@@ -1,0 +1,54 @@
+G2 | vs L4-M3 | 2026-12-20 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Survivors' Encampment, Survivors' Encampment, Forest, Lotleth Giant, Malevolent Rumble, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Citadel Gate, Citadel Gate chooses blue
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Sea Gate, Sea Gate chooses red
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Wooded Ridgeline, Satyr Wayfinder, Winding Way, Malevolent Rumble picks Satyr Wayfinder to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Sea Gate, Sea Gate chooses white
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Dread Return, Faerie Macabre, Fang Dragon, Dread Return (a land may go to hand, rest to graveyard), Forest, Satyr Wayfinder, Eldrazi Spawn token to graveyard, Plant token to graveyard, Satyr Wayfinder reveals Holdout Settlement, Rotten Reunion, Scrapwork Mutt, Lotleth Giant (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement to hand, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger, // opp: Brainstorm //
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Pursue the Past, discard Sneaky Snacker to graveyard, Citadel Gate, Citadel Gate chooses blue
+[Life H 20 / O 16]
+--T4--
+uk: 
+dr: Town Greeter
+m1: 
+co: Lotleth Giant attacks
+m2: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Circle of the Land Druid, Rotten Reunion, Generous Ent, Malevolent Rumble picks Circle of the Land Druid to hand, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Khalni Garden, Winding Way, Forest, Circle of the Land Druid, flashback Dread Return, Lotleth Giant returns to battlefield, Return Khalni Garden to hand, Lotleth Giant trigger
+[Life H 20 / O 10]
+End: Opp concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, T2, Opp turn after T2, T3). Sideboard: 2x Scrapwork Mutt, 2x Masked Vandal, 3x Ancient Grudge, 3x Gnaw to the Bone, 4x Molten Gatekeeper, 1x Forktail Sweep, 1x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================

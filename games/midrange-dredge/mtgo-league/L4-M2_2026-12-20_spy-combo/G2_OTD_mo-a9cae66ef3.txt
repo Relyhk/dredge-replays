@@ -1,0 +1,47 @@
+G2 | vs L4-M2 | 2026-12-20 | OTD | L
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Survivors' Encampment, Forest, Forest, Circle of the Land Druid, Haunted Mire
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Forest, Land Grant by revealing your hand, Cycle Generous Ent to graveyard
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Gnaw to the Bone
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Overgrown Battlement
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Town Greeter, Generous Ent, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Wall of Roots, Winding Way, Winding Way chooses creature, Winding Way reveals Winding Way, Sagu Wildling, Lead the Stampede, Nyxborn Hydra (creature cards to hand, rest to graveyard), Roost Seek
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Malevolent Rumble, Stinkweed Imp, Lotleth Giant, Wooded Ridgeline, Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Winding Way, Winding Way chooses creature, Winding Way reveals Masked Vandal, Lotleth Giant, Sagu Wildling, Balustrade Spy (creature cards to hand, rest to graveyard), Balustrade Spy, Balustrade Spy reveals Dread Return, Balustrade Spy, Saruli Caretaker, Overgrown Battlement, Mesmeric Fiend, Gatecreeper Vine, Jaspera Sentinel, Lead the Stampede, Gatecreeper Vine, Nyxborn Hydra, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O 20]
+End: Hero concedes T3.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 4x Molten Gatekeeper, 3x Winding Way
+==================

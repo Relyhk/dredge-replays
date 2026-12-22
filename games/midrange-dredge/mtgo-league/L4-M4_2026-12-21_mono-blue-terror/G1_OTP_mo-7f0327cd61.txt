@@ -1,0 +1,79 @@
+G1 | vs L4-M4 | 2026-12-21 | OTP | L
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Satyr Wayfinder, Forest, Forest, Dread Return, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Delver of Secrets
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Holdout Settlement
+m1: Forest, Satyr Wayfinder, // opp: Delver of Secrets to another zone //, Satyr Wayfinder reveals Haunted Mire, Survivors' Encampment, Winding Way, Circle of the Land Druid (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Insectile Aberration attacks
+[Life H 17 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment, Stinkweed Imp
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Brainstorm, Deem Inferior, // hero: Stinkweed Imp to another zone, Deem Inferior chooses Second from the top //, Island, Delver of Secrets
+co: Insectile Aberration attacks
+[Life H 14 / O 20]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Molten Gatekeeper, Holdout Settlement, // opp: Delver of Secrets to another zone //
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Insectile Aberration attacks, Insectile Aberration attacks
+[Life H 8 / O 20]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered] //
+co: Molten Gatekeeper attacks
+[Life H 8 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Insectile Aberration attacks, Insectile Aberration attacks
+m2: Thought Scour, Thought Scour mills 2 to graveyard: Cryptic Serpent, Island, Island
+[Life H 2 / O 18]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Town Greeter, Circle of the Land Druid, Town Greeter, Khalni Garden, Scrapwork Mutt)
+m1: 
+co: Molten Gatekeeper attacks, Satyr Wayfinder attacks
+[Life H 2 / O 15]
+--Opp--
+uk: // hero: Gnaw to the Bone //
+dr: 
+m1: Counterspell
+[Life H 2 / O 15]
+End: Hero concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Satyr Wayfinder, Lotleth Giant, Circle of the Land Druid, Scrapwork Mutt, Dread Return, Town Greeter, Town Greeter. Bottomed: Gnaw to the Bone. Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way
+==================

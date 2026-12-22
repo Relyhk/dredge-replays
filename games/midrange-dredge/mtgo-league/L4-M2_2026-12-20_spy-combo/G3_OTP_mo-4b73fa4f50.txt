@@ -1,0 +1,52 @@
+G3 | vs L4-M2 | 2026-12-20 | OTP | W
+--0--
+Mull?: 0
+Hand: Mesmeric Fiend, Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Forest, Rotten Reunion, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Roost Seek
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Holdout Settlement, Stinkweed Imp, Forest, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Wall of Roots
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Town Greeter, Circle of the Land Druid, Khalni Garden, Holdout Settlement, Malevolent Rumble)
+m1: Holdout Settlement, Mesmeric Fiend, // opp: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Scrapwork Mutt and Town Greeter //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Forest, Winding Way, Winding Way chooses creature, Winding Way reveals Balustrade Spy, Wall of Roots, Winding Way, Overgrown Battlement (creature cards to hand, rest to graveyard), Overgrown Battlement, // hero: Cycle Generous Ent to graveyard //
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Khalni Garden, Scrapwork Mutt, Survivors' Encampment (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wall of Roots, Roost Seek, Forest, Balustrade Spy, Balustrade Spy reveals Overgrown Battlement, Generous Ent, Sagu Wildling, Winding Way, Overgrown Battlement, Lead the Stampede, Overgrown Battlement, Saruli Caretaker, Jaspera Sentinel, Dread Return, flashback Dread Return, Sac Wall of Roots to graveyard, Sac Wall of Roots to graveyard, Sac Balustrade Spy to graveyard, Lotleth Giant returns to battlefield, // hero: Rotten Reunion, Rotten Reunion creates a Zombie token //
+[Life H 20 / O 20]
+End: Opp concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 3x Fang Dragon, 4x Molten Gatekeeper, 3x Winding Way
+==================

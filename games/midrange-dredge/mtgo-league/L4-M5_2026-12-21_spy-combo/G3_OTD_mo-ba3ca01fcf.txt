@@ -1,0 +1,48 @@
+G3 | vs L4-M5 | 2026-12-21 | OTD | W
+--0--
+Mull?: 1
+Hand: Mesmeric Fiend, Survivors' Encampment, Scrapwork Mutt, Generous Ent, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Forest, Saruli Caretaker
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Quirion Ranger, Return Forest to hand, Activate Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Saruli Caretaker, Forest, Overgrown Battlement, // hero: Cycle Generous Ent to graveyard //, Quirion Ranger
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Rotten Reunion
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Wooded Ridgeline, Generous Ent, Satyr Wayfinder, Lotleth Giant, Malevolent Rumble picks Satyr Wayfinder to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wall of Roots, Gatecreeper Vine, Swamp, Mesmeric Fiend
+co: Quirion Ranger attacks
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Faerie Macabre
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Haunted Mire, Satyr Wayfinder, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire to hand, Haunted Mire, Eldrazi Spawn token to graveyard
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Roost Seek, Forest, Balustrade Spy, Balustrade Spy reveals Lotleth Giant, Generous Ent, Sagu Wildling, Jaspera Sentinel, Avenging Hunter, Overgrown Battlement, Lead the Stampede, Generous Ent, Winding Way, Winding Way, flashback Dread Return, Lotleth Giant returns to battlefield, // hero: discard Faerie Macabre to graveyard, Activate Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Dread Return //
+[Life H 19 / O 20]
+End: Opp concedes T3.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1). Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 3x Gnaw to the Bone, 3x Forktail Sweep, 3x Fang Dragon, 4x Molten Gatekeeper
+==================

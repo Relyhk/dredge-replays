@@ -1,0 +1,87 @@
+G2 | vs L4-M1 | 2026-12-20 | OTD | L
+--0--
+Mull?: 2
+Hand: Winding Way, Fang Dragon, Forktail Sweep, Dread Return, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, // opp: Cycle Lórien Revealed to graveyard //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Cycle Lórien Revealed to graveyard, Faerie Seer
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Faerie Seer attacks, Return Faerie Seer to hand
+m2: Faerie Seer
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent to graveyard, Forest, Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Forest, Town Greeter, Khalni Garden (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest to hand
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Faerie Seer attacks, Ninja of the Deep Hours attacks
+m2: Brainstorm, Island
+[Life H 15 / O 20]
+--T4--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, Forest, // opp: Cast Down //, Molten Gatekeeper to graveyard
+[Life H 15 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Faerie Seer attacks, Ninja of the Deep Hours attacks
+m2: Augur of Bolas
+[Life H 12 / O 20]
+--T5--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Forktail Sweep, // opp: Faerie Seer to graveyard //, Winding Way, // opp: Counterspell, [Winding Way countered] //
+[Life H 12 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Augur of Bolas attacks, Ninja of the Deep Hours attacks
+m2: Contaminated Aquifer
+[Life H 9 / O 20]
+--T6--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Dread Return, Generous Ent to graveyard, Generous Ent returns to battlefield, Generous Ent creates a Food token, // opp: Plunder the Trollshaws, Cast Down //
+[Life H 6 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Augur of Bolas attacks, Ninja of the Deep Hours attacks
+m2: Island, Thorn of the Black Rose
+[Life H 6 / O 20]
+End: Hero concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1). Mulligan 1 hand: Satyr Wayfinder, Winding Way, Fang Dragon, Forktail Sweep, Generous Ent, Dread Return, Dread Return. Bottomed: Forest, Molten Gatekeeper. Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 1x Ancient Grudge, 3x Gnaw to the Bone, 2x Rotten Reunion, 3x Circle of the Land Druid, 1x Faerie Macabre, 1x Lotleth Giant. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

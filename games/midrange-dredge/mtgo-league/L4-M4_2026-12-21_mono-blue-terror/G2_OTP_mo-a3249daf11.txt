@@ -1,0 +1,84 @@
+G2 | vs L4-M4 | 2026-12-21 | OTP | L
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island, Delver of Secrets
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Lotleth Giant
+m1: Holdout Settlement, Town Greeter, // opp: Delver of Secrets to another zone //, Town Greeter mills 4 to graveyard: Generous Ent, Gnaw to the Bone, Town Greeter, Gnaw to the Bone
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed to graveyard, Island, Ponder
+co: Insectile Aberration attacks
+[Life H 17 / O 20]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Winding Way, Circle of the Land Druid, Lotleth Giant, Dread Return (a land may go to hand, rest to graveyard)
+co: Town Greeter attacks
+[Life H 17 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed to graveyard, Island
+co: Insectile Aberration attacks
+[Life H 14 / O 19]
+--T4--
+uk: 
+dr: Winding Way
+m1: Winding Way, // opp: Counterspell, [Winding Way countered] //
+[Life H 14 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Insectile Aberration attacks
+[Life H 11 / O 19]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, // opp: Counterspell, [Scrapwork Mutt countered] //
+co: Satyr Wayfinder attacks, Town Greeter attacks, // opp: Mental Note, Mental Note mills 2 to graveyard: Dispel, Island //
+[Life H 11 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Island, Cryptic Serpent
+co: Insectile Aberration attacks
+[Life H 8 / O 17]
+--T6--
+uk: 
+dr: Forest
+m1: Forest, Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered] //
+[Life H 8 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Island, Cryptic Serpent
+co: Cryptic Serpent attacks, Insectile Aberration attacks, Block Cryptic Serpent with Town Greeter, // hero: Town Greeter to graveyard //
+[Life H 5 / O 17]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Haunted Mire, Stinkweed Imp, Survivors' Encampment, Dread Return, Satyr Wayfinder)
+m1: flashback Gnaw to the Bone, // opp: Counterspell, [Gnaw to the Bone countered] //
+[Life H 5 / O 17]
+End: Hero concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 3x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper
+==================
