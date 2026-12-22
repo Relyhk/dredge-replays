@@ -1,0 +1,121 @@
+G5 | vs [06.1%] Mono Red Rally | 2026-12-22 | OTD | W
+--0--
+Mull?: 0
+Hand: Molten Gatekeeper, Forest, Circle of the Land Druid, Malevolent Rumble, Haunted Mire, Khalni Garden, Holdout Settlement
+--Opp--
+O.Mull?: 1
+O.Hand: 2x Mountain, Lightning Bolt, End the Festivities, Clockwork Percussionist, Wrenn's Resolve, Goblin Tomb Raider
+SEED_H: Molten Gatekeeper|Lotleth Giant|Forest|Lotleth Giant|Malevolent Rumble|Circle of the Land Druid|Generous Ent|Lotleth Giant|Lotleth Giant|Scrapwork Mutt|Town Greeter|Stinkweed Imp|Satyr Wayfinder|Town Greeter|Generous Ent|Winding Way|Satyr Wayfinder|Wooded Ridgeline|Stinkweed Imp|Molten Gatekeeper|Khalni Garden|Dread Return|Survivors' Encampment|Gnaw to the Bone|Survivors' Encampment|Malevolent Rumble|Circle of the Land Druid|Forest|Stinkweed Imp|Town Greeter|Malevolent Rumble|Holdout Settlement|Scrapwork Mutt|Satyr Wayfinder|Scrapwork Mutt|Gnaw to the Bone|Stinkweed Imp|Khalni Garden|Holdout Settlement|Generous Ent|Dread Return|Khalni Garden|Scrapwork Mutt|Forest|Town Greeter|Survivors' Encampment|Dread Return|Molten Gatekeeper|Forest|Generous Ent|Satyr Wayfinder|Winding Way|Dread Return
+SEED_O: Chain Lightning|Great Furnace|Experimental Synthesizer|Mountain|Mountain|Great Furnace|Rally at the Hornburg|Clockwork Percussionist|Mountain|Wrenn's Resolve|Goblin Tomb Raider|Mountain|Burning-Tree Emissary|Rally at the Hornburg|Great Furnace|Galvanic Blast|Goblin Tomb Raider|Mountain|Experimental Synthesizer|Voldaren Epicure|Great Furnace|Mountain|Experimental Synthesizer|Voldaren Epicure|Voldaren Epicure|Goblin Tomb Raider|Mountain|Galvanic Blast|Mountain|Goblin Bushwhacker|Burning-Tree Emissary|Burning-Tree Emissary|Wrenn's Resolve|Burning-Tree Emissary|Rally at the Hornburg|Mountain|Mountain|Clockwork Percussionist|Goblin Bushwhacker|Lightning Bolt|Goblin Bushwhacker|Chain Lightning|Lightning Bolt|Galvanic Blast|Rally at the Hornburg|Voldaren Epicure|Mountain|Lightning Bolt|Wrenn's Resolve|Goblin Bushwhacker|Clockwork Percussionist|Mountain|Galvanic Blast
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Clockwork Percussionist
+co: Clockwork Percussionist attack, Combat damage: 1 to Hero (Clockwork Percussionist)
+m2: 
+et: 
+[Life H 19 / O 20]
+--T1--
+uk: 
+dr: Molten Gatekeeper
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Chain Lightning
+m1: Mountain, Goblin Tomb Raider, End the Festivities // End the Festivities resolves // hero: Plant dies (HL-1)
+co: Clockwork Percussionist, Goblin Tomb Raider attack, Combat damage: 3 to Hero (Clockwork Percussionist, Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 15 / O 20]
+--T2--
+uk: 
+dr: Lotleth Giant
+m1: Holdout Settlement, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Forest, Lotleth Giant, Malevolent Rumble, Circle of the Land Druid, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 15 / O 20]
+--Opp--
+uk: 
+dr: Great Furnace
+m1: Wrenn's Resolve // Wrenn's Resolve resolves, Experimental Synthesizer to exile, Mountain to exile, Mountain returns to battlefield from exile
+co: Clockwork Percussionist, Goblin Tomb Raider attack, Combat damage: 3 to Hero (Clockwork Percussionist, Goblin Tomb Raider)
+m2: Chain Lightning @ Hero // Chain Lightning @ Hero resolves (HL-3)
+et: 
+[Life H 9 / O 20]
+--T3--
+uk: 
+dr: Generous Ent, Sac Eldrazi Spawn
+m1: Molten Gatekeeper, Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 9 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: cast Experimental Synthesizer from exile // cast Experimental Synthesizer from exile resolves, Great Furnace to exile, Great Furnace returns to battlefield from exile, Lightning Bolt @ Molten Gatekeeper // Lightning Bolt @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies
+co: Clockwork Percussionist, Goblin Tomb Raider attack, Combat damage: 3 to Hero (Clockwork Percussionist, Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 6 / O 20]
+--T4--
+uk: 
+dr: Lotleth Giant
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Lotleth Giant, Scrapwork Mutt ★, Town Greeter, Stinkweed Imp, Forest, Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Satyr Wayfinder, Town Greeter, Generous Ent, Winding Way
+co: 
+m2: 
+et: 
+[Life H 6 / O 20]
+--Opp--
+uk: 
+dr: Rally at the Hornburg
+m1: Rally at the Hornburg // Rally at the Hornburg resolves, 2x Human Soldier
+co: Clockwork Percussionist, Goblin Tomb Raider, Human Soldier, Human Soldier attack // hero: Block Goblin Tomb Raider with Circle of the Land Druid, Combat damage: 3 to Hero (Clockwork Percussionist, Human Soldier, Human Soldier) // hero: Circle of the Land Druid dies in combat
+m2: Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Forest returned to hand // opp: Great Furnace
+et: 
+[Life H 3 / O 20]
+--T5--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Wooded Ridgeline, Stinkweed Imp, Molten Gatekeeper ★, Khalni Garden)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Dread Return ★, Survivors' Encampment, Gnaw to the Bone ★, Survivors' Encampment, Malevolent Rumble), Forest
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY)
+et: Unearth exile — Scrapwork Mutt resolves // Scrapwork Mutt exiled (unearth end step)
+[Life H 25 / O 18]
+--Opp--
+uk: 
+dr: Clockwork Percussionist
+m1: Sac Experimental Synthesizer, Samurai // Experimental Synthesizer LTB resolves, Mountain to exile, Mountain returns to battlefield from exile, Clockwork Percussionist
+co: Clockwork Percussionist attacks, Goblin Tomb Raider attacks, Human Soldier attacks, Human Soldier attacks, Clockwork Percussionist attacks, Combat damage: 6 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Human Soldier, Human Soldier, Clockwork Percussionist)
+m2: 
+et: 
+[Life H 19 / O 18]
+--T6--
+uk: 
+dr: Circle of the Land Druid
+m1: Circle of the Land Druid // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Forest, Stinkweed Imp, Town Greeter, Malevolent Rumble, Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: Wrenn's Resolve, Blood
+m1: Wrenn's Resolve, Goblin Tomb Raider to exile, Mountain to exile // Wrenn's Resolve resolves, Mountain returns to battlefield from exile, cast Goblin Tomb Raider from exile // cast Goblin Tomb Raider from exile resolves
+co: Clockwork Percussionist, Goblin Tomb Raider, Human Soldier, Human Soldier, Samurai, Clockwork Percussionist, Goblin Tomb Raider attack, Combat damage: 10 to Hero (Clockwork Percussionist, Goblin Tomb Raider, Human Soldier, Human Soldier, Samurai, Clockwork Percussionist, Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 9 / O 18]
+--T7--
+uk: Dredge Stinkweed Imp (mill 5: Forest, Satyr Wayfinder, Dread Return ★, Scrapwork Mutt ★, Molten Gatekeeper ★)
+dr: (dredge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Sac Circle of the Land Druid, Sac Circle of the Land Druid, Sac Stinkweed Imp, flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Stinkweed Imp) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Stinkweed Imp) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 17 damage (17 creatures in GY)
+
+End: Opp concedes T7.
+Notes: [Jeff: played with the 2 Winding Way list; queued before the app deck switch.]
+==================

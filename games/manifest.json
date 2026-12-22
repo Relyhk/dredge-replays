@@ -3067,6 +3067,27 @@
    "review": "Rules and mana check out this time: the Synthesizer turned the Tomb Raider on, so its haste and +1/+0 were legal (it was even under-logged by 1 on their turn 2). This was Rally's nut curve: Synthesizer into Bushwhacker on 2, Percussionist plus End the Festivities on 3 (killing Wayfinder), and kicked Bushwhacker with Chain Lightning on Gatekeeper on 4 for 9. That's 14 damage over their turns 3 and 4 with removal for each of our blockers. Our play was fine. Wayfinder on 2 and Gatekeeper on 3 were the only plays, and the hand had no Gnaw or Imp to stabilise. At 5 life on turn 4, Greeter plus Mutt gave two blockers against exactly 5 power, and they had the Bolt. Conceding at 1 into Rally (two hasty tokens plus 3 attackers against 3 small blockers) was right. Their pilot was sharp: removal went on blockers every turn, and they never wasted burn on our face."
   },
   {
+   "id": "pt-172c0b5d69",
+   "path": "midrange-dredge/playtest/2026-12-22_session20_midrange_mono-red-rally/G5_OTD_pt-172c0b5d69.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "playtest",
+   "typeLabel": "Self Playtest",
+   "match": "2026-12-22_session20_midrange_mono-red-rally",
+   "date": "2026-12-22",
+   "game": 5,
+   "playDraw": "OTD",
+   "result": "W",
+   "endTurn": "7",
+   "opponent": "",
+   "archetype": "Mono Red Rally",
+   "matchResult": "",
+   "code": "",
+   "notes": "[Jeff: played with the 2 Winding Way list; queued before the app deck switch.]",
+   "excluded": false,
+   "review": "Win through three opponent slips, all in their favour. The Tomb Raider attacked on their turn 2 with no artifact out, so no haste: 3 illegal damage. On turn 3 they made two land drops (Great Furnace plus a Mountain off Wrenn's Resolve). On turn 4 they cast a Synthesizer that last turn's Resolve had exiled, but that permission only lasts the turn. Correct play has us about 3 life higher and them a card and a mana down. Our side was very good. Turn 3 got Gatekeeper out on 2 untapped lands by tapping the Spawn for Holdout's red and then sacrificing it. Turn 5 at 3 life was the textbook Gnaw engine: unearth Mutt, discard Giant, dredge Imp to find Gnaw, attack with the Mutt that gets exiled anyway, then flash back Gnaw for 22. Turn 6 was right not to Dread Return yet. The Giant would have hit for about 15-16 into 18, and the 3 bodies were worth more as fodder. Turn 7: Gatekeeper unearth ping plus a 17-point Giant was exactly 18. The Rally lesson holds: keep bodies, then kill in one turn."
+  },
+  {
    "id": "mo-8392b76fbe",
    "path": "turbo-dredge/mtgo-casual/C0019_2026-12-16_boros-robots/G1_OTP_mo-8392b76fbe.txt",
    "deck": "turbo-dredge",
