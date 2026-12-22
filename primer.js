@@ -15,15 +15,16 @@
     }).replace(/(<\/a>)([.,])/g, '$1');
   }
   const tally = (gs) => `${gs.filter(g => g.result === 'W').length}-${gs.filter(g => g.result === 'L').length}`;
+  // win-loss counts MTGO games only; self-playtest results stay out
   function record(m) {
     const all = games.filter(g => m.archetypes.includes(g.archetype) && !g.excluded);
-    const main = all.filter(g => g.deck !== 'turbo-dredge');
-    const parts = [
-      ['MTGO', main.filter(g => g.type !== 'playtest')], ['Playtest', main.filter(g => g.type === 'playtest')],
-      ['Turbo list', all.filter(g => g.deck === 'turbo-dredge')],
-    ].filter(p => p[1].length).map(p => `${p[0]} ${tally(p[1])}`);
+    const mtgo = all.filter(g => g.type !== 'playtest');
     if (!all.length) return 'No counted games yet. Based on decklists.';
-    return parts.join(' · ') + (all.length < 8 ? ' · small sample' : '');
+    if (!mtgo.length) return 'No MTGO games yet. Based on playtests.';
+    const parts = [
+      ['MTGO', mtgo.filter(g => g.deck !== 'turbo-dredge')], ['MTGO, Turbo list', mtgo.filter(g => g.deck === 'turbo-dredge')],
+    ].filter(p => p[1].length).map(p => `${p[0]} ${tally(p[1])}`);
+    return parts.join(' · ') + (mtgo.length < 8 ? ' · small sample' : '');
   }
   function sideboard(m) {
     const sb = P.sideboard, plan = sb.published && sb.plans[m.id];
