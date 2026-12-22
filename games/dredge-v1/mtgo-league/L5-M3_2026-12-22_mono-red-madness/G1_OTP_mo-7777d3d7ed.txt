@@ -1,0 +1,60 @@
+G1 | vs L5-M3 | 2026-12-22 | OTP | W
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, Circle of the Land Druid, Scrapwork Mutt, Generous Ent, Wooded Ridgeline
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Lotleth Giant, Molten Gatekeeper, Molten Gatekeeper (a land may go to hand, rest to graveyard)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Melded Moxite, discard Faithless Looting to graveyard
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Cycle Generous Ent to graveyard, Forest, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Holdout Settlement, Forest, Scrapwork Mutt, Forest
+co: Satyr Wayfinder attacks
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, discard Fiery Temper to graveyard, Grab the Prize, Fiery Temper by paying {R} with Madness {R}
+[Life H 17 / O 19]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Stinkweed Imp, Scrapwork Mutt, Forest, Stinkweed Imp, Unearth Molten Gatekeeper (haste, exile at EOT), Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper trigger
+co: Molten Gatekeeper attacks, Circle of the Land Druid attacks, Satyr Wayfinder attacks
+[Life H 15 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: Faithless Looting, // hero: Molten Gatekeeper to exile //, discard Sneaky Snacker to graveyard, discard Mountain to graveyard, Voldaren Epicure, Voldaren Epicure creates a Blood token, Mountain
+[Life H 14 / O 14]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Generous Ent, Molten Gatekeeper, Satyr Wayfinder, Haunted Mire, Malevolent Rumble)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Survivors' Encampment, Generous Ent, Dread Return, Gnaw to the Bone, Town Greeter), Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Dread Return, Khalni Garden, Holdout Settlement, Town Greeter, Molten Gatekeeper)
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Circle of the Land Druid attacks, Circle of the Land Druid attacks, Satyr Wayfinder attacks, Block Satyr Wayfinder with Voldaren Epicure, // opp: Lava Dart //, Circle of the Land Druid to graveyard
+[Life H 14 / O 14]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Stinkweed Imp, Survivors' Encampment, Lotleth Giant, Lotleth Giant, Scrapwork Mutt, Generous Ent. Bottomed: Lotleth Giant. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way
+==================

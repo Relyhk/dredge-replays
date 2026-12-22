@@ -1,0 +1,91 @@
+G2 | vs L5-M3 | 2026-12-22 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Satyr Wayfinder, Holdout Settlement, Forest, Forest, Forest, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Circle of the Land Druid
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, discard Sneaky Snacker to graveyard, Grab the Prize
+[Life H 18 / O 20]
+--T2--
+uk: 
+dr: Winding Way
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Ancient Grudge, Survivors' Encampment, Gnaw to the Bone (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment to hand
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+co: Sneaky Snacker attacks
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Malevolent Rumble, Malevolent Rumble reveals Forest, Dread Return, Holdout Settlement, Stinkweed Imp, Malevolent Rumble picks Holdout Settlement to hand, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment
+co: Satyr Wayfinder attacks, // opp: Lava Dart //
+[Life H 15 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks
+m2: Melded Moxite, discard Lava Dart to graveyard
+[Life H 13 / O 19]
+--T4--
+uk: // opp: Lava Dart //, Eldrazi Spawn token to graveyard
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Scrapwork Mutt, Generous Ent, Scrapwork Mutt, Generous Ent, Haunted Mire)
+m1: Holdout Settlement, flashback Gnaw to the Bone
+co: Satyr Wayfinder attacks
+[Life H 23 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks
+m2: Faithless Looting, discard Fiery Temper to graveyard, discard Fireblast to graveyard, Fiery Temper by paying {R} with Madness {R}
+[Life H 18 / O 18]
+--T5--
+uk: 
+dr: Generous Ent
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Circle of the Land Druid, Khalni Garden, Satyr Wayfinder, Holdout Settlement (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Sac Satyr Wayfinder to graveyard, Sac Satyr Wayfinder to graveyard, Sac Plant token to graveyard, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Guttersnipe, // hero: Food token to graveyard, Activate Food Token //
+[Life H 21 / O 18]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Scrapwork Mutt, Malevolent Rumble, Forest, Dread Return, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Stinkweed Imp, Stinkweed Imp, Circle of the Land Druid, Survivors' Encampment, Khalni Garden), Forest, Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Town Greeter, Lotleth Giant, Town Greeter, Stinkweed Imp, Town Greeter)
+co: Scrapwork Mutt attacks, Generous Ent attacks, // opp: flashback Lava Dart, Mountain to graveyard, Guttersnipe trigger, Block Generous Ent with Sneaky Snacker, Sneaky Snacker to graveyard //, Scrapwork Mutt to exile
+m2: flashback Dread Return, Sac Circle of the Land Druid to graveyard, Sac Scrapwork Mutt (unearthed) to exile, Sac Generous Ent to graveyard, Lotleth Giant returns to battlefield, Return Khalni Garden to hand, Lotleth Giant trigger
+[Life H 19 / O 2]
+--Opp--
+uk: 
+dr: 
+m1: discard Sneaky Snacker to graveyard, Grab the Prize, Guttersnipe trigger
+[Life H 15 / O 2]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Malevolent Rumble, Lotleth Giant, Ancient Grudge, Lotleth Giant, Survivors' Encampment)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 15 / O 2]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 1x Ancient Grudge, 4x Molten Gatekeeper, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre
+==================
