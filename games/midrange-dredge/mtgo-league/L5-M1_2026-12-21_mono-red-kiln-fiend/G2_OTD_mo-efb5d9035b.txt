@@ -1,0 +1,70 @@
+G2 | vs L5-M1 | 2026-12-21 | OTD | W
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Satyr Wayfinder, Forest, Circle of the Land Druid, Haunted Mire, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Holdout Settlement
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Kiln Fiend
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Malevolent Rumble, Khalni Garden, Gnaw to the Bone (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Manamorphose, Red Mage's Rapier, Red Mage's Rapier creates a Hero token, Mountain, Lava Dart, // hero: Satyr Wayfinder to graveyard //
+co: Kiln Fiend attacks
+[Life H 13 / O 20]
+--T3--
+uk: 
+dr: Gnaw to the Bone
+m1: Cycle Generous Ent to graveyard, Forest, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Scrapwork Mutt, Scrapwork Mutt, Circle of the Land Druid, Lotleth Giant
+[Life H 13 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Manamorphose, // hero: Circle of the Land Druid to graveyard //, flashback Lava Dart, Mountain
+co: Hero Token attacks, Kiln Fiend attacks
+[Life H 1 / O 20]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Cycle Generous Ent to graveyard, Forest, flashback Gnaw to the Bone
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Festival Crasher
+co: Hero Token attacks, Kiln Fiend attacks
+[Life H 17 / O 20]
+--T5--
+uk: 
+dr: Dread Return
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Holdout Settlement, Lotleth Giant, Circle of the Land Druid, Forest, Town Greeter picks Holdout Settlement to hand, Holdout Settlement
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 17 / O 20]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Ancient Grudge, 2x Death Spark, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

@@ -1,0 +1,78 @@
+G1 | vs L5-M1 | 2026-12-21 | OTD | W
+--0--
+Mull?: 0
+Hand: Gnaw to the Bone, Holdout Settlement, Survivors' Encampment, Forest, Dread Return, Molten Gatekeeper, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Red Mage's Rapier, Red Mage's Rapier creates a Hero token
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Dread Return, Malevolent Rumble, Stinkweed Imp (a land may go to hand, rest to graveyard)
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Crash Through
+co: Hero Token attacks, Block Hero Token with Satyr Wayfinder, // hero: Satyr Wayfinder to graveyard //
+m2: Mutagenic Growth
+[Life H 14 / O 18]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Lotleth Giant, Gnaw to the Bone, Khalni Garden, Dread Return, Forest)
+m1: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Khalni Garden, Molten Gatekeeper, Satyr Wayfinder, Malevolent Rumble picks Khalni Garden to hand, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Scrapwork Mutt, discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Wooded Ridgeline, Town Greeter, Lotleth Giant, Lotleth Giant, Survivors' Encampment)
+[Life H 14 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Festival Crasher, Hero token to graveyard, Reckless Charge
+co: Festival Crasher attacks, Hero Token attacks, Block Hero Token with Scrapwork Mutt, // hero: Scrapwork Mutt to graveyard //
+[Life H 8 / O 18]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Forest, Circle of the Land Druid, Survivors' Encampment, Gnaw to the Bone, Molten Gatekeeper)
+m1: Khalni Garden, Khalni Garden creates a Plant token, flashback Gnaw to the Bone
+[Life H 30 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Festival Crasher attacks, Activate Red Mage's Rapier (Equip {3}) targeting Festival Crasher
+[Life H 29 / O 18]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Forest, Scrapwork Mutt, Lotleth Giant, Scrapwork Mutt, Khalni Garden)
+m1: flashback Gnaw to the Bone, Unearth Molten Gatekeeper (haste, exile at EOT)
+co: Molten Gatekeeper attacks, Molten Gatekeeper to exile
+[Life H 55 / O 16]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Lightning Bolt, Lightning Bolt, Temur Battle Rage
+co: Festival Crasher attacks
+[Life H 23 / O 16]
+--T6--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent to graveyard, Forest
+[Life H 23 / O 16]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log
+==================

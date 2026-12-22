@@ -2266,7 +2266,7 @@
    "code": "L4-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown) | Midrange Dredg",
    "excluded": false,
-   "review": "Missed lethal on turn 5. They were at 7. Your yard had a Dread Return, a Lotleth Giant and 13 creature cards, and you had 3 creatures to sacrifice (the new Plant, a leftover token or Greeter, and the first Giant itself). Flashback Dread Return on the second Giant would have dealt 13+; Spy has no counters. You flashed back Gnaw instead (to 46), and their double-Giant Spy turn killed you anyway. Vs combo, check for a lethal Dread Return before anything else."
+   "review": "No lethal was available on turn 5 (an earlier version of this note was wrong). The log leaves out the creatures you sacrificed to flash back Dread Return on turn 4, so it looked like you still had Greeter and tokens. Your MTGO screen shows only Lotleth Giant on board. After the new Khalni Garden you had 2 creatures, not the 3 a second flashback needs, and no black or red source to cast an Imp or unearth a Mutt. Gnaw was a fine use of the turn. Turn 4 Dread Return on Giant for 13 was the right play."
   },
   {
    "id": "mo-17cc903873",
@@ -2309,6 +2309,48 @@
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1). Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 3x Gnaw to the Bone, 3x Forktail Sweep, 3x Fang Dragon, 4x Molten Gatekeeper | Midrange Dredge league run (league 4), match 5. Deck = Midrange (SB in G1 notes matches decklists/MidrangeDredge_league_2026-12-18.txt).",
    "excluded": false,
    "review": "Well played: Faerie Macabre held for their Spy turn, exiling Giant + Dread Return."
+  },
+  {
+   "id": "mo-bfb5411fae",
+   "path": "midrange-dredge/mtgo-league/L5-M1_2026-12-21_mono-red-kiln-fiend/G1_OTD_mo-bfb5411fae.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "mtgo-league",
+   "typeLabel": "MTGO League",
+   "match": "L5-M1_2026-12-21_mono-red-kiln-fiend",
+   "date": "2026-12-21",
+   "game": 1,
+   "playDraw": "OTD",
+   "result": "W",
+   "endTurn": "6",
+   "opponent": "L5-M1",
+   "archetype": "Mono Red Kiln Fiend",
+   "matchResult": "W-2-0",
+   "code": "L5-M1",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log | League 5, match 1 (per Jeff: start of a new league). Midrange-style list but the sideboard changed (G2 SB state includes 2 Death Spark, 4 Molten Gatekeeper); exact league-5 75 not yet known, so boarded_in/out left blank. Archetype label from cards seen (Kiln Fiend, Festival Crasher, Red Mage's Rapier, Temur Battle Rage).",
+   "excluded": false,
+   "review": ""
+  },
+  {
+   "id": "mo-efb5d9035b",
+   "path": "midrange-dredge/mtgo-league/L5-M1_2026-12-21_mono-red-kiln-fiend/G2_OTD_mo-efb5d9035b.txt",
+   "deck": "midrange-dredge",
+   "deckLabel": "Midrange Dredge",
+   "type": "mtgo-league",
+   "typeLabel": "MTGO League",
+   "match": "L5-M1_2026-12-21_mono-red-kiln-fiend",
+   "date": "2026-12-21",
+   "game": 2,
+   "playDraw": "OTD",
+   "result": "W",
+   "endTurn": "5",
+   "opponent": "L5-M1",
+   "archetype": "Mono Red Kiln Fiend",
+   "matchResult": "W-2-0",
+   "code": "L5-M1",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Ancient Grudge, 2x Death Spark, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | League 5, match 1 (per Jeff: start of a new league). M",
+   "excluded": false,
+   "review": ""
   },
   {
    "id": "pt-ffb8fe57d9",
