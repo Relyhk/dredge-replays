@@ -1828,6 +1828,27 @@
    "review": "Rules and mana check out. Our turn 4 was the dream: a dredge into Greeter, then Mutt into Imp dredge, then Dread Return on Giant for 13, taking them to 8. They then had all of it: Bog the next turn (21 cards), Dispatch to exile the Giant, Thraben Charm, and a Bog bounced and replayed via Garrison. Small points: the turn 7 Gnaw flashback for 2 life was low value, but with Bog coming back (Garrison bounce) it would have been exiled anyway, so fine. The turn 10 all-in attack at 6 into 2 Skyfishers and a Snacker traded 2 Mutts and an Imp for 1 damage. Holding back and building toward a Gnaw or Giant was probably better. Conceding at 16 life with them at 5 looks early on paper, but with no yard and their fliers plus card flow, it was realistic. Lesson: against Boros Moxite, assume 3 or more graveyard wipes. Win before their second one or with creatures that don't need the yard. Post-board Grudge and Vandal hit Moxite, Spear and Lembas, and Reunion answers Pursue and Snacker."
   },
   {
+   "id": "pt-32036df703",
+   "path": "dredge-v1/playtest/2026-12-22_session21_original60_boros-moxite/G4_OTP_pt-32036df703.txt",
+   "deck": "dredge-v1",
+   "deckLabel": "Dredge v1",
+   "type": "playtest",
+   "typeLabel": "Self Playtest",
+   "match": "2026-12-22_session21_original60_boros-moxite",
+   "date": "2026-12-22",
+   "game": 4,
+   "playDraw": "OTP",
+   "result": "W",
+   "endTurn": "12",
+   "opponent": "",
+   "archetype": "Boros Moxite",
+   "matchResult": "",
+   "code": "",
+   "notes": "I think I misplayed opponent's final turn and technically I could have blasted one of the gatekeepers but I think this game was pretty over",
+   "excluded": false,
+   "review": "A win built on toughness. Their removal is Galvanic Blast (4), Bolt (3) and Dispatch, which needs metalcraft to exile. On turn 5 you hard-cast Dread Return on one Giant, then flashed it back on the second, for two 6/5s. Neither cost much in Giant damage, but each one took a combat trade plus a Blast to kill. Then two Ents (5/7) came down. They had to spend Bolt plus Blast plus a chump on one Ent and two Dispatches on the others, while Snackers kept dying in blocks. That's the pattern to remember against Boros Moxite: when the yard keeps getting wiped, big bodies that dodge burn matter more than Giant damage. Gatekeeper pings also added up, about 6 damage over the game, and the turn 12 triple unearth finished it. Small slips on our side, none mattered: on turn 3 Greeter was the only creature to tap for Gatekeeper's red, so it shouldn't have attacked too, and on turn 11 there was one Food more than our mana allowed. Their side: a mulligan of 3 hands left them flooded with Snackers and Pursues. Prismatic Strands flashback (tapping Glint Hawk) to blank a green attack was a nice play."
+  },
+  {
    "id": "mo-bed525a575",
    "path": "dredge-v2/mtgo-casual/C0017_2026-12-15_mono-black-burn/G1_OTD_mo-bed525a575.txt",
    "deck": "dredge-v2",

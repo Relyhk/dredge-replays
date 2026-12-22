@@ -1,0 +1,193 @@
+G4 | vs [05.8%] Boros Moxite | 2026-12-22 | OTP | W
+--0--
+Mull?: 0
+Hand: Malevolent Rumble, 2x Generous Ent, Circle of the Land Druid, Survivors' Encampment, Town Greeter, Dread Return
+--Opp--
+O.Mull?: 3
+O.Hand: Bojuka Bog, 2x Sneaky Snacker, Mountain, 2x Pursue the Past, Ancient Den
+SEED_H: Stinkweed Imp|Malevolent Rumble|Forest|Scrapwork Mutt|Khalni Garden|Dread Return|Khalni Garden|Lotleth Giant|Survivors' Encampment|Dread Return|Town Greeter|Town Greeter|Holdout Settlement|Khalni Garden|Molten Gatekeeper|Holdout Settlement|Molten Gatekeeper|Lotleth Giant|Forest|Forest|Dread Return|Lotleth Giant|Town Greeter|Gnaw to the Bone|Scrapwork Mutt|Stinkweed Imp|Generous Ent|Lotleth Giant|Holdout Settlement|Scrapwork Mutt|Malevolent Rumble|Satyr Wayfinder|Survivors' Encampment|Forest|Wooded Ridgeline|Molten Gatekeeper|Satyr Wayfinder|Haunted Mire|Gnaw to the Bone|Stinkweed Imp|Satyr Wayfinder|Satyr Wayfinder|Molten Gatekeeper|Scrapwork Mutt|Stinkweed Imp|Circle of the Land Druid|Malevolent Rumble|Generous Ent|Gnaw to the Bone|Forest|Circle of the Land Druid|Khalni Garden|Circle of the Land Druid
+SEED_O: Thraben Charm|Pursue the Past|Prismatic Strands|Galvanic Blast|Kor Skyfisher|Dispatch|Ragged Short Spear|Glint Hawk|Plains|Boros Garrison|Dispatch|Great Furnace|Great Furnace|Ragged Short Spear|Ancient Den|Galvanic Blast|Ancient Den|Galvanic Blast|Lightning Bolt|Glint Hawk|Boros Garrison|Great Furnace|Glint Hawk|Dispatch|Ragged Short Spear|Melded Moxite|Glint Hawk|Galvanic Blast|Melded Moxite|Melded Moxite|Great Furnace|Dispatch|Mountain|Sneaky Snacker|Melded Moxite|Kor Skyfisher|Wind-Scarred Crag|Thraben Charm|Pursue the Past|Wind-Scarred Crag|Kor Skyfisher|Prismatic Strands|Lembas|Sneaky Snacker|Lembas|Rustvale Bridge|Kor Skyfisher|Makeshift Munitions|Rustvale Bridge|Rustvale Bridge|Plains|Lightning Bolt|Wind-Scarred Crag
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment, Cycle Generous Ent, search, Forest to hand, shuffle library
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Thraben Charm
+m1: Ancient Den
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Circle of the Land Druid, Town Greeter, Scrapwork Mutt ★, Forest, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Pursue the Past
+m1: Mountain, Pursue the Past, discard Sneaky Snacker // Pursue the Past resolves, draw Prismatic Strands, draw Galvanic Blast (OL+2) // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T3--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement, Molten Gatekeeper
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2: 
+et: 
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: Kor Skyfisher
+m1: 
+co: Sneaky Snacker attacks, Combat damage: 2 to Hero (Sneaky Snacker)
+m2: Pursue the Past, discard Sneaky Snacker // Pursue the Past resolves, draw Dispatch, draw Ragged Short Spear (OL+2) // Sneaky Snacker returns resolves, Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (4 cards)
+et: 
+[Life H 18 / O 24]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Town Greeter, Molten Gatekeeper attack, Combat damage: 3 to Opp (Town Greeter, Molten Gatekeeper)
+m2: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Forest, Malevolent Rumble, Khalni Garden, Malevolent Rumble, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token // Molten Gatekeeper deals 1 damage resolves (OL-1), Forest, Circle of the Land Druid // Molten Gatekeeper deals 1 damage resolves (OL-1) // Circle of the Land Druid ETB resolves // Circle of the Land Druid mills 4: Holdout Settlement, Lotleth Giant, Lotleth Giant, Gnaw to the Bone ★
+et: 
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: Glint Hawk
+m1: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Pursue the Past // Opp draws 2 (Plains, Boros Garrison), Plains, Kor Skyfisher // Kor Skyfisher ETB resolves, Ragged Short Spear returns to hand
+co: Sneaky Snacker attacks, Sneaky Snacker attacks, Combat damage: 4 to Hero (Sneaky Snacker, Sneaky Snacker)
+m2: 
+et: 
+[Life H 14 / O 18]
+--T5--
+uk: 
+dr: Gnaw to the Bone
+m1: Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 1 damage (1 creatures in GY), Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Town Greeter, Sac Circle of the Land Druid, Sac Plant, flashback Dread Return (sacrificed Town Greeter, Circle of the Land Druid, Plant) @ Lotleth Giant // Molten Gatekeeper deals 1 damage resolves (OL-1) // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Holdout Settlement returned to hand // flashback Dread Return (sacrificed Town Greeter, Circle of the Land Druid, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 2 damage (2 creatures in GY) // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: 
+m2: 
+et: 
+[Life H 14 / O 12]
+--Opp--
+uk: 
+dr: Dispatch
+m1: Ragged Short Spear // Ragged Short Spear ETB resolves, discard Prismatic Strands // Opp draws 2 (Great Furnace, Great Furnace), Great Furnace
+co: 
+m2: 
+et: 
+[Life H 14 / O 12]
+--T6--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Generous Ent // Molten Gatekeeper deals 1 damage resolves (OL-1) // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: Lotleth Giant attacks, Lotleth Giant attacks // opp: Block Lotleth Giant with Sneaky Snacker, Block Lotleth Giant with Sneaky Snacker // opp: Sneaky Snacker dies in combat, Sneaky Snacker dies in combat
+m2: 
+et: // opp: Dispatch @ Molten Gatekeeper // hero: Exile Molten Gatekeeper // Dispatch @ Molten Gatekeeper resolves // Dispatch: Molten Gatekeeper is gone // opp: Galvanic Blast @ Lotleth Giant // Galvanic Blast @ Lotleth Giant resolves // Galvanic Blast deals 4 damage to Lotleth Giant, Lotleth Giant dies
+[Life H 14 / O 11]
+--Opp--
+uk: 
+dr: Ragged Short Spear
+m1: Great Furnace, Ragged Short Spear // Ragged Short Spear ETB resolves, discard Boros Garrison // Opp draws 2 (Ancient Den, Galvanic Blast) // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 14 / O 11]
+--T7--
+uk: 
+dr: Stinkweed Imp
+m1: Generous Ent // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: Lotleth Giant attacks, Generous Ent attacks // opp: Block Lotleth Giant with Kor Skyfisher, Combat damage: 5 to Opp (Generous Ent) // opp: Kor Skyfisher dies in combat
+m2: 
+et: // opp: Galvanic Blast @ Lotleth Giant // hero: Lotleth Giant dies // Galvanic Blast @ Lotleth Giant resolves // Galvanic Blast: Lotleth Giant is gone // opp: Thraben Charm @ Hero // Thraben Charm @ Hero resolves, Exile Malevolent Rumble from graveyard, Exile Forest from graveyard, Exile Malevolent Rumble from graveyard, Exile Malevolent Rumble from graveyard, Exile Gnaw to the Bone from graveyard, Exile Town Greeter from graveyard, Exile Circle of the Land Druid from graveyard, Exile Lotleth Giant from graveyard, Exile Lotleth Giant from graveyard
+[Life H 14 / O 6]
+--Opp--
+uk: 
+dr: Ancient Den
+m1: Ancient Den
+co: 
+m2: Glint Hawk // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, flashback Pursue the Past, discard Ancient Den // flashback Pursue the Past resolves (OL+2), draw Galvanic Blast, draw Lightning Bolt
+et: 
+[Life H 14 / O 8]
+--T8--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Generous Ent attacks, Generous Ent attacks // opp: Block Generous Ent with Sneaky Snacker, Block Generous Ent with Sneaky Snacker // opp: Sneaky Snacker dies in combat, Sneaky Snacker dies in combat
+m2: // hero: Stinkweed Imp, Stinkweed Imp
+et: 
+[Life H 14 / O 8]
+--Opp--
+uk: 
+dr: Glint Hawk
+m1: flashback Pursue the Past, discard Ragged Short Spear // flashback Pursue the Past resolves (OL+2), draw Boros Garrison, draw Great Furnace // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves, Boros Garrison [tapped] // Boros Garrison ETB resolves, Bojuka Bog returns to hand
+co: 
+m2: 
+et: 
+[Life H 14 / O 10]
+--T9--
+uk: 
+dr: Dread Return
+m1: 
+co: Generous Ent attacks, Generous Ent attacks, Stinkweed Imp attacks, Stinkweed Imp attacks // opp: flashback Prismatic Strands (Green, tapped Glint Hawk) // flashback Prismatic Strands (Green, tapped Glint Hawk) resolves, Combat damage: 2 to Opp (Generous Ent, Generous Ent, Stinkweed Imp, Stinkweed Imp)
+m2: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et: 
+[Life H 14 / O 8]
+--Opp--
+uk: 
+dr: Glint Hawk
+m1: Glint Hawk // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, Ragged Short Spear // Ragged Short Spear ETB resolves, discard Great Furnace // Opp draws 2 (Dispatch, Ragged Short Spear)
+co: 
+m2: 
+et: 
+[Life H 14 / O 8]
+--T10--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Generous Ent attacks, Generous Ent attacks, Stinkweed Imp attacks, Stinkweed Imp attacks // opp: Block Generous Ent with Sneaky Snacker, Lightning Bolt @ Generous Ent, Galvanic Blast @ Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent // Lightning Bolt @ Generous Ent resolves // Lightning Bolt deals 3 damage to Generous Ent, Generous Ent dies, Combat damage: 2 to Opp (Generous Ent, Stinkweed Imp, Stinkweed Imp) // opp: Sneaky Snacker dies in combat
+m2: // hero: Dread Return @ Generous Ent // Dread Return @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+et: 
+[Life H 14 / O 6]
+--Opp--
+uk: 
+dr: Melded Moxite
+m1: Melded Moxite // Melded Moxite ETB resolves, discard Ragged Short Spear // Opp draws 2 (Glint Hawk, Galvanic Blast), Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (1 cards) // Sneaky Snacker returns resolves, Glint Hawk // Glint Hawk ETB resolves, Melded Moxite returns to hand
+co: 
+m2: 
+et: 
+[Life H 14 / O 6]
+--T11--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+co: Generous Ent attacks, Stinkweed Imp attacks, Stinkweed Imp attacks, Generous Ent attacks // opp: Block Stinkweed Imp with Glint Hawk, Block Stinkweed Imp with Sneaky Snacker, Dispatch @ Generous Ent, Dispatch @ Generous Ent // Dispatch @ Generous Ent resolves, Exile Generous Ent // Dispatch @ Generous Ent resolves, Exile Generous Ent, Stinkweed Imp dies in combat // opp: Sneaky Snacker dies in combat // hero: Stinkweed Imp dies in combat
+m2: Stinkweed Imp destroys the creature it damaged resolves // Stinkweed Imp destroys the creature it damaged resolves // opp: Glint Hawk dies // hero: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Molten Gatekeeper ★, Malevolent Rumble, Satyr Wayfinder, Scrapwork Mutt ★, Survivors' Encampment, Sac Food, Sac Food, Sac Food (HL+9)
+et: 
+[Life H 23 / O 6]
+--Opp--
+uk: 
+dr: Melded Moxite
+m1: Melded Moxite // Melded Moxite ETB resolves, discard Melded Moxite // Opp draws 2 (Melded Moxite, Great Furnace) // Sneaky Snacker returns resolves, Great Furnace
+co: Glint Hawk attacks, Sneaky Snacker attacks, Glint Hawk attacks, Combat damage: 6 to Hero (Glint Hawk, Sneaky Snacker, Glint Hawk)
+m2: 
+et: 
+[Life H 17 / O 6]
+--T12--
+uk: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Molten Gatekeeper ★, Gnaw to the Bone ★, Stinkweed Imp, Generous Ent)
+dr: (dredge)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves
+
+End: Opp concedes T12.
+Notes: I think I misplayed opponent's final turn and technically I could have blasted one of the gatekeepers but I think this game was pretty over
+==================
