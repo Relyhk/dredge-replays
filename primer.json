@@ -1,0 +1,1093 @@
+{
+ "title": "Matchup Primer",
+ "updated": "2026-12-22",
+ "basics": [
+  "Every turn, count Giant damage: creature cards in our yard, plus Gatekeeper pings, plus unblocked attackers.",
+  "Flashback needs three bodies. Holdout Settlement and Survivors' Encampment need one untapped creature for color.",
+  "An Imp in hand does nothing. Discard it to Mutt early, or cast it when you need a blocker.",
+  "Know how many cards are left in the library before you dredge or draw."
+ ],
+ "paces": {
+  "race": "Race",
+  "setup": "Set up, then kill",
+  "survive": "Survive first",
+  "beatdown": "Be the beatdown"
+ },
+ "sideboard": {
+  "published": false,
+  "note": "Sideboard plans go here once the 15 are settled.",
+  "plans": {}
+ },
+ "matchups": [
+  {
+   "id": "dimir-faeries",
+   "name": "Dimir Faeries",
+   "share": 13.0,
+   "pace": "setup",
+   "headline": "Don't rush the Dread Return. Build one big Giant turn and keep a backup.",
+   "archetypes": [
+    "Dimir Faeries"
+   ],
+   "speed": [
+    "Most wins are a Dread Return on Lotleth Giant for 8 or more, usually by turn 5 to 9. Reanimating early for 3 has cost us a game {pt-84b18dff55}.",
+    "Once a Giant and a Dread Return are in the yard, ease off milling. A huge graveyard only makes Bojuka Bog better.",
+    "Don't let it drag on. Both losses with the original 60 went 18 turns or more {pt-1e5879959f} {pt-2812a4f22a}."
+   ],
+   "stop": [
+    "Counterspell is what matters. Cast a Dread Return or another must-answer spell from hand first, then flash back the real one {pt-6e4ba8604f}.",
+    "Faeries on the battlefield power Spellstutter Sprite. Count them before casting Dread Return (it costs 4).",
+    "Faerie Seer and Baleful Strix together are the best window for a small sweep {mo-1879aec20c}."
+   ],
+   "strong": [
+    "Giant's damage. It happens on entering, so removal is too late, and Snuff Out can't target Giant or Imp because they're black.",
+    "Molten Gatekeeper. It soaks up Cast Down and Snuff Out, then comes back with unearth.",
+    "Plain creature beats. We won through two Bogs with no Giant {pt-06bb83b3f8}. An untapped Stinkweed Imp also stops their attacks."
+   ],
+   "beware": [
+    "2 Bojuka Bog main. If they're holding it, skipping a mill is fine.",
+    "Removal on our small creatures can leave us short of the three bodies for flashback {pt-fb56aabfa7}.",
+    "Thorn of the Black Rose (monarch) and Campfire win the long game for them."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-red-madness",
+   "name": "Mono Red Madness",
+   "share": 12.7,
+   "pace": "survive",
+   "headline": "Life total first, then kill. Don't tap out into their burst turn.",
+   "archetypes": [
+    "Mono Red Madness"
+   ],
+   "speed": [
+    "Chain mill into a big Gnaw to the Bone, then kill with Giant. Mutt discarding Imp into dredge is the engine; it gained 98 life in one game {pt-9c72ef3a7c}.",
+    "Hold Gnaw mana when their burst can kill us. Plan for Guttersnipe + Bolt + Fireblast = 11, plus 3 for each Lava Dart in their yard, plus combat. Don't play around a second Fireblast.",
+    "Hit land drops before you get greedy with Imp dredges {pt-e9ff45b854}."
+   ],
+   "stop": [
+    "Guttersnipe is the card that kills us. The main deck can't remove it, so the answer is a high life total.",
+    "Sneaky Snacker comes back when they draw a third card in a turn. Only Imp and Generous Ent can block it.",
+    "Grab the Prize discarding Fiery Temper starts their biggest turns."
+   ],
+   "strong": [
+    "Gnaw to the Bone, hard-cast and flashed back.",
+    "Generous Ent off an early Dread Return: a 5/7 body plus Food. Burn decks struggle to remove it {pt-ba4b57ae9c}.",
+    "Deep mill hands. They can't touch our graveyard in game 1."
+   ],
+   "beware": [
+    "Losses come on turns 4 and 5, after an early Guttersnipe {pt-c1a772d56b} {pt-e2e3628568}.",
+    "They can Bolt or Dart our bodies in response, leaving us one short for the flashback {pt-a12c02d05b}.",
+    "A turn 4 Gatekeeper instead of holding Gnaw at low life was the worst line when we simulated it {pt-f0791db3d8}."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "ruby-storm",
+   "name": "Ruby Storm",
+   "share": 8.0,
+   "pace": "race",
+   "headline": "Pure race. Neither main deck interacts, so mulligan for speed.",
+   "archetypes": [
+    "Ruby Storm"
+   ],
+   "speed": [
+    "Play the fastest Giant kill you can. There's no reason to hold back a Dread Return.",
+    "Keep hands that mill on turn 2 and 3. Slow, fair hands lose."
+   ],
+   "stop": [
+    "Goblin Anarchomancer and Thornscape Familiar make their spells cheaper. They're the creatures worth killing.",
+    "Seize the Storm is the finisher: one huge trampling Elemental, and First Day of Class can give it haste."
+   ],
+   "strong": [
+    "Gnaw to the Bone at instant speed, after they've committed to attacking with the Elemental.",
+    "Stinkweed Imp in front of the Elemental. Its combat damage destroys the token, though trample still gets most of the damage through.",
+    "Many of their lands run out (Hickory Woodlot, Sandstone Needle, Geothermal Crevice), so a failed big turn hurts them."
+   ],
+   "beware": [
+    "Weather the Storm after sideboarding. A big storm count can undo a Giant hit.",
+    "No graveyard hate in the stock 75, so our engine is safe."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-red-rally",
+   "name": "Mono Red Rally",
+   "share": 6.1,
+   "pace": "survive",
+   "headline": "Keep bodies, outgain the swarm, then win in one turn.",
+   "archetypes": [
+    "Mono Red Rally"
+   ],
+   "speed": [
+    "Don't spend three creatures on an early Dread Return. They go wide and we need the blockers {pt-c08d23f0a7}.",
+    "When their power on board is at or above our life, Gnaw comes before anything else {pt-e35197b146}.",
+    "Kill all at once: unearths and Khalni Garden for Gatekeeper pings, then Giant {pt-413ce18d83}."
+   ],
+   "stop": [
+    "The kicked Goblin Bushwhacker turn. Count its damage every turn from their turn 3.",
+    "Artifacts matter: Great Furnace, Experimental Synthesizer and Clockwork Percussionist turn on Goblin Tomb Raider and build metalcraft for Galvanic Blast.",
+    "Most of their creatures have 1 or 2 toughness, so small sweeps are strong."
+   ],
+   "strong": [
+    "Gnaw to the Bone. It has gained 22 to 38 from under 8 life and won the race {pt-0a8e08caa4} {pt-172c0b5d69}.",
+    "Molten Gatekeeper as a 2/3 blocker on turn 3.",
+    "Generous Ent on the ground. The one early Dread Return that worked was on Ent {pt-929a923186}."
+   ],
+   "beware": [
+    "Their best curve beats us on the draw by turn 4 to 6 {pt-2252afe884} {pt-a1b75a994a}.",
+    "Holdout Settlement and Survivors' Encampment need an untapped creature for colored mana. Protect at least one body.",
+    "Relic of Progenitus after sideboarding shuts off Gnaw."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "spy-combo",
+   "name": "Spy Combo",
+   "share": 6.1,
+   "pace": "race",
+   "headline": "They can win on turn 3. Race game 1, and hold interaction after that.",
+   "archetypes": [
+    "Spy Combo"
+   ],
+   "speed": [
+    "Game 1 is a race. A turn 4 double Giant beats them {mo-e276c37280}; a slow hand usually doesn't.",
+    "On the draw after sideboarding, a hand with no interaction and no early kill is a mulligan candidate {mo-a9cae66ef3}."
+   ],
+   "stop": [
+    "Their flashback Dread Return on Lotleth Giant. Exile the Giant in response so the spell does nothing {mo-4b73fa4f50} {mo-ba3ca01fcf}.",
+    "Respond when Dread Return is cast. There's no window between the Balustrade Spy mill and that cast.",
+    "Balustrade Spy itself, if we can see their hand."
+   ],
+   "strong": [
+    "Instant-speed graveyard removal. Holding it for their combo turn won four games after sideboarding.",
+    "Mesmeric Fiend effects that take Spy or Dread Return.",
+    "A big Gnaw. One Giant trigger deals about 41 at most, so 42 life survives one."
+   ],
+   "beware": [
+    "Faerie Macabre after sideboarding can fizzle our flashback too, and we've already lost three creatures. Only go for it if that's survivable {mo-3f26dae33b}.",
+    "Fast kills happen even through good draws {mo-006c2f5f65}."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "boros-moxite",
+   "name": "Boros Moxite",
+   "share": 5.8,
+   "pace": "beatdown",
+   "headline": "Expect two or three graveyard wipes. Win early or win with big bodies.",
+   "archetypes": [
+    "Boros Moxite"
+   ],
+   "speed": [
+    "Go fast if the draw allows it, because the graveyard is temporary. Try to win before the second wipe.",
+    "If the yard keeps getting wiped, switch plans: Giants as 6/5s, Ents as 5/7s and Gatekeeper pings won the long game {pt-32036df703}.",
+    "Don't trade the whole board for a few points. Keep bodies unless the Giant hit is big {pt-8c0f8a4cf0}."
+   ],
+   "stop": [
+    "Their card flow: Melded Moxite, Ragged Short Spear and Pursue the Past.",
+    "Sneaky Snacker, which those draw spells keep bringing back.",
+    "Their artifact count. Three artifacts turn on Dispatch's exile and 4-damage Galvanic Blast."
+   ],
+   "strong": [
+    "Toughness 5 or more. Bolt does 3 and Blast does 4, so one Ent can cost them two cards.",
+    "More big threats than they have Dispatches (4).",
+    "Imp and Ent as blockers. They're our only answers to Glint Hawk, Kor Skyfisher and Snacker in the air."
+   ],
+   "beware": [
+    "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
+    "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4}.",
+    "Prismatic Strands naming black prevents Giant's damage."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-blue-terror",
+   "name": "Mono-Blue Terror",
+   "share": 5.8,
+   "pace": "survive",
+   "headline": "They're the beatdown. Gain life, stay alive, and make them counter everything.",
+   "archetypes": [
+    "Mono-Blue Terror"
+   ],
+   "speed": [
+    "We're usually the control deck. Gnaw buys the turns, then Giant or Ent finishes {pt-4f834ec193}.",
+    "A fast combo draw is still good. Two Dread Returns can beat one counter {pt-d8944fbf99}."
+   ],
+   "stop": [
+    "Early Delver. Get Imp down while they're tapped out, because it can block and kill the flipped side {mo-7f0327cd61}.",
+    "Tolarian Terror and Cryptic Serpent get cheap from instants and sorceries in their graveyard.",
+    "Their 4 Counterspells. Make them spend one on Gatekeeper or Rumble before the spell that matters {pt-8eb11b4bc7}."
+   ],
+   "strong": [
+    "Gnaw to the Bone when they're tapped low. Cast into open mana, it gets countered.",
+    "Stinkweed Imp as a blocker. It destroys a Terror or Serpent that it blocks.",
+    "Flashback. One card gives us two must-answer spells."
+   ],
+   "beware": [
+    "Don't treat Imp walls as safe. Some lists run Artful Dodge and make one Terror unblockable twice {pt-9ac4e775ff}.",
+    "Sitting on two lands against four Counterspells loses {mo-a3249daf11}. Develop mana first.",
+    "Gut Shot after sideboarding can kill the creature we need for colored mana."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-white-aggro",
+   "name": "Mono-White Aggro",
+   "share": 3.9,
+   "pace": "survive",
+   "headline": "Hold the ground, then kill in one turn. Expect one huge pump attack.",
+   "archetypes": [
+    "Mono-White Aggro",
+    "White Robots"
+   ],
+   "speed": [
+    "Our wins came on turns 6 and 7. The games that went past that were losses {mo-1789a9a3af}.",
+    "Giants on back-to-back turns are a clean finish {mo-9f8e1e82a4}."
+   ],
+   "stop": [
+    "Ramosian Rally. They can cast it for free by tapping a creature, so they don't need open mana {mo-129451125c}.",
+    "Leonardo, Big Brother gets +1/+0 for each other creature they have.",
+    "Cheap extra bodies: Clowning Around, Mechanized Ninja Cavalry, Search Party Captain."
+   ],
+   "strong": [
+    "Small sweeps. Most of their creatures have 1 or 2 toughness.",
+    "Generous Ent on the ground, backed by Imp {mo-3dbf933011}.",
+    "Gatekeeper pings while the ground is clogged {mo-e30ffe9667}."
+   ],
+   "beware": [
+    "Dispatch exiles a key blocker, and their artifacts make that easy.",
+    "Thraben Charm on the graveyard: 1 main, more after sideboarding {mo-98b1ceeba3}.",
+    "Holy Light after sideboarding kills our 1-toughness creatures."
+   ],
+   "updated": "2026-12-22",
+   "note": "Includes the games logged as White Robots, which is the build in the stock gauntlet. The other version is a lifegain weenie deck with Soul's Attendant."
+  },
+  {
+   "id": "esper-affinity",
+   "name": "Esper Affinity",
+   "share": 3.0,
+   "pace": "race",
+   "headline": "Combo before their cards take over. Their main deck has little graveyard hate.",
+   "archetypes": [
+    "Esper Affinity"
+   ],
+   "speed": [
+    "Set up a Giant kill in the middle turns. We don't win a long card-advantage game.",
+    "Only 1 Nihil Spellbomb main, so a full graveyard is safer than usual in game 1."
+   ],
+   "stop": [
+    "Artifact count, which makes Myr Enforcer, Refurbished Familiar and Thoughtcast cheap and Dispatch exile.",
+    "Ancient Den, Seat of the Synod and Vault of Whispers can be destroyed. The Bridges are indestructible.",
+    "Cryogen Relic and Glint Hawk together are a steady stream of cards."
+   ],
+   "strong": [
+    "Refurbished Familiar's discard often helps us. Throw away Giant, Imp or Dread Return.",
+    "Giant's damage ignores their fliers and removal.",
+    "No Krark-Clan Shaman here, so our board is safer than against Grixis."
+   ],
+   "beware": [
+    "Dispatch can exile a Giant or Ent once they have three artifacts.",
+    "Baleful Strix trades with anything.",
+    "Reckoner's Bargain on an Enforcer gains 7, so leave margin on the kill."
+   ],
+   "updated": "2026-12-22",
+   "note": "Closest games we have: Dimir Affinity, won 2-0."
+  },
+  {
+   "id": "izzet-control",
+   "name": "Izzet Control",
+   "share": 2.8,
+   "pace": "beatdown",
+   "headline": "Start early and keep threats coming. Don't sit back and mill.",
+   "archetypes": [
+    "Izzet Control"
+   ],
+   "speed": [
+    "Get the Mutt and Imp engine going in the first turns, while they're setting up.",
+    "Attack and make them use removal on small creatures. Check every turn whether a hard-cast Giant is lethal."
+   ],
+   "stop": [
+    "Murmuring Mystic. Its Birds block forever and end the game.",
+    "Counterspell on Dread Return or Giant. Offer another threat first.",
+    "Soul-Guide Lantern (1 main) is their only graveyard wipe in game 1."
+   ],
+   "strong": [
+    "Two Dread Returns, or a flashback after a countered cast.",
+    "Generous Ent. Skred needs a lot of snow lands to kill it.",
+    "Unearth creatures, because killing them once isn't enough."
+   ],
+   "beware": [
+    "Breath Weapon sweeps our 2-toughness team, so don't overcommit.",
+    "Dispel can counter Gnaw.",
+    "Skred and Galvanic Discharge on the creature that gives us colored mana."
+   ],
+   "updated": "2026-12-22",
+   "note": "No games yet. The nearest is Temur Control, where we lost 0-2, mostly by starting the engine late."
+  },
+  {
+   "id": "grixis-affinity",
+   "name": "Grixis Affinity",
+   "share": 2.5,
+   "pace": "race",
+   "headline": "We're the combo deck. Kill before Shaman and Spellbomb line up.",
+   "archetypes": [
+    "Grixis Affinity"
+   ],
+   "speed": [
+    "Both wins were fast, on turns 5 and 6 {mo-d96aeb63fa} {mo-6af350ed89}.",
+    "Long games go badly even at a high life total. We lost one at 57 life {mo-1cfaec667a}.",
+    "Hold back a green creature or Khalni Garden so we can rebuild after a sweep."
+   ],
+   "stop": [
+    "Krark-Clan Shaman. It wipes our board, our flashback fodder and our colored mana at once {mo-e0b77a7a98}.",
+    "Nihil Spellbomb (2 main). Shaman and Spellbomb together are what beats us.",
+    "Blood Fountain rebuys Familiar and Shaman in long games."
+   ],
+   "strong": [
+    "Giant's damage before they've stabilized.",
+    "Refurbished Familiar's discard can help us. We've thrown away Imp and Giant to it.",
+    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it."
+   ],
+   "beware": [
+    "Toxin Analysis on Shaman gives deathtouch and lifelink, so one activation kills every ground creature and gains life.",
+    "Hydroblast after sideboarding answers Gatekeeper and our other red cards.",
+    "Reckoner's Bargain life can break exact lethal."
+   ],
+   "updated": "2026-12-22",
+   "open": "Working theory. This one needs more games before we lock it in."
+  },
+  {
+   "id": "turbo-fog",
+   "name": "Turbo Fog",
+   "share": 2.2,
+   "pace": "race",
+   "headline": "Fogs stop attacks, not Giant. Combo before they bury us in cards.",
+   "archetypes": [
+    "Turbo Fog"
+   ],
+   "speed": [
+    "Aim for one big Giant kill, or two in quick succession, before Weather the Storm gets large.",
+    "Attacking early still helps. They only have so many fogs, and every point makes Giant lethal sooner.",
+    "Watch your library. Long games can deck us."
+   ],
+   "stop": [
+    "Moment's Peace has flashback, so it's two fogs.",
+    "The stock list kills with poison: one counter from Infectious Inquiry or Prologue to Phyresis, then proliferate every turn.",
+    "Card draw is their real engine. Slowing it down matters more than any one fog."
+   ],
+   "strong": [
+    "Lotleth Giant and Molten Gatekeeper pings. Neither is combat damage.",
+    "A wide board that makes them fog every turn.",
+    "Several Dread Returns over consecutive turns."
+   ],
+   "beware": [
+    "Faerie Macabre after sideboarding exiles Giant in response to Dread Return. It did so twice in one game {mo-979299a513}.",
+    "Some builds loop Bojuka Bog with bounce lands {mo-7c4a42a7d2}.",
+    "Snap can bounce a token or an expensive creature at any time."
+   ],
+   "updated": "2026-12-22",
+   "note": "Our two losses were to an older Simic build that won with card advantage, not poison."
+  },
+  {
+   "id": "elves",
+   "name": "Elves",
+   "share": 2.2,
+   "pace": "race",
+   "headline": "If you have lethal, take it. They can kill from a harmless-looking board.",
+   "archetypes": [
+    "Elves"
+   ],
+   "speed": [
+    "Race. They reach a lethal attack by turn 4 or 5 {mo-15804a4c66} {mo-e60f062f43}.",
+    "33 life wasn't safe. Don't wait a turn for a cleaner kill."
+   ],
+   "stop": [
+    "Priest of Titania with Quirion Ranger makes most of their mana.",
+    "Nyxborn Hydra bestowed for a huge amount, with trample, is how they beat us.",
+    "Timberwatch Elf makes any unblocked attacker lethal. Lead the Stampede and Winding Way refill them."
+   ],
+   "strong": [
+    "Small sweeps before they refill. Nearly all the mana elves have 1 toughness.",
+    "Giant's damage. They don't have counters or fogs.",
+    "Killing the first mana elf slows everything down."
+   ],
+   "beware": [
+    "Chump blocks don't stop trample.",
+    "Masked Vandal exiles Mutt or Gatekeeper.",
+    "4 Faerie Macabre after sideboarding can fizzle Dread Return."
+   ],
+   "updated": "2026-12-22",
+   "note": "Both losses were with the Turbo list, which has no Gatekeeper."
+  },
+  {
+   "id": "ephemerate-tron",
+   "name": "Ephemerate Tron",
+   "share": 2.2,
+   "pace": "beatdown",
+   "headline": "Attack early. Once their card engine is running, they take over.",
+   "archetypes": [
+    "Ephemerate Tron"
+   ],
+   "speed": [
+    "Put pressure on before turn 5 or 6, while they're finding lands.",
+    "Don't build one giant graveyard. They have several ways to remove it.",
+    "Once Mulldrifter and Ghostly Flicker are going, we're far behind {mo-ef9ff3a6c4}."
+   ],
+   "stop": [
+    "Expedition Map and the third Tron land.",
+    "Ghostly Flicker with Mulldrifter for cards.",
+    "Relic of Progenitus (3 main). Make them use it early, on a small yard."
+   ],
+   "strong": [
+    "Early attackers that also mill.",
+    "Unearth and flashback, which force them to spend Relic at awkward times.",
+    "Giant damage, since they can't counter it in the main deck."
+   ],
+   "beware": [
+    "Breath Weapon kills almost our whole team.",
+    "Bojuka Bog (1 main) on top of the Relics.",
+    "Bramble Wurm and Candy Trail life gain can undo a hit."
+   ],
+   "updated": "2026-12-22",
+   "note": "Both losses were with the Turbo list."
+  },
+  {
+   "id": "dimir-control",
+   "name": "Dimir Control",
+   "share": 1.9,
+   "pace": "beatdown",
+   "headline": "Keep making them answer things. We can win long if the threats don't stop.",
+   "archetypes": [
+    "Dimir Control"
+   ],
+   "speed": [
+    "Be the beatdown, but patiently. Both wins took 12 and 14 turns {mo-e88304588c} {mo-af04bf61ca}.",
+    "Don't rush a small reanimation. Mill enough for a real Giant and keep a second Dread Return back.",
+    "Both wins ended with an empty library, so count cards."
+   ],
+   "stop": [
+    "Murmuring Mystic. The Birds chump Ent and Giant every turn.",
+    "Thorn of the Black Rose. Get one attacker through to take the monarch.",
+    "Counterspell. Bait it with mill spells and hard-cast threats."
+   ],
+   "strong": [
+    "Repeated 5-toughness threats: Ent, then Giant, then both again.",
+    "Snuff Out can't hit Giant or Imp, because they're black.",
+    "Unearthed creatures and Gatekeeper pings."
+   ],
+   "beware": [
+    "2 Bojuka Bog main.",
+    "Baleful Strix trades with any attacker.",
+    "Campfire life gain, and it can shuffle their graveyard back so they don't deck."
+   ],
+   "updated": "2026-12-22",
+   "note": "The logged match was a Tolarian Terror build. The stock list is Strix, Mystic and Thorn."
+  },
+  {
+   "id": "gates-fog",
+   "name": "Gates Fog",
+   "share": 1.7,
+   "pace": "race",
+   "headline": "Same idea as Turbo Fog, with real graveyard hate and Crypt Rats on top.",
+   "archetypes": [
+    "Gates Fog"
+   ],
+   "speed": [
+    "Win with one big Giant turn, before their hate and life gain pile up.",
+    "Make them use Nihil Spellbomb or Bog on a small graveyard first."
+   ],
+   "stop": [
+    "2 Nihil Spellbomb and 2 Bojuka Bog main. Golgari Rot Farm can pick Bog back up.",
+    "Weather the Storm (4 main) and Moment's Peace (4 main).",
+    "Crypt Rats (2) clears our board."
+   ],
+   "strong": [
+    "Giant and Gatekeeper damage, which fogs don't stop.",
+    "Threats spread over several turns, since they have few ways to kill a big creature."
+   ],
+   "beware": [
+    "Khalni Garden Plants chump all day.",
+    "Long games. They out-draw us and can deck us."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "jeskai-ephemerate",
+   "name": "Jeskai Ephemerate",
+   "share": 1.4,
+   "pace": "beatdown",
+   "headline": "Pressure early, keep a backup, and don't lean on one graveyard turn.",
+   "archetypes": [
+    "Jeskai Ephemerate"
+   ],
+   "speed": [
+    "Attack while they're setting up lands. They have few early creatures.",
+    "Follow every countered threat with another one."
+   ],
+   "stop": [
+    "Mulldrifter and Archaeomancer with Ephemerate are their whole engine.",
+    "Murmuring Mystic makes flying blockers.",
+    "Counterspell (4). Bait it before Dread Return."
+   ],
+   "strong": [
+    "Flashback Dread Return after they've spent a counter.",
+    "Generous Ent. Skred needs a lot of snow lands to kill it.",
+    "No main-deck graveyard wipe except one Campfire, which only shuffles their own yard."
+   ],
+   "beware": [
+    "Dispel can counter Gnaw.",
+    "Goliath Paladin after sideboarding takes the initiative.",
+    "Breath Weapon and Soul-Guide Lantern after sideboarding."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "familiars",
+   "name": "Familiars",
+   "share": 1.4,
+   "pace": "beatdown",
+   "headline": "They're slow to kill us. Be fast and don't let the blink loop start.",
+   "archetypes": [
+    "Familiars"
+   ],
+   "speed": [
+    "Combo at a normal pace. They have very little that affects our graveyard in game 1.",
+    "Keep attacking so God-Pharaoh's Faithful and Sunscape Familiar have to block."
+   ],
+   "stop": [
+    "Archaeomancer keeps rebuying Ephemerate and Ghostly Flicker.",
+    "Sunscape Familiar makes the whole deck cheaper.",
+    "Snap and Remove Soul are their ways to handle a big creature."
+   ],
+   "strong": [
+    "Giant's damage. Negate can stop Dread Return, but nothing stops the trigger.",
+    "Two Dread Returns in one turn. They have 3 Negate and no Counterspell.",
+    "Gatekeeper pings around their walls."
+   ],
+   "beware": [
+    "God-Pharaoh's Faithful gains life with each blue spell. Leave margin on the kill.",
+    "Stonehorn Dignitary after sideboarding skips our combat.",
+    "Thraben Charm after sideboarding."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "golgari-gardens",
+   "name": "Golgari Gardens",
+   "share": 1.4,
+   "pace": "beatdown",
+   "headline": "Go wide early with Gatekeeper, and save Giant for reach.",
+   "archetypes": [
+    "Golgari Gardens"
+   ],
+   "speed": [
+    "Put Gatekeeper down first so every creature pings, then attack, then Dread Return {mo-b0d0224f4a}.",
+    "Finish early. The wins came on turns 6, 6 and 11, and the 18-turn game was a loss {mo-d94e8d0d3e}.",
+    "Keep one threat in hand once they have Crypt Rats mana {mo-7923904fd2}."
+   ],
+   "stop": [
+    "Crypt Rats is the key card. With Toxin Analysis it wipes us and gained them 48 life in one game.",
+    "Nihil Spellbomb (3 main). Unearthing into it is good bait.",
+    "Campfire. It gains life every turn and shuffles their graveyard back."
+   ],
+   "strong": [
+    "Going wide with Gatekeeper out. It beat the Pestilence build.",
+    "Several cheap bodies. Their removal is mostly one-for-one.",
+    "Giant as reach after they've gained life. Don't cast it into an empty yard."
+   ],
+   "beware": [
+    "Other builds run Pestilence instead of Rats {mo-bfa533e940}.",
+    "Defile kills nearly anything late, including black creatures.",
+    "Using every Dread Return on Ent leaves no way to finish."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "simic-sojourners",
+   "name": "Simic Sojourners",
+   "share": 1.4,
+   "pace": "race",
+   "headline": "Race. They untap lands for mana and draw most of their deck.",
+   "archetypes": [
+    "Simic Sojourners",
+    "Twiddle Storm"
+   ],
+   "speed": [
+    "Treat it like a combo deck and take the fastest kill.",
+    "They don't have main-deck removal, so our creatures live."
+   ],
+   "stop": [
+    "Enchanted lands (Wild Growth, Utopia Sprawl, Fertile Ground, Market Festival) are the engine.",
+    "Vizier of Tumbling Sands, Esper Sojourners and Twitch untap those lands.",
+    "Make It So is how the mana turns into cards."
+   ],
+   "strong": [
+    "A fast Giant. They have no main-deck counterspells and nothing that touches our graveyard.",
+    "Early pressure, since they barely block."
+   ],
+   "beware": [
+    "Stream of Thought can target us and mill the last of our library.",
+    "Dispel after sideboarding counters Gnaw."
+   ],
+   "updated": "2026-12-22",
+   "note": "The one logged game (as Twiddle Storm) was a win where the opponent conceded early, so it isn't counted."
+  },
+  {
+   "id": "jund-wildfire",
+   "name": "Jund Wildfire",
+   "share": 1.1,
+   "pace": "setup",
+   "headline": "Fight through removal with a graveyard kill. Don't rely on small creatures.",
+   "archetypes": [
+    "Jund Wildfire",
+    "4c Wildfire"
+   ],
+   "speed": [
+    "Combo at a medium pace. Creature beats alone won't beat their removal and Writhing Chrysalis.",
+    "Don't put the whole board into Krark-Clan Shaman."
+   ],
+   "stop": [
+    "Krark-Clan Shaman (2 main).",
+    "Nihil Spellbomb (2 main). Try to draw it out before the big turn.",
+    "Cleansing Wildfire on their own Bridges is how they get ahead on lands and cards."
+   ],
+   "strong": [
+    "Giant's damage and flashback Dread Return.",
+    "Refurbished Familiar's discard can help us fill the yard.",
+    "Generous Ent. Cast Down kills it, but their other removal mostly doesn't."
+   ],
+   "beware": [
+    "Pulse of Murasa and Weather the Storm gain life.",
+    "Suffocating Fumes kills our 1-toughness creatures.",
+    "They can Wildfire one of our lands when we're short."
+   ],
+   "updated": "2026-12-22",
+   "note": "Closest games: a 4-color artifact version. They aren't counted because the opponent quit early twice."
+  },
+  {
+   "id": "tron",
+   "name": "Tron (Monster and ramp)",
+   "share": 1.9,
+   "pace": "race",
+   "headline": "Win as fast as we can. Once the cascade creatures start, we can't keep up.",
+   "archetypes": [
+    "Tron",
+    "Monster Tron"
+   ],
+   "speed": [
+    "Race. Their first big creature can land on turn 3 or 4 {mo-705156be08}.",
+    "Two Giants in one turn, or on back-to-back turns, is the best way through {mo-6f5bf6bc33}."
+   ],
+   "stop": [
+    "Expedition Map, Ancient Stirrings and Crop Rotation assemble the lands.",
+    "Bojuka Bog. Crop Rotation can fetch it at instant speed {mo-218ecb820d}.",
+    "Relic of Progenitus after sideboarding."
+   ],
+   "strong": [
+    "Fast mill into Giant. They have almost no way to interact in the first turns.",
+    "Stinkweed Imp, which kills any creature it damages in combat."
+   ],
+   "beware": [
+    "Bramble Wurm gains 5 on entering and 5 more from the graveyard.",
+    "Breath Weapon or Fiery Cannonade wipes our board.",
+    "Giant's Boulder with full Tron destroys anything."
+   ],
+   "updated": "2026-12-22",
+   "note": "Covers both stock builds (1.1% and 0.8%). The logged match was with the Turbo list."
+  },
+  {
+   "id": "bogles",
+   "name": "Bogles",
+   "share": 0.8,
+   "pace": "race",
+   "headline": "Chump, gain life, and kill them. We can't target their creature.",
+   "archetypes": [
+    "Bogles"
+   ],
+   "speed": [
+    "Race with the combo. Wins came on turns 5 and 7 {mo-4a491ef7cc} {mo-8de369b917}.",
+    "Chump-block every turn while there's no trample. Each body buys a turn."
+   ],
+   "stop": [
+    "Armadillo Cloak and the lifelink auras. They break the race.",
+    "Rancor and Cloak give trample, which ends the chump plan.",
+    "Ethereal Armor and Ancestral Mask do the most damage."
+   ],
+   "strong": [
+    "Giant's damage. They rarely interact with it.",
+    "Stinkweed Imp. Blocking gets around hexproof, but first strike from Ethereal Armor beats it.",
+    "Gnaw to the Bone keeps pace with a big Bogle."
+   ],
+   "beware": [
+    "Silhana Ledgewalker can only be blocked by fliers, so only Imp can block it.",
+    "The nut draw on the draw is very fast {mo-2390194eaa}.",
+    "Thraben Charm after sideboarding."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-white-heroic",
+   "name": "Mono-White Heroic",
+   "share": 0.8,
+   "pace": "race",
+   "headline": "Like Bogles, but their creatures can be targeted.",
+   "archetypes": [
+    "Mono-White Heroic"
+   ],
+   "speed": [
+    "Race with the combo and chump the one big attacker.",
+    "Kill or block early creatures before the auras pile up."
+   ],
+   "stop": [
+    "Ethereal Armor makes the biggest attacker and gives first strike.",
+    "Spirit Link gains life with each hit.",
+    "Benevolent Blessing and Emerge Unscathed give protection from a color, and blockers of that color stop working."
+   ],
+   "strong": [
+    "Giant's damage. They have no counterspells.",
+    "Chump blockers. The deck has little trample.",
+    "Gnaw to the Bone."
+   ],
+   "beware": [
+    "Skyward Spider and Akroan Skyguard fly.",
+    "Protection from black gets past Stinkweed Imp.",
+    "4 Thraben Charm after sideboarding."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "snacker-gates",
+   "name": "Snacker Gates",
+   "share": 0.8,
+   "pace": "race",
+   "headline": "Kill fast, and make them use Prismatic Strands before the Giant.",
+   "archetypes": [
+    "Snacker Gates"
+   ],
+   "speed": [
+    "Go for the early Giant. It won on turn 4 {mo-a4f675fba1}.",
+    "If Strands is in their graveyard, reanimate when they have no untapped white creature {mo-3d2696a60b}."
+   ],
+   "stop": [
+    "Prismatic Strands (4 main). Naming black prevents all of Giant's damage, and flashback is free.",
+    "Basilisk Gate makes any small creature a real threat.",
+    "Pursue the Past feeds Sneaky Snacker."
+   ],
+   "strong": [
+    "Fast Giants before Strands is ready.",
+    "Gatekeeper pings are red, so one Strands can't stop both Giant and Gatekeeper.",
+    "Imp blocks the pumped creature and kills it."
+   ],
+   "beware": [
+    "Thraben Charm (3 main) at instant speed.",
+    "Sacred Cat and Outlaw Medic have lifelink, and Gate pump makes it count.",
+    "Guardian of the Guildpact can't be blocked by our one-color creatures."
+   ],
+   "updated": "2026-12-22",
+   "note": "We beat a blue version with Brainstorm and Squadron Hawk. The stock list is Naya."
+  },
+  {
+   "id": "gruul-ramp",
+   "name": "Gruul Ramp",
+   "share": 0.8,
+   "pace": "race",
+   "headline": "No graveyard hate in game 1. Combo before the big creatures arrive.",
+   "archetypes": [
+    "Gruul Ramp"
+   ],
+   "speed": [
+    "Race at full speed. They tap out for creatures every turn.",
+    "Chump only when it doesn't cost the three bodies for flashback."
+   ],
+   "stop": [
+    "Arbor Elf with Utopia Sprawl or Wild Growth is their fast start.",
+    "Avenging Hunter takes the initiative. Hit them back to take it away.",
+    "Boarding Party has haste and cascades."
+   ],
+   "strong": [
+    "Giant's damage. They can't counter it.",
+    "Generous Ent holds off most of their ground creatures.",
+    "Stinkweed Imp trades with anything it blocks."
+   ],
+   "beware": [
+    "Relic of Progenitus and Weather the Storm after sideboarding.",
+    "Ram Through on a trampler can finish us from range.",
+    "Breath Weapon after sideboarding."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "cycle-storm",
+   "name": "Cycle Storm",
+   "share": 0.8,
+   "pace": "race",
+   "headline": "Another race. They also use the graveyard, so hate hits both of us.",
+   "archetypes": [
+    "Cycle Storm"
+   ],
+   "speed": [
+    "Fastest Giant wins. They barely interact with us.",
+    "Drannith Stinger pings on every cycle, so their kill can come from any life total."
+   ],
+   "stop": [
+    "Their graveyard. Songs of the Damned and Reaping the Graves both count on creatures there.",
+    "Drannith Stinger is the kill. Removing it in response to a cycle slows them a lot.",
+    "Drannith Healer pads their life during the big turn."
+   ],
+   "strong": [
+    "Gnaw to the Bone in response to a long cycling turn.",
+    "Instant-speed graveyard removal in the middle of their turn."
+   ],
+   "beware": [
+    "Faerie Macabre after sideboarding.",
+    "Healer life can push Giant out of range."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "temur-control",
+   "name": "Temur Control",
+   "share": null,
+   "pace": "beatdown",
+   "headline": "Start the engine on turn 4, not turn 9, and count Giant damage every turn.",
+   "archetypes": [
+    "Temur Control"
+   ],
+   "speed": [
+    "Discard Imp to Mutt early. Two Imps sat in hand until turn 9 while they did very little {mo-6f4edb53d6}.",
+    "Check for hard-cast Giant lethal every turn from 7 mana. We missed it three turns running {mo-29e8d68cba}."
+   ],
+   "stop": [
+    "Murmuring Mystic, whose Birds chump our big attacker.",
+    "Counterspell. Make them have it for Giant.",
+    "Azure Fleet Admiral makes them the monarch."
+   ],
+   "strong": [
+    "A big graveyard over time. They only showed Relic after sideboarding.",
+    "Flashback Gnaw late. Don't waste it at high life."
+   ],
+   "beware": [
+    "Fiery Cannonade sweeps our small creatures.",
+    "Library count. One loss came from discarding and drawing with an empty library.",
+    "Before conceding, check what's still in the library."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-red-sligh",
+   "name": "Mono Red Sligh",
+   "share": null,
+   "pace": "survive",
+   "headline": "Cheap ground creatures and burn. Block well, gain life, then kill.",
+   "archetypes": [
+    "Mono Red Sligh"
+   ],
+   "speed": [
+    "Stabilize first. The one loss was on turn 3 {mo-71be448009}.",
+    "Our wins were on turns 7 and 8, after the ground was locked up {mo-dd36513985}."
+   ],
+   "stop": [
+    "Early 2/2s: Goblin Cohort, Jackal Familiar, Mogg Conscripts. They have attack restrictions, so they stall when the creature spells run out.",
+    "Goblin Tomb Raider with an artifact."
+   ],
+   "strong": [
+    "Molten Gatekeeper as a 2/3 blocker, especially on the draw.",
+    "Gnaw to the Bone and Generous Ent."
+   ],
+   "beware": [
+    "Relic of Progenitus after sideboarding.",
+    "Burn on our blockers when we have no Gnaw."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-red-kiln-fiend",
+   "name": "Mono Red Kiln Fiend",
+   "share": null,
+   "pace": "survive",
+   "headline": "One creature, one huge hit. Always keep a blocker and Gnaw mana.",
+   "archetypes": [
+    "Mono Red Kiln Fiend"
+   ],
+   "speed": [
+    "Gain life early. We went to 1 life on their turn 4 before Gnaw won the game {mo-efb5d9035b}.",
+    "Big Gnaws make their all-in fall short, and then they run out of cards {mo-bfb5411fae}."
+   ],
+   "stop": [
+    "Kiln Fiend and Festival Crasher. Without one, the spells do little.",
+    "Temur Battle Rage doubles the damage and can add trample."
+   ],
+   "strong": [
+    "Gnaw to the Bone.",
+    "Stinkweed Imp in front of the big creature."
+   ],
+   "beware": [
+    "Lava Dart and Bolt clear blockers and grow the attacker at the same time.",
+    "Reckless Charge gives haste, so an empty board isn't safe."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mardu-synthesizer",
+   "name": "Mardu Synthesizer",
+   "share": null,
+   "pace": "race",
+   "headline": "Win early. Their long game has Shaman, Drown in Sorrow and a reusable Bog.",
+   "archetypes": [
+    "Mardu Synthesizer"
+   ],
+   "speed": [
+    "The win was a turn 5 Giant {mo-c44b05435f}. The losses went to turns 11 and 12.",
+    "Don't expect one big creature to finish it. They chump and recover {mo-9ed30fb10c}."
+   ],
+   "stop": [
+    "Krark-Clan Shaman and Drown in Sorrow, which clear our board.",
+    "Bojuka Bog. Kor Skyfisher and Boros Garrison bring it back {mo-fd77270286}.",
+    "Experimental Synthesizer with Glint Hawk or Skyfisher is their card engine."
+   ],
+   "strong": [
+    "Early Giants.",
+    "Gatekeeper and Mutt unearths, which did most of our damage in the long games."
+   ],
+   "beware": [
+    "Hopeful Eidolon's lifelink on a flier.",
+    "Nihil Spellbomb on top of Bog."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "mono-black-burn",
+   "name": "Mono Black Burn",
+   "share": null,
+   "pace": "survive",
+   "headline": "Drain spells and a lot of hate. Keep a colored mana source alive.",
+   "archetypes": [
+    "Mono Black Burn"
+   ],
+   "speed": [
+    "Gnaw decides it. Aim to flash it back before they exile the yard {mo-0e64cb159e}.",
+    "Don't sacrifice every creature. We nearly lost game 2 with no colored mana left."
+   ],
+   "stop": [
+    "Raven of Fell Omens drains 1 more each turn that a spell targets us.",
+    "Black Mage's Rod gives them extra damage on each noncreature spell."
+   ],
+   "strong": [
+    "Gnaw to the Bone at instant speed.",
+    "Sweeps, though the Ravens have 2 toughness, so one Forktail Sweep isn't enough."
+   ],
+   "beware": [
+    "Bojuka Bog, Nihil Spellbomb and Tormod's Crypt.",
+    "Dry Spell clears our 1-toughness creatures.",
+    "Life loss isn't damage, so prevention doesn't help."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "boros-robots",
+   "name": "Boros Robots",
+   "share": null,
+   "pace": "survive",
+   "headline": "Block the ground, respect the fliers, and finish with Giant.",
+   "archetypes": [
+    "Boros Robots"
+   ],
+   "speed": [
+    "A double Giant won on turn 5 {mo-8392b76fbe}. Otherwise expect about ten turns {mo-a1b374b3ff}."
+   ],
+   "stop": [
+    "Glint Hawks. They did most of the damage in the loss {mo-ee8f6bcb99}.",
+    "Rally the Peasants has flashback, so count two pump turns.",
+    "HYDRA Assault Robot pings whenever an artifact enters."
+   ],
+   "strong": [
+    "Generous Ent, which blocks ground and air.",
+    "Small sweeps against the Clown Robot tokens.",
+    "Gnaw to the Bone."
+   ],
+   "beware": [
+    "Dispatch on Imp or Ent."
+   ],
+   "updated": "2026-12-22",
+   "note": "Played with the Turbo list only."
+  },
+  {
+   "id": "dimir-infect",
+   "name": "Dimir Infect",
+   "share": null,
+   "pace": "race",
+   "headline": "Life total doesn't matter here. Ten poison does, so race.",
+   "archetypes": [
+    "Dimir Infect"
+   ],
+   "speed": [
+    "Attack from the start and finish with Giant by turn 5 or 6 {mo-79c815c2b4} {mo-217159853a}."
+   ],
+   "stop": [
+    "Blighted Agent. It can't be blocked.",
+    "Proliferate spells (Experimental Augury, Contentious Plan) once we have a poison counter."
+   ],
+   "strong": [
+    "A steady stream of creatures. Innocent Blood only takes one at a time.",
+    "Mill spells as bait for Bring the Ending."
+   ],
+   "beware": [
+    "Gnaw to the Bone does nothing against poison.",
+    "Bring the Ending becomes a hard counter at three poison."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tortured-dredge",
+   "name": "Dredge (Tortured Existence)",
+   "share": null,
+   "pace": "race",
+   "headline": "The slower mirror. Be faster and watch their Lotleth Giant.",
+   "archetypes": [
+    "Dredge (Tortured Existence)"
+   ],
+   "speed": [
+    "Race. We won both games on turn 7 {mo-5b5567069f} {mo-f3dd254160}."
+   ],
+   "stop": [
+    "Tortured Existence, their long-game engine.",
+    "Their own Dread Return and Lotleth Giant."
+   ],
+   "strong": [
+    "Speed. Our deck fills the yard faster.",
+    "Exiling their graveyard at the right moment."
+   ],
+   "beware": [
+    "Faerie Macabre, which Tortured Existence can keep buying back.",
+    "They can gain life with Golgari Brownscale."
+   ],
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "dimir-affinity",
+   "name": "Dimir Affinity",
+   "share": null,
+   "pace": "race",
+   "headline": "Same plan as Grixis Affinity, without the Shaman.",
+   "archetypes": [
+    "Dimir Affinity"
+   ],
+   "speed": [
+    "Combo in the middle turns. We won on turns 7 and 8 {mo-0c880900e9} {mo-a683c60240}."
+   ],
+   "stop": [
+    "Pactdoll Terror drains us each time an artifact enters.",
+    "Nihil Spellbomb."
+   ],
+   "strong": [
+    "Giant's damage.",
+    "Refurbished Familiar's discard can help fill our yard."
+   ],
+   "beware": [
+    "Metallic Rebuke on Dread Return.",
+    "Baleful Strix and Myr Enforcer hold the ground."
+   ],
+   "updated": "2026-12-22"
+  }
+ ]
+}

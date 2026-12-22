@@ -1,0 +1,34 @@
+/* Matchup primer page. Colors and the top bar come from style.css. */
+.primer main { max-width: 860px; margin: 0 auto; padding: 14px 12px 60px; }
+.primer a:focus-visible, .primer button:focus-visible, .primer summary:focus-visible, .primer input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+#p-basics h2, .p-group { font-size: 15px; margin: 0 0 8px; }
+.p-group { margin: 26px 0 10px; }
+#p-basics ul, .p-sec ul { margin: 0; padding-left: 18px; }
+#p-basics li, .p-sec li { margin: 0 0 7px; line-height: 1.45; }
+#p-basics li::marker, .p-sec li::marker { color: var(--dim); }
+.p-find { display: grid; gap: 10px; margin: 18px 0 14px; }
+#p-search { width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 16px; }
+.p-find .filter-row { flex-wrap: wrap; }
+.p-find .filter-row button { min-height: 38px; }
+.p-item { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; scroll-margin-top: 70px; }
+.p-item > summary { list-style: none; cursor: pointer; padding: 12px 14px; }
+.p-item > summary::-webkit-details-marker { display: none; }
+.p-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.p-top h3 { font-size: 16px; margin: 0; }
+.p-pace { color: var(--gold); font-size: 13px; }
+.p-share { margin-left: auto; color: var(--dim); font-size: 12px; font-variant-numeric: tabular-nums; }
+.p-line { margin: 5px 0 0; color: var(--text); line-height: 1.4; }
+.p-rec { margin: 5px 0 0; color: var(--dim); font-size: 12px; font-variant-numeric: tabular-nums; }
+.p-body { padding: 14px; border-top: 1px solid var(--line); display: grid; gap: 16px 26px; }
+.p-sec h4 { margin: 0 0 6px; font-size: 13px; color: var(--dim); font-weight: 600; }
+.p-sec li:last-child { margin-bottom: 0; }
+.p-ref { display: inline-block; padding: 1px 6px; border-radius: 6px; background: var(--panel2); border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: 11px; white-space: nowrap; vertical-align: 1px; }
+.p-ref b { font-weight: 700; }
+.p-ref .W { color: var(--win); } .p-ref .L { color: var(--loss); }
+.p-foot { grid-column: 1 / -1; display: grid; gap: 6px; color: var(--dim); font-size: 13px; line-height: 1.4; }
+.p-foot p { margin: 0; }
+.p-foot a { color: var(--gold); }
+.p-open { color: var(--gold); }
+.p-side { grid-column: 1 / -1; }
+.p-side p { margin: 0 0 6px; line-height: 1.45; }
+@media (min-width: 700px) { .p-body { grid-template-columns: 1fr 1fr; } }
