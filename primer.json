@@ -179,7 +179,7 @@
     "Boros Moxite"
    ],
    "speed": [
-    "Go fast if the draw allows it, because the graveyard is temporary. Try to win before the second wipe.",
+    "Go fast if the draw allows it, because the graveyard is temporary. With no early Charm or Bog, three Dread Returns beat four Dispatches, since Giant damage lands on entry {pt-1a1e74a016}.",
     "If the yard keeps getting wiped, switch plans: Giants as 6/5s, Ents as 5/7s and Gatekeeper pings won the long game {pt-32036df703}.",
     "Don't trade the whole board for a few points. Keep bodies unless the Giant hit is big {pt-8c0f8a4cf0}."
    ],
@@ -190,7 +190,7 @@
    ],
    "strong": [
     "Toughness 5 or more. Bolt does 3 and Blast does 4, so one Ent can cost them two cards.",
-    "More big threats than they have Dispatches (4).",
+    "More big threats than they have Dispatches (4). Unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}.",
     "Imp and Ent as blockers. They're our only answers to Glint Hawk, Kor Skyfisher and Snacker in the air."
    ],
    "beware": [
