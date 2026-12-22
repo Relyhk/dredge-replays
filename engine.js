@@ -82,6 +82,7 @@
       .replace(/ mills (\d+) to graveyard: /i, ' mills $1: ')
       .replace(/^(Cycle|discard|Sac) (.+?) to graveyard$/i, '$1 $2')
       .replace(/ picks (.+?) to hand$/i, ' picks $1')
+      .replace(/ without paying its mana cost$/i, '')
       .replace(/\.\((.*)\)$/, ' ($1)');
   }
   // comma split that ignores commas inside () and []

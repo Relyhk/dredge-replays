@@ -1088,7 +1088,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "W-2-1",
    "code": "L5-M2",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 2 (v1 main + L5 SB).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
    "review": ""
   },
@@ -1130,7 +1130,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "W-2-1",
    "code": "L5-M2",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper | League 5, match 2 (v1 main + L5 SB).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
    "review": ""
   },
