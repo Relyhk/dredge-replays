@@ -1,0 +1,94 @@
+G3 | vs L5-M2 | 2026-12-21 | OTD | W
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, Gnaw to the Bone, Survivors' Encampment, Forest, Circle of the Land Druid, Haunted Mire
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Circle of the Land Druid
+m1: Haunted Mire, // opp: Lightning Bolt //
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 17 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Forest, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Malevolent Rumble, Satyr Wayfinder, Town Greeter, Scrapwork Mutt
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: discard Lava Dart to graveyard, Grab the Prize, Highway Robbery without paying its mana cost, Highway Robbery chooses Discard, discard Vision of Love to graveyard
+[Life H 15 / O 20]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Forest, Survivors' Encampment, Scrapwork Mutt, Lotleth Giant, Khalni Garden, Khalni Garden creates a Plant token
+co: Circle of the Land Druid attacks
+[Life H 15 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Vision of Love, Vision of Love chooses Discard, discard Sneaky Snacker to graveyard, Mountain
+[Life H 15 / O 19]
+--T4--
+uk: 
+dr: Ancient Grudge
+m1: 
+co: Circle of the Land Druid attacks, Circle of the Land Druid attacks
+m2: Survivors' Encampment, // opp: Lightning Bolt //
+[Life H 12 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks, // hero: Cycle Generous Ent to graveyard, Gnaw to the Bone //
+m2: Highway Robbery, Highway Robbery chooses Discard, discard Fiery Temper to graveyard, Fiery Temper by paying {R} with Madness {R}, Mountain
+[Life H 19 / O 17]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Forest, Forest, Malevolent Rumble, Malevolent Rumble picks Forest to hand, Malevolent Rumble creates a Eldrazi Spawn token, Wooded Ridgeline
+co: Circle of the Land Druid attacks, Circle of the Land Druid attacks, // opp: Lightning Bolt //
+[Life H 16 / O 15]
+--Opp--
+uk: 
+dr: 
+m1: // hero: flashback Gnaw to the Bone //
+co: Sneaky Snacker attacks
+m2: Guttersnipe, // hero: Eldrazi Spawn token to graveyard //
+[Life H 28 / O 15]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Holdout Settlement, Lotleth Giant, Dread Return, Town Greeter, Satyr Wayfinder), // opp: Mountain to graveyard //
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Satyr Wayfinder, Lotleth Giant, Holdout Settlement, Gnaw to the Bone, Circle of the Land Druid)
+co: Scrapwork Mutt attacks, Circle of the Land Druid attacks, Circle of the Land Druid attacks, Block Circle of the Land Druid with Guttersnipe, // opp: flashback Lava Dart, Guttersnipe trigger //, Return Holdout Settlement to hand, Return Holdout Settlement to hand, Circle of the Land Druid to graveyard, Circle of the Land Druid to graveyard, Scrapwork Mutt to exile
+m2: Khalni Garden, Plant token to graveyard, Khalni Garden creates a Plant token, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant trigger, flashback Gnaw to the Bone
+[Life H 50 / O 1]
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+co: Guttersnipe attacks, Sneaky Snacker attacks, Block Guttersnipe with Lotleth Giant, Guttersnipe to graveyard, // hero: Lotleth Giant to exile //
+m2: Relic of Progenitus, Mountain to exile, Mountain to exile, Fireblast by sacrificing 2 Mountains, Exile Relic of Progenitus, Activate Relic of Progenitus
+[Life H 48 / O 1]
+--T7--
+uk: 
+dr: Generous Ent
+m1: Generous Ent
+[Life H 48 / O 1]
+End: Opp concedes T7.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper
+==================

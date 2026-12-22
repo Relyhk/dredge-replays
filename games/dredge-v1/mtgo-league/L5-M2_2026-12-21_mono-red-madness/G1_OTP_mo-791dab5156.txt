@@ -1,0 +1,52 @@
+G1 | vs L5-M2 | 2026-12-21 | OTP | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Holdout Settlement, Survivors' Encampment, Molten Gatekeeper, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Holdout Settlement, Town Greeter, Town Greeter to graveyard, Town Greeter mills 4 to graveyard: Survivors' Encampment, Satyr Wayfinder, Scrapwork Mutt, Molten Gatekeeper, Town Greeter picks Survivors' Encampment to hand, // opp: Lava Dart //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Faithless Looting, discard Sneaky Snacker to graveyard, discard Mountain to graveyard
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Malevolent Rumble
+m1: Survivors' Encampment, Molten Gatekeeper
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Guttersnipe
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Stinkweed Imp, Generous Ent, Molten Gatekeeper, Malevolent Rumble picks Generous Ent to hand, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper trigger, Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Malevolent Rumble, Khalni Garden, Generous Ent, Malevolent Rumble picks Khalni Garden to hand, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper trigger
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Guttersnipe, Lava Dart, Guttersnipe trigger, Fireblast by sacrificing 2 Mountains, Guttersnipe trigger
+[Life H 20 / O 18]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way
+==================
