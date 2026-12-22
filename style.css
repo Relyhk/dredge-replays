@@ -175,3 +175,6 @@ button { font: inherit; color: inherit; }
 .cs-origins .filter-row { flex-wrap: wrap; margin-top: 6px; }
 .cs-origins small { opacity: .75; }
 .cs-o { color: var(--gold); }
+
+/* link between the replay library and the matchup primer */
+.navlink { padding: 9px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); text-decoration: none; font-size: 14px; white-space: nowrap; }
