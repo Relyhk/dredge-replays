@@ -1090,7 +1090,7 @@
    "code": "L5-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
-   "review": "Two Guttersnipes on their turn 4 (Lava Dart and Fireblast add about 8 from Snipe triggers alone), with no Gnaw in your hand, so conceding was reasonable. (The log still shows you at 20 there; that is a stale life snapshot.) Small: turn 3 Gatekeeper is our weakest card vs Madness. Rumble that turn digs 4 deeper for Gnaw, the card you needed."
+   "review": "Two Guttersnipes on their turn 4 (Lava Dart and Fireblast add about 8 from Snipe triggers alone), with no Gnaw in your hand: they had lethal (confirmed), so conceding was right. (The log still shows you at 20 there; that is a stale life snapshot.) Small: turn 3 Gatekeeper is our weakest card vs Madness. Rumble that turn digs 4 deeper for Gnaw, the card you needed."
   },
   {
    "id": "mo-4a11618b04",
@@ -1132,7 +1132,7 @@
    "code": "L5-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
-   "review": "Turn 6 Dread Return on Giant left them at 1, and you then flashed back Gnaw (28 to 50). Possible extra point: the Imp you had just dredged back cost the same 3 mana as the Gnaw. Cast it before Dread Return and sacrifice it instead of a Plant: a creature card in the graveyard adds 1 to Giant's damage, which was exactly lethal, and at 28 life you could skip the Gnaw. (This log predates the translator fix, so which three creatures you sacrificed isn't certain.)"
+   "review": "Turn 6 Dread Return on Giant left them at 1, and you then flashed back Gnaw (28 to 50). Missed lethal (confirmed): the Imp you had just dredged back cost the same 3 mana as the Gnaw. Cast it before Dread Return and sacrifice it instead of a Plant: a creature card in the graveyard adds 1 to Giant's damage, which was exactly lethal, and at 28 life you could skip the Gnaw."
   },
   {
    "id": "mo-7777d3d7ed",
