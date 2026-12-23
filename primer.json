@@ -70,16 +70,16 @@
     "Grab the Prize discarding Fiery Temper starts their biggest turns."
    ],
    "strong": [
-    "Gnaw to the Bone, hard-cast and flashed back.",
+    "Gnaw to the Bone, hard-cast and flashed back. Four Gnaws took us to 74 life in a live win {mo-4a11618b04}.",
     "Generous Ent off an early Dread Return: a 5/7 body plus Food. Burn decks struggle to remove it {pt-ba4b57ae9c}.",
     "Deep mill hands. They can't touch our graveyard in game 1. A live 2-0 (Dec 22) won on turns 5 and 7 with two Druids, Gatekeeper unearths and double-Mutt dredge turns into Dread Return."
    ],
    "beware": [
     "Losses come on turns 4 and 5, after an early Guttersnipe {pt-c1a772d56b} {pt-e2e3628568}.",
-    "They can Bolt or Dart our bodies in response, leaving us one short for the flashback {pt-a12c02d05b}.",
+    "They Bolt or Dart our bodies in response to unearths, leaving us one short for the flashback {pt-a12c02d05b} {mo-4a11618b04}. Cast an extra body first.",
     "A turn 4 Gatekeeper instead of holding Gnaw at low life was the worst line when we simulated it {pt-f0791db3d8}."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "ruby-storm",
