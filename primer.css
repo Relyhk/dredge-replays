@@ -10,6 +10,11 @@
 #p-search { width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font-size: 16px; }
 .p-find .filter-row { flex-wrap: wrap; }
 .p-find .filter-row button { min-height: 38px; }
+#p-rec-filter { align-items: center; column-gap: 14px; }
+.p-label { flex-basis: 100%; color: var(--dim); font-size: 13px; }
+.p-pair { display: inline-flex; gap: 6px; }
+#p-rec-total { margin: 0; }
+#p-rec-total:empty { display: none; }
 .p-item { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; scroll-margin-top: 70px; }
 .p-item > summary { list-style: none; cursor: pointer; padding: 12px 14px; }
 .p-item > summary::-webkit-details-marker { display: none; }
