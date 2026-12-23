@@ -1,0 +1,133 @@
+G2 | vs L5-M5 | 2026-12-22 | OTD | L
+--0--
+Mull?: 2
+Hand: Stinkweed Imp, Holdout Settlement, Masked Vandal, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Scrapwork Mutt, // opp: Counterspell, [Scrapwork Mutt countered] //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Relic of Progenitus, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Cycle Lórien Revealed to graveyard, Island
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Town Greeter
+m1: // opp: Plunder the Trollshaws //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: Khalni Garden, Khalni Garden creates a Plant token, Satyr Wayfinder, // opp: Counterspell, [Satyr Wayfinder countered], Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix
+[Life H 20 / O 20]
+--T6--
+uk: 
+dr: Khalni Garden
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Generous Ent, Khalni Garden, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Khalni Garden, Khalni Garden creates a Plant token, // opp: Plunder the Trollshaws //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Baleful Strix attacks
+[Life H 19 / O 20]
+--T7--
+uk: 
+dr: Dread Return
+m1: 
+co: Satyr Wayfinder attacks
+m2: Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token, Holdout Settlement, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, flashback Plunder the Trollshaws, Cycle Lórien Revealed to graveyard //
+[Life H 19 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Faerie Seer, Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Island, Cast Down, // hero: Generous Ent to graveyard //
+co: Baleful Strix attacks
+[Life H 18 / O 19]
+--T8--
+uk: 
+dr: Forest
+m1: Stinkweed Imp
+co: Satyr Wayfinder attacks
+m2: Masked Vandal, // opp: Spellstutter Sprite, [Masked Vandal countered] //, Forest
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Arms of Hadar, // hero: Plant token to graveyard, Plant token to graveyard, Satyr Wayfinder to another zone, Stinkweed Imp to another zone //
+co: Spellstutter Sprite attacks, Faerie Seer attacks, Baleful Strix attacks, Return Spellstutter Sprite to hand
+[Life H 14 / O 18]
+--T9--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Dread Return, Fang Dragon, Forest, Scrapwork Mutt, Survivors' Encampment)
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Death Spark, Survivors' Encampment, Dread Return, Malevolent Rumble, Stinkweed Imp, // opp: Activate Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero, Brainstorm //
+[Life H 14 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Moon-Circuit Hacker attacks, Block Moon-Circuit Hacker with Stinkweed Imp, Moon-Circuit Hacker to graveyard, // hero: Stinkweed Imp to graveyard //
+m2: flashback Plunder the Trollshaws
+[Life H 14 / O 18]
+--T10--
+uk: Exile Relic of Progenitus, // opp: Activate Relic of Progenitus //
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, // opp: Spellstutter Sprite, [Malevolent Rumble countered] //, Circle of the Land Druid, Food token to graveyard, Circle of the Land Druid mills 4 to graveyard: Forest, Town Greeter, Survivors' Encampment, Satyr Wayfinder
+co: Town Greeter attacks, Activate Food Token
+[Life H 17 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Faerie Seer, Baleful Strix, Augur of Bolas, Island
+co: Spellstutter Sprite attacks, Faerie Seer attacks, Baleful Strix attacks
+[Life H 14 / O 17]
+--T11--
+uk: 
+dr: Lotleth Giant
+m1: 
+[Life H 14 / O 17]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0). Mulligan 1 hand: Satyr Wayfinder, Survivors' Encampment, Masked Vandal, Fang Dragon, Malevolent Rumble, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Satyr Wayfinder, Scrapwork Mutt, Dread Return, Malevolent Rumble, Malevolent Rumble, Malevolent Rumble. Bottomed: Lotleth Giant, Dread Return. Sideboard: 2x Circle of the Land Druid, 2x Mesmeric Fiend, 1x Lotleth Giant, 2x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way
+==================

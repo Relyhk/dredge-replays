@@ -1,0 +1,127 @@
+G3 | vs L5-M5 | 2026-12-22 | OTP | L
+--0--
+Mull?: 2
+Hand: Forest, Scrapwork Mutt, Malevolent Rumble, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Island
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Lotleth Giant
+m1: Forest, Town Greeter, Town Greeter mills 4 to graveyard: Lotleth Giant, Khalni Garden, Masked Vandal, Generous Ent, Town Greeter picks Khalni Garden to hand, // opp: Cycle Lórien Revealed to graveyard //
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: 
+co: Town Greeter attacks
+m2: Malevolent Rumble, Malevolent Rumble reveals Dread Return, Fang Dragon, Khalni Garden, Holdout Settlement, Malevolent Rumble picks Fang Dragon to hand, Malevolent Rumble creates a Eldrazi Spawn token, Khalni Garden, Khalni Garden creates a Plant token, // opp: Cycle Lórien Revealed to graveyard //
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix, Contaminated Aquifer
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Scrapwork Mutt, discard Lotleth Giant to graveyard
+co: Town Greeter attacks
+m2: Forktail Sweep, // opp: Baleful Strix to graveyard //, flashback Dread Return, Sac Scrapwork Mutt to graveyard, Sac Town Greeter to graveyard, Sac Plant token to graveyard, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Cycle Lórien Revealed to graveyard, Contaminated Aquifer, Cast Down, // hero: Lotleth Giant to graveyard //
+[Life H 20 / O 13]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Dread Return to graveyard, Cycle Generous Ent to graveyard, Forest, Satyr Wayfinder, // opp: Snuff Out by paying 4 life //, // hero: Satyr Wayfinder to graveyard //, Satyr Wayfinder reveals Scrapwork Mutt, Lotleth Giant, Satyr Wayfinder, Death Spark (a land may go to hand, rest to graveyard)
+co: Scrapwork Mutt attacks, Scrapwork Mutt to exile
+[Life H 20 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Baleful Strix, Swamp
+[Life H 20 / O 7]
+--T6--
+uk: 
+dr: Death Spark
+m1: Scrapwork Mutt, discard Forest to graveyard, // opp: Plunder the Trollshaws //, Death Spark, // opp: Baleful Strix to graveyard //
+[Life H 20 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Snuff Out by paying 4 life, // hero: Scrapwork Mutt to graveyard //, Bojuka Bog
+[Life H 20 / O 3]
+--T7--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, // opp: flashback Plunder the Trollshaws //
+[Life H 20 / O 3]
+--Opp--
+uk: 
+dr: 
+m1: 
+[Life H 20 / O 3]
+--T8--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, // opp: Spellstutter Sprite, Spellstutter Sprite, [Malevolent Rumble countered], Plunder the Trollshaws //
+[Life H 20 / O 3]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Spellstutter Sprite attacks, Return Spellstutter Sprite to hand
+[Life H 18 / O 3]
+--T9--
+uk: 
+dr: Survivors' Encampment
+m1: Fang Dragon, Eldrazi Spawn token to graveyard, // opp: Brainstorm, Cycle Lórien Revealed to graveyard, Cast Down //, // hero: Fang Dragon to graveyard //
+[Life H 18 / O 3]
+--Opp--
+uk: 
+dr: 
+m1: Island
+co: Ninja of the Deep Hours attacks, Spellstutter Sprite attacks
+m2: Augur of Bolas
+[Life H 15 / O 3]
+--T10--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, // opp: Spellstutter Sprite, [Town Greeter countered] //, Survivors' Encampment
+[Life H 15 / O 3]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Spellstutter Sprite attacks, Ninja of the Deep Hours attacks, Spellstutter Sprite attacks, Return Spellstutter Sprite to hand
+m2: Contaminated Aquifer, Faerie Seer
+[Life H 10 / O 3]
+--T11--
+uk: 
+dr: Khalni Garden
+m1: 
+[Life H 10 / O 3]
+End: Hero concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Ancient Grudge, Holdout Settlement, Masked Vandal, Fang Dragon, Scrapwork Mutt, Town Greeter. Mulligan 2 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Haunted Mire, Dread Return, Molten Gatekeeper, Town Greeter. Mulligan 3 hand: Holdout Settlement, Forest, Circle of the Land Druid, Scrapwork Mutt, Malevolent Rumble, Wooded Ridgeline, Town Greeter. Bottomed: Holdout Settlement, Circle of the Land Druid. Sideboard: 1x Dread Return, 2x Circle of the Land Druid, 2x Mesmeric Fiend, 1x Lotleth Giant, 1x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way
+==================
