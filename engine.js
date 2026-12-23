@@ -45,7 +45,14 @@
       }
       if (mode === 'opp-setup') {
         if (line.startsWith('O.Mull?:')) g.oppMulls = parseInt(line.split(':')[1]) || 0;
-        else if (line.startsWith('O.Hand:')) g.oppHand = parseHand(line.slice(7));
+        else if (line.startsWith('O.Hand:')) {
+          g.oppHand = parseHand(line.slice(7));
+          // log format v9: hidden cards are "Unknown" ("O.Hand: Lightning Bolt, 6x Unknown")
+          if (g.oppHand && g.oppHand.includes('Unknown')) {
+            g.oppUnknown = g.oppHand.filter(c => c === 'Unknown').length;
+            g.oppHand = g.oppHand.filter(c => c !== 'Unknown');
+          }
+        }
         continue;
       }
       if (line.startsWith('End:')) { g.end = line.slice(4).trim(); mode = 'post'; continue; }
@@ -109,6 +116,22 @@
         const cards = mm[3] ? [mm[3]] : [];
         while (cards.length < n && i + 1 < parts.length) cards.push(parts[++i]);
         out.push(`${mm[1]} mills ${n}: ${cards.join(', ')}`);
+        continue;
+      }
+      // recorder: "Winding Way (creature): reveals 4: a, b, c, d → hand: a, b, GY: c, d" (lists split by commas)
+      const ww = p.match(/^(.+?) \(([^)]*)\): reveals (\d+): (.*)$/i);
+      if (ww) {
+        const n = parseInt(ww[3]); let rest = [ww[4]];
+        while (!/(^|, )GY: /.test(rest.join(', ')) && i + 1 < parts.length) rest.push(parts[++i]);
+        let txt = rest.join(', ');
+        const gyStart = txt.search(/(^|, )GY: /);
+        const handTxt = txt.slice(0, gyStart).split(' → hand: ')[1] || '';
+        const hand = handTxt.split(', ').map(s => s.trim()).filter(s => s && s !== '(none)');
+        const gy = [];
+        const first = txt.slice(gyStart).replace(/^(, )?GY: /, '').trim();
+        if (first && first !== '(none)') gy.push(first);
+        while (gy.length < n - hand.length && i + 1 < parts.length) gy.push(parts[++i].trim());
+        out.push(`${ww[1]} reveals to hand [${hand.join(' | ')}] GY [${gy.join(' | ')}]`);
         continue;
       }
       const rm = p.match(/^(.+?) reveals (.+)$/i);
@@ -188,7 +211,7 @@
         if (names && st._fromLib) st._fromLib[side === st.hero ? 'hero' : 'opp'].push(...names);
       };
       const handAdd = (side, name) => { if (side.handHidden) side.handExtra++; else side.hand.push(name); };
-      const handRm = (side, name) => { if (rm(side.hand, name) || rm(side.hand, '(unknown card)')) return true; if (side.handHidden && side.handExtra > 0) { side.handExtra--; return true; } return false; };
+      const handRm = (side, name) => { if (rm(side.hand, name) || rm(side.hand, '(unknown card)') || rm(side.hand, 'Unknown')) return true; if (side.handHidden && side.handExtra > 0) { side.handExtra--; return true; } return false; };
       // MTGO exports can tag a whole "// opp: a, b, c" run with one actor, so find the card's real owner
       const sideWith = (zone, name) => me[zone].includes(name) ? me : them[zone].includes(name) ? them : null;
       let m;
@@ -352,6 +375,12 @@
         libOut(me, milled.length, milled); return { kind: 'ok', milled };
       }
       if ((m = a.match(/^Cycle (.+?)$/i))) { const n = m[1].trim(); const s = sideWith('hand', n) || me; handRm(s, n); s.gy.push(n); return { kind: 'ok' }; }
+      if ((m = a.match(/^.+? reveals to hand \[(.*)\] GY \[(.*)\]$/))) {
+        const hand = m[1] ? m[1].split(' | ') : [], gy = m[2] ? m[2].split(' | ') : [];
+        for (const n of hand) handAdd(me, n);
+        for (const n of gy) toGy(me, n);
+        libOut(me, hand.length + gy.length, hand.concat(gy)); return { kind: 'ok' };
+      }
       if (/ picks (?:non)?creature for /i.test(a)) return { kind: 'skip' }; // Winding Way mode choice, not a card
       if ((m = a.match(/^.+? picks (.+?)$/i))) { const n = clean(m[1]); const s = sideWith('gy', n) || me; rm(s.gy, n); handAdd(s, n); return { kind: 'ok' }; }
       if ((m = a.match(/^Unearth (.+?)(?:\s*\(.*\))?$/i))) {
@@ -425,9 +454,10 @@
 
     function build(g) {
       const libH = g.seedH ? g.seedH.length : 60 - (g.heroHand || []).length;
-      const libO = g.seedO ? g.seedO.length : (g.oppHand ? 60 - g.oppHand.length : null);
-      const st = { hero: newSide(g.heroHand, libH, false), opp: newSide(g.oppHand, libO, !g.oppHand) };
+      const libO = g.seedO ? g.seedO.length : (g.oppHand ? 60 - g.oppHand.length - (g.oppUnknown || 0) : null);
+      const st = { hero: newSide(g.heroHand, libH, false), opp: newSide(g.oppHand, libO, !g.oppHand || !!g.oppUnknown) };
       if (!g.oppHand) st.opp.handExtra = 7 - (g.oppMulls ? Math.min(g.oppMulls, 7) : 0);
+      else if (g.oppUnknown) st.opp.handExtra = g.oppUnknown;
       const steps = [];
       const push = (s) => { s.state = clone(st); steps.push(s); };
       push({ kind: 'start', sec: -1, who: null, phase: null, text: 'Opening hands', label: 'Opening hands',
