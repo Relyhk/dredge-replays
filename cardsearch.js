@@ -138,7 +138,7 @@
       <div class="rv-actions"><button data-cs="go" data-i="0" class="primary">Step through moments ⏩</button></div><div class="cs-list">`;
     for (const [, v] of byGame) {
       const g = v[0].meta;
-      html += `<div class="cs-game"><div><span class="r ${g.result}">${g.result || '?'}</span> <b>${esc(g.code || g.date)}</b> G${g.game} · ${esc(g.playDraw)} vs ${esc(g.archetype)} <span class="sub">· ${esc(g.deckLabel)}</span></div>` +
+      html += `<div class="cs-game"><div><span class="r ${g.result}">${g.result || '?'}</span> <b>${esc(g.code || g.date)}</b> G${g.game} · ${esc(g.playDraw)} vs ${esc(g.archetype)} <span class="sub">· ${esc(g.deckLabel)}${g.listLabel ? ' (' + esc(g.listLabel) + ')' : ''}</span></div>` +
         v.map(h => `<a class="cs-m" data-cs="go" data-i="${hits.indexOf(h)}" href="#/g/${esc(g.id)}/${h.step}"><span class="a ${h.side}">${h.side === 'hero' ? 'YOU' : 'OPP'}</span> ${esc(h.label)} · <span class="cs-o">${esc(h.origin)}</span> · ${esc(h.text)}</a>`).join('') + '</div>';
     }
     return html + '</div>';

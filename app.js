@@ -73,7 +73,7 @@
     if (built.has(meta.id)) return built.get(meta.id);
     const text = await fetch('games/' + meta.path).then(r => r.text());
     const game = E.parseGame(text);
-    const heroCards = (manifest.decklists[meta.deck] || '').split(/\n/).map(l => (l.match(/^\s*\d+\s+(.+?)\s*$/) || [])[1]).filter(Boolean);
+    const heroCards = (manifest.decklists[meta.list] || manifest.decklists[meta.deck] || '').split(/\n/).map(l => (l.match(/^\s*\d+\s+(.+?)\s*$/) || [])[1]).filter(Boolean);
     const eng = E.makeEngine(cards, { opponentName: meta.opponent, tokens: [], heroCards });
     const b = { meta, game, steps: eng.build(game).steps };
     built.set(meta.id, b);
@@ -94,7 +94,7 @@
       R = { meta, game: b.game, steps: b.steps, i: 0 };
       $('#scrub').max = R.steps.length - 1;
       $('#r-title').innerHTML = `${meta.code ? esc(meta.code) + ' ' : ''}G${meta.game} vs ${esc(meta.archetype)} <span class="res-${meta.result}">${meta.result}</span>`;
-      $('#r-sub').textContent = [meta.deckLabel, meta.typeLabel, meta.playDraw, meta.date, meta.opponent !== meta.code ? meta.opponent : ''].filter(Boolean).join(' · ');
+      $('#r-sub').textContent = [meta.deckLabel + (meta.listLabel ? ` (${meta.listLabel})` : ''), meta.typeLabel, meta.playDraw, meta.date, meta.opponent !== meta.code ? meta.opponent : ''].filter(Boolean).join(' · ');
     }
     show('replay');
     go(Math.max(0, Math.min(R.steps.length - 1, stepIdx || 0)), true);
@@ -251,7 +251,7 @@
   }
   function openInfo() {
     const g = R.game, m = R.meta;
-    const dl = manifest.decklists[m.deck] || '';
+    const dl = manifest.decklists[m.list] || manifest.decklists[m.deck] || '';
     const hand = (g.heroHand || []).join(', ');
     const ohand = g.oppHand ? g.oppHand.join(', ') : 'hidden';
     const html = `<dl class="info">
@@ -264,7 +264,7 @@
       ${g.problems ? `<dt>Problems</dt><dd>${esc(g.problems)}</dd>` : ''}
       ${g.notes ? `<dt>Notes</dt><dd>${esc(g.notes)}</dd>` : ''}
       ${m.review ? `<dt>Claude's review</dt><dd>${esc(m.review)}</dd>` : ''}
-      <dt>Your list (${esc(m.deckLabel)})</dt><dd><pre>${esc(dl)}</pre></dd>
+      <dt>Your list (${esc(m.deckLabel)}${m.listLabel ? ', ' + esc(m.listLabel) : ''})</dt><dd><pre>${esc(dl)}</pre></dd>
       <dt>Raw log</dt><dd><a class="gbtn" href="games/${esc(m.path)}" target="_blank" rel="noopener">Open text file</a></dd>
       <dt>Note</dt><dd class="sub">Board state is rebuilt from the log text. Library counts are estimates, and MTGO imports only give life totals at the end of each turn.</dd>
     </dl>`;
