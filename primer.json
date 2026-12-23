@@ -46,9 +46,10 @@
    "beware": [
     "2 Bojuka Bog main. If they're holding it, skipping a mill is fine.",
     "Removal on our small creatures can leave us short of the three bodies for flashback {pt-fb56aabfa7}.",
-    "Thorn of the Black Rose (monarch) and Campfire win the long game for them."
+    "Thorn of the Black Rose (monarch) and Campfire win the long game for them.",
+    "Holdout Settlement and Survivors' Encampment make colors only by tapping a creature. When those are a hand's only lands, the counters on our first creature leave us colorless {mo-3d37a75e2b}."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "mono-red-madness",
