@@ -1,0 +1,77 @@
+G3 | vs L6-M1 | 2026-12-22 | OTD | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Survivors' Encampment, Haunted Mire, Molten Gatekeeper, Town Greeter, Town Greeter, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Lotleth Giant
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Boros Garrison, Return Ancient Den to hand
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Forest, Town Greeter, Town Greeter mills 4 to graveyard: Circle of the Land Druid, Holdout Settlement, Scrapwork Mutt, Satyr Wayfinder, Town Greeter picks Holdout Settlement to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Melded Moxite, discard Sneaky Snacker to graveyard, Soul-Guide Lantern
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Rotten Reunion
+m1: Holdout Settlement, Molten Gatekeeper
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Galvanic Blast, // hero: Molten Gatekeeper to graveyard //, Kor Skyfisher, Return Soul-Guide Lantern to hand, Soul-Guide Lantern
+co: Sneaky Snacker attacks
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Masked Vandal
+m1: Masked Vandal, // opp: Soul-Guide Lantern to graveyard, Activate Soul-Guide Lantern //, Survivors' Encampment, Town Greeter, Town Greeter mills 4 to graveyard: Town Greeter, Ancient Grudge, Dread Return, Holdout Settlement, Town Greeter picks Holdout Settlement to hand
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Pursue the Past, discard Great Furnace to graveyard, Great Furnace, Ragged Short Spear, discard Ancient Den to graveyard
+co: Kor Skyfisher attacks, Sneaky Snacker attacks
+[Life H 18 / O 22]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: 
+co: Town Greeter attacks, Masked Vandal attacks, Town Greeter attacks
+m2: Stinkweed Imp, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 14 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Dispatch, // hero: Stinkweed Imp to exile //, Pursue the Past, discard Sneaky Snacker to graveyard, // hero: Rotten Reunion, Rotten Reunion creates a Zombie token //, Ancient Den, Activate Ragged Short Spear (Equip {3}) targeting Sneaky Snacker
+co: Kor Skyfisher attacks, Sneaky Snacker attacks
+[Life H 14 / O 21]
+--T6--
+uk: 
+dr: Masked Vandal
+m1: Town Greeter
+[Life H 8 / O 21]
+End: Opp concedes T6.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 2x Circle of the Land Druid, 2x Lotleth Giant, 4x Gnaw to the Bone, 1x Dread Return, 1x Faerie Macabre
+==================

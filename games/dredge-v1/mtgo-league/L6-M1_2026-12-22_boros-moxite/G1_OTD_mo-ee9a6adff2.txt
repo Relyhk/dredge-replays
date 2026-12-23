@@ -1,0 +1,74 @@
+G1 | vs L6-M1 | 2026-12-22 | OTD | L
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Circle of the Land Druid, Generous Ent, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Melded Moxite, discard Sneaky Snacker to graveyard
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4 to graveyard: Malevolent Rumble, Scrapwork Mutt, Lotleth Giant, Survivors' Encampment, Town Greeter picks Survivors' Encampment to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Makeshift Munitions, Great Furnace
+co: Sneaky Snacker attacks
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Gnaw to the Bone, Malevolent Rumble, Wooded Ridgeline (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Wooded Ridgeline to hand, Wooded Ridgeline
+co: Town Greeter attacks, // opp: Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Town Greeter //
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ragged Short Spear, // hero: Town Greeter to graveyard //, Sneaky Snacker to graveyard, discard Sneaky Snacker to graveyard, Boros Garrison, Return Great Furnace to hand
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Satyr Wayfinder, // opp: Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Satyr Wayfinder //, Satyr Wayfinder reveals Molten Gatekeeper, Survivors' Encampment, Satyr Wayfinder, Molten Gatekeeper (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment to hand, Survivors' Encampment, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Holdout Settlement, Malevolent Rumble, Scrapwork Mutt, Generous Ent
+co: Satyr Wayfinder attacks
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks, Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Circle of the Land Druid, // hero: Return Holdout Settlement to hand //
+m2: Pursue the Past, discard Sneaky Snacker to graveyard, Great Furnace, // hero: Circle of the Land Druid to graveyard //
+[Life H 16 / O 21]
+--T5--
+uk: 
+dr: (unknown)
+m1: Town Greeter, // opp: Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Satyr Wayfinder //, Town Greeter mills 4 to graveyard: Stinkweed Imp, Lotleth Giant, Khalni Garden, Malevolent Rumble, Holdout Settlement, Molten Gatekeeper, // opp: Ragged Short Spear to graveyard //, Satyr Wayfinder to graveyard, // opp: Galvanic Blast //
+[Life H 6 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Sneaky Snacker attacks, Sneaky Snacker attacks, Sneaky Snacker attacks
+m2: Lightning Bolt, Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Hero, Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Hero, Activate Makeshift Munitions (This enchantment deals 1 damage to any target.) targeting Hero
+[Life H 6 / O 21]
+End: Hero concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, Opp turn after T3, Opp turn after T4, T5). Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (4 still unknown)
+==================

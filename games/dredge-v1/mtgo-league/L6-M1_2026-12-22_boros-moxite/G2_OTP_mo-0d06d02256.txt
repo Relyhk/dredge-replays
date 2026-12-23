@@ -1,0 +1,61 @@
+G2 | vs L6-M1 | 2026-12-22 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Forest, Circle of the Land Druid, Dread Return, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Holdout Settlement, Molten Gatekeeper, Malevolent Rumble, Ancient Grudge (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement to hand
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Masked Vandal, Wooded Ridgeline, Scrapwork Mutt, Satyr Wayfinder, Town Greeter picks Wooded Ridgeline to hand, Holdout Settlement
+co: Satyr Wayfinder attacks
+[Life H 20 / O 19]
+--Opp--
+uk: // hero: flashback Ancient Grudge //
+dr: 
+m1: Ancient Den, Great Furnace to graveyard
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: (unknown)
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Survivors' Encampment, Rotten Reunion, Circle of the Land Druid, Ancient Grudge, Town Greeter picks Survivors' Encampment to hand, Survivors' Encampment
+co: Town Greeter attacks, Satyr Wayfinder attacks
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Mountain, // hero: flashback Ancient Grudge, Cycle Generous Ent to graveyard //
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: (unknown)
+m1: 
+co: Town Greeter attacks, Town Greeter attacks, Satyr Wayfinder attacks
+m2: Malevolent Rumble, // opp: Ancient Den to graveyard //, Malevolent Rumble reveals Masked Vandal, Rotten Reunion, Lotleth Giant, Khalni Garden, Malevolent Rumble picks Masked Vandal to hand, Malevolent Rumble creates a Eldrazi Spawn token, Masked Vandal
+[Life H 20 / O 14]
+End: Opp concedes T5.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2, T3, Opp turn after T3). Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 2x Circle of the Land Druid, 2x Lotleth Giant, 4x Gnaw to the Bone, 1x Dread Return, 1x Faerie Macabre. Draw capture mismatch (log shows 3 cards drawn, game log has 4 draws) - draws left unknown.
+==================
