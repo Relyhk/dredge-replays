@@ -1,0 +1,62 @@
+G1 | vs L5-M4 | 2026-12-22 | OTD | L
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Forest, Circle of the Land Druid, Haunted Mire, Dread Return, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Shambling Ghast
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Forest
+m1: Haunted Mire
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Bloodthrone Vampire
+co: Shambling Ghast attacks
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Town Greeter
+m1: Forest, Town Greeter, Town Greeter mills 4 to graveyard: Lotleth Giant, Malevolent Rumble, Molten Gatekeeper, Gnaw to the Bone
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Carrion Feeder
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble, Malevolent Rumble reveals Circle of the Land Druid, Dread Return, Generous Ent, Khalni Garden, Malevolent Rumble picks Khalni Garden to hand, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Eldrazi Spawn token to graveyard, Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Gnaw to the Bone, Khalni Garden, Lotleth Giant, Stinkweed Imp
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Shambling Ghast attacks, Block Shambling Ghast with Circle of the Land Druid
+m2: Swamp
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp to hand (mill 5 to graveyard: Dread Return, Holdout Settlement, Generous Ent, Circle of the Land Druid, Survivors' Encampment)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Lotleth Giant, Town Greeter, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden to hand, Khalni Garden, Khalni Garden creates a Plant token
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Nested Shambler, Apostle's Blessing, Nested Shambler to graveyard, Shambling Ghast to graveyard, // hero: Plant token to graveyard //, Squirrel token to graveyard, Carrion Feeder to graveyard, Apostle's Blessing picks green to hand
+co: Bloodthrone Vampire attacks, Activate Bloodthrone Vampire, Activate Bloodthrone Vampire, Nested Shambler creates a Squirrel token, Activate Bloodthrone Vampire, Activate Bloodthrone Vampire, Bloodthrone Vampire to graveyard
+m2: Rite of Consumption
+[Life H 0 / O 27]
+End: Hero concedes T4.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way
+==================

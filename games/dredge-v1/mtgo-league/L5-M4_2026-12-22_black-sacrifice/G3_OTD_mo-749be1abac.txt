@@ -1,0 +1,136 @@
+G3 | vs L5-M4 | 2026-12-22 | OTD | W
+--0--
+Mull?: 0
+Hand: Forest, Forest, Lotleth Giant, Scrapwork Mutt, Generous Ent, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Nezumi Linkbreaker
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Bloodthrone Vampire
+co: Nezumi Linkbreaker attacks, // hero: Cycle Generous Ent to graveyard //
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Khalni Garden, Generous Ent, Forest, Malevolent Rumble picks Khalni Garden to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: Bloodthrone Vampire attacks, Nezumi Linkbreaker attacks
+m2: Bloodthrone Vampire
+[Life H 17 / O 20]
+--T3--
+uk: 
+dr: Fang Dragon
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Holdout Settlement, Scrapwork Mutt, Khalni Garden, Gnaw to the Bone, Town Greeter picks Holdout Settlement to hand, Survivors' Encampment, Eldrazi Spawn token to graveyard, Malevolent Rumble, Malevolent Rumble reveals Circle of the Land Druid, Gnaw to the Bone, Survivors' Encampment, Circle of the Land Druid, Malevolent Rumble picks Circle of the Land Druid to hand, Malevolent Rumble creates a Eldrazi Spawn token
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Nezumi Linkbreaker, Nested Shambler
+co: Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, Nezumi Linkbreaker attacks, Block Bloodthrone Vampire with Town Greeter, Activate Bloodthrone Vampire, Nezumi Linkbreaker creates a Mercenary token, Activate Bloodthrone Vampire, Nezumi Linkbreaker creates a Mercenary token, Nezumi Linkbreaker to graveyard, Nezumi Linkbreaker to graveyard, // hero: Town Greeter to graveyard //
+[Life H 14 / O 20]
+--T4--
+uk: 
+dr: Haunted Mire
+m1: Forktail Sweep, // opp: Mercenary token to graveyard, Mercenary token to graveyard, Nested Shambler to graveyard, Activate Bloodthrone Vampire, Activate Bloodthrone Vampire, Nested Shambler creates a Squirrel token //, Forest
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Infestation Sage, Infestation Sage, // hero: Eldrazi Spawn token to graveyard //
+co: Squirrel Token attacks, Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, // hero: flashback Gnaw to the Bone //
+[Life H 23 / O 20]
+--T5--
+uk: 
+dr: Survivors' Encampment
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4 to graveyard: Gnaw to the Bone, Malevolent Rumble, Malevolent Rumble, Satyr Wayfinder, Holdout Settlement
+[Life H 23 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Nezumi Linkbreaker, Unearth, Nezumi Linkbreaker to graveyard
+co: Infestation Sage attacks, Infestation Sage attacks, Squirrel Token attacks, Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, Block Bloodthrone Vampire with Circle of the Land Druid, Activate Bloodthrone Vampire, Nezumi Linkbreaker creates a Mercenary token, // hero: Return Survivors' Encampment to hand, flashback Gnaw to the Bone, Circle of the Land Druid to graveyard //
+[Life H 35 / O 20]
+--T6--
+uk: 
+dr: Death Spark
+m1: Scrapwork Mutt, discard Scrapwork Mutt to graveyard, Survivors' Encampment
+[Life H 35 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Nihil Spellbomb, Activate Mercenary Token (Target creature you control gets +1/+0 until end of turn.) targeting Nested Shambler, // hero: Death Spark //, // opp: Nested Shambler to graveyard //, Activate Bloodthrone Vampire, Nested Shambler creates a Squirrel token
+co: Infestation Sage attacks, Infestation Sage attacks, Squirrel Token attacks, Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, // hero: flashback Gnaw to the Bone //, Nihil Spellbomb to graveyard, Activate Nihil Spellbomb (Exile target player's graveyard.) targeting Hero
+[Life H 28 / O 20]
+--T7--
+uk: 
+dr: Stinkweed Imp
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Dread Return, Generous Ent, Holdout Settlement (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement to hand, Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp to graveyard, Dredge Stinkweed Imp to hand (mill 5 to graveyard: Dread Return, Satyr Wayfinder, Dread Return, Gnaw to the Bone, Town Greeter)
+co: Scrapwork Mutt attacks
+m2: flashback Dread Return, Sac Scrapwork Mutt (unearthed) to exile, Sac Scrapwork Mutt to graveyard, Sac Plant token to graveyard, Generous Ent returns to battlefield, Generous Ent creates a Food token
+[Life H 28 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Squirrel token to graveyard, Squirrel token to graveyard, // hero: Food token to graveyard //, Activate Mercenary Token (Target creature you control gets +1/+0 until end of turn.) targeting Squirrel Token
+co: Squirrel Token attacks, Infestation Sage attacks, Infestation Sage attacks, Squirrel Token attacks, Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, Block Squirrel Token with Satyr Wayfinder, Block Bloodthrone Vampire with Generous Ent, Block Bloodthrone Vampire with Satyr Wayfinder, Activate Bloodthrone Vampire, Infestation Sage creates a Insect token, Activate Bloodthrone Vampire, Infestation Sage creates a Insect token, Activate Bloodthrone Vampire, Activate Bloodthrone Vampire, // hero: Activate Food Token //, Infestation Sage to graveyard, Infestation Sage to graveyard, // hero: Generous Ent to another zone, Satyr Wayfinder to another zone //
+[Life H 31 / O 18]
+--T8--
+uk: 
+dr: Death Spark
+m1: Haunted Mire
+[Life H 31 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+co: Insect Token attacks, Insect Token attacks, Mercenary Token attacks, Bloodthrone Vampire attacks, Bloodthrone Vampire attacks, // hero: flashback Gnaw to the Bone //
+[Life H 36 / O 18]
+--T9--
+uk: 
+dr: Stinkweed Imp
+m1: Stinkweed Imp, Holdout Settlement, Stinkweed Imp
+[Life H 36 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: Activate Mercenary Token (Target creature you control gets +1/+0 until end of turn.) targeting Insect Token
+co: Insect Token attacks, // hero: Death Spark //, // opp: Bloodthrone Vampire to graveyard //, Activate Bloodthrone Vampire
+[Life H 34 / O 18]
+--T10--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4 to graveyard: Circle of the Land Druid, Town Greeter, Stinkweed Imp, Khalni Garden, Town Greeter picks Khalni Garden to hand, Khalni Garden, Khalni Garden creates a Plant token, Lotleth Giant, // opp: Rotten Reunion, Rotten Reunion creates a Zombie token //, Lotleth Giant trigger
+[Life H 34 / O 10]
+--Opp--
+uk: 
+dr: 
+m1: Swamp
+[Life H 34 / O 10]
+--T11--
+uk: 
+dr: Lotleth Giant
+m1: 
+co: Lotleth Giant attacks, // opp: Mercenary token to graveyard, Stinkweed Imp attacks, Stinkweed Imp attacks, Block Lotleth Giant with Mercenary Token, Activate Bloodthrone Vampire //
+m2: Lotleth Giant, // opp: flashback Rotten Reunion, Rotten Reunion creates a Zombie token //, Lotleth Giant trigger, flashback Dread Return, Sac Stinkweed Imp to graveyard, Sac Stinkweed Imp to graveyard, Sac Lotleth Giant to graveyard, Generous Ent returns to battlefield, Generous Ent creates a Food token, flashback Dread Return, Sac Town Greeter to graveyard, Sac Lotleth Giant to graveyard, Sac Plant token to graveyard, Lotleth Giant returns to battlefield, Lotleth Giant trigger
+[Life H 34 / O -9]
+End: Opp concedes T11.
+Grades: 
+Problems: 
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way
+==================
