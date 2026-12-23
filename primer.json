@@ -197,9 +197,10 @@
    "beware": [
     "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
     "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4}.",
-    "Prismatic Strands naming black prevents Giant's damage."
+    "Prismatic Strands naming black prevents Giant's damage.",
+    "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "mono-blue-terror",
