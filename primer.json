@@ -1,6 +1,6 @@
 {
  "title": "Matchup Primer",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "basics": [
   "Every turn, count Giant damage: creature cards in our yard, plus Gatekeeper pings, plus unblocked attackers.",
   "Flashback needs three bodies. Holdout Settlement and Survivors' Encampment need one untapped creature for color.",
@@ -1088,6 +1088,36 @@
     "Baleful Strix and Myr Enforcer hold the ground."
    ],
    "updated": "2026-12-22"
+  },
+  {
+   "id": "black-sacrifice",
+   "name": "Black Sacrifice",
+   "share": null,
+   "pace": "setup",
+   "headline": "Keep a blocker they can't dodge, grind with Gnaw and Death Spark, then Giant.",
+   "archetypes": [
+    "Black Sacrifice"
+   ],
+   "speed": [
+    "No rush. Our wins came on turns 7 and 11 {mo-57b6376195} {mo-749be1abac}. Wall up with Ent and Gnaw, then kill with Giant."
+   ],
+   "stop": [
+    "Bloodthrone Vampire plus Rite of Consumption: they sacrifice to pump it, attack, then Rite for its power. That was exact lethal from 18 on turn 4 {mo-dc89ea79df}.",
+    "Apostle's Blessing gives it protection from green. Keep a non-green blocker such as Stinkweed Imp up.",
+    "Nihil Spellbomb exiles our yard. Flash back Gnaw in response {mo-749be1abac}.",
+    "Mortician Beetle and Sadistic Glee grow with every sacrifice or death. Kill them early with Spark."
+   ],
+   "strong": [
+    "Death Spark: their creatures are mostly X/1. Kill the target in response to Supernatural Stamina so they lose the double sacrifice.",
+    "Forktail Sweep clears their 1-toughness tokens {mo-749be1abac}.",
+    "Generous Ent as a 5/7 wall plus Gnaw outlasts their chip damage."
+   ],
+   "beware": [
+    "Tragic Slip kills our key body at instant speed {mo-57b6376195}.",
+    "Post-board they can bring in Accursed Marauder (each player sacrifices a nontoken creature) and Snuff Out. Keep a spare body next to Giant or Ent.",
+    "Mutagenic Growth (free +2/+2, also post-board) can save a creature from Death Spark."
+   ],
+   "updated": "2026-12-23"
   }
  ]
 }
