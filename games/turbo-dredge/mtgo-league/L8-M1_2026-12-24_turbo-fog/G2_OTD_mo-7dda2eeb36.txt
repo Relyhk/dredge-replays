@@ -1,0 +1,108 @@
+G2 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Forest, 2x Generous Ent, Dread Return, 2x Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Saprazzan Skerry
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Satyr Wayfinder
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Peat Bog, // hero: Cycle Generous Ent //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Masked Vandal
+m1: Forest, Town Greeter, Town Greeter mills 4: Winding Way, Khalni Garden, Holdout Settlement, Khalni Garden, Town Greeter picks Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Pentad Prism (with Sunburst 2), Nightscape Familiar, Hickory Woodlot
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Mesmeric Fiend
+m1: Holdout Settlement, Masked Vandal, // opp: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Generous Ent and Winding Way activated //, Cycle Generous Ent, // opp: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Generous Ent and Khalni Garden activated //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Infectious Inquiry, Steady Progress, Saprazzan Skerry to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Survivors' Encampment, Forest, Stinkweed Imp, Circle of the Land Druid, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Mesmeric Fiend
+co: Masked Vandal attacks, Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contentious Plan, Steady Progress, Peat Bog
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Mesmeric Fiend, Satyr Wayfinder, Holdout Settlement, Khalni Garden)
+m1: Town Greeter, Town Greeter mills 4: Khalni Garden, Circle of the Land Druid, Dread Return, Masked Vandal, Town Greeter picks Khalni Garden, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Masked Vandal, Satyr Wayfinder, Survivors' Encampment, Forest, Lotleth Giant)
+co: Scrapwork Mutt attacks, Town Greeter attacks, Masked Vandal attacks, Town Greeter attacks, // opp: Moment's Peace //, Town Greeter to GY, Town Greeter to GY, Scrapwork Mutt to exile
+m2: flashback Dread Return, Masked Vandal returns to battlefield, Haunted Mire, // opp: Pentad Prism to exile //
+et: 
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T6--
+uk: 
+dr: Circle of the Land Druid
+m1: 
+co: Masked Vandal attacks, Masked Vandal attacks, Town Greeter attacks, // opp: Moment's Peace //
+m2: Circle of the Land Druid, Circle of the Land Druid mills 4: Mesmeric Fiend, Holdout Settlement, Stinkweed Imp, Lotleth Giant, Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Winding Way, Masked Vandal, Dread Return (a land may go to hand, rest to graveyard)
+et: 
+[Life H 20 / O 16]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 1x Lotleth Giant, 1x Circle of the Land Druid, 3x Malevolent Rumble, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================
