@@ -1,0 +1,139 @@
+G2 | vs L6-M2 | 2026-12-23 | OTP | L
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, 2x Holdout Settlement, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Wind-Scarred Crag
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Rotten Reunion
+m1: Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T3--
+uk: 
+dr: Dread Return
+m1: Town Greeter, Town Greeter mills 4: Forest, Generous Ent, Lotleth Giant, Masked Vandal, Town Greeter picks Forest, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, Ragged Short Spear, discard Sneaky Snacker, // hero: Rotten Reunion, Rotten Reunion creates a Zombie token //
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T4--
+uk: 
+dr: Lotleth Giant
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Scrapwork Mutt, Masked Vandal, Haunted Mire (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire, Forest
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Kor Skyfisher, Return Bojuka Bog to hand, Bojuka Bog, // hero: flashback Rotten Reunion, Rotten Reunion creates a Zombie token //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Khalni Garden
+m1: Haunted Mire, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Ragged Short Spear, discard Sneaky Snacker, Boros Garrison, Return Bojuka Bog to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T6--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Khalni Garden, // opp: Dispatch //, // hero: Stinkweed Imp to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Pursue the Past, discard Mountain, Ancient Den
+co: Sneaky Snacker attacks, Kor Skyfisher attacks
+m2: Kor Skyfisher, Return Ragged Short Spear to hand
+et: 
+[Life H 16 / O 22]
+--T7--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, // opp: Dispatch //, // hero: Molten Gatekeeper to exile //
+co: 
+m2: 
+et: 
+[Life H 16 / O 22]
+--Opp--
+uk: 
+dr: 
+m1: Ragged Short Spear, discard Rustvale Bridge
+co: Kor Skyfisher attacks, Sneaky Snacker attacks, Kor Skyfisher attacks
+m2: Glint Hawk, Ragged Short Spear to another zone
+et: 
+[Life H 10 / O 22]
+--T8--
+uk: 
+dr: Wooded Ridgeline
+m1: Wooded Ridgeline
+co: Scrapwork Mutt attacks, Satyr Wayfinder attacks, Town Greeter attacks
+m2: 
+et: 
+[Life H 10 / O 18]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: 
+m2: 
+et: 
+[Life H 10 / O 18]
+
+End: Hero concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 4x Circle of the Land Druid, 1x Faerie Macabre, 3x Gnaw to the Bone, 1x Lotleth Giant, 1x Dread Return
+==================

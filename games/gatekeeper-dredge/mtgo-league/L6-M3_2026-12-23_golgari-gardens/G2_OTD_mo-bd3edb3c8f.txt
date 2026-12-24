@@ -1,0 +1,163 @@
+G2 | vs L6-M3 | 2026-12-23 | OTD | L
+--0--
+Mull?: 0
+Hand: Forest, Lotleth Giant, Masked Vandal, Circle of the Land Druid, Generous Ent, Dread Return, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--Opp--
+uk: 
+dr: 
+m1: Witch's Cottage
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, // hero: Cycle Generous Ent //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Wooded Ridgeline
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Crypt Rats
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Lotleth Giant
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Lotleth Giant, Death Spark, Stinkweed Imp (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Tithing Blade, // hero: Satyr Wayfinder to GY //, Swamp
+co: Crypt Rats attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Forest
+m1: Forest, Circle of the Land Druid, Circle of the Land Druid mills 4: Satyr Wayfinder, Scrapwork Mutt, Survivors' Encampment, Khalni Garden, // opp: Fanatical Offering, Tithing Blade to GY, Fanatical Offering creates a Map token //
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Map Token (Target creature you control explores.) targeting Crypt Rats activated, Map to GY, Khalni Garden, // hero: Circle of the Land Druid to GY //, Plant to GY, Khalni Garden creates a Plant token, Crypt Rats activated, // hero: Return Khalni Garden to hand //
+co: Crypt Rats attacks
+m2: 
+et: 
+[Life H 16 / O 19]
+--T5--
+uk: 
+dr: Dread Return
+m1: Khalni Garden, Khalni Garden creates a Plant token, Circle of the Land Druid, Circle of the Land Druid mills 4: Town Greeter, Holdout Settlement, Survivors' Encampment, Town Greeter
+co: 
+m2: 
+et: 
+[Life H 16 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Lembas, Ichor Wellspring, Khalni Garden, Khalni Garden creates a Plant token
+co: Crypt Rats attacks, Block Crypt Rats with Circle of the Land Druid, // hero: Death Spark, Plant to GY //, // opp: Plant to GY //, Crypt Rats activated, // hero: Return Holdout Settlement to hand, Circle of the Land Druid to GY //, Crypt Rats to GY
+m2: 
+et: 
+[Life H 15 / O 18]
+--T6--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Molten Gatekeeper, Masked Vandal, // opp: Ichor Wellspring to exile //, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 15 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Swamp, Cast Down, // hero: Molten Gatekeeper to GY //, Tithing Blade, // hero: Masked Vandal to GY //
+co: 
+m2: 
+et: 
+[Life H 15 / O 17]
+--T7--
+uk: 
+dr: Dread Return
+m1: Cycle Generous Ent, Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 15 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Avenging Hunter, Swamp
+co: 
+m2: 
+et: 
+[Life H 15 / O 17]
+--T8--
+uk: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Survivors' Encampment, Masked Vandal, Dread Return, Circle of the Land Druid)
+dr: (dredge)
+m1: Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 15 / O 17]
+--Opp--
+uk: 
+dr: 
+m1: Crypt Rats, Accursed Marauder, // hero: Stinkweed Imp to GY //, Accursed Marauder to GY
+co: Avenging Hunter attacks, // hero: Death Spark //, // opp: Crypt Rats to GY //, Crypt Rats activated
+m2: 
+et: 
+[Life H 5 / O 14]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Khalni Garden, Stinkweed Imp, Khalni Garden, Ancient Grudge)
+dr: (dredge)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Stinkweed Imp, Circle of the Land Druid, Scrapwork Mutt, Molten Gatekeeper), Dread Return, Scrapwork Mutt to exile, Lotleth Giant returns to battlefield, // opp: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Dread Return activated //
+co: 
+m2: 
+et: 
+[Life H 0 / O 14]
+--Opp--
+uk: 
+dr: 
+m1: 
+co: 
+m2: 
+et: 
+[Life H 0 / O 14]
+
+End: Hero concedes T9.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T9). Sideboard: 4x Malevolent Rumble, 2x Mesmeric Fiend, 1x Death Spark, 1x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================
