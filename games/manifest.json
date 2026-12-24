@@ -2436,7 +2436,7 @@
    "code": "L6-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Mesmeric Fiend, Lotleth Giant, Masked Vandal, Masked Vandal, Circle of the Land Druid, Scrapwork Mutt, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 1x Lotleth Giant, 3x Death Spark, 4x Malevolent Rumble, 1x Dread Return, 1x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre",
    "excluded": false,
-   "review": "Mulligan to 6 with three Holdouts and an Encampment as lands, so few threats. Ancient Grudge on Ancient Den mid-combat (to turn off Ardent Recruit's metalcraft) and the flashback were fine. Hard-cast Ent on turn 6 drew Thraben Charm; after that their Packbeasts and a huge Leonardo outran Gnaw. No clear better line with these cards; Death Spark (left in the sideboard) kills Clown Robots and Magitek Infantry, and Court Homunculus or Ardent Recruit before their artifact bonuses turn on."
+   "review": "Mulligan to 6 with three Holdouts and an Encampment as lands, so few threats. Ancient Grudge on Ancient Den mid-combat (to turn off Ardent Recruit's metalcraft) and the flashback were fine. Hard-cast Ent on turn 6 drew Thraben Charm; after that their Packbeasts and a huge Leonardo outran Gnaw. No clear better line with these cards. Sideboarding (your reasoning): one-for-one removal like Death Spark is too slow when they deploy several threats a turn, so the plan was to dig for Gnaw and combo. Fang Dragon's Forktail Sweep, not in this league's sideboard, is the card this matchup wanted."
   },
   {
    "id": "pt-88b3603f0c",
