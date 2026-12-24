@@ -1,0 +1,92 @@
+G2 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Mesmeric Fiend, Khalni Garden, Forest, Masked Vandal, Circle of the Land Druid, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Rimewood Falls
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Khalni Garden
+m1: Forest, Town Greeter, Town Greeter mills 4: Dread Return, Town Greeter, Lotleth Giant, Forest, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Forest, Utopia Sprawl, Utopia Sprawl chooses blue, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Khalni Garden, Khalni Garden creates a Plant token, Masked Vandal, // opp: Fertile Ground to exile //
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Forest, Preordain, Focus the Mind, discard Lórien Revealed
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Forest
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Circle of the Land Druid, Generous Ent, Dread Return, Holdout Settlement, Survivors' Encampment, Mesmeric Fiend
+co: Masked Vandal attacks, Town Greeter attacks
+m2: flashback Dread Return, Sac Plant, Sac Plant, Sac Masked Vandal, Generous Ent returns to battlefield, Generous Ent creates a Food token
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Preordain, Cycle Lórien Revealed, Fertile Ground, Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 9]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: 
+co: Generous Ent attacks, Mesmeric Fiend attacks, Circle of the Land Druid attacks, Town Greeter attacks
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Generous Ent, Sac Town Greeter, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered, Holdout Settlement
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: Wild Growth, Cycle Vizier of Tumbling Sands, Plunder the Trollshaws, Stream of Thought, Stream of Thought mills 4: Brainstorm, Make It So, Wild Growth, Fertile Ground, Cycle Vizier of Tumbling Sands, Focus the Mind, discard Snow-Covered Forest, Twitch, Wild Growth, Cycle Esper Sojourners, Wild Growth, Twitch, Lórien Revealed, Cycle Vizier of Tumbling Sands, Focus the Mind, discard Rimewood Falls, Cycle Esper Sojourners, Fertile Ground, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Focus the Mind, discard Rimewood Falls, Snow-Covered Forest, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+
+End: Hero concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, Opp turn after T4). Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Forest, Circle of the Land Druid, Dread Return, Dread Return. Bottomed: Lotleth Giant. Sideboard: 2x Fang Dragon, 1x Death Spark, 3x Malevolent Rumble, 2x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================

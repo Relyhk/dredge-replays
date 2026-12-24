@@ -1,0 +1,108 @@
+G1 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Holdout Settlement, Lotleth Giant, Masked Vandal, Circle of the Land Druid
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Rimewood Falls
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Forest, Forest, Gnaw to the Bone, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a Eldrazi Spawn token
+co: Plant Token attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Forest, Preordain, Utopia Sprawl, Utopia Sprawl chooses blue
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dread Return
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Winding Way, Circle of the Land Druid, Malevolent Rumble, Holdout Settlement, Survivors' Encampment, Eldrazi Spawn to GY, Masked Vandal, // opp: Utopia Sprawl to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Forest, Preordain, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent, Forest
+co: Masked Vandal attacks, Circle of the Land Druid attacks
+m2: Stinkweed Imp
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Wild Growth, Cycle Vizier of Tumbling Sands, Fertile Ground, Cycle Esper Sojourners, Focus the Mind, discard Wild Growth, Utopia Sprawl, Utopia Sprawl chooses blue
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Stinkweed Imp attacks, Masked Vandal attacks, Circle of the Land Druid attacks
+m2: Scrapwork Mutt, discard Dread Return, flashback Dread Return, Sac Circle of the Land Druid, Sac Stinkweed Imp, Sac Masked Vandal, Generous Ent returns to battlefield, Return Holdout Settlement to hand, Generous Ent creates a Food token, Wooded Ridgeline, Food to GY, Food activated
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Utopia Sprawl, Utopia Sprawl chooses blue, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Focus the Mind, discard Rimewood Falls, Plunder the Trollshaws, Snow-Covered Island, Lórien Revealed
+co: 
+m2: 
+et: 
+[Life H 23 / O 15]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Haunted Mire, Town Greeter, Dread Return, Masked Vandal, Scrapwork Mutt)
+m1: 
+co: Generous Ent attacks, Scrapwork Mutt attacks, Scrapwork Mutt to exile
+m2: Holdout Settlement, Stinkweed Imp, Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant, flashback Dread Return, Sac Scrapwork Mutt, Sac Generous Ent, Sac Stinkweed Imp, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 23 / O 1]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Vizier of Tumbling Sands, Lórien Revealed, Snow-Covered Forest, Focus the Mind, discard Tangled Islet, Fertile Ground, Cycle Esper Sojourners, Wild Growth
+co: 
+m2: 
+et: 
+[Life H 23 / O 1]
+
+End: Hero concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1). Mulligan 1 hand: Khalni Garden, Gnaw to the Bone, Holdout Settlement, Lotleth Giant, Dread Return, Malevolent Rumble, Town Greeter. Bottomed: Gnaw to the Bone. Sideboard: 2x Fang Dragon, 1x Death Spark, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================
