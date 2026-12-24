@@ -1175,6 +1175,33 @@
    ],
    "updated": "2026-12-24",
    "note": "One live match so far."
+  },
+  {
+   "id": "rakdos-madness",
+   "name": "Rakdos Madness",
+   "share": null,
+   "pace": "race",
+   "headline": "Race. Their burn is aimed at our creatures early, so a fast Giant gets there first.",
+   "archetypes": [
+    "Rakdos Madness"
+   ],
+   "speed": [
+    "Both wins came by turn 4, with Dread Return on Giant from a Druid or Mutt-dredge yard {mo-bf4f6dad76}."
+   ],
+   "stop": [
+    "Fiery Temper and Alms of the Vein, discarded with madness off Faithless Looting and Grab the Prize.",
+    "Voldaren Epicure and Sneaky Snacker as early chip damage."
+   ],
+   "strong": [
+    "A fast yard. They showed no graveyard hate in two games.",
+    "Spare bodies for the flashback. Their removal hits small creatures."
+   ],
+   "beware": [
+    "Galvanic Blast and Cast into the Fire (1 damage to two creatures) kill Druid, Plant and Mutt before the Dread Return turn {mo-96973e7163}.",
+    "Artifact lands (Vault of Whispers, Drossforge Bridge) power Galvanic Blast's metalcraft."
+   ],
+   "updated": "2026-12-24",
+   "note": "One live match so far (2-0, Turbo v3)."
   }
  ]
 }
