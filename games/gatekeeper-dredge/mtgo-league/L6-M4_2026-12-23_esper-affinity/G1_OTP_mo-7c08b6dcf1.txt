@@ -1,0 +1,99 @@
+G1 | vs L6-M4 | 2026-12-23 | OTP | W
+--0--
+Mull?: 0
+Hand: Khalni Garden, Forest, Circle of the Land Druid, 3x Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Goldmire Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Forest, Town Greeter, Town Greeter mills 4: Gnaw to the Bone, Stinkweed Imp, Haunted Mire, Malevolent Rumble, Town Greeter picks Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Vault of Whispers, Black Mage's Rod, Black Mage's Rod creates a Hero token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Forest, Forest, Satyr Wayfinder, Lotleth Giant)
+dr: (dredge)
+m1: Haunted Mire
+co: Town Greeter attacks
+m2: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Generous Ent, Molten Gatekeeper, Stinkweed Imp, Town Greeter)
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: 
+m1: Giant's Boulder, Hero Token triggered, Refurbished Familiar, // hero: discard Stinkweed Imp //, Seat of the Synod, Glint Hawk, Refurbished Familiar to another zone
+co: 
+m2: 
+et: 
+[Life H 19 / O 19]
+--T4--
+uk: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Wooded Ridgeline, Holdout Settlement, Dread Return, Malevolent Rumble)
+dr: (dredge)
+m1: Cycle Generous Ent, Forest, Circle of the Land Druid, // opp: Hero to GY //, Circle of the Land Druid mills 4: Generous Ent, Satyr Wayfinder, Dread Return, Lotleth Giant
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Hero Token, Scrapwork Mutt to GY
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Town Greeter, Sac Plant, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered
+et: 
+[Life H 19 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Dispatch, Refurbished Familiar, // hero: Lotleth Giant to exile, discard Scrapwork Mutt //
+co: Glint Hawk attacks
+m2: Mistvault Bridge
+et: 
+[Life H 17 / O 7]
+--T5--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Circle of the Land Druid, Town Greeter, Malevolent Rumble, Malevolent Rumble picks Circle of the Land Druid, Malevolent Rumble creates a Eldrazi Spawn token, Circle of the Land Druid, Holdout Settlement, Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Dispatch //
+co: Molten Gatekeeper attacks, Block Molten Gatekeeper with Refurbished Familiar, // opp: Refurbished Familiar to GY //, Molten Gatekeeper to exile
+m2: 
+et: 
+[Life H 17 / O 7]
+--Opp--
+uk: 
+dr: 
+m1: Thoughtcast, Cryogen Relic
+co: Glint Hawk attacks
+m2: Blood Fountain, Blood Fountain creates a Blood token
+et: 
+[Life H 15 / O 7]
+--T6--
+uk: Dredge Stinkweed Imp (mill 5: Khalni Garden, Stinkweed Imp, Survivors' Encampment, Forest, Circle of the Land Druid)
+dr: (dredge)
+m1: Stinkweed Imp, Unearth Scrapwork Mutt (haste, exile at EOT)
+co: 
+m2: 
+et: 
+[Life H 15 / O 7]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================
