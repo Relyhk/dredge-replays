@@ -618,7 +618,7 @@
     "Twiddle Storm"
    ],
    "speed": [
-    "Treat it like a combo deck and take the fastest kill.",
+    "Treat it like a combo deck and take the fastest kill. Count a hard-cast Dread Return on Giant as reach once the attacks have them low {mo-b0b343d013}.",
     "They don't have main-deck removal, so our creatures live."
    ],
    "stop": [
@@ -627,14 +627,15 @@
     "Make It So is how the mana turns into cards."
    ],
    "strong": [
-    "A fast Giant. They have no main-deck counterspells and nothing that touches our graveyard.",
+    "A fast Giant. They have no main-deck counterspells and nothing that touches our graveyard. Dread Return on Giant on turn 5 won game 1 {mo-e1410ccac3}.",
     "Early pressure, since they barely block."
    ],
    "beware": [
     "Stream of Thought can target us and mill the last of our library.",
-    "Dispel after sideboarding counters Gnaw."
+    "Dispel after sideboarding counters Gnaw.",
+    "Mwonvuli Acid-Moss destroys a land. Losing Encampment can cut our black sources for Dread Return."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "note": "The one logged game (as Twiddle Storm) was a win where the opponent conceded early, so it isn't counted."
   },
   {
