@@ -1,0 +1,180 @@
+G2 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 1
+Hand: 2x Winding Way, Fang Dragon, Forktail Sweep, Haunted Mire, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Landscape
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Masked Vandal
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Haunted Mire, Mesmeric Fiend, Forest, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire, // opp: Contaminated Landscape activated //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Augur of Bolas, Contaminated Landscape to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Winding Way, Winding Way (creature): reveals 4: Generous Ent | Town Greeter | Stinkweed Imp | Forest → hand: Generous Ent | Town Greeter | Stinkweed Imp; GY: Forest, Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Lórien Revealed, Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Masked Vandal, Dread Return, Generous Ent, Scrapwork Mutt, Cycle Generous Ent, Wooded Ridgeline, // opp: Plunder the Trollshaws //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plunder the Trollshaws, Brainstorm, Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Town Greeter
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Dread Return, Survivors' Encampment, Satyr Wayfinder, Stinkweed Imp), Unearth Scrapwork Mutt (haste, exile at EOT), discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Generous Ent, Town Greeter, Stinkweed Imp, Fang Dragon, Winding Way)
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Town Greeter attacks, Satyr Wayfinder attacks, Block Scrapwork Mutt with Augur of Bolas, Scrapwork Mutt to exile
+m2: flashback Dread Return, Sac Scrapwork Mutt, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cast Down, Bojuka Bog, // hero: Lotleth Giant to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T6--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment, Stinkweed Imp, Stinkweed Imp to GY, Town Greeter, Town Greeter mills 4: Mesmeric Fiend, Khalni Garden, Circle of the Land Druid, Fang Dragon, Town Greeter picks Khalni Garden, // opp: Cast Down //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Generous Ent, Circle of the Land Druid, Dread Return, Lotleth Giant)
+m1: Khalni Garden, Town Greeter to GY, Plant to GY, Khalni Garden creates a Plant token, flashback Dread Return, // opp: Counterspell, [Dread Return countered] //, Dread Return, // opp: Spell Pierce, [Dread Return countered] //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T8--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Mesmeric Fiend, Khalni Garden, Scrapwork Mutt, Circle of the Land Druid (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, Stinkweed Imp, Khalni Garden, Khalni Garden creates a Plant token, // opp: flashback Plunder the Trollshaws //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Arms of Hadar, // hero: Satyr Wayfinder to GY, Stinkweed Imp to GY, Plant to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T9--
+uk: 
+dr: Satyr Wayfinder
+m1: Survivors' Encampment, Stinkweed Imp, Stinkweed Imp to GY, Winding Way, Winding Way (creature): reveals 4: Forest | Town Greeter | Holdout Settlement | Winding Way → hand: Town Greeter; GY: Forest | Holdout Settlement | Winding Way, Town Greeter, Town Greeter mills 4: Circle of the Land Druid, Scrapwork Mutt, Forest, Lotleth Giant, // opp: Cast Down //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T10--
+uk: 
+dr: Survivors' Encampment
+m1: Forest, Fang Dragon, Masked Vandal, // opp: flashback Plunder the Trollshaws, Brainstorm, Cycle Lórien Revealed //
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--Opp--
+uk: 
+dr: Unknown
+m1: Brainstorm, Island, // hero: Fang Dragon to GY //, Exile Arms of Hadar, Exile Cast Down, Extract a Confession with its additional cost
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T11--
+uk: 
+dr: Forest
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Snuff Out //, Unearth Scrapwork Mutt (haste, exile at EOT)
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+
+End: Opp concedes T11.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T4, T6, T10). Mulligan 1 hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Winding Way, Winding Way, Fang Dragon, Forktail Sweep. Bottomed: Satyr Wayfinder, Holdout Settlement. Sideboard: 3x Malevolent Rumble, 1x Lotleth Giant, 2x Masked Vandal, 2x Ancient Grudge, 4x Gnaw to the Bone, 3x Faerie Macabre
+==================

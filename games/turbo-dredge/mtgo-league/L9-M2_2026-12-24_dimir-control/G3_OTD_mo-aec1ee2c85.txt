@@ -1,0 +1,148 @@
+G3 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, 2x Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 2
+O.Hand: 5x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Island, Nihil Spellbomb
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Cycle Generous Ent, Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Khalni Garden
+m1: Survivors' Encampment, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Landscape, Nihil Spellbomb
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: (unknown)
+m1: 
+co: Stinkweed Imp attacks
+m2: Stinkweed Imp, Khalni Garden, Khalni Garden creates a Plant token, // opp: Contaminated Landscape activated //
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Lórien Revealed, Contaminated Landscape to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: (unknown)
+m1: Scrapwork Mutt, discard Circle of the Land Druid, Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Forest, Khalni Garden, Forest, Malevolent Rumble picks Stinkweed Imp, Malevolent Rumble creates a Eldrazi Spawn token, Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: 
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Augur of Bolas, Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T6--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: Lotleth Giant, Eldrazi Spawn to GY, // opp: Counterspell, [Lotleth Giant countered] //
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plunder the Trollshaws, Island, Lórien Revealed
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T7--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment
+co: Stinkweed Imp attacks, Stinkweed Imp attacks
+m2: Generous Ent, Generous Ent creates a Food token
+et: 
+[Life H 20 / O 13]
+--Opp--
+uk: 
+dr: Unknown
+m1: Augur of Bolas, Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 13]
+--T8--
+uk: 
+dr: Circle of the Land Druid
+m1: 
+co: Generous Ent attacks, Stinkweed Imp attacks, Stinkweed Imp attacks, Block Generous Ent with Augur of Bolas, // opp: Augur of Bolas to GY //
+m2: Circle of the Land Druid, Dread Return, // opp: Spell Pierce, [Dread Return countered], flashback Plunder the Trollshaws //
+et: 
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: Unknown
+m1: Arms of Hadar
+co: 
+m2: 
+et: 
+[Life H 20 / O 11]
+
+End: Hero concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, T3, Opp turn after T3, Opp turn after T4). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 2x Masked Vandal, 2x Ancient Grudge, 4x Gnaw to the Bone, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (4 still unknown)
+==================
