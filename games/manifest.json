@@ -2229,7 +2229,7 @@
    "code": "L6-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T7, T8). Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)",
    "excluded": false,
-   "review": "Strong start: double Mutt dredge on turn 4 into Dread Return on Giant for 10, then Gnaw to 30 on turn 6. Dispatch exiled Giant and later Ent. The turn 9 Dread Return (they were at 11) was blanked by Prismatic Strands from hand, which nothing on their board had shown. After that their fliers (Snacker, Glint Hawk, two Skyfishers) plus Galvanic Blast won the race. No clear misplay."
+   "review": "Turn 4 double Mutt dredge into Dread Return on Giant for 10; Gnaw to 30 on turn 6. Two better lines later (in-depth review): turn 7, cast both Imps instead of Dread Return on Ent. Every attacker they had flew, Ent can't block fliers, and Dispatch exiled it at once. Turn 9, after Prismatic Strands from hand blanked a lethal Giant, flash back the Gnaw you had just milled (about +20) instead of the Imp, before Skyfisher's replayed Bog exiled it. Either likely buys two more turns."
   },
   {
    "id": "mo-cd07f07182",
@@ -2252,7 +2252,7 @@
    "code": "L6-M2",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 4x Circle of the Land Druid, 1x Faerie Macabre, 3x Gnaw to the Bone, 1x Lotleth Giant, 1x Dread Return",
    "excluded": false,
-   "review": "Mulligan to 6 into Bojuka Bog, which they replayed twice with Skyfisher and Garrison, plus two Dispatches on Imp and Gatekeeper. Dread Return in hand never had a target or enough black mana. The yard plan was shut off, and you had no fliers to race theirs."
+   "review": "Mulligan to 6 into Bojuka Bog three times (Skyfisher, Garrison) plus two Dispatches. Small fix on turn 6: Mutt discarded Khalni Garden, which cost the turn 7 land drop and left you one land short of hard-casting the Giant in hand on turn 8 (Bog-proof, since Bog sat in their hand). Discarding Dread Return (flashback works from the yard) keeps the land. Their fliers still raced you."
   },
   {
    "id": "mo-aeb3d60f2d",

@@ -192,7 +192,7 @@
    "strong": [
     "Toughness 5 or more. Bolt does 3 and Blast does 4, so one Ent can cost them two cards.",
     "More big threats than they have Dispatches (4). Unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}.",
-    "Imp and Ent as blockers. They're our only answers to Glint Hawk, Kor Skyfisher and Snacker in the air."
+    "Imp as a blocker: our only answer to Glint Hawk, Kor Skyfisher and Snacker in the air. When all their attackers fly, Imps beat Ent or Giant as bodies {mo-1c4e5c2399}."
    ],
    "beware": [
     "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
@@ -274,7 +274,7 @@
     "Esper Affinity"
    ],
    "speed": [
-    "Set up a Giant kill in the middle turns. We don't win a long card-advantage game.",
+    "Set up a Giant kill in the middle turns. Live wins came on turns 6 and 4: turn 4 Dread Return for 12, then a turn 4 double Dread Return from 20 {mo-7c08b6dcf1} {mo-10c5ef051d}.",
     "Only 1 Nihil Spellbomb main, so a full graveyard is safer than usual in game 1."
    ],
    "stop": [
@@ -292,8 +292,8 @@
     "Baleful Strix trades with anything.",
     "Reckoner's Bargain on an Enforcer gains 7, so leave margin on the kill."
    ],
-   "updated": "2026-12-22",
-   "note": "Closest games we have: Dimir Affinity, won 2-0."
+   "updated": "2026-12-24",
+   "note": "One live match so far (2-0)."
   },
   {
    "id": "izzet-control",
