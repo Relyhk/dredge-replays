@@ -1,6 +1,6 @@
 {
  "title": "Matchup Primer",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "basics": [
   "Every turn, count Giant damage: creature cards in our yard, plus Gatekeeper pings, plus unblocked attackers.",
   "Flashback needs three bodies. Holdout Settlement and Survivors' Encampment need one untapped creature for color.",
@@ -196,11 +196,11 @@
    ],
    "beware": [
     "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
-    "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4}.",
-    "Prismatic Strands naming black prevents Giant's damage.",
+    "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4} {mo-cd07f07182}.",
+    "Prismatic Strands naming black prevents Giant's damage. It can come from hand with no warning {mo-1c4e5c2399}.",
     "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}."
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "mono-blue-terror",
@@ -600,9 +600,10 @@
    "beware": [
     "Other builds run Pestilence instead of Rats {mo-bfa533e940}.",
     "Defile kills nearly anything late, including black creatures.",
-    "Using every Dread Return on Ent leaves no way to finish."
+    "Using every Dread Return on Ent leaves no way to finish.",
+    "Post-board they bring Faerie Macabre (exiles Giant in response to Dread Return) and Accursed Marauder. Hold a Giant in hand to hard-cast as the backup {mo-986387aea3}."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
   },
   {
    "id": "simic-sojourners",
