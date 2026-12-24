@@ -2390,7 +2390,7 @@
    "code": "L6-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)",
    "excluded": false,
-   "review": "Slow mulligan-to-6 (two Ents, one Rumble). Key turn 4: flashback Dread Return on Ent sacrificed both Plants and the Spawn, leaving only Gatekeeper and Ent to block six attackers; they hit you from 18 to 7 and an unblocked attacker let Leonardo sneak in. Against a go-wide board, those three bodies were worth more as blockers than one 5/7 (same lesson as vs Rally: don't reanimate early vs go-wide). More blockers also leave fewer unblocked attackers for sneak."
+   "review": "Slow mulligan to 6 (two Ents, one Rumble). Turn 4: flashback Dread Return on Ent sacrificed both Plants and the Spawn, so only Gatekeeper and Ent blocked six attackers that turn (18 to 7, and an unblocked attacker let Leonardo sneak). Your reasoning: three chump blockers only save damage once, while Ent blocks every turn, gains 3 from Food and buys time to find Gnaw. Over two or more turns that roughly evens out or comes out ahead; the cost is the big hit up front. Ent still blocks only one attacker per combat, so against six attackers the first turn is where it hurts."
   },
   {
    "id": "mo-17f55a081b",
