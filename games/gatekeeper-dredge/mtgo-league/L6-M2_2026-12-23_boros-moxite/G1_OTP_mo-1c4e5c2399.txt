@@ -1,0 +1,179 @@
+G1 | vs L6-M2 | 2026-12-23 | OTP | L
+--0--
+Mull?: 0
+Hand: 2x Khalni Garden, Satyr Wayfinder, Survivors' Encampment, Circle of the Land Druid, Scrapwork Mutt, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: (hidden - MTGO import)
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Rustvale Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Scrapwork Mutt
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Forest, Haunted Mire, Wooded Ridgeline, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Pursue the Past, discard Sneaky Snacker
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: Satyr Wayfinder attacks
+m2: Circle of the Land Druid, Circle of the Land Druid mills 4: Forest, Malevolent Rumble, Gnaw to the Bone, Forest, Haunted Mire
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: 
+m1: Ragged Short Spear, discard Mountain, Plains
+co: Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 18 / O 21]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Malevolent Rumble, Gnaw to the Bone, Generous Ent, Holdout Settlement), Survivors' Encampment, Scrapwork Mutt, Lotleth Giant to exile, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Satyr Wayfinder, Town Greeter, Lotleth Giant, Holdout Settlement)
+co: Circle of the Land Druid attacks, Satyr Wayfinder attacks
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered, // opp: Dispatch //
+et: 
+[Life H 18 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Pursue the Past, discard Makeshift Munitions, Rustvale Bridge
+co: Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 16 / O 13]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Khalni Garden, // opp: Galvanic Blast //, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Holdout Settlement
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 16 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Ancient Den, Glint Hawk, Ragged Short Spear, discard Kor Skyfisher
+co: Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 14 / O 9]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Glint Hawk, // opp: Glint Hawk to GY //, Scrapwork Mutt to GY
+m2: Holdout Settlement, Stinkweed Imp, Stinkweed Imp to GY, // opp: Lightning Bolt //, flashback Gnaw to the Bone
+et: 
+[Life H 30 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog, Glint Hawk, Ragged Short Spear, discard Sneaky Snacker
+co: Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 28 / O 9]
+--T7--
+uk: 
+dr: Stinkweed Imp
+m1: Generous Ent, Generous Ent creates a Food token, // opp: Dispatch //, // hero: Generous Ent to exile //
+co: 
+m2: 
+et: 
+[Life H 28 / O 9]
+--Opp--
+uk: 
+dr: 
+m1: Great Furnace, Ragged Short Spear (Equip {3}) targeting Glint Hawk activated
+co: Sneaky Snacker attacks, Glint Hawk attacks, Sneaky Snacker attacks, // hero: Stinkweed Imp to exile //
+m2: Pursue the Past, discard Bojuka Bog
+et: 
+[Life H 20 / O 11]
+--T8--
+uk: 
+dr: (unknown)
+m1: Stinkweed Imp, Stinkweed Imp, Stinkweed Imp to GY, // opp: Glint Hawk to GY //
+co: 
+m2: 
+et: 
+[Life H 16 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Dispatch
+co: Sneaky Snacker attacks, Glint Hawk attacks, Sneaky Snacker attacks, Block Glint Hawk with Stinkweed Imp
+m2: Kor Skyfisher, Return Ragged Short Spear to hand, Ragged Short Spear, discard Mountain, Ancient Den
+et: 
+[Life H 16 / O 11]
+--T9--
+uk: Dredge Stinkweed Imp (mill 5: Dread Return, Lotleth Giant, Circle of the Land Druid, Stinkweed Imp, Malevolent Rumble)
+dr: (dredge)
+m1: Scrapwork Mutt, Plant to GY, Plant to GY, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Gnaw to the Bone, Forest, Circle of the Land Druid, Khalni Garden), flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, // opp: Prismatic Strands //, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 16 / O 11]
+--Opp--
+uk: 
+dr: 
+m1: Glint Hawk, Ragged Short Spear to GY, // hero: Stinkweed Imp to exile //, flashback Pursue the Past, discard Ragged Short Spear, Galvanic Blast, Kor Skyfisher, Return Bojuka Bog to hand, Bojuka Bog
+co: Sneaky Snacker attacks, Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 12 / O 13]
+--T10--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 12 / O 13]
+--Opp--
+uk: 
+dr: 
+m1: Melded Moxite, // hero: Food to GY //, discard Sneaky Snacker
+co: Kor Skyfisher attacks, Glint Hawk attacks, Kor Skyfisher attacks, Sneaky Snacker attacks, Sneaky Snacker attacks
+m2: flashback Pursue the Past, discard Great Furnace, Galvanic Blast, // hero: Food activated //
+et: 
+[Life H 1 / O 15]
+--T11--
+uk: 
+dr: Survivors' Encampment
+m1: 
+co: 
+m2: 
+et: 
+[Life H 1 / O 15]
+
+End: Hero concedes T11.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T7, T8). Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================
