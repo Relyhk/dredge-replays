@@ -472,19 +472,19 @@
    "stop": [
     "Murmuring Mystic. The Birds chump Ent and Giant every turn.",
     "Thorn of the Black Rose. Get one attacker through to take the monarch.",
-    "Counterspell. Bait it with mill spells and hard-cast threats."
+    "Counterspell and Spell Pierce. They hold both for Giant and Dread Return, so bait with mill spells and hard-cast creatures first."
    ],
    "strong": [
     "Repeated 5-toughness threats: Ent, then Giant, then both again.",
     "Snuff Out can't hit Giant or Imp, because they're black.",
-    "Unearthed creatures and Gatekeeper pings."
+    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Jeff prefers keeping Fang Dragon in post-board."
    ],
    "beware": [
-    "2 Bojuka Bog main.",
+    "2 Bojuka Bog main; post-board some builds add Nihil Spellbomb (two in one game) and Arms of Hadar (-2/-2 to our team).",
     "Baleful Strix trades with any attacker.",
     "Campfire life gain, and it can shuffle their graveyard back so they don't deck."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "note": "The logged match was a Tolarian Terror build. The stock list is Strix, Mystic and Thorn."
   },
   {
