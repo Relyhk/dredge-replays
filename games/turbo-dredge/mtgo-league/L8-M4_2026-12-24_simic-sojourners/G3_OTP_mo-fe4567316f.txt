@@ -1,0 +1,60 @@
+G3 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, 2x Forest, Circle of the Land Druid, Generous Ent
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, // hero: Cycle Generous Ent //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Khalni Garden
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Mesmeric Fiend, Town Greeter, Masked Vandal, Lotleth Giant (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Wooded Ridgeline
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Masked Vandal, Holdout Settlement, Dread Return, Generous Ent, Khalni Garden, Khalni Garden creates a Plant token
+co: Satyr Wayfinder attacks
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Satyr Wayfinder, Sac Plant, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered
+et: 
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 11]
+
+End: Opp concedes T3.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Stinkweed Imp, Satyr Wayfinder, Forest, Circle of the Land Druid, Dread Return, Town Greeter. Bottomed: Generous Ent. Sideboard: 2x Fang Dragon, 1x Death Spark, 1x Circle of the Land Druid, 2x Malevolent Rumble, 2x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================

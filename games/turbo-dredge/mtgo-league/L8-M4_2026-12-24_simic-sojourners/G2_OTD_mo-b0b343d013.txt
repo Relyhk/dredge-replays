@@ -1,0 +1,132 @@
+G2 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Khalni Garden, Survivors' Encampment, Forest, Masked Vandal, Scrapwork Mutt, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Land Grant by revealing your hand, Forest, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Masked Vandal, Malevolent Rumble, Survivors' Encampment, Malevolent Rumble picks Masked Vandal, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Overgrowth
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Masked Vandal, Forest, Scrapwork Mutt, Eldrazi Spawn to GY, discard Lotleth Giant
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Utopia Sprawl, Utopia Sprawl chooses blue, Cycle Vizier of Tumbling Sands, Brainstorm, Wild Growth, Land Grant by revealing your hand, Forest, Cycle Vizier of Tumbling Sands, Brainstorm, Mwonvuli Acid-Moss
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Masked Vandal, Forest, Survivors' Encampment to GY, // opp: Fertile Ground to exile //
+co: Scrapwork Mutt attacks, Masked Vandal attacks
+m2: 
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Esper Sojourners, Brainstorm, Lórien Revealed, Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: (unknown)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Generous Ent, Circle of the Land Druid, Satyr Wayfinder, Mesmeric Fiend), Holdout Settlement, Masked Vandal, // opp: Utopia Sprawl to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lórien Revealed, Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T6--
+uk: 
+dr: Mesmeric Fiend
+m1: Mesmeric Fiend
+co: Masked Vandal attacks, Scrapwork Mutt attacks, Masked Vandal attacks, Scrapwork Mutt attacks, Masked Vandal attacks
+m2: 
+et: 
+[Life H 20 / O 10]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Esper Sojourners, Stream of Thought, Stream of Thought mills 4: Wild Growth, Utopia Sprawl, Make It So, Lórien Revealed, Forest, Cycle Esper Sojourners, Cycle Vizier of Tumbling Sands, Pop Quiz
+co: 
+m2: 
+et: 
+[Life H 20 / O 10]
+--T7--
+uk: 
+dr: Holdout Settlement
+m1: 
+co: Mesmeric Fiend attacks, Masked Vandal attacks, Scrapwork Mutt attacks, Masked Vandal attacks, Scrapwork Mutt attacks, Masked Vandal attacks
+m2: Holdout Settlement, Stinkweed Imp
+et: 
+[Life H 20 / O 2]
+--Opp--
+uk: 
+dr: Unknown
+m1: Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Fertile Ground, Cycle Vizier of Tumbling Sands, Brainstorm, Utopia Sprawl, Utopia Sprawl chooses blue, Reaping the Graves, Return Vizier of Tumbling Sands to hand, Return Vizier of Tumbling Sands to hand, Return Vizier of Tumbling Sands to hand, Return Esper Sojourners to hand, Return Vizier of Tumbling Sands to hand, Cycle Vizier of Tumbling Sands, Utopia Sprawl, Utopia Sprawl chooses green, Cycle Vizier of Tumbling Sands, Cycle Vizier of Tumbling Sands, Utopia Sprawl, Utopia Sprawl chooses black, Cycle Vizier of Tumbling Sands, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Cycle Esper Sojourners, Fertile Ground, Reaping the Graves, Return Esper Sojourners to hand, Return Vizier of Tumbling Sands to hand, Return Vizier of Tumbling Sands to hand, Return Vizier of Tumbling Sands to hand, Return Esper Sojourners to hand, Return Esper Sojourners to hand, Return Vizier of Tumbling Sands to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 2]
+
+End: Hero concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, Opp turn after T2, Opp turn after T3, Opp turn after T4). Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 1x Circle of the Land Druid, 2x Winding Way, 2x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (5 still unknown)
+==================
