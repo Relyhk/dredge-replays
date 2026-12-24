@@ -376,7 +376,7 @@
    "stop": [
     "Moment's Peace has flashback, so it's two fogs.",
     "The stock list kills with poison: one counter from Infectious Inquiry or Prologue to Phyresis, then proliferate every turn.",
-    "Card draw is their real engine. Slowing it down matters more than any one fog."
+    "Pentad Prism. Proliferate refills its charge counters, which is the mana they chain spells with. Without it their deck slows down, so Masked Vandal on Prism can be worth more than an early Giant (Turbo v2 runs 2 main)."
    ],
    "strong": [
     "Lotleth Giant and Molten Gatekeeper pings. Neither is combat damage.",
@@ -384,11 +384,11 @@
     "Several Dread Returns over consecutive turns."
    ],
    "beware": [
-    "Faerie Macabre after sideboarding exiles Giant in response to Dread Return. It did so twice in one game {mo-979299a513}.",
+    "Faerie Macabre after sideboarding exiles Giant in response to Dread Return. It did so twice in one game {mo-979299a513}, and Turbo v2 saw two Macabres on turn 3.",
     "Some builds loop Bojuka Bog with bounce lands {mo-7c4a42a7d2}.",
     "Snap can bounce a token or an expensive creature at any time."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "note": "Our two losses were to an older Simic build that won with card advantage, not poison."
   },
   {
