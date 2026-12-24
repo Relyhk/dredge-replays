@@ -1,0 +1,84 @@
+G1 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, 2x Winding Way, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Saruli Caretaker, Land Grant by revealing your hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, Overgrown Battlement, Land Grant by revealing your hand, Quirion Ranger
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Scrapwork Mutt, discard Satyr Wayfinder
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, Overgrown Battlement, Masked Vandal
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Satyr Wayfinder
+m1: Scrapwork Mutt, discard Town Greeter
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Winding Way, Winding Way (creature): reveals 4: Saruli Caretaker | Masked Vandal | Dread Return | Generous Ent → hand: (none); GY: Saruli Caretaker | Masked Vandal | Dread Return | Generous Ent, Saruli Caretaker, Generous Ent, Generous Ent creates a Food token, Food activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T4--
+uk: 
+dr: Dread Return
+m1: Winding Way, Winding Way (land): reveals 4: Malevolent Rumble | Stinkweed Imp | Generous Ent | Masked Vandal → hand: (none); GY: Malevolent Rumble | Stinkweed Imp | Generous Ent | Masked Vandal
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--Opp--
+uk: 
+dr: Unknown
+m1: Return Forest to hand, Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Overgrown Battlement activated, Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+
+End: Hero concedes T4.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1). Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

@@ -152,7 +152,7 @@
    ],
    "speed": [
     "Game 1 is a race. A turn 4 double Giant beats them {mo-e276c37280}; a slow hand usually doesn't.",
-    "On the draw after sideboarding, a hand with no interaction and no early kill is a mulligan candidate {mo-a9cae66ef3}."
+    "On the draw after sideboarding, a hand with no interaction and no early kill is a mulligan candidate {mo-a9cae66ef3}. With Turbo v2, both losses came on the draw after mulligans to 6, to combos on turns 3 and 4 {mo-ebce251ab4}."
    ],
    "stop": [
     "Their flashback Dread Return on Lotleth Giant. Exile the Giant in response so the spell does nothing {mo-4b73fa4f50} {mo-ba3ca01fcf}.",
@@ -161,14 +161,15 @@
    ],
    "strong": [
     "Instant-speed graveyard removal. Holding it for their combo turn won four games after sideboarding.",
-    "Mesmeric Fiend effects that take Spy or Dread Return.",
+    "Mesmeric Fiend effects that take Spy or Dread Return. They still topdeck sometimes, so pair Fiend with Reunion or Macabre when we can {mo-ebce251ab4}.",
     "A big Gnaw. One Giant trigger deals about 41 at most, so 42 life survives one."
    ],
    "beware": [
     "Faerie Macabre after sideboarding can fizzle our flashback too, and we've already lost three creatures. Only go for it if that's survivable {mo-3f26dae33b}.",
-    "Fast kills happen even through good draws {mo-006c2f5f65}."
+    "Fast kills happen even through good draws {mo-006c2f5f65}.",
+    "They play their own Mesmeric Fiend too. It can take our Reunion or Macabre before the combo turn."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
   },
   {
    "id": "boros-moxite",
