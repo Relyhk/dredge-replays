@@ -608,13 +608,12 @@
    "updated": "2026-12-24"
   },
   {
-   "id": "simic-sojourners",
-   "name": "Simic Sojourners",
+   "id": "twiddle-storm",
+   "name": "Twiddle Storm",
    "share": 1.4,
    "pace": "race",
    "headline": "Race. They untap lands for mana and draw most of their deck.",
    "archetypes": [
-    "Simic Sojourners",
     "Twiddle Storm"
    ],
    "speed": [
@@ -636,7 +635,7 @@
     "Mwonvuli Acid-Moss destroys a land. Losing Encampment can cut our black sources for Dread Return."
    ],
    "updated": "2026-12-24",
-   "note": "The one logged game (as Twiddle Storm) was a win where the opponent conceded early, so it isn't counted."
+   "note": "Also called Simic Sojourners (the stock gauntlet name). The first logged match (Dec 12) ended in an early concession, so it isn't counted."
   },
   {
    "id": "jund-wildfire",
