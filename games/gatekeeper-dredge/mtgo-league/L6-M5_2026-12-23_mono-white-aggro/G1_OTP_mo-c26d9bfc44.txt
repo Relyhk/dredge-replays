@@ -1,0 +1,116 @@
+G1 | vs Unknown | 2026-12-23 | OTP | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Khalni Garden, 2x Forest, 2x Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Court Homunculus
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Cycle Generous Ent, Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Court Homunculus, Court Homunculus
+co: Court Homunculus attacks
+m2: 
+et: 
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Clowning Around, Clowning Around creates a Clown Robot token
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: Lotleth Giant
+m1: Malevolent Rumble, Malevolent Rumble reveals Dread Return, Malevolent Rumble, Khalni Garden, Malevolent Rumble, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Khalni Garden, token to GY, Khalni Garden creates a Plant token, Molten Gatekeeper triggered, flashback Dread Return, Generous Ent returns to battlefield, Molten Gatekeeper triggered, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 18 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Salt Road Packbeast, Plains, token to GY
+co: Clown Robot Token attacks, Clown Robot Token attacks, Clown Robot Token attacks, Court Homunculus attacks, Court Homunculus attacks, Court Homunculus attacks, Block Clown Robot Token with Molten Gatekeeper, Block Court Homunculus with Generous Ent, Return Court Homunculus to hand, Court Homunculus to another zone
+m2: Leonardo, Big Brother by paying {W} and returning an unblocked attacking creature you control to its owner's hand with sneak, Search Party Captain, // hero: Cycle Generous Ent //
+et: 
+[Life H 7 / O 17]
+--T5--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Molten Gatekeeper, Scrapwork Mutt, Molten Gatekeeper triggered, discard Lotleth Giant
+co: 
+m2: 
+et: 
+[Life H 7 / O 14]
+--Opp--
+uk: 
+dr: Unknown
+m1: Court Homunculus
+co: Search Party Captain attacks, Leonardo attacks, Big Brother attacks, Salt Road Packbeast attacks, Clown Robot Token attacks, Clown Robot Token attacks, Court Homunculus attacks, Block Leonardo, Big Brother with Generous Ent, Block Search Party Captain with Molten Gatekeeper, Block Court Homunculus with Molten Gatekeeper, Block Salt Road Packbeast with Scrapwork Mutt, Search Party Captain to another zone, // hero: Scrapwork Mutt to GY, Generous Ent to GY //, Court Homunculus to another zone
+m2: Thraben Inspector, Leonardo, Big Brother to another zone, Thraben Inspector creates a Clue token, Thraben Inspector, Thraben Inspector creates a Clue token
+et: 
+[Life H 5 / O 14]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Circle of the Land Druid, Circle of the Land Druid, Lotleth Giant, Survivors' Encampment, Forest), Haunted Mire
+co: Scrapwork Mutt attacks, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 5 / O 10]
+--Opp--
+uk: 
+dr: Unknown
+m1: Clue activated
+co: Thraben Inspector attacks, Thraben Inspector attacks, Court Homunculus attacks, Salt Road Packbeast attacks, Clown Robot Token attacks, Clown Robot Token attacks, Block Court Homunculus with Molten Gatekeeper, Block Salt Road Packbeast with Molten Gatekeeper, // hero: Molten Gatekeeper to GY //, Court Homunculus to GY
+m2: Search Party Captain, token to GY, // hero: Food activated, Cycle Generous Ent //, Plains, Springleaf Drum, // hero: token to GY //, Novice Inspector, Novice Inspector creates a Clue token
+et: 
+[Life H 4 / O 10]
+--T7--
+uk: 
+dr: Forest
+m1: 
+co: 
+m2: 
+et: 
+[Life H 4 / O 10]
+
+End: Hero concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 3x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

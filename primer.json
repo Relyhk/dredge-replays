@@ -252,16 +252,17 @@
     "Cheap extra bodies: Clowning Around, Mechanized Ninja Cavalry, Search Party Captain."
    ],
    "strong": [
-    "Small sweeps. Most of their creatures have 1 or 2 toughness.",
+    "Small sweeps and pingers. Most of their creatures have 1 or 2 toughness (Court Homunculus, Clown Robots, Magitek Infantry).",
     "Generous Ent on the ground, backed by Imp {mo-3dbf933011}.",
     "Gatekeeper pings while the ground is clogged {mo-e30ffe9667}."
    ],
    "beware": [
     "Dispatch exiles a key blocker, and their artifacts make that easy.",
     "Thraben Charm on the graveyard: 1 main, more after sideboarding {mo-98b1ceeba3}.",
-    "Holy Light after sideboarding kills our 1-toughness creatures."
+    "Holy Light after sideboarding kills our 1-toughness creatures.",
+    "Don't spend three blockers on an early Dread Return. Every unblocked attacker feeds Leonardo's sneak, and they go wide fast {mo-c26d9bfc44}."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "note": "Includes the games logged as White Robots, which is the build in the stock gauntlet. The other version is a lifegain weenie deck with Soul's Attendant."
   },
   {

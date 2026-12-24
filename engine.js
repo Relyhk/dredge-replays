@@ -106,7 +106,20 @@
   }
 
   // "X mills 4: a, b, c, d" and "X reveals a, b, c, d" come split by commas; rejoin them
+  // card names that contain ", " (the item separator): rejoin "Leonardo" + "Big Brother ..."
+  const COMMA_NAMES = [['Leonardo', 'Big Brother']];
+  function joinCommaNames(parts) {
+    const out = [];
+    for (let i = 0; i < parts.length; i++) {
+      let p = parts[i];
+      for (const [a, b] of COMMA_NAMES)
+        if ((p === a || p.endsWith(' ' + a)) && i + 1 < parts.length && parts[i + 1].startsWith(b)) p = p + ', ' + parts[++i];
+      out.push(p);
+    }
+    return out;
+  }
   function groupActions(parts) {
+    parts = joinCommaNames(parts);
     const out = [];
     for (let i = 0; i < parts.length; i++) {
       const p = parts[i];
