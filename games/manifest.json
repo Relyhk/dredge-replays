@@ -4920,7 +4920,7 @@
    "code": "L8-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1). Mulligan 1 hand: Khalni Garden, Gnaw to the Bone, Holdout Settlement, Lotleth Giant, Dread Return, Malevolent Rumble, Town Greeter. Bottomed: Gnaw to the Bone. Sideboard: 2x Fang Dragon, 1x Death Spark, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion",
    "excluded": false,
-   "review": "Turbo Dredge v2, on the play; you said you were tired this match. Missed lethal on turn 6, as you spotted. You attacked first and unearthed Mutt after combat to discard Giant for the Dread Return, which left them at 1. Unearthing Mutt before combat gives the same Giant trigger and adds a hasty 2/2 attacker, which is enough. The rest of the game was clean: Vandal exiled Utopia Sprawl, and Dread Return on Ent bought time."
+   "review": "Turbo Dredge v2, on the play; you said you were tired this match. Missed lethal on turn 6, as you spotted. You attacked first and unearthed Mutt after combat to discard Giant for the Dread Return, which left them at 1. Unearthing Mutt before combat gives the same Giant trigger and adds a hasty 2/2 attacker, which is enough. The rest of the game was clean: Vandal exiled Utopia Sprawl, and Dread Return on Ent bought time. It mattered: winning this game would have sent the match to a game 3 with you on the play."
   },
   {
    "id": "mo-97f7261f11",
@@ -4943,7 +4943,53 @@
    "code": "L8-M5",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, Opp turn after T4). Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Forest, Circle of the Land Druid, Dread Return, Dread Return. Bottomed: Lotleth Giant. Sideboard: 2x Fang Dragon, 1x Death Spark, 3x Malevolent Rumble, 2x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1",
    "excluded": false,
-   "review": "Turbo Dredge v2, on the play; you said you were tired. Fast start: Vandal on Fertile Ground, Dread Return on Ent on turn 4, then Dread Return on Giant on turn 5 left them at 4. Their next turn went off. Life totals after their turn 4 are approximate in the log, so I can't confirm whether a different attack order on turn 5 was lethal. No clear misplay found."
+   "review": "Turbo Dredge v2, on the play; you said you were tired. Fast start: Vandal on Fertile Ground, Dread Return on Ent on turn 4, then Dread Return on Giant on turn 5 left them at 4. Their next turn went off. Life totals after their turn 4 are approximate in the log, and you confirmed there was no missed win here. No clear misplay found."
+  },
+  {
+   "id": "mo-96973e7163",
+   "path": "turbo-dredge/mtgo-league/L9-M1_2026-12-24_rakdos-madness/G1_OTP_mo-96973e7163.txt",
+   "deck": "turbo-dredge",
+   "deckLabel": "Turbo Dredge",
+   "list": "TurboDredge_v3_2026-12-24",
+   "listLabel": "Turbo v3",
+   "type": "mtgo-league",
+   "typeLabel": "MTGO League",
+   "match": "L9-M1_2026-12-24_rakdos-madness",
+   "date": "2026-12-24",
+   "game": 1,
+   "playDraw": "OTP",
+   "result": "W",
+   "endTurn": "3",
+   "opponent": "L9-M1",
+   "archetype": "Rakdos Madness",
+   "matchResult": "W-2-0",
+   "code": "L9-M1",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 3x Faerie Macabre. Draw capture mismatch (log shows 4 cards drawn, game log has 1 draws) - draws left unknown.",
+   "excluded": false,
+   "review": "Turbo Dredge v3, on the play. Short game: Druid on turn 2 milled Giant and Dread Return, they Galvanic Blasted it, and creature-mode Winding Way refilled your hand on turn 3. They conceded on turn 3. No misplays."
+  },
+  {
+   "id": "mo-bf4f6dad76",
+   "path": "turbo-dredge/mtgo-league/L9-M1_2026-12-24_rakdos-madness/G2_OTD_mo-bf4f6dad76.txt",
+   "deck": "turbo-dredge",
+   "deckLabel": "Turbo Dredge",
+   "list": "TurboDredge_v3_2026-12-24",
+   "listLabel": "Turbo v3",
+   "type": "mtgo-league",
+   "typeLabel": "MTGO League",
+   "match": "L9-M1_2026-12-24_rakdos-madness",
+   "date": "2026-12-24",
+   "game": 2,
+   "playDraw": "OTD",
+   "result": "W",
+   "endTurn": "4",
+   "opponent": "L9-M1",
+   "archetype": "Rakdos Madness",
+   "matchResult": "W-2-0",
+   "code": "L9-M1",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T2, T3). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 3x Mesmeric Fiend, 2x Ancient Grudge, 4x Winding Way, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)",
+   "excluded": false,
+   "review": "Turbo Dredge v3, on the draw. Clean turn 4 kill. Mutt discarding Imp on turn 2 and Druid on turn 3 filled the yard (Cast into the Fire took Plant and Mutt). On turn 4, Greeter, the Mutt unearth dredge and the flashback Dread Return on Giant took them from 20 to 7, and they conceded. No misplays."
   },
   {
    "id": "pt-47c974c393",
@@ -5486,7 +5532,8 @@
   "Dredge_v1_sb2_2026-12-22": "4 Lotleth Giant\n4 Stinkweed Imp\n4 Satyr Wayfinder\n4 Scrapwork Mutt\n4 Molten Gatekeeper\n4 Town Greeter\n4 Circle of the Land Druid\n4 Generous Ent\n3 Gnaw to the Bone\n4 Dread Return\n4 Malevolent Rumble\n3 Holdout Settlement\n3 Survivors' Encampment\n1 Haunted Mire\n1 Wooded Ridgeline\n5 Forest\n4 Khalni Garden\nSideboard:\n3 Death Spark\n3 Masked Vandal\n3 Ancient Grudge\n2 Mesmeric Fiend\n2 Rotten Reunion\n1 Faerie Macabre\n1 Gnaw to the Bone\n\nTOKENS\nCT:\nPlant\nEldrazi Spawn\nNCT:\nFood\n",
   "Dredge_v1_sb3_2026-12-23": "4 Lotleth Giant\n4 Stinkweed Imp\n4 Satyr Wayfinder\n4 Scrapwork Mutt\n4 Molten Gatekeeper\n4 Town Greeter\n4 Circle of the Land Druid\n4 Generous Ent\n3 Gnaw to the Bone\n4 Dread Return\n4 Malevolent Rumble\n3 Holdout Settlement\n3 Survivors' Encampment\n1 Haunted Mire\n1 Wooded Ridgeline\n5 Forest\n4 Khalni Garden\nSideboard:\n3 Fang Dragon\n1 Death Spark\n2 Mesmeric Fiend\n2 Masked Vandal\n3 Ancient Grudge\n1 Gnaw to the Bone\n2 Rotten Reunion\n1 Faerie Macabre\n\nTOKENS\nCT:\nPlant\nEldrazi Spawn\nNCT:\nFood\n",
   "TurboDredge_9548bf52": "4 Lotleth Giant\n4 Stinkweed Imp\n4 Satyr Wayfinder\n4 Scrapwork Mutt\n4 Town Greeter\n2 Masked Vandal\n4 Circle of the Land Druid\n4 Generous Ent\n4 Winding Way\n2 Gnaw to the Bone\n3 Dread Return\n4 Malevolent Rumble\n3 Holdout Settlement\n3 Survivors' Encampment\n1 Haunted Mire\n1 Wooded Ridgeline\n5 Forest\n4 Khalni Garden\n\nTOKENS\nCT:\nEldrazi Spawn\nPlant\nNCT:\nFood\n",
-  "TurboDredge_v2_2026-12-24": "5 Forest\n1 Wooded Ridgeline\n1 Haunted Mire\n3 Survivors' Encampment\n3 Holdout Settlement\n3 Malevolent Rumble\n4 Dread Return\n2 Gnaw to the Bone\n4 Generous Ent\n4 Circle of the Land Druid\n4 Town Greeter\n2 Masked Vandal\n4 Scrapwork Mutt\n4 Satyr Wayfinder\n4 Stinkweed Imp\n4 Lotleth Giant\n4 Khalni Garden\n4 Winding Way\nSideboard:\n1 Faerie Macabre\n2 Rotten Reunion\n2 Gnaw to the Bone\n2 Ancient Grudge\n2 Masked Vandal\n3 Mesmeric Fiend\n1 Death Spark\n2 Fang Dragon\n\nTOKENS\nCT:\nEldrazi Spawn\nPlant\nNCT:\nFood\n"
+  "TurboDredge_v2_2026-12-24": "5 Forest\n1 Wooded Ridgeline\n1 Haunted Mire\n3 Survivors' Encampment\n3 Holdout Settlement\n3 Malevolent Rumble\n4 Dread Return\n2 Gnaw to the Bone\n4 Generous Ent\n4 Circle of the Land Druid\n4 Town Greeter\n2 Masked Vandal\n4 Scrapwork Mutt\n4 Satyr Wayfinder\n4 Stinkweed Imp\n4 Lotleth Giant\n4 Khalni Garden\n4 Winding Way\nSideboard:\n1 Faerie Macabre\n2 Rotten Reunion\n2 Gnaw to the Bone\n2 Ancient Grudge\n2 Masked Vandal\n3 Mesmeric Fiend\n1 Death Spark\n2 Fang Dragon\n\nTOKENS\nCT:\nEldrazi Spawn\nPlant\nNCT:\nFood\n",
+  "TurboDredge_v3_2026-12-24": "5 Forest\n1 Wooded Ridgeline\n1 Haunted Mire\n3 Survivors' Encampment\n3 Holdout Settlement\n3 Malevolent Rumble\n4 Dread Return\n2 Gnaw to the Bone\n4 Generous Ent\n4 Circle of the Land Druid\n4 Town Greeter\n2 Masked Vandal\n4 Scrapwork Mutt\n4 Satyr Wayfinder\n4 Stinkweed Imp\n4 Lotleth Giant\n4 Khalni Garden\n4 Winding Way\nSideboard:\n3 Faerie Macabre\n2 Gnaw to the Bone\n2 Ancient Grudge\n2 Masked Vandal\n3 Mesmeric Fiend\n3 Fang Dragon\n\nTOKENS\nCT:\nEldrazi Spawn\nPlant\nNCT:\nFood\n"
  },
  "decks": {
   "gatekeeper-dredge": "Gatekeeper Dredge",
