@@ -122,15 +122,24 @@
       const ww = p.match(/^(.+?) \(([^)]*)\): reveals (\d+): (.*)$/i);
       if (ww) {
         const n = parseInt(ww[3]); let rest = [ww[4]];
-        while (!/(^|, )GY: /.test(rest.join(', ')) && i + 1 < parts.length) rest.push(parts[++i]);
-        let txt = rest.join(', ');
-        const gyStart = txt.search(/(^|, )GY: /);
-        const handTxt = txt.slice(0, gyStart).split(' → hand: ')[1] || '';
-        const hand = handTxt.split(', ').map(s => s.trim()).filter(s => s && s !== '(none)');
-        const gy = [];
-        const first = txt.slice(gyStart).replace(/^(, )?GY: /, '').trim();
-        if (first && first !== '(none)') gy.push(first);
-        while (gy.length < n - hand.length && i + 1 < parts.length) gy.push(parts[++i].trim());
+        while (!/(^|, |; )GY: /.test(rest.join(', ')) && i + 1 < parts.length) rest.push(parts[++i]);
+        const txt = rest.join(', ');
+        let hand, gy;
+        if (/; GY: /.test(txt)) {
+          // format v10+: names split by " | ", lists by "; " ("→ hand: a | b; GY: c | d"), empty list = (none)
+          const names = t => t.split(' | ').map(x => x.trim()).filter(x => x && x !== '(none)');
+          hand = names((txt.split(' → hand: ')[1] || '').split('; GY: ')[0]);
+          gy = names(txt.split('; GY: ')[1] || '');
+        } else {
+          // before v10: everything split by ", " ("→ hand: a, b, GY: c, d")
+          const gyStart = txt.search(/(^|, )GY: /);
+          const handTxt = txt.slice(0, gyStart).split(' → hand: ')[1] || '';
+          hand = handTxt.split(', ').map(x => x.trim()).filter(x => x && x !== '(none)');
+          gy = [];
+          const first = txt.slice(gyStart).replace(/^(, )?GY: /, '').trim();
+          if (first && first !== '(none)') gy.push(first);
+          while (gy.length < n - hand.length && i + 1 < parts.length) gy.push(parts[++i].trim());
+        }
         out.push(`${ww[1]} reveals to hand [${hand.join(' | ')}] GY [${gy.join(' | ')}]`);
         continue;
       }
@@ -381,7 +390,8 @@
         for (const n of gy) toGy(me, n);
         libOut(me, hand.length + gy.length, hand.concat(gy)); return { kind: 'ok' };
       }
-      if (/ picks (?:non)?creature for /i.test(a)) return { kind: 'skip' }; // Winding Way mode choice, not a card
+      if (/ picks (?:non)?creature for /i.test(a)) return { kind: 'skip' };  // Winding Way mode choice, not a card
+      if (/: library empty(, nothing milled)?$/i.test(a) || /^nothing milled$/i.test(a)) return { kind: 'skip' };  // format v10 "<source>: library empty, nothing milled"
       if ((m = a.match(/^.+? picks (.+?)$/i))) { const n = clean(m[1]); const s = sideWith('gy', n) || me; rm(s.gy, n); handAdd(s, n); return { kind: 'ok' }; }
       if ((m = a.match(/^Unearth (.+?)(?:\s*\(.*\))?$/i))) {
         const n = m[1].trim(); const s = sideWith('gy', n) || me; fromGy(s, n); s.bf.push(card(n, { unearthed: true, zone: 'creature' })); return { kind: 'ok' };
