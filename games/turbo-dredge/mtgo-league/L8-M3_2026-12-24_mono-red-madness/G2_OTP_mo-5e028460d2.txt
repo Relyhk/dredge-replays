@@ -1,0 +1,124 @@
+G2 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, Lotleth Giant, Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Relic of Progenitus
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Scrapwork Mutt
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Faithless Looting, discard Sneaky Snacker, discard Fiery Temper, Fiery Temper by paying {R} with Madness {R}
+co: 
+m2: 
+et: 
+[Life H 17 / O 20]
+--T3--
+uk: 
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, Malevolent Rumble reveals Gnaw to the Bone, Mesmeric Fiend, Dread Return, Haunted Mire, Malevolent Rumble picks Haunted Mire, Malevolent Rumble creates a Eldrazi Spawn token, Haunted Mire, // opp: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated //
+co: 
+m2: 
+et: 
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated, discard Mountain, Sazacap's Brew
+co: 
+m2: 
+et: 
+[Life H 17 / O 20]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Town Greeter, Town Greeter mills 4: Wooded Ridgeline, Malevolent Rumble, Khalni Garden, Stinkweed Imp, Town Greeter picks Khalni Garden, Survivors' Encampment
+co: Scrapwork Mutt attacks
+m2: 
+et: 
+[Life H 17 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain
+co: Sneaky Snacker attacks, Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated, discard Melded Moxite
+m2: Grab the Prize, Voldaren Epicure, Voldaren Epicure creates a Blood token
+et: 
+[Life H 12 / O 18]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return, Circle of the Land Druid, Khalni Garden, Masked Vandal, Generous Ent)
+m1: Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Sac Town Greeter, Sac Plant, Sac Plant, Generous Ent returns to battlefield, Generous Ent creates a Food token
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Voldaren Epicure, // opp: Voldaren Epicure to GY //, Scrapwork Mutt to GY
+m2: 
+et: 
+[Life H 12 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated, Mountain, Blood to GY, discard Mountain, Blood activated, Highway Robbery, Highway Robbery chooses Discard, discard Mountain, // hero: Food activated, Food to GY //
+co: 
+m2: 
+et: 
+[Life H 15 / O 18]
+--T6--
+uk: 
+dr: Generous Ent
+m1: 
+co: Generous Ent attacks, Eldrazi Spawn to GY
+m2: Generous Ent, // opp: Exile Relic of Progenitus, Relic of Progenitus activated //, Generous Ent creates a Food token
+et: 
+[Life H 15 / O 13]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Guttersnipe, discard Mountain, Grab the Prize, Guttersnipe triggered
+co: 
+m2: 
+et: 
+[Life H 13 / O 13]
+--T7--
+uk: 
+dr: Town Greeter
+m1: 
+co: Generous Ent attacks, Generous Ent attacks, Block Generous Ent with Sneaky Snacker, // opp: Sneaky Snacker to GY //
+m2: Town Greeter, Town Greeter mills 4: Scrapwork Mutt, Mesmeric Fiend, Gnaw to the Bone, Generous Ent, flashback Gnaw to the Bone
+et: 
+[Life H 19 / O 8]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Guttersnipe, Lightning Bolt, Guttersnipe triggered, Fireblast by sacrificing 2 Mountains, Mountain to another zone, Mountain to another zone, Guttersnipe triggered, Fireblast by sacrificing 2 Mountains, Mountain to another zone, Mountain to another zone, Guttersnipe triggered
+co: 
+m2: 
+et: 
+[Life H 0 / O 8]
+
+End: Hero concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 2x Fang Dragon, 1x Death Spark, 1x Ancient Grudge, 2x Masked Vandal, 4x Winding Way, 1x Malevolent Rumble, 2x Rotten Reunion, 1x Faerie Macabre
+==================

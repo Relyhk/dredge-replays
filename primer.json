@@ -66,7 +66,7 @@
     "Hit land drops before you get greedy with Imp dredges {pt-e9ff45b854}."
    ],
    "stop": [
-    "Guttersnipe is the card that kills us. The main deck can't remove it, so the answer is a high life total.",
+    "Guttersnipe is the card that kills us. The main deck can't remove it, so the answer is a high life total. Two Guttersnipes turn Bolt plus two Fireblasts into about 23 damage {mo-5e028460d2}.",
     "Sneaky Snacker comes back when they draw a third card in a turn. Only Imp and Generous Ent can block it.",
     "Grab the Prize discarding Fiery Temper starts their biggest turns."
    ],
@@ -78,9 +78,9 @@
    "beware": [
     "Losses come on turns 4 and 5, after an early Guttersnipe {pt-c1a772d56b} {pt-e2e3628568}.",
     "They Bolt or Dart our bodies in response to unearths, leaving us one short for the flashback {pt-a12c02d05b} {mo-4a11618b04}. Cast an extra body first.",
-    "A turn 4 Gatekeeper instead of holding Gnaw at low life was the worst line when we simulated it {pt-f0791db3d8}."
+    "A turn 4 Gatekeeper instead of holding Gnaw at low life was the worst line when we simulated it {pt-f0791db3d8}. Post-board some builds bring Relic of Progenitus, which shrinks Gnaw every turn {mo-5e028460d2}."
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "ruby-storm",
