@@ -1,0 +1,180 @@
+G3 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Gnaw to the Bone, Holdout Settlement, Masked Vandal, Rotten Reunion, Generous Ent, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Khalni Garden, Khalni Garden creates a Plant token, // hero: Cycle Generous Ent //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Nutrient Block, Nihil Spellbomb
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Town Greeter
+m1: Masked Vandal, // opp: Nutrient Block to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Heaped Harvest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Molten Gatekeeper, Dread Return, Scrapwork Mutt, Lotleth Giant (a land may go to hand, rest to graveyard)
+co: Masked Vandal attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: Heaped Harvest, Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Satyr Wayfinder attacks, Masked Vandal attacks
+m2: 
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Fanatical Offering, Heaped Harvest to GY, Fanatical Offering creates a Map token, Swamp, Eviscerator's Insight, Heaped Harvest to GY, Nutrient Block, // hero: Ancient Grudge //, // opp: Nihil Spellbomb to GY //, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Satyr Wayfinder attacks, Masked Vandal attacks
+m2: Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Dread Return, Survivors' Encampment, Circle of the Land Druid, Town Greeter picks Survivors' Encampment, Khalni Garden, Khalni Garden creates a Plant token
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Troll of Khazad-dûm, Swamp
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T7--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment, Stinkweed Imp, // opp: Eviscerator's Insight, Nutrient Block to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: Troll of Khazad-dûm attacks, Block Troll of Khazad-dûm with Stinkweed Imp, Block Troll of Khazad-dûm with Town Greeter, Block Troll of Khazad-dûm with Satyr Wayfinder, // hero: Stinkweed Imp to GY, Satyr Wayfinder to another zone, Town Greeter to another zone //
+m2: Cast Down, discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Stinkweed Imp and Dread Return activated, Fanatical Offering, Plant to GY, Fanatical Offering creates a Map token, Tithing Blade, // hero: token to GY //, Map to GY, Map to GY, Map Token (Target creature you control explores.) targeting Plant activated, Map Token (Target creature you control explores.) targeting Plant activated, Bojuka Bog, // hero: flashback Ancient Grudge //, Tithing Blade to GY
+et: 
+[Life H 20 / O 15]
+--T8--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent, Molten Gatekeeper, Haunted Mire, // opp: Heritage Reclamation choosing "Destroy target artifact." //, // hero: Molten Gatekeeper to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Ichor Wellspring
+co: Troll of Khazad-dûm attacks
+m2: Golgari Rot Farm, Return Bojuka Bog to hand
+et: 
+[Life H 14 / O 15]
+--T9--
+uk: 
+dr: Khalni Garden
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Dread Return, Khalni Garden, Molten Gatekeeper, Masked Vandal, Unearth Molten Gatekeeper (haste, exile at EOT), // opp: flashback Eviscerator's Insight, Sac Ichor Wellspring //, Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Plant to GY //, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks, Masked Vandal attacks, Block Molten Gatekeeper with Plant Token
+m2: Rotten Reunion, Rotten Reunion creates a Zombie token, Molten Gatekeeper triggered, flashback Dread Return, Sac Circle of the Land Druid, Sac Molten Gatekeeper, Sac Molten Gatekeeper, Generous Ent returns to battlefield, Return Khalni Garden to hand, Generous Ent creates a Food token, Khalni Garden, Khalni Garden creates a Plant token
+et: 
+[Life H 14 / O 9]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lembas, Pestilence, // hero: token to GY, Zombie to another zone, Masked Vandal to GY //, Pestilence activated, Pestilence activated, Pestilence activated, Bojuka Bog, Campfire
+co: 
+m2: 
+et: 
+[Life H 11 / O 6]
+--T10--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+co: Generous Ent attacks, Block Generous Ent with Troll of Khazad-dûm, // opp: Troll of Khazad-dûm to GY //, Generous Ent to another zone
+m2: Satyr Wayfinder, Satyr Wayfinder reveals Ancient Grudge, Lotleth Giant, Forest, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, Forest, flashback Ancient Grudge, // opp: Campfire to GY //, Satyr Wayfinder to another zone, // opp: Campfire activated, Pestilence activated //
+et: 
+[Life H 10 / O 7]
+--Opp--
+uk: 
+dr: Unknown
+m1: Nutrient Block, Lembas, Nihil Spellbomb, Nutrient Block to GY, Nutrient Block activated, Lembas, Campfire, Khalni Garden, // hero: token to GY //, Khalni Garden creates a Plant token, // hero: Food activated //
+co: 
+m2: 
+et: 
+[Life H 13 / O 10]
+--T11--
+uk: 
+dr: Lotleth Giant
+m1: Stinkweed Imp, // opp: Lembas to GY, Lembas activated //
+co: 
+m2: 
+et: 
+[Life H 13 / O 10]
+
+End: Hero concedes T11.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Fang Dragon, 1x Death Spark, 2x Mesmeric Fiend, 1x Rotten Reunion, 4x Malevolent Rumble, 3x Gnaw to the Bone, 1x Faerie Macabre
+==================

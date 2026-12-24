@@ -1,0 +1,92 @@
+G2 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Holdout Settlement, Forest, Malevolent Rumble, 2x Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Escape Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Survivors' Encampment
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Wooded Ridgeline, Holdout Settlement, Survivors' Encampment, Forest, Town Greeter picks Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline, Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Dread Return, Lotleth Giant, Town Greeter
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: discard Inside Out
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Satyr Wayfinder
+m1: Malevolent Rumble, Malevolent Rumble reveals Forest, Lotleth Giant, Generous Ent, Generous Ent, Malevolent Rumble picks Forest, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Satyr Wayfinder, // opp: Escape Tunnel to GY //, Satyr Wayfinder reveals Circle of the Land Druid, Death Spark, Survivors' Encampment, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment
+co: Town Greeter attacks, Town Greeter attacks
+m2: flashback Dread Return, Sac Town Greeter, Sac Town Greeter, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, // opp: Escape Tunnel activated //, Lotleth Giant triggered
+et: 
+[Life H 20 / O 8]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tireless Tribe, Plains
+co: 
+m2: 
+et: 
+[Life H 20 / O 8]
+--T5--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment
+co: Lotleth Giant attacks
+m2: 
+et: 
+[Life H 20 / O 2]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 2]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2, Opp turn after T2). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 2x Mesmeric Fiend, 3x Ancient Grudge, 4x Molten Gatekeeper, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

@@ -1,0 +1,92 @@
+G1 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, Haunted Mire, Generous Ent, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Urza's Mine, Expedition Map
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Generous Ent
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Molten Gatekeeper, Lotleth Giant, Town Greeter, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Expedition Map activated, Urza's Power Plant, Giant's Boulder, Expedition Map to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, Malevolent Rumble reveals Holdout Settlement, Circle of the Land Druid, Stinkweed Imp, Dread Return, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a Eldrazi Spawn token, Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Forest, Malevolent Rumble, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Urza's Mine
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Circle of the Land Druid, Lotleth Giant, Dread Return, Malevolent Rumble)
+m1: Circle of the Land Druid, // opp: Exclude, [Circle of the Land Druid countered] //, Survivors' Encampment, Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks
+m2: flashback Dread Return, Sac Molten Gatekeeper, Sac Molten Gatekeeper, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 20 / O 6]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 6]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Khalni Garden, Circle of the Land Druid, Town Greeter, Generous Ent)
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 6]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, T2). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 1x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================

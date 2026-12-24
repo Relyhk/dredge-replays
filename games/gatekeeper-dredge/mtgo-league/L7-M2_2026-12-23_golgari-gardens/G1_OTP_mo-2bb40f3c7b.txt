@@ -1,0 +1,84 @@
+G1 | vs Unknown | 2026-12-23 | OTP | W
+Format: 10
+--0--
+Mull?: 0
+Hand: 2x Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, Lotleth Giant, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Nutrient Block
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Forest, Circle of the Land Druid, Haunted Mire, Lotleth Giant, Town Greeter picks Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Khalni Garden, Khalni Garden creates a Plant token, Campfire
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T3--
+uk: 
+dr: (unknown)
+m1: 
+co: Town Greeter attacks
+m2: Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Satyr Wayfinder, Survivors' Encampment, Holdout Settlement (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement, Haunted Mire
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Troll of Khazad-dûm, Swamp
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Town Greeter
+m1: 
+co: Satyr Wayfinder attacks, Town Greeter attacks
+m2: Town Greeter, Town Greeter mills 4: Khalni Garden, Malevolent Rumble, Lotleth Giant, Forest, Town Greeter picks Khalni Garden, Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Satyr Wayfinder, Khalni Garden, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, // opp: Fanatical Offering, Fanatical Offering creates a Map token, Nutrient Block to GY //
+et: 
+[Life H 20 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Map Token (Target creature you control explores.) targeting Plant activated, Lembas, Khalni Garden, Map to GY, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5--
+uk: 
+dr: Forest
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Scrapwork Mutt, Lotleth Giant, Malevolent Rumble, Molten Gatekeeper), Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Dread Return, Gnaw to the Bone, Forest, Dread Return), flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, flashback Dread Return, Lotleth Giant returns to battlefield
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T2, Opp turn after T2, T4). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 1x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

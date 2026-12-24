@@ -1,0 +1,140 @@
+G3 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Gnaw to the Bone, 3x Forest, Lotleth Giant, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Wind-Scarred Crag
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T1--
+uk: 
+dr: Survivors' Encampment
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2--
+uk: 
+dr: Dread Return
+m1: Forest, Town Greeter, Town Greeter mills 4: Scrapwork Mutt, Circle of the Land Druid, Mesmeric Fiend, Khalni Garden, Town Greeter picks Khalni Garden, // opp: Twinned Vision //
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--Opp--
+uk: 
+dr: Unknown
+m1: Pursue the Past, discard Sandstorm Eidolon
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T3--
+uk: 
+dr: Forest
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Forest
+co: Scrapwork Mutt attacks, Town Greeter attacks
+m2: Khalni Garden, Khalni Garden creates a Plant token
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Twinned Vision, // hero: Scrapwork Mutt to exile //, Return Sandstorm Eidolon to hand, discard Sneaky Snacker, discard Sneaky Snacker
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Stinkweed Imp, Stinkweed Imp, Lotleth Giant (a land may go to hand, rest to graveyard), Holdout Settlement
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: discard Sandstorm Eidolon
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Satyr Wayfinder, Survivors' Encampment, Town Greeter, Khalni Garden)
+m1: Survivors' Encampment, Dread Return, Lotleth Giant returns to battlefield, // opp: Thraben Charm choosing "Exile any number of target players' graveyards." //
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tireless Tribe
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T6--
+uk: 
+dr: Circle of the Land Druid
+m1: Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Mesmeric Fiend, Dread Return, Gnaw to the Bone, Malevolent Rumble picks Mesmeric Fiend, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Mesmeric Fiend, flashback Dread Return, Sac Town Greeter, Sac Satyr Wayfinder, Sac Plant, Generous Ent returns to battlefield, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Magmakin Artillerist, Magmakin Artillerist triggered
+co: 
+m2: 
+et: 
+[Life H 19 / O 18]
+--T7--
+uk: 
+dr: Holdout Settlement
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Scrapwork Mutt, Masked Vandal, Circle of the Land Druid, Holdout Settlement, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Circle of the Land Druid, Survivors' Encampment, Malevolent Rumble, Lotleth Giant), Forest
+co: Scrapwork Mutt attacks, Generous Ent attacks, Block Generous Ent with Tireless Tribe, // opp: discard Aurora Eidolon, Tireless Tribe activated, discard Aurora Eidolon, Tireless Tribe activated //
+m2: flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Eldrazi Spawn, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered
+et: 
+[Life H 19 / O 9]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tireless Tribe, // hero: flashback Gnaw to the Bone //
+co: 
+m2: 
+et: 
+[Life H 33 / O 9]
+--T8--
+uk: 
+dr: Haunted Mire
+m1: 
+co: Lotleth Giant attacks, Generous Ent attacks, Block Lotleth Giant with Tireless Tribe, // opp: Loran's Escape //
+m2: Lotleth Giant
+et: 
+[Life H 33 / O -3]
+
+End: Opp concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Sideboard: 1x Malevolent Rumble, 3x Fang Dragon, 1x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 2x Rotten Reunion, 1x Faerie Macabre
+==================

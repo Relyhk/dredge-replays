@@ -46,10 +46,10 @@
    "beware": [
     "2 Bojuka Bog main. If they're holding it, skipping a mill is fine.",
     "Removal on our small creatures can leave us short of the three bodies for flashback {pt-fb56aabfa7}.",
-    "Thorn of the Black Rose (monarch) and Campfire win the long game for them.",
+    "Thorn of the Black Rose (monarch) and Campfire win the long game for them. Post-board they add Relic and Arms of Hadar (-2/-2 to our team) to the two main Bogs {mo-2c7c9a1a0e}.",
     "Holdout Settlement and Survivors' Encampment make colors only by tapping a creature. When those are a hand's only lands, the counters on our first creature leave us colorless {mo-3d37a75e2b}."
    ],
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "mono-red-madness",
@@ -448,10 +448,10 @@
    ],
    "beware": [
     "Breath Weapon kills almost our whole team.",
-    "Bojuka Bog (1 main) on top of the Relics.",
+    "Bojuka Bog on top of the Relics. Crop Rotation can fetch Bog in response to Giant's trigger {mo-6a1dbbcf8d}, and post-board Faerie Macabre exiles the Dread Return target {mo-7cac76d53d}.",
     "Bramble Wurm and Candy Trail life gain can undo a hit."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-24",
    "note": "Both losses were with the Turbo list."
   },
   {
@@ -590,7 +590,7 @@
    ],
    "stop": [
     "Crypt Rats is the key card. With Toxin Analysis it wipes us and gained them 48 life in one game.",
-    "Nihil Spellbomb (3 main). Unearthing into it is good bait.",
+    "Nihil Spellbomb (3 main). It costs nothing to use, so Grudge only makes them use it early; don't skip developing on a land-light turn to do that {mo-760db6b5b2}.",
     "Campfire. It gains life every turn and shuffles their graveyard back."
    ],
    "strong": [
@@ -599,7 +599,7 @@
     "Giant as reach after they've gained life. Don't cast it into an empty yard."
    ],
    "beware": [
-    "Other builds run Pestilence instead of Rats {mo-bfa533e940}.",
+    "Other builds run Pestilence instead of Rats, and Golgari Rot Farm returns Bojuka Bog for a second use. Expect two Bogs plus Nihil Spellbomb post-board {mo-8ebc897517}.",
     "Defile kills nearly anything late, including black creatures.",
     "Using every Dread Return on Ent leaves no way to finish.",
     "Post-board they bring Faerie Macabre (exiles Giant in response to Dread Return) and Accursed Marauder. Hold a Giant in hand to hard-cast as the backup {mo-986387aea3}."
@@ -1122,6 +1122,58 @@
     "Mutagenic Growth (free +2/+2, also post-board) can save a creature from Death Spark."
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "id": "selesnya-slivers",
+   "name": "Selesnya Slivers",
+   "share": null,
+   "pace": "race",
+   "headline": "Race. They go wide fast, so set up Giant by turn 4 and use Gnaw to buy one more turn.",
+   "archetypes": [
+    "Selesnya Slivers"
+   ],
+   "speed": [
+    "Their swarm hits for 8 to 12 a turn from turn 4. Our win came from a turn 3 Dread Return on Giant {mo-946b0b10df}; a slow hand lost by turn 5 {mo-518f7209c9}."
+   ],
+   "stop": [
+    "Muscle Sliver and the other lords. Each one pumps the whole team, so the damage grows fast.",
+    "Sidewinder Sliver gives them all flanking: our blockers get -1/-1, so a blocking Imp has 0 power and never destroys anything."
+   ],
+   "strong": [
+    "Gnaw to the Bone: two casts bought two turns and nearly the game {mo-531ad02d46}.",
+    "Lotleth Giant for a big number. Count every creature card before the last turn."
+   ],
+   "beware": [
+    "Chump blocks only delay them; count the next attack before committing."
+   ],
+   "updated": "2026-12-24",
+   "note": "One live match so far."
+  },
+  {
+   "id": "boros-tireless-tribe",
+   "name": "Boros Tireless Tribe",
+   "share": null,
+   "pace": "race",
+   "headline": "Race the combo and rebuild after Thraben Charm.",
+   "archetypes": [
+    "Boros Tireless Tribe"
+   ],
+   "speed": [
+    "Inside Out on Tireless Tribe can kill on turn 3 {mo-a9dce777c8}. Our wins were turn 5 and 8 Dread Returns on Giant."
+   ],
+   "stop": [
+    "Tireless Tribe with Inside Out. Kill the Tribe before they untap with it if you can.",
+    "Twinned Vision and Pursue the Past are their card flow."
+   ],
+   "strong": [
+    "Rebuilding: after Thraben Charm exiled the yard, Rumble and Druid set up a second Giant {mo-0f8300d83f}.",
+    "A hard-cast Giant as the finisher once the yard is refilled."
+   ],
+   "beware": [
+    "Thraben Charm exiles our yard at instant speed, often in response to Dread Return."
+   ],
+   "updated": "2026-12-24",
+   "note": "One live match so far."
   }
  ]
 }

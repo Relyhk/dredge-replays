@@ -1,0 +1,196 @@
+G2 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Forest, Lotleth Giant, Masked Vandal, Fang Dragon, Forktail Sweep, Scrapwork Mutt, Generous Ent
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Bojuka Bog
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Baleful Strix
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Ancient Grudge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Augur of Bolas
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Death Spark
+m1: Cycle Generous Ent, Haunted Mire, // opp: Brainstorm //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Seething Landscape
+co: Augur of Bolas attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Holdout Settlement
+m1: Scrapwork Mutt, discard Lotleth Giant, Forest, // opp: Seething Landscape to GY, Seething Landscape activated //
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer, Faerie Seer, Faerie Seer to GY, // hero: Death Spark //
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T5--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Molten Gatekeeper, Molten Gatekeeper to GY, // opp: Cast Down //
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Bojuka Bog, Relic of Progenitus
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T6--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Holdout Settlement, Circle of the Land Druid, Town Greeter, Stinkweed Imp (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement, Scrapwork Mutt, // opp: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated //, discard Fang Dragon, Dredge Stinkweed Imp (mill 5: Fang Dragon, Forest, Circle of the Land Druid, Khalni Garden, Survivors' Encampment), Holdout Settlement, Masked Vandal, // opp: Counterspell, [Masked Vandal countered] //
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Arms of Hadar, // hero: Satyr Wayfinder to exile, Scrapwork Mutt to exile, Scrapwork Mutt to exile, Exile Relic of Progenitus //, Relic of Progenitus activated
+co: Augur of Bolas attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T7--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Lotleth Giant, Dread Return, Town Greeter, Satyr Wayfinder), Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lórien Revealed, Island, Baleful Strix
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T8--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Thorn of the Black Rose, Augur of Bolas
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T9--
+uk: 
+dr: Forest
+m1: 
+co: Stinkweed Imp attacks, Block Stinkweed Imp with Baleful Strix, Stinkweed Imp to GY, // opp: Baleful Strix to GY //
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lórien Revealed, Island, Augur of Bolas
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T10--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Survivors' Encampment, Forest, Ancient Grudge, Generous Ent)
+m1: Stinkweed Imp, Molten Gatekeeper to GY, Molten Gatekeeper triggered, // opp: Snuff Out by paying 4 life //
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Baleful Strix, Faerie Seer
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+--T11--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Forest, Satyr Wayfinder, Satyr Wayfinder reveals Circle of the Land Druid, Dread Return, Molten Gatekeeper, Fang Dragon (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Arms of Hadar, Relic of Progenitus
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+
+End: Hero concedes T11.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, T2, T3, Opp turn after T4). Sideboard: 4x Malevolent Rumble, 1x Lotleth Giant, 2x Mesmeric Fiend, 1x Ancient Grudge, 4x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================

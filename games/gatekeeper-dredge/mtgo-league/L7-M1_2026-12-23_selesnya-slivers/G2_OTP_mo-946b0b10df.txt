@@ -1,0 +1,84 @@
+G2 | vs Unknown | 2026-12-23 | OTP | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Forest, 2x Circle of the Land Druid, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Plated Sliver
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Forest, Circle of the Land Druid, Circle of the Land Druid mills 4: Forest, Satyr Wayfinder, Town Greeter, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, Predatory Sliver
+co: Plated Sliver attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Survivors' Encampment
+m1: Malevolent Rumble, Malevolent Rumble reveals Mesmeric Fiend, Dread Return, Wooded Ridgeline, Khalni Garden, Malevolent Rumble picks Mesmeric Fiend, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Circle of the Land Druid, Circle of the Land Druid to GY, token to GY, Circle of the Land Druid mills 4: Lotleth Giant, Circle of the Land Druid, Scrapwork Mutt, Lotleth Giant, flashback Dread Return, Lotleth Giant returns to battlefield, Return Wooded Ridgeline to hand, Return Khalni Garden to hand, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Winding Way, Winding Way (creature): reveals 4: Muscle Sliver | Plains | Forest | Plains → hand: (none); GY: Muscle Sliver | Plains | Forest | Plains, Forest, Virulent Sliver
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Forest, Town Greeter, Generous Ent, Circle of the Land Druid, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Town Greeter, Town Greeter mills 4: Holdout Settlement, Town Greeter, Gnaw to the Bone, Generous Ent, Town Greeter picks Holdout Settlement, Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Lead the Stampede, Lead the Stampede reveals Plated Sliver, Generous Ent, Sidewinder Sliver, Prideful Feastling, Plated Sliver
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--T5--
+uk: 
+dr: Lotleth Giant
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Dread Return, Holdout Settlement, Stinkweed Imp, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 1x Death Spark, 4x Molten Gatekeeper, 3x Ancient Grudge, 1x Faerie Macabre, 2x Rotten Reunion, 1x Gnaw to the Bone. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================
