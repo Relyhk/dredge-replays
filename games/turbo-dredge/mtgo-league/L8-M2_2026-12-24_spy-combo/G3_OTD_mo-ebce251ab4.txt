@@ -1,0 +1,68 @@
+G3 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Forest, Haunted Mire, Dread Return, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Forest, Roost Seek
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Winding Way
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Overgrown Battlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Generous Ent
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Circle of the Land Druid, Generous Ent, Town Greeter, Satyr Wayfinder, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Generous Ent, Forest, Quirion Ranger, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Mesmeric Fiend
+m1: Cycle Generous Ent, Forest, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Balustrade Spy
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+
+End: Hero concedes T3.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1). Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 1x Circle of the Land Druid, 4x Masked Vandal, 2x Ancient Grudge, 4x Gnaw to the Bone, 1x Malevolent Rumble
+==================
