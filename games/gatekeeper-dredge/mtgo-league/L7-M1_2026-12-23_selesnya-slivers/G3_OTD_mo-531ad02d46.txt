@@ -1,0 +1,124 @@
+G3 | vs Unknown | 2026-12-23 | OTD | L
+Format: 10
+--0--
+Mull?: 0
+Hand: 2x Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder, Survivors' Encampment, Generous Ent, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Plains, Sidewinder Sliver
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Mesmeric Fiend
+m1: Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains
+co: Sidewinder Sliver attacks, // hero: Cycle Generous Ent //
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Satyr Wayfinder, Satyr Wayfinder, Dread Return, Lotleth Giant (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, Gemhide Sliver, Predatory Sliver
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent, Forest, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Muscle Sliver, Sinew Sliver
+co: Gemhide Sliver attacks, Sidewinder Sliver attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4--
+uk: 
+dr: Circle of the Land Druid
+m1: Town Greeter, Town Greeter mills 4: Survivors' Encampment, Gnaw to the Bone, Town Greeter, Lotleth Giant, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Dread Return, Stinkweed Imp, Forest, Circle of the Land Druid (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest
+co: 
+m2: 
+et: 
+[Life H 11 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: Sinew Sliver attacks, Muscle Sliver attacks, Predatory Sliver attacks, Gemhide Sliver attacks, Sidewinder Sliver attacks, Block Muscle Sliver with Satyr Wayfinder, Block Predatory Sliver with Town Greeter, Block Sidewinder Sliver with Satyr Wayfinder, // hero: Satyr Wayfinder to GY, Town Greeter to GY, Satyr Wayfinder to GY //
+m2: 
+et: 
+[Life H 3 / O 20]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Masked Vandal, Town Greeter, Malevolent Rumble, Wooded Ridgeline, Malevolent Rumble)
+m1: Forest, Circle of the Land Druid, Circle of the Land Druid mills 4: Holdout Settlement, Lotleth Giant, Scrapwork Mutt, Dread Return, flashback Gnaw to the Bone
+co: Mesmeric Fiend attacks
+m2: 
+et: 
+[Life H 33 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: Sinew Sliver attacks, Muscle Sliver attacks, Predatory Sliver attacks, Gemhide Sliver attacks, Sidewinder Sliver attacks
+m2: Sidewinder Sliver
+et: 
+[Life H 13 / O 19]
+--T6--
+uk: 
+dr: Mesmeric Fiend
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Forest, Scrapwork Mutt, Khalni Garden, Haunted Mire), Gnaw to the Bone, Scrapwork Mutt to exile
+co: 
+m2: 
+et: 
+[Life H 43 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: Virulent Sliver
+co: Sidewinder Sliver attacks, Sinew Sliver attacks, Muscle Sliver attacks, Predatory Sliver attacks, Gemhide Sliver attacks, Sidewinder Sliver attacks
+m2: 
+et: 
+[Life H 19 / O 19]
+--T7--
+uk: 
+dr: Generous Ent
+m1: Mesmeric Fiend, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Circle of the Land Druid, Generous Ent, Malevolent Rumble, Khalni Garden), Cycle Generous Ent, flashback Dread Return, Sac Circle of the Land Druid, Sac Scrapwork Mutt, Sac Mesmeric Fiend, Lotleth Giant returns to battlefield, Return Khalni Garden to hand, Lotleth Giant triggered, Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 19 / O 1]
+
+End: Hero concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Fang Dragon, 1x Death Spark, 4x Molten Gatekeeper, 3x Ancient Grudge, 1x Faerie Macabre, 2x Rotten Reunion, 1x Gnaw to the Bone. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

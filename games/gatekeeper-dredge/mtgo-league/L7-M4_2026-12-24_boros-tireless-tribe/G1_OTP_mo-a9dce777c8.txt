@@ -1,0 +1,60 @@
+G1 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, 2x Forest, Malevolent Rumble, 2x Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Escape Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement, Town Greeter, // opp: Escape Tunnel activated //, Town Greeter mills 4: Dread Return, Circle of the Land Druid, Malevolent Rumble, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Tireless Tribe, Mountain, Escape Tunnel to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Forest
+m1: Forest, Stinkweed Imp, Stinkweed Imp to GY, // opp: Lightning Bolt //
+co: 
+m2: 
+et: 
+[Life H -1 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Inside Out, discard Sandstorm Eidolon, Tireless Tribe activated, discard Mountain, Tireless Tribe activated, discard Twinned Vision, Tireless Tribe activated, discard Wind-Scarred Crag, Tireless Tribe activated, discard Loran's Escape, Tireless Tribe activated
+co: Tireless Tribe attacks
+m2: 
+et: 
+[Life H -1 / O 20]
+
+End: Hero concedes T3.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T2, Opp turn after T2, T3). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 1x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================

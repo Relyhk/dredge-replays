@@ -1,0 +1,116 @@
+G1 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 2
+Hand: Satyr Wayfinder, Forest, Wooded Ridgeline, 2x Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Circle of the Land Druid
+m1: Forest, Town Greeter, Town Greeter mills 4: Scrapwork Mutt, Generous Ent, Survivors' Encampment, Lotleth Giant, Town Greeter picks Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Augur of Bolas
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Town Greeter, Town Greeter mills 4: Holdout Settlement, Gnaw to the Bone, Satyr Wayfinder, Molten Gatekeeper, Town Greeter picks Holdout Settlement, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Stinkweed Imp
+m1: Stinkweed Imp, Survivors' Encampment, // opp: Cast Down //, // hero: Stinkweed Imp to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island, Faerie Seer
+co: Augur of Bolas attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T5--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Gnaw to the Bone, Khalni Garden, Forest, Scrapwork Mutt)
+m1: Circle of the Land Druid, Circle of the Land Druid mills 4: Molten Gatekeeper, Dread Return, Survivors' Encampment, Forest
+co: Town Greeter attacks, Town Greeter attacks
+m2: Satyr Wayfinder, Satyr Wayfinder reveals Lotleth Giant, Haunted Mire, Survivors' Encampment, Dread Return (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire, Haunted Mire, // opp: Brainstorm, Cycle Lórien Revealed //
+et: 
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: Faerie Seer attacks
+m2: 
+et: 
+[Life H 18 / O 18]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks, Satyr Wayfinder attacks, Circle of the Land Druid attacks, Town Greeter attacks, Block Town Greeter with Augur of Bolas, Town Greeter to GY
+m2: Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered] //, flashback Dread Return, Sac Circle of the Land Druid, Sac Town Greeter, Sac Satyr Wayfinder, // opp: Counterspell, [Dread Return countered] //, Return Khalni Garden to hand
+et: 
+[Life H 18 / O 11]
+--Opp--
+uk: 
+dr: Unknown
+m1: Island
+co: Faerie Seer attacks, Augur of Bolas attacks
+m2: Plunder the Trollshaws, // hero: Molten Gatekeeper to exile, Molten Gatekeeper to exile //
+et: 
+[Life H 16 / O 11]
+--T7--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Holdout Settlement, Molten Gatekeeper, Lotleth Giant, Forest)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), // opp: Plunder the Trollshaws //, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered, Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks
+m2: flashback Dread Return, Lotleth Giant returns to battlefield
+et: 
+[Life H 16 / O 5]
+
+End: Opp concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T5). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 1x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre
+==================
