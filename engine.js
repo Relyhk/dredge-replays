@@ -90,6 +90,7 @@
       .replace(/^(Cycle|discard|Sac) (.+?) to graveyard$/i, '$1 $2')
       .replace(/ picks (.+?) to hand$/i, ' picks $1')
       .replace(/ without paying its mana cost(?= with |$)/i, '')
+      .replace(/ choosing "[^"]*"/gi, '')  // modal choice text (Thraben Charm, Cast into the Fire ...)
       .replace(/\.\((.*)\)$/, ' ($1)');
   }
   // comma split that ignores commas inside () and []

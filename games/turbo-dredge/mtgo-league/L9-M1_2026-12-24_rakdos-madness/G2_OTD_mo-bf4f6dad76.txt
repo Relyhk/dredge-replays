@@ -1,0 +1,84 @@
+G2 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Generous Ent, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Drossforge Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Vault of Whispers, discard Faithless Looting, Grab the Prize
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T2--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Forest, Dread Return, Generous Ent, Masked Vandal)
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cast into the Fire choosing "Cast into the Fire deals 1 damage to each of up to 2 target creatures.", Vault of Whispers
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T3--
+uk: 
+dr: (unknown)
+m1: Cycle Generous Ent, Forest, Circle of the Land Druid, Plant to GY, Scrapwork Mutt to GY, Circle of the Land Druid mills 4: Town Greeter, Malevolent Rumble, Satyr Wayfinder, Masked Vandal
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Voldaren Epicure, Voldaren Epicure creates a Blood token, discard Sneaky Snacker, Blood activated, Drossforge Bridge
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--T4--
+uk: 
+dr: (unknown)
+m1: Town Greeter, Town Greeter mills 4: Stinkweed Imp, Survivors' Encampment, Gnaw to the Bone, Masked Vandal, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Circle of the Land Druid to GY, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Stinkweed Imp, Lotleth Giant, Circle of the Land Druid, Dread Return), flashback Dread Return, Lotleth Giant returns to battlefield, Return Holdout Settlement to hand, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 17 / O 7]
+--Opp--
+uk: 
+dr: Unknown
+m1: Faithless Looting, discard Alms of the Vein, discard Fiery Temper, Fiery Temper by paying {R} with Madness {R}, Alms of the Vein by paying {B} with Madness {B}
+co: 
+m2: 
+et: 
+[Life H 17 / O 7]
+
+End: Opp concedes T4.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T2, T3). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 3x Mesmeric Fiend, 2x Ancient Grudge, 4x Winding Way, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================
