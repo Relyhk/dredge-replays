@@ -4345,7 +4345,7 @@
    "code": "L10-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, T4). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter | Jeff (match): \"I really like repurposer/gatekeeper as a combo\"",
    "excluded": false,
-   "review": "Sweeper-proof Gatekeeper list, on the draw. Repurposer plus Gatekeeper did what you hoped. On turn 5 a recast Repurposer pinged twice (itself plus its Spawn). On turn 6 their Abjure countered the first Dread Return, but the Repurposers sacrificed to it left Spawns behind (more pings), so a second flashback on Giant still had its three bodies and won. Fiend spot: their turn 3 Counterspell on Gatekeeper and the Abjure were the cards to take."
+   "review": "Repurposer list, on the draw. Repurposer plus Gatekeeper did what you hoped. On turn 5 a recast Repurposer pinged twice (itself plus its Spawn). On turn 6 their Abjure countered the first Dread Return, but the Repurposers sacrificed to it left Spawns behind (more pings), so a second flashback on Giant still had its three bodies and won. Fiend spot: their turn 3 Counterspell on Gatekeeper and the Abjure were the cards to take."
   },
   {
    "id": "mo-01acfbc0ef",
@@ -4368,7 +4368,7 @@
    "code": "L10-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, Opp turn after T3, T8). Sideboard: 4x Gnaw to the Bone, 2x Lotleth Giant, 3x Faerie Macabre, 1x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 2x Dread Return. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown) | Jeff ",
    "excluded": false,
-   "review": "Sweeper-proof list, on the draw, from a mulligan to 5. Murmuring Mystic (their turn 4) won this: every spell made a 1/1 flying Bird, and the Birds blocked Giant and took you from 16 to 5. Dread Return on Giant on turn 7 (sacrificing Repurposer, which left a Spawn) took them from 23 to 7, but Cryogen Relic stunned Giant and Campfire gained life. Board: Hunters, Repurposer, Vandals and Grudge in; all Gnaws, 2 Giants and 2 Dread Returns out, and Fang Dragon stayed in the sideboard. Questions: Forktail Sweep kills every Bird, so would Fang Dragon have earned a slot here? And would one Gnaw have helped, per your keep-one rule for grindy matchups? Fiend spot: a turn 3 Fiend takes Mystic before it lands."
+   "review": "Repurposer list, on the draw, from a mulligan to 5. Murmuring Mystic (their turn 4) won this: every spell made a 1/1 flying Bird, and the Birds blocked Giant and took you from 16 to 5. Dread Return on Giant on turn 7 (sacrificing Repurposer, which left a Spawn) took them from 23 to 7, but Cryogen Relic stunned Giant and Campfire gained life. Board: Hunters, Repurposer, Vandals and Grudge in; all Gnaws, 2 Giants and 2 Dread Returns out, and Fang Dragon stayed in the sideboard. Questions: Forktail Sweep kills every Bird, so would Fang Dragon have earned a slot here? And would one Gnaw have helped, per your keep-one rule for grindy matchups? Fiend spot: a turn 3 Fiend takes Mystic before it lands."
   },
   {
    "id": "mo-fbf593898f",
@@ -4391,7 +4391,7 @@
    "code": "L10-M1",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Gnaw to the Bone, 3x Faerie Macabre, 2x Ancient Grudge, 4x Malevolent Rumble, 2x Avenging Hunter | Jeff (match): \"I really like repurposer/gatekeeper as a combo\"",
    "excluded": false,
-   "review": "Sweeper-proof list, on the play, from a mulligan to 6. Abjure countered the hard-cast Gatekeeper and Dispatch exiled Repurposer, but the double Gatekeeper unearth on turn 6 (pinging off each other and Mutt) plus Dread Return on Ent took them to 11, and the turn 7 attacks took them to 3. They answered Mutt with Abjure and exiled Ent and Mutt with Dispatch, but the Greeter attack and an Imp got there, and they conceded at 2. Good, patient play through three Relic activations. Fiend spot: their turn 5 Abjure on Gatekeeper."
+   "review": "Repurposer list, on the play, from a mulligan to 6. Abjure countered the hard-cast Gatekeeper and Dispatch exiled Repurposer, but the double Gatekeeper unearth on turn 6 (pinging off each other and Mutt) plus Dread Return on Ent took them to 11, and the turn 7 attacks took them to 3. They answered Mutt with Abjure and exiled Ent and Mutt with Dispatch, but the Greeter attack and an Imp got there, and they conceded at 2. Good, patient play through three Relic activations. Fiend spot: their turn 5 Abjure on Gatekeeper."
   },
   {
    "id": "mo-8392b76fbe",
