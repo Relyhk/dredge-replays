@@ -1,0 +1,90 @@
+G5 | vs [12.7%] Mono Red Madness | 2026-12-25 | OTP | L
+--0--
+Mull?: 1
+Hand: Wooded Ridgeline, Lotleth Giant, Stinkweed Imp, Generous Ent, Winding Way, Molten Gatekeeper, Gnaw to the Bone
+--Opp--
+O.Mull?: 1
+O.Hand: Guttersnipe, 2x Mountain, Lava Dart, Faithless Looting, Fiery Temper, Grab the Prize
+SEED_H: Forest|Scrapwork Mutt|Lotleth Giant|Lotleth Giant|Malevolent Rumble|Molten Gatekeeper|Eldrazi Repurposer|Stinkweed Imp|Holdout Settlement|Winding Way|Khalni Garden|Town Greeter|Forest|Winding Way|Forest|Town Greeter|Dread Return|Satyr Wayfinder|Survivors' Encampment|Khalni Garden|Lotleth Giant|Generous Ent|Scrapwork Mutt|Survivors' Encampment|Khalni Garden|Holdout Settlement|Molten Gatekeeper|Satyr Wayfinder|Survivors' Encampment|Gnaw to the Bone|Scrapwork Mutt|Stinkweed Imp|Malevolent Rumble|Holdout Settlement|Malevolent Rumble|Satyr Wayfinder|Town Greeter|Forest|Eldrazi Repurposer|Molten Gatekeeper|Stinkweed Imp|Dread Return|Scrapwork Mutt|Khalni Garden|Generous Ent|Dread Return|Satyr Wayfinder|Generous Ent|Town Greeter|Dread Return|Malevolent Rumble|Forest|Haunted Mire
+SEED_O: Sneaky Snacker|Sneaky Snacker|Mountain|Lightning Bolt|Fireblast|Lightning Bolt|Faithless Looting|Voldaren Epicure|Mountain|Faithless Looting|Lightning Bolt|Melded Moxite|Grab the Prize|Sneaky Snacker|Highway Robbery|Mountain|Sneaky Snacker|Highway Robbery|Voldaren Epicure|Guttersnipe|Lava Dart|Mountain|Mountain|Mountain|Highway Robbery|Mountain|Mountain|Voldaren Epicure|Fireblast|Mountain|Mountain|Mountain|Guttersnipe|Melded Moxite|Mountain|Guttersnipe|Fiery Temper|Fireblast|Lightning Bolt|Grab the Prize|Mountain|Mountain|Lava Dart|Highway Robbery|Voldaren Epicure|Mountain|Grab the Prize|Fiery Temper|Mountain|Mountain|Fiery Temper|Lava Dart|Fireblast
+--T1--
+uk: 
+dr: 
+m1: Wooded Ridgeline [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Sneaky Snacker
+m1: Mountain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Forest, Winding Way // Winding Way resolves // Winding Way (land): reveals 4: Scrapwork Mutt, Lotleth Giant, Lotleth Giant, Malevolent Rumble → hand: (none), GY: Scrapwork Mutt, Lotleth Giant, Lotleth Giant, Malevolent Rumble
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Sneaky Snacker
+m1: Mountain, Faithless Looting // Faithless Looting resolves // Opp draws 2 (Mountain, Lightning Bolt), discard Sneaky Snacker, discard Sneaky Snacker
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Molten Gatekeeper
+m1: Cycle Generous Ent, search, Forest to hand, shuffle library, Forest, Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Khalni Garden, Forest, Survivors' Encampment, Lotleth Giant)
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: 
+et: // opp: Lava Dart @ Hero // Lava Dart @ Hero resolves (HL-1) // Unearth exile — Scrapwork Mutt resolves // Scrapwork Mutt exiled (unearth end step)
+[Life H 19 / O 18]
+--Opp--
+uk: 
+dr: Fireblast
+m1: Mountain, Grab the Prize (discarded Fiery Temper), Fiery Temper (Madness) @ Hero // Fiery Temper (Madness) @ Hero resolves (HL-3) // Grab the Prize (discarded Fiery Temper) resolves // Opp draws 2 (Lightning Bolt, Faithless Looting) (HL-2) // Sneaky Snacker returns resolves // Sneaky Snacker returns resolves
+co: 
+m2: 
+et: 
+[Life H 14 / O 18]
+--T4--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement, Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 8 life (4 creatures in GY)
+co: 
+m2: 
+et: 
+[Life H 22 / O 18]
+--Opp--
+uk: 
+dr: Voldaren Epicure
+m1: 
+co: Sneaky Snacker, Sneaky Snacker attack, Combat damage: 4 to Hero (Sneaky Snacker, Sneaky Snacker)
+m2: Guttersnipe
+et: 
+[Life H 18 / O 18]
+--T5--
+uk: 
+dr: Dread Return, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 8 life (4 creatures in GY)
+m1: 
+co: 
+m2: 
+et: 
+[Life H 26 / O 18]
+--Opp--
+uk: 
+dr: Mountain
+m1: Mountain, Lightning Bolt @ Hero, Lightning Bolt @ Hero // Guttersnipe deals 2 damage resolves (HL-2) // Lightning Bolt @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves (HL-2) // Lightning Bolt @ Hero resolves (HL-3), Faithless Looting // Guttersnipe deals 2 damage resolves (HL-2) // Faithless Looting resolves // Opp draws 2 (Faithless Looting, Lightning Bolt), discard Faithless Looting, discard Voldaren Epicure
+co: Sneaky Snacker, Sneaky Snacker, Guttersnipe attack, Combat damage: 6 to Hero (Sneaky Snacker, Sneaky Snacker, Guttersnipe)
+m2: Lightning Bolt @ Hero
+
+End: Hero concedes T6.
+==================
