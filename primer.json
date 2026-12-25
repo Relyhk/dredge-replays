@@ -1,8 +1,25 @@
 {
  "title": "Matchup Primer",
  "updated": "2026-12-24",
+ "builds": [
+  {
+   "id": "gatekeeper-dredge",
+   "name": "Gatekeeper",
+   "list": "Dredge_v1_sb3_2026-12-23"
+  },
+  {
+   "id": "turbo-dredge",
+   "name": "Turbo",
+   "list": "TurboDredge_v3_2026-12-24"
+  },
+  {
+   "id": "repurposer-dredge",
+   "name": "Repurposer",
+   "list": "RepurposerDredge_v1_2026-12-24"
+  }
+ ],
  "basics": [
-  "Every turn, count Giant damage: creature cards in our yard, plus Gatekeeper pings, plus unblocked attackers.",
+  "Every turn, count Giant damage: creature cards in our yard, plus Gatekeeper pings if you run it, plus unblocked attackers.",
   "Flashback needs three bodies. Holdout Settlement and Survivors' Encampment need one untapped creature for color.",
   "An Imp in hand does nothing. Discard it to Mutt early, or cast it when you need a blocker.",
   "Know how many cards are left in the library before you dredge or draw."
@@ -15,8 +32,7 @@
  },
  "sideboard": {
   "published": false,
-  "note": "Sideboard plans go here once the 15 are settled.",
-  "plans": {}
+  "note": "Sideboard plans for each version are being written and will show up in each matchup."
  },
  "matchups": [
   {
@@ -40,7 +56,12 @@
    ],
    "strong": [
     "Giant's damage. It happens on entering, so removal is too late, and Snuff Out can't target Giant or Imp because they're black.",
-    "Molten Gatekeeper. It soaks up Cast Down and Snuff Out, then comes back with unearth.",
+    {
+     "text": "Molten Gatekeeper. It soaks up Cast Down and Snuff Out, then comes back with unearth.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Plain creature beats. We won through two Bogs with no Giant {pt-06bb83b3f8}. An untapped Stinkweed Imp also stops their attacks."
    ],
    "beware": [
@@ -122,7 +143,12 @@
    "speed": [
     "Don't spend three creatures on an early Dread Return. They go wide and we need the blockers {pt-c08d23f0a7}.",
     "When their power on board is at or above our life, Gnaw comes before anything else {pt-e35197b146}.",
-    "Kill all at once: unearths and Khalni Garden for Gatekeeper pings, then Giant {pt-413ce18d83}."
+    {
+     "text": "Kill all at once: unearths and Khalni Garden for Gatekeeper pings, then Giant {pt-413ce18d83}.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    }
    ],
    "stop": [
     "The kicked Goblin Bushwhacker turn. Count its damage every turn from their turn 3.",
@@ -131,7 +157,12 @@
    ],
    "strong": [
     "Gnaw to the Bone. It has gained 22 to 38 from under 8 life and won the race {pt-0a8e08caa4} {pt-172c0b5d69}.",
-    "Molten Gatekeeper as a 2/3 blocker on turn 3.",
+    {
+     "text": "Molten Gatekeeper as a 2/3 blocker on turn 3.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Generous Ent on the ground. The one early Dread Return that worked was on Ent {pt-929a923186}."
    ],
    "beware": [
@@ -161,7 +192,12 @@
    ],
    "strong": [
     "Instant-speed graveyard removal. Holding it for their combo turn won four games after sideboarding.",
-    "Mesmeric Fiend effects that take Spy or Dread Return. They still topdeck sometimes, so pair Fiend with Reunion or Macabre when we can {mo-ebce251ab4}.",
+    {
+     "text": "Mesmeric Fiend effects that take Spy or Dread Return. They still topdeck sometimes, so pair Fiend with Reunion or Macabre when we can {mo-ebce251ab4}.",
+     "needs": [
+      "Mesmeric Fiend"
+     ]
+    },
     "A big Gnaw. One Giant trigger deals about 41 at most, so 42 life survives one."
    ],
    "beware": [
@@ -256,7 +292,12 @@
    "strong": [
     "Small sweeps such as Fang Dragon's Forktail Sweep. They deploy several 1-2 toughness threats a turn, so one-for-one removal like Death Spark is too slow; dig for Gnaw and combo instead.",
     "Generous Ent on the ground, backed by Imp {mo-3dbf933011}.",
-    "Gatekeeper pings while the ground is clogged {mo-e30ffe9667}."
+    {
+     "text": "Gatekeeper pings while the ground is clogged {mo-e30ffe9667}.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    }
    ],
    "beware": [
     "Dispatch exiles a key blocker, and their artifacts make that easy.",
@@ -567,7 +608,12 @@
    "strong": [
     "Giant's damage. Negate can stop Dread Return, but nothing stops the trigger.",
     "Two Dread Returns in one turn. They have 3 Negate and no Counterspell.",
-    "Gatekeeper pings around their walls."
+    {
+     "text": "Gatekeeper pings around their walls.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    }
    ],
    "beware": [
     "God-Pharaoh's Faithful gains life with each blue spell. Leave margin on the kill.",
@@ -586,7 +632,12 @@
     "Golgari Gardens"
    ],
    "speed": [
-    "Put Gatekeeper down first so every creature pings, then attack, then Dread Return {mo-b0d0224f4a}.",
+    {
+     "text": "Put Gatekeeper down first so every creature pings, then attack, then Dread Return {mo-b0d0224f4a}.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Finish early. The wins came on turns 6, 6 and 11, and the 18-turn game was a loss {mo-d94e8d0d3e}.",
     "Keep one threat in hand once they have Crypt Rats mana {mo-7923904fd2}."
    ],
@@ -596,7 +647,12 @@
     "Campfire. It gains life every turn and shuffles their graveyard back."
    ],
    "strong": [
-    "Going wide with Gatekeeper out. It beat the Pestilence build.",
+    {
+     "text": "Going wide with Gatekeeper out. It beat the Pestilence build.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Several cheap bodies. Their removal is mostly one-for-one.",
     "Giant as reach after they've gained life. Don't cast it into an empty yard."
    ],
@@ -781,7 +837,12 @@
    ],
    "strong": [
     "Fast Giants before Strands is ready.",
-    "Gatekeeper pings are red, so one Strands can't stop both Giant and Gatekeeper.",
+    {
+     "text": "Gatekeeper pings are red, so one Strands can't stop both Giant and Gatekeeper.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Imp blocks the pumped creature and kills it."
    ],
    "beware": [
@@ -897,7 +958,12 @@
     "Goblin Tomb Raider with an artifact."
    ],
    "strong": [
-    "Molten Gatekeeper as a 2/3 blocker, especially on the draw.",
+    {
+     "text": "Molten Gatekeeper as a 2/3 blocker, especially on the draw.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    },
     "Gnaw to the Bone and Generous Ent."
    ],
    "beware": [
@@ -1114,7 +1180,12 @@
     "Mortician Beetle and Sadistic Glee grow with every sacrifice or death. Kill them early with Spark."
    ],
    "strong": [
-    "Death Spark: their creatures are mostly X/1. Kill the target in response to Supernatural Stamina so they lose the double sacrifice.",
+    {
+     "text": "Death Spark: their creatures are mostly X/1. Kill the target in response to Supernatural Stamina so they lose the double sacrifice.",
+     "needs": [
+      "Death Spark"
+     ]
+    },
     "Forktail Sweep clears their 1-toughness tokens {mo-749be1abac}.",
     "Generous Ent as a 5/7 wall plus Gnaw outlasts their chip damage."
    ],
@@ -1222,8 +1293,19 @@
     "Counterspell and Abjure on Gatekeeper and Dread Return; Dispatch exiles our best body."
    ],
    "strong": [
-    "Eldrazi Repurposer with Molten Gatekeeper: Repurposer and its Spawns each ping, and when Repurposer is sacrificed it leaves a Spawn for the next flashback {mo-f795ead408}.",
-    "Avenging Hunter (5/4 trample, takes the initiative) is very strong against creature-light control, worth a slot over a couple of Fang Dragons.",
+    {
+     "text": "Eldrazi Repurposer with Molten Gatekeeper: Repurposer and its Spawns each ping, and when Repurposer is sacrificed it leaves a Spawn for the next flashback {mo-f795ead408}.",
+     "needs": [
+      "Eldrazi Repurposer",
+      "Molten Gatekeeper"
+     ]
+    },
+    {
+     "text": "Avenging Hunter (5/4 trample, takes the initiative) is very strong against creature-light control, worth a slot over a couple of Fang Dragons.",
+     "needs": [
+      "Avenging Hunter"
+     ]
+    },
     "Fang Dragon as an extra big threat, and its Forktail Sweep kills every Bird token."
    ],
    "beware": [
