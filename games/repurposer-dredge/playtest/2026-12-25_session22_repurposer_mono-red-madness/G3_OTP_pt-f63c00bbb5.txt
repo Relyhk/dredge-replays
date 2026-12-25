@@ -1,0 +1,99 @@
+G3 | vs [12.7%] Mono Red Madness | 2026-12-25 | OTP | W
+--0--
+Mull?: 1
+Hand: 2x Generous Ent, Forest, Khalni Garden, Lotleth Giant, Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: Lightning Bolt, Guttersnipe, 3x Mountain, Fireblast, Grab the Prize
+SEED_H: Scrapwork Mutt|Dread Return|Haunted Mire|Holdout Settlement|Scrapwork Mutt|Eldrazi Repurposer|Malevolent Rumble|Winding Way|Molten Gatekeeper|Malevolent Rumble|Dread Return|Survivors' Encampment|Generous Ent|Holdout Settlement|Molten Gatekeeper|Satyr Wayfinder|Scrapwork Mutt|Town Greeter|Khalni Garden|Lotleth Giant|Stinkweed Imp|Dread Return|Stinkweed Imp|Stinkweed Imp|Winding Way|Town Greeter|Lotleth Giant|Gnaw to the Bone|Lotleth Giant|Survivors' Encampment|Survivors' Encampment|Malevolent Rumble|Forest|Khalni Garden|Holdout Settlement|Molten Gatekeeper|Generous Ent|Forest|Molten Gatekeeper|Eldrazi Repurposer|Stinkweed Imp|Winding Way|Khalni Garden|Town Greeter|Malevolent Rumble|Satyr Wayfinder|Satyr Wayfinder|Satyr Wayfinder|Gnaw to the Bone|Dread Return|Forest|Wooded Ridgeline|Forest
+SEED_O: Fiery Temper|Mountain|Fiery Temper|Highway Robbery|Guttersnipe|Mountain|Mountain|Mountain|Voldaren Epicure|Voldaren Epicure|Faithless Looting|Guttersnipe|Mountain|Sneaky Snacker|Voldaren Epicure|Guttersnipe|Melded Moxite|Highway Robbery|Mountain|Fiery Temper|Fiery Temper|Mountain|Lightning Bolt|Mountain|Lightning Bolt|Mountain|Grab the Prize|Mountain|Mountain|Grab the Prize|Faithless Looting|Highway Robbery|Mountain|Lava Dart|Sneaky Snacker|Fireblast|Lava Dart|Lava Dart|Highway Robbery|Sneaky Snacker|Fireblast|Mountain|Sneaky Snacker|Grab the Prize|Lava Dart|Faithless Looting|Fireblast|Lightning Bolt|Mountain|Mountain|Mountain|Melded Moxite|Voldaren Epicure
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Fiery Temper
+m1: 
+co: 
+m2: Mountain
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Haunted Mire, Holdout Settlement, Scrapwork Mutt ★, Town Greeter picks Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Mountain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Eldrazi Repurposer
+m1: Holdout Settlement, Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2: 
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Fiery Temper
+m1: Mountain, Guttersnipe
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Winding Way, Molten Gatekeeper ★, Malevolent Rumble, Dread Return ★, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Sac Eldrazi Spawn, Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Wooded Ridgeline [tapped]
+co: Molten Gatekeeper attacks, Eldrazi Repurposer attacks, Combat damage: 5 to Opp (Molten Gatekeeper, Eldrazi Repurposer)
+m2: Sac Plant, Sac Eldrazi Repurposer, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant, Eldrazi Repurposer, Molten Gatekeeper) @ Generous Ent // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Plant, Eldrazi Repurposer, Molten Gatekeeper) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+et: 
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: Highway Robbery
+m1: Mountain, Grab the Prize (discarded Fiery Temper), Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves (HL-2) // Fiery Temper (Madness) @ Hero resolves (HL-3) // Guttersnipe deals 2 damage resolves (HL-2) // Grab the Prize (discarded Fiery Temper) resolves // Opp draws 2 (Guttersnipe, Mountain) (HL-2), Lightning Bolt @ Hero // hero: Sac Eldrazi Spawn, Sac Eldrazi Spawn, Sac Food (HL+3) // Guttersnipe deals 2 damage resolves (HL-2) // Lightning Bolt @ Hero resolves (HL-3)
+co: 
+m2: 
+et: 
+[Life H 9 / O 14]
+--T5--
+uk: 
+dr: Gnaw to the Bone, Cycle Generous Ent, search, Forest to hand, shuffle library
+m1: Forest
+co: Generous Ent attacks, Combat damage: 5 to Opp (Generous Ent)
+m2: 
+et: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 6 life (3 creatures in GY)
+[Life H 15 / O 9]
+--Opp--
+uk: 
+dr: Mountain
+m1: Guttersnipe, Mountain, Highway Robbery, discard Mountain // Guttersnipe deals 2 damage resolves (HL-2) // Guttersnipe deals 2 damage resolves (HL-2) // Highway Robbery resolves, draw Mountain, draw Voldaren Epicure
+co: 
+m2: 
+et: 
+[Life H 11 / O 9]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Satyr Wayfinder, Khalni Garden, Town Greeter, Holdout Settlement), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Town Greeter), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Stinkweed Imp)
+co: Generous Ent attacks, Molten Gatekeeper attacks, Scrapwork Mutt attacks // opp: Sac Mountain, Sac Mountain, Fireblast @ Molten Gatekeeper // Guttersnipe deals 2 damage resolves (HL-2) // Guttersnipe deals 2 damage resolves (HL-2) // Fireblast @ Molten Gatekeeper resolves // Fireblast deals 4 damage to Molten Gatekeeper, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield), Combat damage: 7 to Opp (Generous Ent, Molten Gatekeeper, Scrapwork Mutt)
+m2: Sac Town Greeter, Sac Scrapwork Mutt, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Town Greeter, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant
+
+End: Opp concedes T6.
+==================
+

@@ -1,0 +1,113 @@
+G1 | vs [12.7%] Mono Red Madness | 2026-12-25 | OTP | W
+--0--
+Mull?: 0
+Hand: Generous Ent, Malevolent Rumble, Survivors' Encampment, Molten Gatekeeper, 2x Scrapwork Mutt, Stinkweed Imp
+--Opp--
+O.Mull?: 0
+O.Hand: Lightning Bolt, Voldaren Epicure, Faithless Looting, 3x Mountain, Guttersnipe
+SEED_H: Khalni Garden|Stinkweed Imp|Dread Return|Satyr Wayfinder|Khalni Garden|Gnaw to the Bone|Lotleth Giant|Forest|Satyr Wayfinder|Survivors' Encampment|Winding Way|Town Greeter|Dread Return|Forest|Dread Return|Town Greeter|Wooded Ridgeline|Satyr Wayfinder|Molten Gatekeeper|Molten Gatekeeper|Winding Way|Khalni Garden|Gnaw to the Bone|Holdout Settlement|Winding Way|Stinkweed Imp|Dread Return|Malevolent Rumble|Scrapwork Mutt|Satyr Wayfinder|Lotleth Giant|Malevolent Rumble|Lotleth Giant|Khalni Garden|Generous Ent|Town Greeter|Forest|Holdout Settlement|Survivors' Encampment|Molten Gatekeeper|Eldrazi Repurposer|Eldrazi Repurposer|Generous Ent|Holdout Settlement|Stinkweed Imp|Generous Ent|Scrapwork Mutt|Lotleth Giant|Forest|Town Greeter|Malevolent Rumble|Haunted Mire|Forest
+SEED_O: Voldaren Epicure|Mountain|Lava Dart|Lava Dart|Melded Moxite|Grab the Prize|Mountain|Mountain|Mountain|Faithless Looting|Fireblast|Mountain|Highway Robbery|Lightning Bolt|Mountain|Guttersnipe|Mountain|Highway Robbery|Lightning Bolt|Melded Moxite|Sneaky Snacker|Grab the Prize|Fiery Temper|Guttersnipe|Mountain|Faithless Looting|Lava Dart|Mountain|Lava Dart|Sneaky Snacker|Sneaky Snacker|Guttersnipe|Grab the Prize|Fireblast|Mountain|Mountain|Mountain|Mountain|Highway Robbery|Sneaky Snacker|Lightning Bolt|Voldaren Epicure|Fiery Temper|Highway Robbery|Mountain|Voldaren Epicure|Grab the Prize|Fiery Temper|Fiery Temper|Fireblast|Mountain|Fireblast|Mountain
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Voldaren Epicure
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2--
+uk: Cycle Generous Ent, search, Forest to hand, shuffle library
+dr: Forest
+m1: Forest, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Winding Way, Gnaw to the Bone ★, Stinkweed Imp, Forest)
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Mountain
+m1: Mountain
+co: Voldaren Epicure attacks, Combat damage: 1 to Hero (Voldaren Epicure)
+m2: Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+et: 
+[Life H 17 / O 20]
+--T3--
+uk: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Lotleth Giant, Holdout Settlement, Holdout Settlement, Khalni Garden)
+dr: (dredge)
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Wooded Ridgeline, Survivors' Encampment, Lotleth Giant, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Sac Eldrazi Spawn, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Dread Return ★, Eldrazi Repurposer, Winding Way, Winding Way)
+co: 
+m2: 
+et: 
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: Lava Dart
+m1: Mountain
+co: Voldaren Epicure attacks, Voldaren Epicure attacks, Combat damage: 2 to Hero (Voldaren Epicure, Voldaren Epicure)
+m2: Guttersnipe
+et: 
+[Life H 15 / O 20]
+--T4--
+uk: 
+dr: Forest, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 16 life (8 creatures in GY)
+m1: Survivors' Encampment
+co: Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Molten Gatekeeper attacks, Combat damage: 2 to Opp (Molten Gatekeeper)
+m2: Sac Scrapwork Mutt, Sac Scrapwork Mutt, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Molten Gatekeeper) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Molten Gatekeeper) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY)
+et: 
+[Life H 31 / O 10]
+--Opp--
+uk: 
+dr: Lava Dart
+m1: Faithless Looting // Guttersnipe deals 2 damage resolves (HL-2) // Faithless Looting resolves // Opp draws 2 (Melded Moxite, Grab the Prize), discard Mountain, discard Melded Moxite, discard Lava Dart, Grab the Prize (discarded Lava Dart) // Guttersnipe deals 2 damage resolves (HL-2) // Grab the Prize (discarded Lava Dart) resolves // Opp draws 2 (Mountain, Mountain) (HL-2), Mountain
+co: 
+m2: 
+et: 
+[Life H 25 / O 10]
+--T5--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment mana ability (colored, tapped Lotleth Giant), Stinkweed Imp, Forest, Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // opp: Lava Dart @ Scrapwork Mutt // Guttersnipe deals 2 damage resolves (HL-2) // Lava Dart @ Scrapwork Mutt resolves // Lava Dart deals 1 damage to Scrapwork Mutt, Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Generous Ent, Satyr Wayfinder, Satyr Wayfinder, Dread Return ★)
+co: 
+m2: 
+et: 
+[Life H 23 / O 10]
+--Opp--
+uk: 
+dr: Mountain
+m1: flashback Faithless Looting // Guttersnipe deals 2 damage resolves (HL-2) // flashback Faithless Looting resolves // Opp draws 2 (Faithless Looting, Fireblast), discard Mountain, discard Faithless Looting, Mountain
+co: Guttersnipe attacks, Voldaren Epicure attacks, Combat damage: 3 to Hero (Guttersnipe, Voldaren Epicure)
+m2: 
+et: 
+[Life H 18 / O 10]
+--T6--
+uk: 
+dr: Stinkweed Imp
+m1: Survivors' Encampment mana ability (colored, tapped Lotleth Giant), Molten Gatekeeper // opp: Sac Mountain, Sac Mountain, Fireblast @ Lotleth Giant, Sac Mountain, flashback Lava Dart @ Lotleth Giant // Guttersnipe deals 2 damage resolves (HL-2) // flashback Lava Dart @ Lotleth Giant resolves // Lava Dart deals 1 damage to Lotleth Giant // Guttersnipe deals 2 damage resolves (HL-2) // Fireblast @ Lotleth Giant resolves // Fireblast deals 4 damage to Lotleth Giant, Lotleth Giant dies // Molten Gatekeeper resolves, Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Unearth Molten Gatekeeper (haste, exile at EOT) // opp: Lightning Bolt @ Molten Gatekeeper // Guttersnipe deals 2 damage resolves (HL-2) // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper, Molten Gatekeeper dies // Unearth Molten Gatekeeper (haste, exile at EOT) resolves
+co: Molten Gatekeeper attacks, Combat damage: 2 to Opp (Molten Gatekeeper)
+m2: 
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 12 / O 8]
+--Opp--
+uk: 
+dr: Mountain
+m1: Sac Blood, discard Mountain, draw Highway Robbery, Sac Blood, discard Highway Robbery, draw Lightning Bolt
+co: Voldaren Epicure attacks, Guttersnipe attacks, Combat damage: 3 to Hero (Voldaren Epicure, Guttersnipe)
+m2: 
+et: 
+[Life H 9 / O 8]
+--T7--
+uk: 
+dr: Town Greeter
+m1: Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Town Greeter // opp: Sac Mountain, flashback Lava Dart @ Town Greeter // Guttersnipe deals 2 damage resolves (HL-2) // flashback Lava Dart @ Town Greeter resolves // Lava Dart deals 1 damage to Town Greeter, Town Greeter dies // Molten Gatekeeper deals 1 damage resolves (OL-1) // Town Greeter ETB resolves // Town Greeter mills 4: Khalni Garden, Stinkweed Imp, Gnaw to the Bone ★, Forest, Town Greeter picks Khalni Garden, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Survivors' Encampment mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Satyr Wayfinder, Molten Gatekeeper ★, Eldrazi Repurposer, Malevolent Rumble) // Molten Gatekeeper deals 1 damage resolves (OL-1) [Lesson learned here - we can actually dread return repurposser to get two more pings and then sac for giant (if we were short).  There's also an edge case somewhere where we can dread return a repurposer to get an extra mana to cast something out of hand.], Sac Stinkweed Imp, Sac Plant, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Stinkweed Imp, Plant, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Stinkweed Imp, Plant, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 15 damage (15 creatures in GY)
+
+End: Opp concedes T7.
+==================
+
