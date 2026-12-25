@@ -1,0 +1,172 @@
+G3 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Forest, Generous Ent, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Cliffgate, Cliffgate chooses black
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Stinkweed Imp
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Candy Trail, Black Dragon Gate, Black Dragon Gate chooses white
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Avenging Hunter
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Masked Vandal, Khalni Garden, Holdout Settlement, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cliffgate, Cliffgate chooses black
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Winding Way
+m1: 
+co: Satyr Wayfinder attacks
+m2: Holdout Settlement, Stinkweed Imp, // opp: Candy Trail to GY, Candy Trail activated //
+et: 
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: Unknown
+m1: Basilisk Gate, Lembas, Nihil Spellbomb, Blood Fountain, Blood Fountain creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T4--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Molten Gatekeeper, Scrapwork Mutt, Malevolent Rumble, Wooded Ridgeline, Town Greeter picks Wooded Ridgeline, Unearth Molten Gatekeeper (haste, exile at EOT), Wooded Ridgeline
+co: Molten Gatekeeper attacks, Stinkweed Imp attacks, Satyr Wayfinder attacks, Molten Gatekeeper to exile
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Crypt Rats
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T5--
+uk: 
+dr: Generous Ent
+m1: 
+co: Town Greeter attacks, Satyr Wayfinder attacks
+m2: Forest, Avenging Hunter
+et: 
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, // hero: Plant to GY, Stinkweed Imp to GY, Satyr Wayfinder to GY, Town Greeter to GY //, Basilisk Gate (Target creature gets +X/+X until end of turn, where X is the number of Gates you control.) targeting Crypt Rats activated, Crypt Rats activated
+co: Crypt Rats attacks, Block Crypt Rats with Avenging Hunter, // hero: Avenging Hunter to GY //, Crypt Rats to GY
+m2: 
+et: 
+[Life H 18 / O 14]
+--T6--
+uk: 
+dr: Generous Ent
+m1: Forest, Generous Ent, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 18 / O 14]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cast Down, // hero: Generous Ent to GY //, Bojuka Bog
+co: 
+m2: 
+et: 
+[Life H 18 / O 14]
+--T7--
+uk: Undercity creates a Treasure token
+dr: Scrapwork Mutt
+m1: Generous Ent, // opp: Lembas to GY, Lembas activated //, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 18 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Experimental Synthesizer, Crypt Rats with Experimental Synthesizer, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 18 / O 17]
+--T8--
+uk: Undercity creates a Skeleton token
+dr: Forest
+m1: Winding Way, Winding Way (creature): reveals 4: Scrapwork Mutt | Holdout Settlement | Molten Gatekeeper | Winding Way → hand: Scrapwork Mutt | Molten Gatekeeper; GY: Holdout Settlement | Winding Way, Forest
+co: Generous Ent attacks
+m2: Generous Ent, Treasure to GY, Generous Ent creates a Food token
+et: 
+[Life H 18 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Toxin Analysis, // hero: Skeleton to GY, Generous Ent to GY, Generous Ent to GY //, Crypt Rats to GY, Toxin Analysis creates a Clue token, Crypt Rats activated
+co: 
+m2: 
+et: 
+[Life H 17 / O 17]
+--T9--
+uk: Undercity reveals Winding Way, Avenging Hunter, Satyr Wayfinder, Eldrazi Repurposer, Lotleth Giant, Dread Return, Masked Vandal, Khalni Garden, Ancient Grudge, Eldrazi Repurposer
+dr: (unknown)
+m1: Forest, Molten Gatekeeper, Dread Return, Generous Ent returns to battlefield, // opp: Cast Down //, // hero: Molten Gatekeeper to GY //, // opp: Nihil Spellbomb to GY, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated //
+co: 
+m2: 
+et: 
+[Life H 17 / O 17]
+--Opp--
+uk: 
+dr: Unknown
+m1: Trusty Packbeast, Return Candy Trail to hand, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 17 / O 17]
+--T10--
+uk: 
+dr: Satyr Wayfinder
+m1: 
+co: Avenging Hunter attacks
+m2: Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Generous Ent, Dread Return, Stinkweed Imp (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment, Scrapwork Mutt, discard Survivors' Encampment, Dredge Stinkweed Imp (mill 5: Eldrazi Repurposer, Haunted Mire, Survivors' Encampment, Lotleth Giant, Lotleth Giant), Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Eldrazi Repurposer, Masked Vandal, Ancient Grudge, Molten Gatekeeper), flashback Dread Return, Sac Scrapwork Mutt, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield
+et: 
+[Life H 17 / O 7]
+
+End: Opp concedes T10.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Gnaw to the Bone, 2x Lotleth Giant, 3x Faerie Macabre, 1x Malevolent Rumble, 3x Fang Dragon, 2x Dread Return. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

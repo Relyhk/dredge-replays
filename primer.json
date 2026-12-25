@@ -1316,6 +1316,46 @@
    ],
    "updated": "2026-12-25",
    "note": "One live match so far (2-1, Repurposer list)."
+  },
+  {
+   "id": "mardu-gates",
+   "name": "Mardu Gates",
+   "share": null,
+   "pace": "beatdown",
+   "headline": "A removal-and-hate pile with life gain. Threats that don't need the graveyard win it.",
+   "archetypes": [
+    "Mardu Gates"
+   ],
+   "speed": [
+    "No rush: they have no fast clock. The game 1 loss went to turn 18 {mo-424e368047}.",
+    "After sideboarding, attack with fair threats and let them run out of answers {mo-fffb0e9bf1}."
+   ],
+   "stop": [
+    "Crypt Rats (Basilisk Gate pumps it), which clears small creatures.",
+    "Nihil Spellbomb, Bojuka Bog and Blood Fountain recursion of their creatures.",
+    "Candy Trail, Lembas and Tithing Blade life gain, which undoes a big Dread Return turn."
+   ],
+   "strong": [
+    {
+     "text": "Avenging Hunter: initiative plus a 5/4 they must answer {mo-fffb0e9bf1}.",
+     "needs": [
+      "Avenging Hunter"
+     ]
+    },
+    {
+     "text": "Eldrazi Repurposer, which leaves a Spawn when it dies to Cast Down.",
+     "needs": [
+      "Eldrazi Repurposer"
+     ]
+    },
+    "Hard-cast Generous Ents: each one costs them a removal spell and leaves Food {mo-88e61ad99c}."
+   ],
+   "beware": [
+    "Cast Down and Executioner's Capsule answer a hard-cast Giant. One Giant hit in game 1.",
+    "Holding Spellbombs for the Giant trigger or Dread Return."
+   ],
+   "note": "One casual match so far (2-1, Repurposer list, sideboarded by feel).",
+   "updated": "2026-12-25"
   }
  ]
 }
