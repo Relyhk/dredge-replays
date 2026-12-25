@@ -1,0 +1,2196 @@
+{
+ "dimir-faeries": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Grudge answers Relic and Campfire. Dragons close the game, and Sweep kills Seer, Sprite and Strix.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Dragons close the game, and Sweep kills Seer, Sprite and Strix. Grudge answers Relic and Campfire.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Winding Way is an easy target for their counters, so it goes.",
+   "basis": "theory"
+  }
+ },
+ "mono-red-madness": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Gatekeeper just eats a Bolt here. Gnaw keeps us alive, and Grudge answers their sideboard Relics.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Gnaw to the Bone",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Gatekeeper just eats a Bolt here. Gnaw keeps us alive, and Grudge answers their sideboard Relics.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Gnaw keeps us alive and Grudge answers their sideboard Relics. Winding Way is the slowest card here.",
+   "basis": "theory"
+  }
+ },
+ "ruby-storm": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [],
+     "out": []
+    }
+   ],
+   "notes": "No changes. With Mesmeric Fiend in the sideboard, bring 2 for 2 Gnaw.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mono-red-rally": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "3 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Sweep cleans up their tokens and Gatekeeper just eats a Bolt. Grudge answers their sideboard Relics. Repurposer stays as a 3/3 blocker.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Gnaw to the Bone",
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Winding Way",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "spy-combo": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre",
+      "1 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Macabre exiles their Dread Return target at instant speed. Gatekeeper is too slow. With Mesmeric Fiend in the sideboard, add 2 Fiend for the 2 main Repurposer.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Mesmeric Fiend",
+      "2 Rotten Reunion",
+      "1 Faerie Macabre",
+      "1 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Fiend takes a key piece, and instant graveyard exile fizzles their Dread Return. Gatekeeper is too slow.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre",
+      "3 Mesmeric Fiend"
+     ],
+     "out": [
+      "2 Circle of the Land Druid",
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ]
+    }
+   ],
+   "notes": "Fiend and Macabre stop their combo turn. Keep 1 Gnaw if you expect their Giant to hit.",
+   "basis": "games"
+  }
+ },
+ "boros-moxite": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Masked Vandal",
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way",
+      "2 Lotleth Giant",
+      "1 Dread Return"
+     ]
+    }
+   ],
+   "notes": "Macabre stops Pursue the Past and Snacker recursion. Grudge and Vandal hit Moxite and the artifact lands.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Ancient Grudge",
+      "2 Masked Vandal",
+      "2 Rotten Reunion",
+      "1 Faerie Macabre"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid",
+      "2 Lotleth Giant",
+      "1 Dread Return"
+     ]
+    }
+   ],
+   "notes": "Reunion and Macabre stop Pursue the Past and Snacker recursion. Grudge and Vandal hit Moxite and the artifact lands.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Masked Vandal",
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Malevolent Rumble",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Macabre stops Pursue the Past and Snacker recursion. Grudge and Vandal hit Moxite and the artifact lands.",
+   "basis": "games"
+  }
+ },
+ "mono-blue-terror": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "2 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "They're the aggressor, so Gnaw matters more than Gatekeeper. With Mesmeric Fiend, add 2 Fiend for 2 more Gatekeeper.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Gnaw to the Bone",
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "3 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Gnaw keeps us ahead of their fliers. Fiend strips a counter before our big turn.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "2 Masked Vandal",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Main Vandals have no targets here.",
+   "basis": "theory"
+  }
+ },
+ "mono-white-aggro": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "3 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Sweep kills their 1/1s and Battle Screech birds. Gatekeeper is weak against Dust to Dust.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "1 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Sweep kills their 1/1s and Battle Screech birds. Gatekeeper is weak against Dust to Dust.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Winding Way",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "esper-affinity": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "Grudge answers their Nihil Spellbombs. We're the faster deck, so Gnaw isn't needed.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "1 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Grudge answers their Nihil Spellbombs, and Vandal can exile another artifact.",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "izzet-control": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Hunter and Repurposer survive Breath Weapon and keep the pressure on. Grudge answers Campfire and Lantern.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "grixis-affinity": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge",
+      "1 Eldrazi Repurposer"
+     ],
+     "out": [
+      "1 Gnaw to the Bone",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Grudge answers Nihil Spellbomb. Keep a green creature or Khalni Garden back to rebuild after a Shaman sweep.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge",
+      "1 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "Vandal's 1/3 body survives a 1-damage Shaman activation.",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "turbo-fog": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "With Mesmeric Fiend, add 2 Fiend for 2 more Winding Way.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Mesmeric Fiend",
+      "2 Rotten Reunion",
+      "1 Faerie Macabre"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Mesmeric Fiend",
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "elves": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "3 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Sweep wipes their mana elves. If you have lethal, take it.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "ephemerate-tron": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Hunter and Repurposer survive Breath Weapon. Grudge answers their Relics.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "dimir-control": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "2 Ancient Grudge",
+      "1 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way",
+      "1 Malevolent Rumble"
+     ]
+    }
+   ],
+   "notes": "Hunter and Dragon are threats they must answer. Grudge answers Campfire. Gnaw doesn't help in a game we want to end fast.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Circle of the Land Druid",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Dragon closes the game, and its Sweep kills Mystic's birds. Grudge answers Campfire.",
+   "basis": "games"
+  }
+ },
+ "gates-fog": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Grudge answers Nihil and Campfire. Macabre exiles Moment's Peace before they can flash it back.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Rotten Reunion",
+      "1 Faerie Macabre"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "jeskai-ephemerate": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way",
+      "1 Malevolent Rumble"
+     ]
+    }
+   ],
+   "notes": "Hunter is a big threat against a deck with few creatures. Repurposer survives Breath Weapon, and Grudge answers Campfire.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Circle of the Land Druid",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "familiars": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "2 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Macabre breaks their Ghostly Flicker loops. Hunter pressures a deck with few creatures.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Rotten Reunion",
+      "1 Faerie Macabre",
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Mesmeric Fiend",
+      "2 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "golgari-gardens": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Masked Vandal",
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "3 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Grudge and Vandal answer Campfire and Nihil. Hunter and Repurposer survive Crypt Rats better than small creatures.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Ancient Grudge",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Grudge and Vandal answer their 3 Campfire and 3 Nihil. Gnaw doesn't help against this deck.",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "twiddle-storm": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "With Mesmeric Fiend, add 2 Fiend for 2 Winding Way.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Mesmeric Fiend",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Mesmeric Fiend",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Circle of the Land Druid",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Fiend takes their key spell, and Vandal exiles their ramp enchantments.",
+   "basis": "games"
+  }
+ },
+ "jund-wildfire": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Lotleth Giant",
+      "1 Gnaw to the Bone",
+      "2 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Hunter and Repurposer survive Krark-Clan Shaman, and Grudge answers Nihil. Gatekeeper dies to their removal.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "tron": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Grudge answers Relic. Hunter adds fast pressure before their big creatures arrive.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "bogles": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "On the play",
+     "in": [
+      "2 Masked Vandal",
+      "2 Gnaw to the Bone",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "3 Winding Way",
+      "1 Eldrazi Repurposer"
+     ]
+    },
+    {
+     "when": "On the draw",
+     "in": [
+      "2 Masked Vandal",
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Vandal exiles a lifelink aura (it targets the aura, so hexproof doesn't stop it). Dragon only on the play, to catch an early 1/1.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "On the play",
+     "in": [
+      "2 Masked Vandal",
+      "1 Gnaw to the Bone",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "3 Circle of the Land Druid"
+     ]
+    },
+    {
+     "when": "On the draw",
+     "in": [
+      "2 Masked Vandal",
+      "1 Gnaw to the Bone"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "Vandal exiles a lifelink aura (it targets the aura, so hexproof doesn't stop it). Dragon only on the play, to catch an early 1/1.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "On the play",
+     "in": [
+      "2 Masked Vandal",
+      "2 Gnaw to the Bone",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "2 Winding Way",
+      "2 Circle of the Land Druid"
+     ]
+    },
+    {
+     "when": "On the draw",
+     "in": [
+      "2 Masked Vandal",
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "2 Scrapwork Mutt",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mono-white-heroic": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Winding Way",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "Sweep kills an unpumped 1/1, and Vandal exiles an aura.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Circle of the Land Druid",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Winding Way",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "snacker-gates": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Faerie Macabre",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "Macabre stops Pursue the Past. Sweep kills Snacker and Sacred Cat.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Rotten Reunion",
+      "1 Faerie Macabre",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "Reunion and Macabre stop Pursue the Past. Sweep kills Snacker and Sacred Cat.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Scrapwork Mutt",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "gruul-ramp": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Winding Way",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "Grudge answers their sideboard Relics, and Sweep kills their mana creatures.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Circle of the Land Druid",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Circle of the Land Druid",
+      "2 Scrapwork Mutt"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "cycle-storm": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Macabre exiles the cards they want back from the graveyard.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Rotten Reunion",
+      "1 Faerie Macabre",
+      "2 Mesmeric Fiend"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre",
+      "3 Mesmeric Fiend"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "azorius-control": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "1 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "4 Malevolent Rumble"
+     ]
+    }
+   ],
+   "notes": "Hunter is a big threat against a deck with few creatures. Repurposer and Vandal keep the pressure on through counters.",
+   "basis": "games"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "temur-control": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Hunter and Repurposer survive Fiery Cannonade, and Grudge answers Relic.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "3 Gnaw to the Bone",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "3 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mardu-synthesizer": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge",
+      "2 Avenging Hunter",
+      "1 Eldrazi Repurposer"
+     ],
+     "out": [
+      "1 Gnaw to the Bone",
+      "2 Lotleth Giant",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "Hunter and Repurposer survive their sweepers, and Grudge answers Nihil.",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "1 Gnaw to the Bone",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mono-red-sligh": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Fang Dragon",
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Gnaw to the Bone",
+      "2 Fang Dragon",
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Fang Dragon",
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "4 Winding Way",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mono-red-kiln-fiend": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge",
+      "1 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "mono-black-burn": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "2 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon",
+      "1 Gnaw to the Bone",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "1 Lotleth Giant",
+      "1 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Ancient Grudge",
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "4 Winding Way",
+      "2 Circle of the Land Druid"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "boros-robots": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "1 Gnaw to the Bone"
+     ],
+     "out": [
+      "3 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "dimir-infect": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Fang Dragon"
+     ],
+     "out": [
+      "3 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon"
+     ],
+     "out": [
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "tortured-dredge": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "3 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Rotten Reunion",
+      "1 Faerie Macabre",
+      "1 Fang Dragon"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Faerie Macabre"
+     ],
+     "out": [
+      "3 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "dimir-affinity": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "1 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "1 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "1 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "black-sacrifice": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "1 Fang Dragon",
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Death Spark",
+      "2 Fang Dragon",
+      "1 Gnaw to the Bone"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "Death Spark and Sweep handle their small creatures, and Gnaw buys time.",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "1 Fang Dragon",
+      "1 Ancient Grudge"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "selesnya-slivers": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "boros-tireless-tribe": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Death Spark",
+      "1 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "games"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Fang Dragon",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  }
+ },
+ "rakdos-madness": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "gatekeeper-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "1 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "3 Molten Gatekeeper"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "theory"
+  },
+  "turbo-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "2 Gnaw to the Bone",
+      "2 Masked Vandal"
+     ],
+     "out": [
+      "4 Winding Way"
+     ]
+    }
+   ],
+   "notes": "",
+   "basis": "games"
+  }
+ }
+}
