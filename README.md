@@ -9,3 +9,6 @@ On the games page, **Card review** walks you through every moment a card from a 
 
 ## Matchup primer
 `primer.html` shows short priorities for each matchup: how to pace it, what to disrupt, what the opponent has trouble with, and what to watch out for. The text lives in `primer.json`; writing `{game-id}` in a bullet turns into a link to that replay. Records are match wins and losses on MTGO (not playtests) from `games/manifest.json`, so they update with every new game. The play/draw and game 1/postboard filters switch the records from matches to single games. The version picker at the top narrows records, bullets and sideboard plans to one build (`builds` in `primer.json`). Sideboard plans stay hidden until `sideboard.published` is `true`.
+
+## Opponent brains
+`opponent_brains.json` describes how a good pilot of each gauntlet deck plays against Dredge, written for an AI that reads a text snapshot of the board and says what the opponent would do. Send it `general` plus `matchups["<deck name>"].plan`. Lines tagged [G] come from logged games and [T] is theory; `basis` says which kind a matchup mostly rests on.
