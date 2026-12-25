@@ -84,7 +84,8 @@
    "speed": [
     "Chain mill into a big Gnaw to the Bone, then kill with Giant. Mutt discarding Imp into dredge is the engine; it gained 98 life in one game {pt-9c72ef3a7c}.",
     "Hold Gnaw mana when their burst can kill us. Plan for Guttersnipe + Bolt + Fireblast = 11, plus 3 for each Lava Dart in their yard, plus combat. Don't play around a second Fireblast.",
-    "Hit land drops before you get greedy with Imp dredges {pt-e9ff45b854}."
+    "Hit land drops before you get greedy with Imp dredges {pt-e9ff45b854}.",
+    "On the draw we can't outrace a turn 2 Guttersnipe. The wins came from a turn 4-5 flashback Dread Return on Giant off Mutt dredges and Spawn mana {pt-de94f3a489} {pt-2b80230a5b}."
    ],
    "stop": [
     "Guttersnipe is the card that kills us. The main deck can't remove it, so the answer is a high life total. Two Guttersnipes turn Bolt plus two Fireblasts into about 23 damage {mo-5e028460d2}.",
@@ -97,7 +98,7 @@
     "Deep mill hands. They can't touch our graveyard in game 1. A live 2-0 (Dec 22) won on turns 5 and 7 with two Druids, Gatekeeper unearths and double-Mutt dredge turns into Dread Return."
    ],
    "beware": [
-    "Losses come on turns 4 and 5, after an early Guttersnipe {pt-c1a772d56b} {pt-e2e3628568}.",
+    "Losses come on their turn 4 or 5, after a turn 2-3 Guttersnipe. On the draw they reached 17-22 damage in one turn before we were set up {pt-752f385b5e} {pt-77358cabeb}.",
     "They Bolt or Dart our bodies in response to unearths, leaving us one short for the flashback {pt-a12c02d05b} {mo-4a11618b04}. Cast an extra body first.",
     "A turn 4 Gatekeeper instead of holding Gnaw at low life was the worst line when we simulated it {pt-f0791db3d8}. Post-board some builds bring Relic of Progenitus, which shrinks Gnaw every turn {mo-5e028460d2}.",
     "With no creature in play, Holdout and Encampment make only colorless, so Imp and Dread Return sit in hand. Keep a body out, or land a red/black source first {pt-97995076ad}."
