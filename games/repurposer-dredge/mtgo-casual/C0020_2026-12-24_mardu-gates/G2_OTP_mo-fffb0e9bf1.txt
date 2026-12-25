@@ -1,0 +1,92 @@
+G2 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Survivors' Encampment, Winding Way, Generous Ent, Malevolent Rumble, Town Greeter, Avenging Hunter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Black Dragon Gate, Black Dragon Gate chooses red, // hero: Cycle Generous Ent //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Forest
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Eldrazi Repurposer, Haunted Mire, Molten Gatekeeper, Generous Ent, Malevolent Rumble picks Eldrazi Repurposer, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Citadel Gate, Citadel Gate chooses black, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Winding Way
+m1: Cycle Generous Ent, Eldrazi Spawn to GY, Forest, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Cast Down, // hero: Eldrazi Repurposer to GY, Eldrazi Repurposer creates a Eldrazi Spawn token //, Blood Fountain, Blood Fountain creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Eldrazi Spawn to GY, Avenging Hunter
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Candy Trail activated, Leonin Squire, Return Candy Trail to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T5--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Avenging Hunter attacks
+m2: Winding Way, Winding Way (creature): reveals 4: Eldrazi Repurposer | Dread Return | Khalni Garden | Town Greeter → hand: Eldrazi Repurposer | Town Greeter; GY: Dread Return | Khalni Garden, Forest, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+et: 
+[Life H 20 / O 16]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Holdout Settlement, Survivors' Encampment, Survivors' Encampment, Molten Gatekeeper, Molten Gatekeeper, Avenging Hunter. Bottomed: Generous Ent. Sideboard: 4x Gnaw to the Bone, 2x Lotleth Giant, 3x Faerie Macabre, 1x Malevolent Rumble, 3x Fang Dragon, 2x Dread Return. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

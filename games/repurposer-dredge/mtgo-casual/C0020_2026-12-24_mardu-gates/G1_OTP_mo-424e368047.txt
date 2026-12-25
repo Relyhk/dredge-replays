@@ -1,0 +1,300 @@
+G1 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Survivors' Encampment, 2x Forest, Scrapwork Mutt, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Molten Gatekeeper
+m1: Survivors' Encampment, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder, Winding Way)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Black Dragon Gate, Black Dragon Gate chooses white, Nihil Spellbomb
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Executioner's Capsule
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Wooded Ridgeline
+m1: Malevolent Rumble, token to GY, // opp: Executioner's Capsule to GY //, Molten Gatekeeper to GY, Malevolent Rumble reveals Dread Return, Malevolent Rumble, Stinkweed Imp, Scrapwork Mutt, Malevolent Rumble picks Stinkweed Imp, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Unearth Scrapwork Mutt (haste, exile at EOT), // opp: Executioner's Capsule (Destroy target nonblack creature.) targeting Molten Gatekeeper activated //, Wooded Ridgeline
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks
+m2: 
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, // hero: Scrapwork Mutt to exile //, Spare Supplies
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T5--
+uk: 
+dr: Holdout Settlement
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Holdout Settlement, Stinkweed Imp, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, // opp: Candy Trail activated //, Molten Gatekeeper to exile
+m2: 
+et: 
+[Life H 20 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Black Dragon Gate, Black Dragon Gate chooses white, Leonin Squire, Return Candy Trail to hand, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T6--
+uk: 
+dr: Haunted Mire
+m1: Haunted Mire, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Satyr Wayfinder, Dread Return, Lotleth Giant, Stinkweed Imp)
+co: Stinkweed Imp attacks, Scrapwork Mutt attacks, Block Scrapwork Mutt with Leonin Squire, Scrapwork Mutt to GY, // opp: Leonin Squire to GY //
+m2: Stinkweed Imp
+et: 
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Crypt Rats, // hero: Scrapwork Mutt to GY //, Crypt Rats to GY, // hero: Stinkweed Imp to GY, Stinkweed Imp to GY //, Nihil Spellbomb to GY, Crypt Rats activated, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--T7--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lembas
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+--T8--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant, // opp: Cast Down //, // hero: Lotleth Giant to GY //, // opp: Candy Trail to GY, Candy Trail activated //
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+--Opp--
+uk: 
+dr: Unknown
+m1: Black Dragon Gate, Black Dragon Gate chooses red, Pyrite Spellbomb
+co: 
+m2: 
+et: 
+[Life H 18 / O 15]
+--T9--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way (creature): reveals 4: Holdout Settlement | Malevolent Rumble | Khalni Garden | Molten Gatekeeper → hand: Molten Gatekeeper; GY: Holdout Settlement | Malevolent Rumble | Khalni Garden, Molten Gatekeeper, // opp: Lembas to GY, Spare Supplies to GY, Lembas activated, Spare Supplies activated //
+co: 
+m2: 
+et: 
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Citadel Gate, Citadel Gate chooses black, Nihil Spellbomb, Lightning Bolt, // hero: Molten Gatekeeper to GY //, Nihil Spellbomb to GY, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated
+co: 
+m2: 
+et: 
+[Life H 18 / O 18]
+--T10--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant, // opp: Pyrite Spellbomb to GY, Pyrite Spellbomb activated //
+co: 
+m2: 
+et: 
+[Life H 18 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Rakdos Carnarium, Return Plains to hand, Crypt Rats
+co: 
+m2: 
+et: 
+[Life H 18 / O 18]
+--T11--
+uk: 
+dr: Forest
+m1: 
+co: Lotleth Giant attacks
+m2: 
+et: 
+[Life H 18 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Experimental Synthesizer, // hero: Lotleth Giant to GY //, Cast Down with Experimental Synthesizer, Bojuka Bog
+co: Crypt Rats attacks
+m2: 
+et: 
+[Life H 17 / O 12]
+--T12--
+uk: 
+dr: Generous Ent
+m1: Generous Ent, Generous Ent creates a Food token, Forest
+co: 
+m2: 
+et: 
+[Life H 17 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Experimental Synthesizer activated, Experimental Synthesizer to GY, Experimental Synthesizer creates a Samurai token, Spare Supplies with Experimental Synthesizer, Citadel Gate, // hero: token to GY //, Citadel Gate chooses black, // hero: Food activated //
+co: 
+m2: 
+et: 
+[Life H 17 / O 12]
+--T13--
+uk: 
+dr: Molten Gatekeeper
+m1: 
+co: Generous Ent attacks, // opp: Samurai to GY, Block Generous Ent with Samurai Token //
+m2: 
+et: 
+[Life H 20 / O 12]
+--Opp--
+uk: 
+dr: Unknown
+m1: Spare Supplies activated, Spare Supplies to GY, Plains, Blood Fountain, Blood Fountain creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 20 / O 12]
+--T14--
+uk: 
+dr: Malevolent Rumble
+m1: 
+co: Generous Ent attacks, token to GY, Block Generous Ent with Crypt Rats, // opp: Crypt Rats activated, Crypt Rats to GY //, Generous Ent to GY
+m2: Molten Gatekeeper, Malevolent Rumble, token to GY, Malevolent Rumble reveals Generous Ent, Forest, Molten Gatekeeper, Town Greeter, Malevolent Rumble picks Generous Ent, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Dread Return, Generous Ent returns to battlefield, Molten Gatekeeper triggered, Generous Ent creates a Food token
+et: 
+[Life H 13 / O 3]
+--Opp--
+uk: 
+dr: Unknown
+m1: Lightning Bolt, // hero: Molten Gatekeeper to GY //, Tithing Blade, // hero: Generous Ent to GY //, Bojuka Bog, Blood Fountain to GY, Blood Fountain (Return up to two target creature cards from your graveyard to your hand.) targeting Leonin Squire and Crypt Rats activated, Leonin Squire, Return Candy Trail to hand, Candy Trail
+co: 
+m2: 
+et: 
+[Life H 13 / O 3]
+--T15--
+uk: 
+dr: Generous Ent
+m1: Generous Ent, Generous Ent creates a Food token, // opp: Candy Trail activated //
+co: 
+m2: 
+et: 
+[Life H 13 / O 6]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cast Down, // hero: Generous Ent to GY, token to GY //
+co: Leonin Squire attacks, // hero: Food activated //
+m2: Leonin Squire, Return Candy Trail to hand, Candy Trail
+et: 
+[Life H 14 / O 6]
+--T16--
+uk: 
+dr: Khalni Garden
+m1: Generous Ent, Generous Ent creates a Food token, // opp: Candy Trail activated //
+co: 
+m2: 
+et: 
+[Life H 14 / O 9]
+--Opp--
+uk: 
+dr: Unknown
+m1: Trusty Packbeast, Return Executioner's Capsule to hand, Executioner's Capsule, // hero: Generous Ent to GY //, Executioner's Capsule (Destroy target nonblack creature.) targeting Generous Ent activated, Exile Tithing Blade, Exile Crypt Rats, Tithing Blade activated, Nihil Spellbomb
+co: Leonin Squire attacks, Leonin Squire attacks
+m2: 
+et: 
+[Life H 10 / O 9]
+--T17--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way (creature): reveals 4: Scrapwork Mutt | Survivors' Encampment | Eldrazi Repurposer | Town Greeter → hand: Scrapwork Mutt | Eldrazi Repurposer | Town Greeter; GY: Survivors' Encampment, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Scrapwork Mutt, discard Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 10 / O 9]
+--Opp--
+uk: Consuming Sepulcher triggered
+dr: Unknown
+m1: 
+co: Trusty Packbeast attacks, Leonin Squire attacks, Leonin Squire attacks, Block Leonin Squire with Eldrazi Repurposer, Leonin Squire to GY, // hero: Eldrazi Repurposer to GY //
+m2: Pyrite Spellbomb, Pyrite Spellbomb to GY, Pyrite Spellbomb (It deals 2 damage to any target.) targeting Eldrazi Repurposer activated, // hero: Eldrazi Repurposer creates a Eldrazi Spawn token //
+et: 
+[Life H 5 / O 10]
+--T18--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant, // opp: Nihil Spellbomb to GY, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated //, Lotleth Giant triggered
+co: Scrapwork Mutt attacks
+m2: 
+et: 
+[Life H 4 / O 9]
+--Opp--
+uk: Consuming Sepulcher triggered
+dr: Unknown
+m1: Swamp, Crypt Rats, Crypt Rats activated
+co: 
+m2: 
+et: 
+[Life H 4 / O 9]
+
+End: Hero concedes T18.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2). Sideboard: 2x Avenging Hunter, 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon, 1x Eldrazi Repurposer. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================
