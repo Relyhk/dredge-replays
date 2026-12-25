@@ -1,0 +1,108 @@
+G1 | vs Unknown | 2026-12-24 | OTP | L
+Format: 10
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Holdout Settlement, Haunted Mire, Scrapwork Mutt, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Plains, Thraben Inspector, Thraben Inspector creates a Clue token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Circle of the Land Druid, Circle of the Land Druid, Circle of the Land Druid, Dread Return
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: Thraben Inspector attacks
+m2: Mountain, Kor Skyfisher, Return Thraben Inspector to hand
+et: 
+[Life H 19 / O 20]
+--T3--
+uk: 
+dr: Wooded Ridgeline
+m1: Scrapwork Mutt, discard Gnaw to the Bone, Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Boros Garrison, Return Plains to hand, Pursue the Past, discard Plains
+co: Kor Skyfisher attacks
+m2: 
+et: 
+[Life H 17 / O 22]
+--T4--
+uk: 
+dr: Masked Vandal
+m1: Holdout Settlement
+co: Scrapwork Mutt attacks, Scrapwork Mutt to GY
+m2: Dread Return, Town Greeter to GY, Circle of the Land Druid returns to battlefield, Circle of the Land Druid mills 4: Generous Ent, Malevolent Rumble, Scrapwork Mutt, Khalni Garden, flashback Dread Return, Generous Ent returns to battlefield, Return Khalni Garden to hand, Generous Ent creates a Food token
+et: 
+[Life H 17 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Ancient Den, Thraben Inspector, // hero: Generous Ent to exile //, Thraben Inspector creates a Clue token, Dispatch, Clue activated
+co: Kor Skyfisher attacks
+m2: 
+et: 
+[Life H 17 / O 20]
+--T5--
+uk: 
+dr: Dread Return
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Winding Way, Satyr Wayfinder, Holdout Settlement, Holdout Settlement, Survivors' Encampment), Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Stinkweed Imp, Stinkweed Imp, Lotleth Giant, Stinkweed Imp)
+co: Scrapwork Mutt attacks, Scrapwork Mutt attacks, Block Scrapwork Mutt with Thraben Inspector, // opp: Thraben Inspector to GY //, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 15 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: flashback Pursue the Past, discard Wind-Scarred Crag, Great Furnace, Lightning Bolt, // hero: Scrapwork Mutt to exile, Plant to GY //
+co: Kor Skyfisher attacks
+m2: 
+et: 
+[Life H 13 / O 20]
+--T6--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Winding Way, Town Greeter, Town Greeter, Satyr Wayfinder)
+m1: Masked Vandal, // opp: Ancient Den to exile //, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 13 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: Kor Skyfisher attacks
+m2: Jolted Awake, Thraben Inspector creates a Clue token, Lightning Bolt, Galvanic Blast, Galvanic Blast
+et: 
+[Life H 11 / O 20]
+
+End: Hero concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1). Sideboard: 3x Forktail Sweep, 3x Fang Dragon, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 3x Faerie Macabre. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

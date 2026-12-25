@@ -167,9 +167,10 @@
    "beware": [
     "Faerie Macabre after sideboarding can fizzle our flashback too, and we've already lost three creatures. Only go for it if that's survivable {mo-3f26dae33b}.",
     "Fast kills happen even through good draws {mo-006c2f5f65}.",
-    "They play their own Mesmeric Fiend too. It can take our Reunion or Macabre before the combo turn."
+    "They play their own Mesmeric Fiend too. It can take our Reunion or Macabre before the combo turn.",
+    "They can hold two Faerie Macabres for our Dread Return: one game they exiled all four Giants in response."
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "id": "boros-moxite",
@@ -199,9 +200,9 @@
     "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
     "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4} {mo-cd07f07182}.",
     "Prismatic Strands naming black prevents Giant's damage. It can come from hand with no warning {mo-1c4e5c2399}.",
-    "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}."
+    "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}. Two Galvanic Blasts plus Bolt burned 11 in one turn while Gnaw sat in the yard {mo-4f1a58a33e}."
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "id": "mono-blue-terror",
