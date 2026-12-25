@@ -1,0 +1,108 @@
+G2 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Gnaw to the Bone, Satyr Wayfinder, Forest, Haunted Mire, Scrapwork Mutt
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T1--
+uk: 
+dr: Holdout Settlement
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Clockwork Percussionist, Lightning Bolt
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks
+m2: 
+et: 
+[Life H 16 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Town Greeter, Khalni Garden, Town Greeter, Scrapwork Mutt)
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Rally at the Hornburg
+co: Human Soldier Token attacks, Human Soldier Token attacks, Clockwork Percussionist attacks, Voldaren Epicure attacks, Block Voldaren Epicure with Scrapwork Mutt
+m2: 
+et: 
+[Life H 14 / O 20]
+--T3--
+uk: 
+dr: Generous Ent
+m1: Cycle Generous Ent, // opp: Voldaren Epicure to GY //, Scrapwork Mutt to GY, Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Ancient Grudge, Town Greeter, Khalni Garden, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 11 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Reckless Impulse, Blood to GY
+co: Human Soldier Token attacks, Human Soldier Token attacks, Clockwork Percussionist attacks, Block Human Soldier Token with Satyr Wayfinder, // hero: Satyr Wayfinder to GY //
+m2: 
+et: 
+[Life H 9 / O 20]
+--T4--
+uk: 
+dr: Khalni Garden
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 9 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Goblin Tomb Raider with Reckless Impulse, Chain Lightning with Reckless Impulse, // hero: Gnaw to the Bone //
+co: Goblin Tomb Raider attacks, Human Soldier Token attacks, Clockwork Percussionist attacks
+m2: 
+et: 
+[Life H 22 / O 20]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain, Chain Lightning, Rally at the Hornburg
+co: Human Soldier Token attacks, Human Soldier Token attacks, Goblin Tomb Raider attacks, Human Soldier Token attacks, Clockwork Percussionist attacks, Block Goblin Tomb Raider with Plant Token, // hero: flashback Gnaw to the Bone, Plant to GY //
+m2: 
+et: 
+[Life H 27 / O 20]
+--T6--
+uk: 
+dr: Satyr Wayfinder
+m1: Unearth Scrapwork Mutt (haste, exile at EOT)
+co: 
+m2: 
+et: 
+[Life H 27 / O 20]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Stinkweed Imp, Satyr Wayfinder, Survivors' Encampment, Lotleth Giant, Malevolent Rumble, Town Greeter. Bottomed: Scrapwork Mutt. Sideboard: 2x Masked Vandal, 3x Faerie Macabre, 4x Molten Gatekeeper, 3x Winding Way, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================

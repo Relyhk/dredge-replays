@@ -157,21 +157,21 @@
     "Most of their creatures have 1 or 2 toughness, so small sweeps are strong."
    ],
    "strong": [
-    "Gnaw to the Bone. It has gained 22 to 38 from under 8 life and won the race {pt-0a8e08caa4} {pt-172c0b5d69}.",
+    "Gnaw to the Bone. It has gained 22 to 38 from under 8 life and won the race {pt-0a8e08caa4} {pt-172c0b5d69}. In live play, two Gnaws took us from 9 to 27 through three Rally turns {mo-6126bf9f4a}.",
     {
      "text": "Molten Gatekeeper as a 2/3 blocker on turn 3.",
      "needs": [
       "Molten Gatekeeper"
      ]
     },
-    "Generous Ent on the ground. The one early Dread Return that worked was on Ent {pt-929a923186}."
+    "Generous Ent on the ground. The early Dread Returns that worked were on Ent; an unearthed Gatekeeper makes a free third body {pt-929a923186} {mo-234492968f}."
    ],
    "beware": [
     "Their best curve beats us on the draw by turn 4 to 6 {pt-2252afe884} {pt-a1b75a994a}.",
     "Holdout Settlement and Survivors' Encampment need an untapped creature for colored mana. Protect at least one body.",
     "Relic of Progenitus after sideboarding shuts off Gnaw."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-25"
   },
   {
    "id": "spy-combo",
