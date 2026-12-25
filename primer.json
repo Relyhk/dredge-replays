@@ -31,7 +31,7 @@
   "beatdown": "Be the beatdown"
  },
  "sideboard": {
-  "published": false,
+  "published": true,
   "note": "Sideboard plans for each version are being written and will show up in each matchup."
  },
  "matchups": [
