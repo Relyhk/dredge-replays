@@ -230,7 +230,7 @@
    ],
    "strong": [
     "Toughness 5 or more. Bolt does 3 and Blast does 4, so one Ent can cost them two cards.",
-    "More big threats than they have Dispatches (4). Unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}.",
+    "More big threats than they have Dispatches (4). Every Dispatch spent on a small creature can't hit Giant, Ent or Hunter, and unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}.",
     "Imp as a blocker: our only answer to Glint Hawk, Kor Skyfisher and Snacker in the air. When all their attackers fly, Imps beat Ent or Giant as bodies {mo-1c4e5c2399}."
    ],
    "beware": [
@@ -1291,7 +1291,7 @@
    ],
    "stop": [
     "Murmuring Mystic. Every spell makes a 1/1 flying Bird that chumps Giant and swarms us {mo-01acfbc0ef}.",
-    "Counterspell and Abjure on Gatekeeper and Dread Return; Dispatch exiles our best body."
+    "Counterspell and Abjure on Gatekeeper and Dread Return."
    ],
    "strong": [
     {
@@ -1310,6 +1310,7 @@
     "Fang Dragon as an extra big threat, and its Forktail Sweep kills every Bird token."
    ],
    "beware": [
+    "Dispatch exiles one creature. Every Dispatch spent on a small threat (Gatekeeper, Repurposer) is one that can't hit Giant, Ent or Avenging Hunter, so lead with the small threats {mo-01acfbc0ef}.",
     "Relic of Progenitus, Cryogen Relic (stuns an attacker) and Campfire life gain.",
     "God-Pharaoh's Faithful gains life off their cheap spells."
    ],
