@@ -24,8 +24,9 @@
   const filtered = () => !!(rec.side || rec.stage);
   const inFilter = (g) => (!rec.side || g.playDraw === rec.side) && (!rec.stage || (g.game === 1) === (rec.stage === 'g1'));
   const filterName = () => Object.keys(REC).filter(k => rec[k]).map(k => REC[k].find(o => o[0] === rec[k])[1].toLowerCase()).join(', ');
-  // the Turbo list is a different deck, so its results are listed separately
-  const byList = (gs, count) => [['', gs.filter(g => g.deck !== 'turbo-dredge')], ['Turbo list', gs.filter(g => g.deck === 'turbo-dredge')]]
+  // the Turbo and Repurposer lists are different decks, so their results are listed separately
+  const OWN = { 'turbo-dredge': 'Turbo list', 'repurposer-dredge': 'Repurposer list' };
+  const byList = (gs, count) => [['', gs.filter(g => !OWN[g.deck])], ...Object.entries(OWN).map(([d, n]) => [n, gs.filter(g => g.deck === d)])]
     .filter(p => p[1].length).map(p => `${p[0]} ${count(p[1])}`.trim()).join(' · ');
   const mtgoGames = (m) => games.filter(g => m.archetypes.includes(g.archetype) && !g.excluded && g.type !== 'playtest');
   // MTGO only; self-playtest results stay out. Whole matches by default, single games
