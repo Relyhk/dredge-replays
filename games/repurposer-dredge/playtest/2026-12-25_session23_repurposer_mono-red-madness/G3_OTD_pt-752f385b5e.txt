@@ -1,0 +1,65 @@
+G3 | vs [12.7%] Mono Red Madness | 2026-12-25 | OTD | L
+--0--
+Mull?: 0
+Hand: Survivors' Encampment, Holdout Settlement, Satyr Wayfinder, Generous Ent, Stinkweed Imp, Malevolent Rumble, Forest
+--Opp--
+O.Mull?: 0
+O.Hand: 3x Mountain, Lava Dart, Fireblast, Highway Robbery, Voldaren Epicure
+SEED_H: Dread Return|Scrapwork Mutt|Scrapwork Mutt|Khalni Garden|Holdout Settlement|Stinkweed Imp|Forest|Forest|Eldrazi Repurposer|Gnaw to the Bone|Malevolent Rumble|Lotleth Giant|Khalni Garden|Holdout Settlement|Wooded Ridgeline|Lotleth Giant|Malevolent Rumble|Stinkweed Imp|Satyr Wayfinder|Molten Gatekeeper|Khalni Garden|Dread Return|Molten Gatekeeper|Survivors' Encampment|Town Greeter|Generous Ent|Town Greeter|Scrapwork Mutt|Generous Ent|Scrapwork Mutt|Winding Way|Town Greeter|Eldrazi Repurposer|Stinkweed Imp|Survivors' Encampment|Khalni Garden|Haunted Mire|Molten Gatekeeper|Satyr Wayfinder|Winding Way|Forest|Lotleth Giant|Malevolent Rumble|Gnaw to the Bone|Forest|Molten Gatekeeper|Dread Return|Winding Way|Generous Ent|Dread Return|Satyr Wayfinder|Lotleth Giant|Town Greeter
+SEED_O: Sneaky Snacker|Guttersnipe|Melded Moxite|Mountain|Fiery Temper|Lava Dart|Grab the Prize|Lightning Bolt|Mountain|Lightning Bolt|Fireblast|Sneaky Snacker|Melded Moxite|Highway Robbery|Fireblast|Guttersnipe|Grab the Prize|Mountain|Grab the Prize|Mountain|Mountain|Lava Dart|Mountain|Mountain|Mountain|Voldaren Epicure|Guttersnipe|Fiery Temper|Fiery Temper|Lava Dart|Mountain|Sneaky Snacker|Mountain|Voldaren Epicure|Grab the Prize|Faithless Looting|Highway Robbery|Voldaren Epicure|Lightning Bolt|Lightning Bolt|Sneaky Snacker|Mountain|Mountain|Mountain|Mountain|Fiery Temper|Faithless Looting|Mountain|Faithless Looting|Fireblast|Guttersnipe|Mountain|Highway Robbery
+--Opp--
+uk:
+dr:
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T1--
+uk:
+dr: Dread Return
+m1: Holdout Settlement
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Sneaky Snacker
+m1: Mountain, Highway Robbery, discard Sneaky Snacker // Highway Robbery resolves, draw Guttersnipe, draw Melded Moxite // Sneaky Snacker returns resolves
+co: Voldaren Epicure attack, Combat damage: 1 to Hero (Voldaren Epicure)
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 18 / O 20]
+--T2--
+uk:
+dr: Generous Ent
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Winding Way, Lotleth Giant, Scrapwork Mutt ★, Khalni Garden, Satyr Wayfinder picks Khalni Garden
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co: Sneaky Snacker attacks, Combat damage: 2 to Hero (Sneaky Snacker)
+m2: Guttersnipe
+et:
+[Life H 16 / O 20]
+--T3--
+uk:
+dr: Holdout Settlement
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Eldrazi Repurposer, Wooded Ridgeline, Gnaw to the Bone ★, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Sac Eldrazi Spawn, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Town Greeter, Scrapwork Mutt ★, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Fiery Temper
+m1: Mountain, Melded Moxite // Melded Moxite ETB resolves // Opp draws 2 (Lava Dart, Grab the Prize), Fiery Temper (Madness) @ Hero // Guttersnipe deals 2 damage resolves (HL-2) // Fiery Temper (Madness) @ Hero resolves (HL-3), Lava Dart @ Hero // Guttersnipe deals 2 damage resolves (HL-2) // Lava Dart @ Hero resolves (HL-1), Sac Mountain, flashback Lava Dart @ Hero // Guttersnipe deals 2 damage resolves (HL-2) // flashback Lava Dart @ Hero resolves (HL-1), Fireblast @ Hero
+
+End: Hero concedes T4.
+==================
+

@@ -1,0 +1,105 @@
+G5 | vs [12.7%] Mono Red Madness | 2026-12-25 | OTD | W
+--0--
+Mull?: 0
+Hand: Eldrazi Repurposer, Lotleth Giant, Forest, Stinkweed Imp, Town Greeter, Khalni Garden, Molten Gatekeeper
+--Opp--
+O.Mull?: 1
+O.Hand: Fireblast, 3x Mountain, 2x Lava Dart, Lightning Bolt
+SEED_H: Khalni Garden|Survivors' Encampment|Lotleth Giant|Town Greeter|Survivors' Encampment|Khalni Garden|Holdout Settlement|Malevolent Rumble|Scrapwork Mutt|Eldrazi Repurposer|Town Greeter|Winding Way|Haunted Mire|Satyr Wayfinder|Dread Return|Khalni Garden|Town Greeter|Generous Ent|Gnaw to the Bone|Gnaw to the Bone|Malevolent Rumble|Winding Way|Dread Return|Generous Ent|Stinkweed Imp|Dread Return|Molten Gatekeeper|Forest|Forest|Winding Way|Wooded Ridgeline|Malevolent Rumble|Satyr Wayfinder|Satyr Wayfinder|Scrapwork Mutt|Stinkweed Imp|Lotleth Giant|Survivors' Encampment|Forest|Holdout Settlement|Malevolent Rumble|Forest|Dread Return|Scrapwork Mutt|Lotleth Giant|Generous Ent|Stinkweed Imp|Generous Ent|Molten Gatekeeper|Molten Gatekeeper|Holdout Settlement|Satyr Wayfinder|Scrapwork Mutt
+SEED_O: Voldaren Epicure|Grab the Prize|Grab the Prize|Fireblast|Voldaren Epicure|Sneaky Snacker|Fiery Temper|Mountain|Lightning Bolt|Mountain|Lightning Bolt|Mountain|Lightning Bolt|Mountain|Guttersnipe|Grab the Prize|Mountain|Mountain|Voldaren Epicure|Faithless Looting|Highway Robbery|Highway Robbery|Faithless Looting|Mountain|Fiery Temper|Mountain|Melded Moxite|Mountain|Grab the Prize|Guttersnipe|Fireblast|Fiery Temper|Highway Robbery|Mountain|Mountain|Guttersnipe|Sneaky Snacker|Lava Dart|Lava Dart|Highway Robbery|Mountain|Guttersnipe|Sneaky Snacker|Sneaky Snacker|Melded Moxite|Faithless Looting|Mountain|Fireblast|Voldaren Epicure|Mountain|Fiery Temper|Mountain|Mountain
+--Opp--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T1--
+uk:
+dr: Khalni Garden
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--T2--
+uk:
+dr: Survivors' Encampment
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Lotleth Giant, Town Greeter, Khalni Garden, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Grab the Prize
+m1: discard Lava Dart, Grab the Prize (discarded Lava Dart) // Grab the Prize (discarded Lava Dart) resolves // Opp draws 2 (Grab the Prize, Fireblast) (HL-2)
+co:
+m2: Mountain, Lava Dart @ Town Greeter // Lava Dart @ Town Greeter resolves // Lava Dart deals 1 damage to Town Greeter // hero: Town Greeter dies
+et:
+[Life H 17 / O 20]
+--T3--
+uk:
+dr: Holdout Settlement
+m1: Survivors' Encampment, Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Voldaren Epicure
+m1: discard Voldaren Epicure, Grab the Prize (discarded Voldaren Epicure) // Grab the Prize (discarded Voldaren Epicure) resolves // Opp draws 2 (Sneaky Snacker, Fiery Temper) (HL-2), Lightning Bolt @ Molten Gatekeeper // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper // hero: Molten Gatekeeper dies
+co: Voldaren Epicure attack, Combat damage: 1 to Hero (Voldaren Epicure)
+m2:
+et:
+[Life H 14 / O 20]
+--T4--
+uk:
+dr: Malevolent Rumble
+m1: Forest, Unearth Molten Gatekeeper (haste, exile at EOT), Survivors' Encampment mana ability (colored, tapped Plant) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Eldrazi Repurposer // Molten Gatekeeper deals 1 damage resolves (OL-1) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: Molten Gatekeeper attacks, Combat damage: 2 to Opp (Molten Gatekeeper)
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 14 / O 16]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain, Blood activated, Sac Blood, Fiery Temper (Madness) @ Eldrazi Repurposer // Fiery Temper (Madness) @ Eldrazi Repurposer resolves // Fiery Temper deals 3 damage to Eldrazi Repurposer // hero: Eldrazi Repurposer dies // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token // Blood activated resolves, draw Lightning Bolt (Blood)
+co:
+m2:
+et:
+[Life H 14 / O 16]
+--T5--
+uk:
+dr: Scrapwork Mutt
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Eldrazi Repurposer, Winding Way, Haunted Mire, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Sac Eldrazi Spawn, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Satyr Wayfinder, Dread Return ★, Town Greeter, Khalni Garden, Town Greeter picks Khalni Garden, Sac Eldrazi Spawn, Sac Eldrazi Spawn, Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Gnaw to the Bone ★, Gnaw to the Bone ★, Malevolent Rumble, Winding Way), Khalni Garden [tapped] [put into play] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Town Greeter, Sac Scrapwork Mutt, Sac Plant, flashback Dread Return (sacrificed Town Greeter, Scrapwork Mutt, Plant) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Scrapwork Mutt, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 9 damage (9 creatures in GY)
+co:
+m2:
+et:
+[Life H 14 / O 7]
+--Opp--
+uk:
+dr: Mountain
+m1: Mountain
+co:
+m2:
+et:
+[Life H 14 / O 7]
+--T6--
+uk:
+dr: Dread Return
+m1: Survivors' Encampment mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Stinkweed Imp, Dread Return ★, Molten Gatekeeper ★, Forest), Holdout Settlement, Holdout Settlement mana ability (colored, tapped Lotleth Giant), Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Dread Return @ Eldrazi Repurposer // Dread Return @ Eldrazi Repurposer resolves, Eldrazi Repurposer returns to battlefield, Sac Plant, Sac Lotleth Giant, Sac Eldrazi Repurposer, flashback Dread Return (sacrificed Plant, Lotleth Giant, Eldrazi Repurposer) @ Eldrazi Repurposer // flashback Dread Return (sacrificed Plant, Lotleth Giant, Eldrazi Repurposer) @ Eldrazi Repurposer resolves, Eldrazi Repurposer returns to battlefield // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Eldrazi Repurposer, Sac Eldrazi Spawn, flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Repurposer, Eldrazi Spawn) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Repurposer, Eldrazi Spawn) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+
+End: Opp concedes T6.
+Notes: [Logged by Claude: G5 was pasted twice, identical through the opponent's turn 5. This copy keeps the first ending (turn 6 hard-cast and flashback Dread Return loop into Lotleth Giant for 11). The other ending: turn 6 Lotleth Giant attacks for 6 (opponent to 1), then Holdout Settlement and two Gnaw to the Bone flashbacks for 18 each; opponent concedes T6. Same result either way.]
+==================
