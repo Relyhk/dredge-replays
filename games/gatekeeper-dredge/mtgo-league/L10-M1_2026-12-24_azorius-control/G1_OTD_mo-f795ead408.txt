@@ -1,0 +1,108 @@
+G1 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, 3x Forest, Malevolent Rumble, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Glacial Floodplain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Molten Gatekeeper
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Malevolent Rumble, Stinkweed Imp, Eldrazi Repurposer, Malevolent Rumble picks Eldrazi Repurposer, Malevolent Rumble creates a Eldrazi Spawn token, // opp: Plunder the Trollshaws //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Ancient Den
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Molten Gatekeeper, Dread Return, Khalni Garden, Town Greeter)
+m1: Forest, Molten Gatekeeper, // opp: Counterspell, [Molten Gatekeeper countered], Cycle Lórien Revealed //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Island, Cryogen Relic
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Eldrazi Repurposer
+m1: Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Dread Return, Molten Gatekeeper, Khalni Garden, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, // opp: Plunder the Trollshaws //, // hero: Eldrazi Spawn to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--Opp--
+uk: 
+dr: Unknown
+m1: God-Pharaoh's Faithful, Ponder, God-Pharaoh's Faithful triggered, Preordain, God-Pharaoh's Faithful triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T5--
+uk: 
+dr: Survivors' Encampment
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Survivors' Encampment, Plant to GY, Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Dread Return, Molten Gatekeeper, Malevolent Rumble, Scrapwork Mutt)
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Town Greeter attacks, Eldrazi Repurposer attacks, Block Eldrazi Repurposer with God-Pharaoh's Faithful, Scrapwork Mutt to exile
+m2: flashback Dread Return, Molten Gatekeeper returns to battlefield
+et: 
+[Life H 20 / O 14]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cryogen Relic, God-Pharaoh's Faithful triggered, Dispatch, // hero: Molten Gatekeeper to exile //
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T6--
+uk: 
+dr: Holdout Settlement
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Winding Way, Holdout Settlement, Lotleth Giant, Lotleth Giant, Winding Way)
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Eldrazi Repurposer attacks, Eldrazi Repurposer attacks, Block Eldrazi Repurposer with God-Pharaoh's Faithful
+m2: Holdout Settlement, flashback Dread Return, // opp: Abjure, God-Pharaoh's Faithful triggered, [Dread Return countered] //, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Stinkweed Imp, Molten Gatekeeper triggered, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, Molten Gatekeeper triggered
+et: 
+[Life H 20 / O 7]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, T4). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================

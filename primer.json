@@ -1203,6 +1203,33 @@
    ],
    "updated": "2026-12-24",
    "note": "One live match so far (2-0, Turbo v3)."
+  },
+  {
+   "id": "azorius-control",
+   "name": "Azorius Control",
+   "share": null,
+   "pace": "beatdown",
+   "headline": "Keep making threats. Every Gatekeeper ping and Spawn makes their counters worse.",
+   "archetypes": [
+    "Azorius Control"
+   ],
+   "speed": [
+    "Be the beatdown but expect answers: both wins took 6 to 8 turns {mo-f795ead408} {mo-fbf593898f}."
+   ],
+   "stop": [
+    "Murmuring Mystic. Every spell makes a 1/1 flying Bird that chumps Giant and swarms us {mo-01acfbc0ef}.",
+    "Counterspell and Abjure on Gatekeeper and Dread Return; Dispatch exiles our best body."
+   ],
+   "strong": [
+    "Eldrazi Repurposer with Molten Gatekeeper: Repurposer and its Spawns each ping, and when Repurposer is sacrificed it leaves a Spawn for the next flashback {mo-f795ead408}.",
+    "Forktail Sweep kills every Bird token."
+   ],
+   "beware": [
+    "Relic of Progenitus, Cryogen Relic (stuns an attacker) and Campfire life gain.",
+    "God-Pharaoh's Faithful gains life off their cheap spells."
+   ],
+   "updated": "2026-12-25",
+   "note": "One live match so far (2-1, sweeper-proof Gatekeeper list)."
   }
  ]
 }

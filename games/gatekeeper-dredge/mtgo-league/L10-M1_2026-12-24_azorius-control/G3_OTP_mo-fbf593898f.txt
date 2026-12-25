@@ -1,0 +1,140 @@
+G3 | vs Unknown | 2026-12-24 | OTP | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Khalni Garden, Satyr Wayfinder, Winding Way, Generous Ent, Eldrazi Repurposer, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Glacial Floodplain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2--
+uk: 
+dr: Dread Return
+m1: Cycle Generous Ent, Wooded Ridgeline
+co: Plant Token attacks
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Razortide Bridge, Hard Evidence, Hard Evidence creates a Crab token, Hard Evidence creates a Clue token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3--
+uk: 
+dr: Scrapwork Mutt
+m1: Town Greeter, Town Greeter mills 4: Forest, Town Greeter, Eldrazi Repurposer, Molten Gatekeeper, Town Greeter picks Forest, Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Ponder, Razortide Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4--
+uk: 
+dr: Scrapwork Mutt
+m1: Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, // opp: Cycle Lórien Revealed //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Snow-Covered Island, Preordain, Relic of Progenitus, Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T5--
+uk: 
+dr: Molten Gatekeeper
+m1: Molten Gatekeeper, // opp: Abjure, Clue to GY, [Molten Gatekeeper countered] //
+co: Eldrazi Repurposer attacks, Town Greeter attacks, // opp: Dispatch //, Eldrazi Repurposer to exile
+m2: 
+et: 
+[Life H 20 / O 19]
+--Opp--
+uk: 
+dr: Unknown
+m1: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated, Ancient Den, Crab to GY, Clue activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T6--
+uk: 
+dr: Survivors' Encampment
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Survivors' Encampment, Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered, Scrapwork Mutt, Molten Gatekeeper triggered, discard Dread Return
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks, Town Greeter attacks
+m2: flashback Dread Return, Sac Molten Gatekeeper, Sac Molten Gatekeeper, Sac Plant, Generous Ent returns to battlefield, Generous Ent creates a Food token
+et: 
+[Life H 20 / O 11]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cryogen Relic, Seat of the Synod, Focus the Mind, discard Snow-Covered Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 11]
+--T7--
+uk: 
+dr: Lotleth Giant
+m1: 
+co: Generous Ent attacks, Scrapwork Mutt attacks, Town Greeter attacks
+m2: Scrapwork Mutt, // opp: Abjure, [Scrapwork Mutt countered] //, Winding Way, // opp: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated //, Winding Way (creature): reveals 4: Lotleth Giant | Survivors' Encampment | Dread Return | Scrapwork Mutt → hand: Lotleth Giant | Scrapwork Mutt; GY: Survivors' Encampment | Dread Return, Haunted Mire, // opp: Cryogen Relic to GY //
+et: 
+[Life H 20 / O 3]
+--Opp--
+uk: 
+dr: Unknown
+m1: Relic of Progenitus (Target player exiles a card from their graveyard.) targeting Hero activated, Seat of the Synod, Dispatch, // hero: Scrapwork Mutt to exile, Generous Ent to exile //, Dispatch
+co: 
+m2: 
+et: 
+[Life H 20 / O 3]
+--T8--
+uk: 
+dr: Generous Ent
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Fang Dragon, Satyr Wayfinder, Satyr Wayfinder, Khalni Garden, Stinkweed Imp)
+co: Town Greeter attacks
+m2: Stinkweed Imp, Exile Relic of Progenitus, // opp: Relic of Progenitus activated //
+et: 
+[Life H 20 / O 2]
+--Opp--
+uk: 
+dr: Unknown
+m1: Seat of the Synod, Lórien Revealed, Ponder, God-Pharaoh's Faithful
+co: 
+m2: 
+et: 
+[Life H 20 / O 2]
+
+End: Opp concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Gnaw to the Bone, 3x Faerie Macabre, 2x Ancient Grudge, 4x Malevolent Rumble, 2x Avenging Hunter
+==================
