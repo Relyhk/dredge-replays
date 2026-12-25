@@ -1,0 +1,68 @@
+G1 | vs Unknown | 2026-12-24 | OTD | L
+Format: 10
+--0--
+Mull?: 0
+Hand: 2x Khalni Garden, Holdout Settlement, Forest, Circle of the Land Druid, Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Cycle Street Wraith, Land Grant by revealing your hand, Forest, Land Grant by revealing your hand, Jaspera Sentinel
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T1--
+uk: 
+dr: Masked Vandal
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Forest, Overgrown Battlement, Roost Seek
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T2--
+uk: 
+dr: Gnaw to the Bone
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Satyr Wayfinder, Circle of the Land Druid, Winding Way, Malevolent Rumble, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Swamp, Overgrown Battlement, Masked Vandal, Masked Vandal
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T3--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way (land): reveals 4: Lotleth Giant | Generous Ent | Stinkweed Imp | Stinkweed Imp → hand: (none); GY: Lotleth Giant | Generous Ent | Stinkweed Imp | Stinkweed Imp, Holdout Settlement, Eldrazi Spawn to GY, Satyr Wayfinder, Satyr Wayfinder reveals Khalni Garden, Wooded Ridgeline, Town Greeter, Scrapwork Mutt (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Cycle Generous Ent, Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+
+End: Hero concedes T3.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Fang Dragon, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 3x Faerie Macabre
+==================
