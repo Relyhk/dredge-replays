@@ -4758,7 +4758,7 @@
    "matchResult": "",
    "code": "",
    "notes": "[Logged by Claude: the log ended without a result; set W T8, since the final Lotleth Giant trigger dealt 12 with the opponent at 8.]",
-   "excluded": false,
+   "excluded": true,
    "review": "Win on turn 8. Sprite countered Wayfinder and Gatekeeper, and Repurposer plus Greeter beats took them to 12. Missed window on turn 6: after combat they had hard-cast Snuff Out on Repurposer (no life paid), leaving one mana, so no Sprite or Counterspell was possible. Dread Return and Giant were already in the yard, so a flashback sacrificing both Mutts and Greeter was a 10-point Giant (12 to 2) that they couldn't counter. Their misplays: on turn 7 Snuff Out was hard-cast again on an unearthed Gatekeeper that would have been exiled anyway. Then they tapped 5 of 7 lands for Lórien Revealed with two Counterspells in hand and Giant plus Dread Return visible in our yard, so they could stop only one of two lethal lines. A solid Faeries pilot pays 4 life for Snuff Out (Aquifer is a Swamp), or skips it, and keeps Counterspell mana up whenever Dread Return is live. Your turn 8 sequencing was right: the hard-cast Giant drew the only Counterspell, then the flashback hit for 12 into 8. Rules and mana check out on both sides."
   },
   {
