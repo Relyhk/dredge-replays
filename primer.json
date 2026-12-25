@@ -52,7 +52,8 @@
    "stop": [
     "Counterspell is what matters. Cast a Dread Return or another must-answer spell from hand first, then flash back the real one {pt-6e4ba8604f}.",
     "Faeries on the battlefield power Spellstutter Sprite. Count them before casting Dread Return (it costs 4).",
-    "Faerie Seer and Baleful Strix together are the best window for a small sweep {mo-1879aec20c}."
+    "Faerie Seer and Baleful Strix together are the best window for a small sweep {mo-1879aec20c}.",
+    "Watch their open mana. When they tap low (a hard-cast Snuff Out, a main-phase Lórien Revealed), flash back Dread Return that turn: with one land open they can't Sprite or Counterspell {pt-4eece71b4f}."
    ],
    "strong": [
     "Giant's damage. It happens on entering, so removal is too late, and Snuff Out can't target Giant or Imp because they're black.",
@@ -70,7 +71,7 @@
     "Thorn of the Black Rose (monarch) and Campfire win the long game for them. Post-board they add Relic and Arms of Hadar (-2/-2 to our team) to the two main Bogs {mo-2c7c9a1a0e}.",
     "Holdout Settlement and Survivors' Encampment make colors only by tapping a creature. When those are a hand's only lands, the counters on our first creature leave us colorless {mo-3d37a75e2b}."
    ],
-   "updated": "2026-12-24"
+   "updated": "2026-12-25"
   },
   {
    "id": "mono-red-madness",
