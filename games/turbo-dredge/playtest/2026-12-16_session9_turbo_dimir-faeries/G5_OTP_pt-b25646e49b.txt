@@ -108,5 +108,5 @@ uk:
 dr: Dread Return
 
 End: Hero concedes T7.
-Notes: Jeff: a thorough beating by Faeries; draws like that are hard for any deck to beat.
+Notes: The player: a thorough beating by Faeries; draws like that are hard for any deck to beat.
 ==================

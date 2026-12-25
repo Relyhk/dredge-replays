@@ -466,7 +466,7 @@
     "Dimir Control"
    ],
    "speed": [
-    "Be the beatdown, but patiently. Both wins took 12 and 14 turns {mo-e88304588c} {mo-af04bf61ca}.",
+    "We're the beatdown. Their card advantage wins a long game, so bring big threats and leave Gnaw out (it's insurance for midrange). Earlier wins still took 12 and 14 turns {mo-e88304588c} {mo-af04bf61ca}.",
     "Don't rush a small reanimation. Mill enough for a real Giant and keep a second Dread Return back.",
     "Both wins ended with an empty library, so count cards."
    ],
@@ -478,14 +478,14 @@
    "strong": [
     "Repeated 5-toughness threats: Ent, then Giant, then both again.",
     "Snuff Out can't hit Giant or Imp, because they're black.",
-    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Jeff prefers keeping Fang Dragon in post-board."
+    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Keep Fang Dragon in after sideboarding."
    ],
    "beware": [
     "2 Bojuka Bog main; post-board some builds add Nihil Spellbomb (two in one game) and Arms of Hadar (-2/-2 to our team).",
     "Baleful Strix trades with any attacker.",
     "Campfire life gain, and it can shuffle their graveyard back so they don't deck."
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "note": "The logged match was a Tolarian Terror build. The stock list is Strix, Mystic and Thorn."
   },
   {
@@ -1214,7 +1214,8 @@
     "Azorius Control"
    ],
    "speed": [
-    "Be the beatdown but expect answers: both wins took 6 to 8 turns {mo-f795ead408} {mo-fbf593898f}."
+    "We're the beatdown. Their card advantage wins a long game, so don't plan on one, and leave Gnaw out (it's insurance for midrange) {mo-01acfbc0ef}.",
+    "Both wins took 6 to 8 turns {mo-f795ead408} {mo-fbf593898f}."
    ],
    "stop": [
     "Murmuring Mystic. Every spell makes a 1/1 flying Bird that chumps Giant and swarms us {mo-01acfbc0ef}.",
@@ -1222,7 +1223,8 @@
    ],
    "strong": [
     "Eldrazi Repurposer with Molten Gatekeeper: Repurposer and its Spawns each ping, and when Repurposer is sacrificed it leaves a Spawn for the next flashback {mo-f795ead408}.",
-    "Forktail Sweep kills every Bird token."
+    "Avenging Hunter (5/4 trample, takes the initiative) is very strong against creature-light control, worth a slot over a couple of Fang Dragons.",
+    "Fang Dragon as an extra big threat, and its Forktail Sweep kills every Bird token."
    ],
    "beware": [
     "Relic of Progenitus, Cryogen Relic (stuns an attacker) and Campfire life gain.",

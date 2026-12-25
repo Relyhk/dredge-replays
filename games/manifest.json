@@ -755,7 +755,7 @@
    "archetype": "Golgari Gardens",
    "matchResult": "W-2-1",
    "code": "C0015",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | Jeff: no SB guide up, feeling the matchup out (Food Gardens). Jeff: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | the player: no SB guide up, feeling the matchup out (Food Gardens). The player: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
    "excluded": false,
    "review": ""
   },
@@ -778,7 +778,7 @@
    "archetype": "Golgari Gardens",
    "matchResult": "W-2-1",
    "code": "C0015",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | Jeff: no SB guide up, feeling the matchup out (Food Gardens). Jeff: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Dread Return, 1x Lotleth Giant, 4x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 1x Ray of Revelation, 1x Flaring Pain | the player: no SB guide up, feeling the matchup out (Food Gardens). The player: go-wide plan worked; they lacked time to land Pestilence; Molten Gatekeeper was really good.",
    "excluded": false,
    "review": ""
   },
@@ -824,7 +824,7 @@
    "archetype": "Grixis Affinity",
    "matchResult": "L-1-2",
    "code": "C0016",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 2x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Jeff: misplayed; didn't have the SB guide up, ignore these s",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 2x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | the player: misplayed; didn't have the SB guide up, ignore these s",
    "excluded": false,
    "review": ""
   },
@@ -847,7 +847,7 @@
    "archetype": "Grixis Affinity",
    "matchResult": "L-1-2",
    "code": "C0016",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Dread Return, Town Greeter, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain | Jeff: misplayed; didn't have the SB guide",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Lotleth Giant, Scrapwork Mutt, Dread Return, Town Greeter, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 1x Dread Return, 1x Lotleth Giant, 3x Gnaw to the Bone, 3x Rotten Reunion, 4x Molten Gatekeeper, 2x Ray of Revelation, 1x Flaring Pain | the player: misplayed; didn't have the SB guide",
    "excluded": false,
    "review": ""
   },
@@ -893,7 +893,7 @@
    "archetype": "Mono Black Burn",
    "matchResult": "W-2-1",
    "code": "C0017",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Masked Vandal, 3x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown) | Jeff: the misregistered sideboard (3 Grudge/4 Fang) could have mattered in game 2. Jeff: punted by sacrifi",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Masked Vandal, 3x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown) | the player: the misregistered sideboard (3 Grudge/4 Fang) could have mattered in game 2. The player: punted by sacrifi",
    "excluded": false,
    "review": ""
   },
@@ -916,7 +916,7 @@
    "archetype": "Mono Black Burn",
    "matchResult": "W-2-1",
    "code": "C0017",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Fang Dragon, 1x Death Spark, 4x Masked Vandal, 1x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain | Jeff: won purely because opponent kept a hand with many graveyard-exile cards and no other action. Counts as a normal win; caution: games vs multiple GY-hate spells won't usually ",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Fang Dragon, 1x Death Spark, 4x Masked Vandal, 1x Ancient Grudge, 3x Rotten Reunion, 1x Lotleth Giant, 3x Molten Gatekeeper, 1x Flaring Pain | the player: won purely because opponent kept a hand with many graveyard-exile cards and no other action. Counts as a normal win; caution: games vs multiple GY-hate spells won't usually ",
    "excluded": false,
    "review": ""
   },
@@ -962,7 +962,7 @@
    "archetype": "4c Wildfire",
    "matchResult": "W-2-1",
    "code": "C0018",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T2). Sideboard: 3x Molten Gatekeeper, 4x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | Jeff: artifact hate (Masked Vandal exiling Refurbished Familiar) kept us in it instead of letting them re-bounce Familiar; much closer than it would have b",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T2). Sideboard: 3x Molten Gatekeeper, 4x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | the player: artifact hate (Masked Vandal exiling Refurbished Familiar) kept us in it instead of letting them re-bounce Familiar; much closer than it would have b",
    "excluded": true,
    "review": ""
   },
@@ -985,7 +985,7 @@
    "archetype": "4c Wildfire",
    "matchResult": "W-2-1",
    "code": "C0018",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Circle of the Land Druid, 3x Molten Gatekeeper, 3x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | Jeff (hindsight): should have Grudged Cryogen Relic in response to Glint Hawk, forcing them to bounce an artifact land before drawing (no metalcraft that turn). Even if they exile Lotl",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Circle of the Land Druid, 3x Molten Gatekeeper, 3x Gnaw to the Bone, 3x Rotten Reunion, 3x Fang Dragon, 1x Death Spark, 1x Flaring Pain | the player (hindsight): should have Grudged Cryogen Relic in response to Glint Hawk, forcing them to bounce an artifact land before drawing (no metalcraft that turn). Even if they exile Lotl",
    "excluded": true,
    "review": ""
   },
@@ -1054,7 +1054,7 @@
    "archetype": "Spy Combo",
    "matchResult": "W-2-1",
    "code": "L1-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 2x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | Jeff: didn't have the SB guide up; would have preferred siding out Molten Gatekeeper per plan. Jeff: G3 win was lucky.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Circle of the Land Druid, 4x Ancient Grudge, 2x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | the player: didn't have the SB guide up; would have preferred siding out Molten Gatekeeper per plan. The player: G3 win was lucky.",
    "excluded": false,
    "review": ""
   },
@@ -1123,7 +1123,7 @@
    "archetype": "Mono Red Sligh",
    "matchResult": "W-2-1",
    "code": "L1-M2",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 2x Gnaw to the Bone, 2x Ray of Revelation, 1x Flaring Pain | Jeff: brought Molten Gatekeeper back in on the draw (2/3 blocker vs this 2/2-heavy version); chose not to board Ancient Grudge vs their GY hate (Relic), worked this time",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Lotleth Giant, 1x Dread Return, 4x Ancient Grudge, 1x Malevolent Rumble, 3x Rotten Reunion, 2x Gnaw to the Bone, 2x Ray of Revelation, 1x Flaring Pain | the player: brought Molten Gatekeeper back in on the draw (2/3 blocker vs this 2/2-heavy version); chose not to board Ancient Grudge vs their GY hate (Relic), worked this time",
    "excluded": false,
    "review": ""
   },
@@ -1238,7 +1238,7 @@
    "archetype": "Mono-White Aggro",
    "matchResult": "L-0-2",
    "code": "L1-M5",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). Jeff confirmed 0-2 (2026-12-18).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Ancient Grudge, 1x Gnaw to the Bone, 3x Rotten Reunion, 4x Fang Dragon, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). The player confirmed 0-2 (2026-12-18).",
    "excluded": false,
    "review": ""
   },
@@ -1261,7 +1261,7 @@
    "archetype": "Mono-White Aggro",
    "matchResult": "L-0-2",
    "code": "L1-M5",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Ancient Grudge, 1x Circle of the Land Druid, 3x Rotten Reunion, 2x Malevolent Rumble, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). Jeff confirmed 0-2 (2026-12-18).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Ancient Grudge, 1x Circle of the Land Druid, 3x Rotten Reunion, 2x Malevolent Rumble, 2x Ray of Revelation, 1x Flaring Pain | League run 1, match 5 (v1). The player confirmed 0-2 (2026-12-18).",
    "excluded": false,
    "review": ""
   },
@@ -1307,7 +1307,7 @@
    "archetype": "Mono-Blue Terror",
    "matchResult": "W-2-0",
    "code": "L3-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 2x Molten Gatekeeper. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Midrange Dredge league run (league 3). SB per Jeff (decklists/Midr",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 2x Molten Gatekeeper. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | Midrange Dredge league run (league 3). SB per the player (decklists/Midr",
    "excluded": false,
    "review": ""
   },
@@ -1422,7 +1422,7 @@
    "archetype": "Spy Combo",
    "matchResult": "W-2-1",
    "code": "L3-M4",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | Midrange Dredge league run (league 3). SB per Jeff (decklists/MidrangeDredge_league_2026-12-18.txt).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2). Sideboard: 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 3x Forktail Sweep, 3x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | Midrange Dredge league run (league 3). SB per the player (decklists/MidrangeDredge_league_2026-12-18.txt).",
    "excluded": false,
    "review": "Nothing to fix: they assembled the combo on turn 3 on the draw and the main deck has no interaction. The 6-card keep with 1 land + Ent worked out for mana."
   },
@@ -1445,7 +1445,7 @@
    "archetype": "Spy Combo",
    "matchResult": "W-2-1",
    "code": "L3-M4",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 3x Fang Dragon, 3x Winding Way | Midrange Dredge league run (league 3). SB per Jeff (decklists/MidrangeDr",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Stinkweed Imp, Satyr Wayfinder, Satyr Wayfinder, Circle of the Land Druid, Haunted Mire, Scrapwork Mutt, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 2x Masked Vandal, 3x Ancient Grudge, 4x Molten Gatekeeper, 3x Fang Dragon, 3x Winding Way | Midrange Dredge league run (league 3). SB per the player (decklists/MidrangeDr",
    "excluded": false,
    "review": "Good game. Turn 4 flashback Dread Return on Mesmeric Fiend to strip a card was a smart use vs combo. Turn 5 Mutt dredge first, then hand-cast Dread Return on Giant turn 6, grew the hit to 12."
   },
@@ -1859,7 +1859,7 @@
    "archetype": "Mono Red Kiln Fiend",
    "matchResult": "W-2-0",
    "code": "L5-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log | League 5, match 1 (per Jeff: start of a new league). Jeff 2026-12-22: back to the original v1 main 60 (3 Gnaw, 4 Druid, 0 Winding Way) with a new SB (decklists/Dredge_v1_league5_2026-12-21.txt). Archetype label from cards seen (Kiln Fiend, Festival Crasher, Red Mage's Rapier, Temur Battle Rage).",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log | League 5, match 1 (per the player: start of a new league). The player 2026-12-22: back to the original v1 main 60 (3 Gnaw, 4 Druid, 0 Winding Way) with a new SB (decklists/Dredge_v1_league5_2026-12-21.txt). Archetype label from cards seen (Kiln Fiend, Festival Crasher, Red Mage's Rapier, Temur Battle Rage).",
    "excluded": false,
    "review": ""
   },
@@ -1882,7 +1882,7 @@
    "archetype": "Mono Red Kiln Fiend",
    "matchResult": "W-2-0",
    "code": "L5-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Ancient Grudge, 2x Death Spark, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | League 5, match 1 (per Jeff: start of a new league). J",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Ancient Grudge, 2x Death Spark, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown) | League 5, match 1 (per the player: start of a new league). J",
    "excluded": false,
    "review": ""
   },
@@ -1905,7 +1905,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "W-2-1",
    "code": "L5-M2",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 2 (v1 main + L5 SB). The player: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
    "review": "Two Guttersnipes on their turn 4 (Lava Dart and Fireblast add about 8 from Snipe triggers alone), with no Gnaw in your hand: they had lethal (confirmed), so conceding was right. (The log still shows you at 20 there; that is a stale life snapshot.) Small: turn 3 Gatekeeper is our weakest card vs Madness. Rumble that turn digs 4 deeper for Gnaw, the card you needed."
   },
@@ -1951,7 +1951,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "W-2-1",
    "code": "L5-M2",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper | League 5, match 2 (v1 main + L5 SB). Jeff: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Masked Vandal, 1x Ancient Grudge, 2x Mesmeric Fiend, 2x Rotten Reunion, 1x Forktail Sweep, 1x Fang Dragon, 1x Faerie Macabre, 4x Molten Gatekeeper | League 5, match 2 (v1 main + L5 SB). The player: play was sloppy, didn't do enough calculating before bringing Giants into play; he'll take the win.",
    "excluded": false,
    "review": "Turn 6 Dread Return on Giant left them at 1, and you then flashed back Gnaw (28 to 50). Missed lethal (confirmed): the Imp you had just dredged back cost the same 3 mana as the Gnaw. Cast it before Dread Return and sacrifice it instead of a Plant: a creature card in the graveyard adds 1 to Giant's damage, which was exactly lethal, and at 28 life you could skip the Gnaw."
   },
@@ -1997,7 +1997,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "W-2-0",
    "code": "L5-M3",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 1x Ancient Grudge, 4x Molten Gatekeeper, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre | League 5, match 3 (v1 main + L5 SB). Madness build with Melded Moxite. Jeff: dominant performance vs the 3rd-place trophy leader, who normally plays Faeries.",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 1x Ancient Grudge, 4x Molten Gatekeeper, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre | League 5, match 3 (v1 main + L5 SB). Madness build with Melded Moxite. The player: dominant performance vs the 3rd-place trophy leader, who normally plays Faeries.",
    "excluded": false,
    "review": "Well played. Mutt discarding Lotleth Giant on turn 6 made the Dread Return target, and Giant took them to 2. Dread Return on Ent on turn 5 (Food plus a 5/7 blocker vs Snacker) fit the plan vs burn. The turn 4 Gnaw flashback (13 to 23) was cast main phase on purpose, and that's fine: you take the life before they can build up a hand of Bolts and Fireblasts to kill you at instant speed."
   },
@@ -2020,7 +2020,7 @@
    "archetype": "Black Sacrifice",
    "matchResult": "W-2-1",
    "code": "L5-M4",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per Jeff (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Ri",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Death Spark, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 1x Gnaw to the Bone, 2x Rotten Reunion, 1x Fang Dragon, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per the player (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Ri",
    "excluded": false,
    "review": "Lost to exact lethal on their turn 4: Apostle's Blessing gave Bloodthrone Vampire protection from green, four sacrifices made it 9/9 (9 combat), then Rite of Consumption for 9 more = 18 into 18. On your turn 4 you dredged Stinkweed Imp to hand and then cast Satyr Wayfinder with the same 3 mana. Casting the Imp instead gives a black deathtouch blocker: one Blessing can't cover both green and black, so the Vampire gets blocked and you survive at about 9. Vs Bloodthrone + Rite, keep a non-green blocker up."
   },
@@ -2043,7 +2043,7 @@
    "archetype": "Black Sacrifice",
    "matchResult": "W-2-1",
    "code": "L5-M4",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per Jeff (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Rite of Consumption, Infestation ",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per the player (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Rite of Consumption, Infestation ",
    "excluded": false,
    "review": "Clean win. Gnaw flashback on their turn 4 came before Nihil Spellbomb exiled the yard, and after Tragic Slip took the Imp you rebuilt with Druid mills into a double Dread Return on Giant for 29 on turn 7."
   },
@@ -2066,7 +2066,7 @@
    "archetype": "Black Sacrifice",
    "matchResult": "W-2-1",
    "code": "L5-M4",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per Jeff (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Rite of Consumption, Infestation ",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Masked Vandal, 3x Ancient Grudge, 2x Rotten Reunion, 1x Faerie Macabre, 1x Winding Way | League 5, match 4 (v1 main + L5 SB). Archetype name per the player (MTGGoldfish: Black Sacrifice); cards seen (Bloodthrone Vampire, Carrion Feeder, Nested Shambler, Rite of Consumption, Infestation ",
    "excluded": false,
    "review": "Good grind. Forktail Sweep on turn 4 cleared two Mercenaries and a Shambler, Gnaw flashbacks kept you at 23-36 against their wide board, and you flashed Gnaw back in response to Nihil Spellbomb. Dread Return on Ent (turn 7) as a 5/7 wall was a fine call at 20 opposing life; the two Giants on turns 10-11 finished it."
   },
@@ -2204,7 +2204,7 @@
    "archetype": "Boros Moxite",
    "matchResult": "W-2-1",
    "code": "L6-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 2x Circle of the Land Druid, 2x Lotleth Giant, 4x Gnaw to the Bone, 1x Dread Return, 1x Faerie Macabre | v1 main + new SB (decklists/Dredge_v1_sb2_2026-12-22.txt). League 6, match 1. Opponent left suddenly while very likely winning (Jeff hopes nothing bad happened); Jeff: counts as the act",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 3x Death Spark, 2x Mesmeric Fiend, 2x Circle of the Land Druid, 2x Lotleth Giant, 4x Gnaw to the Bone, 1x Dread Return, 1x Faerie Macabre | v1 main + new SB (decklists/Dredge_v1_sb2_2026-12-22.txt). League 6, match 1. Opponent left suddenly while very likely winning (the player hopes nothing bad happened); the player: counts as the act",
    "excluded": false,
    "review": "They left on turn 6 while ahead (you at 8, them at 21, with Skyfisher, Snacker and Spear). Dispatch exiled the Imp, which was our only flying blocker."
   },
@@ -3055,7 +3055,7 @@
    "archetype": "Dimir Faeries",
    "matchResult": "",
    "code": "",
-   "notes": "Dredge misplayed a bit because I forgot campfire could stop opponent from decking. Jeff: conceded because no Dread Returns or Giants left; Campfire shuffling the graveyard back would have changed his line had he remembered it earlier.",
+   "notes": "Dredge misplayed a bit because I forgot campfire could stop opponent from decking. The player: conceded because no Dread Returns or Giants left; Campfire shuffling the graveyard back would have changed his line had he remembered it earlier.",
    "excluded": false,
    "review": ""
   },
@@ -3678,7 +3678,7 @@
    "code": "",
    "notes": "",
    "excluded": false,
-   "review": "Rules (helped you): turn 9 Lotleth Giant was hard-cast with 6 lands; it costs 7. Jeff: the Spawn token should have been sacrificed for the 7th mana, which then threw off later mana counts. It drew a Counterspell they would otherwise have had for the turn 10 flashback Dread Return. Turn 11: flashback Dread Return cast while the second Winding Way was still on the stack (sorcery timing, no real impact). Opp choices, with Jeff's reasoning as the Faeries pilot: turn 3 Cast Down on Gatekeeper was to keep Dredge under 3 creatures so they could dig for lands without holding a counter for Dread Return (defensible); letting Ent resolve was to save counters for Dread Return and dig for Strix/Snuff Out/Cast Down (reasonable, but none came and Ent dealt 15); not attacking turns 8-10 was correct because an untapped Stinkweed Imp made attacks unprofitable (my 'too passive' note withdrawn). Still questionable: chump-blocking Ent with Augurs at 18-19 life. Bog held while stumbling on lands is realistic: Dredge's pressure forces land drops. Your good plays: Mutt discarding Dread Return (flashback), baiting counters with hard casts before the flashback."
+   "review": "Rules (helped you): turn 9 Lotleth Giant was hard-cast with 6 lands; it costs 7. The player: the Spawn token should have been sacrificed for the 7th mana, which then threw off later mana counts. It drew a Counterspell they would otherwise have had for the turn 10 flashback Dread Return. Turn 11: flashback Dread Return cast while the second Winding Way was still on the stack (sorcery timing, no real impact). Opp choices, with the player's reasoning as the Faeries pilot: turn 3 Cast Down on Gatekeeper was to keep Dredge under 3 creatures so they could dig for lands without holding a counter for Dread Return (defensible); letting Ent resolve was to save counters for Dread Return and dig for Strix/Snuff Out/Cast Down (reasonable, but none came and Ent dealt 15); not attacking turns 8-10 was correct because an untapped Stinkweed Imp made attacks unprofitable (my 'too passive' note withdrawn). Still questionable: chump-blocking Ent with Augurs at 18-19 life. Bog held while stumbling on lands is realistic: Dredge's pressure forces land drops. Your good plays: Mutt discarding Dread Return (flashback), baiting counters with hard casts before the flashback."
   },
   {
    "id": "pt-fb56aabfa7",
@@ -3747,7 +3747,7 @@
    "code": "",
    "notes": "Stumbled on mana and lost.",
    "excluded": false,
-   "review": "No rules slips (opp skipped its turn 4 land drop, minor). Turn 4 decision, simulated two ways. (1) Survive to untap (1,500 random opp hands, best-damage burn sequencing): median burn 11. Gatekeeper (as played) survives 43%; Jeff's dig line (hold Holdout, Wayfinder/Greeter, play a found tapped land) 43%; holding Gnaw (+6) 97%. Their actual hand could deal 14. (2) Win rate, both decks played out to turn 9 with scripted pilots (1,500 games per line; red either burns face every turn or develops Guttersnipes and holds burn for lethal): hold Gnaw wins 31-35%, dig line 25-28%, Gatekeeper 13-16%. If the dig line survives the turn it wins about 60% of games vs about 35% for Gnaw, so Jeff's 'Gnaw only delays' point is real, but it survives less than half as often, so Gnaw still comes out a few points ahead. Gatekeeper is clearly worst. Against their actual hand (2 Guttersnipe, Temper, Grab, Robbery, then Lava Dart and Fireblast on top) every line loses. Caveats: pilots are rules of thumb, red never burns our blockers, and the result depends on keeping Gnaw mana up later (holding it at 12 life or less was best for every line)."
+   "review": "No rules slips (opp skipped its turn 4 land drop, minor). Turn 4 decision, simulated two ways. (1) Survive to untap (1,500 random opp hands, best-damage burn sequencing): median burn 11. Gatekeeper (as played) survives 43%; the player's dig line (hold Holdout, Wayfinder/Greeter, play a found tapped land) 43%; holding Gnaw (+6) 97%. Their actual hand could deal 14. (2) Win rate, both decks played out to turn 9 with scripted pilots (1,500 games per line; red either burns face every turn or develops Guttersnipes and holds burn for lethal): hold Gnaw wins 31-35%, dig line 25-28%, Gatekeeper 13-16%. If the dig line survives the turn it wins about 60% of games vs about 35% for Gnaw, so the player's 'Gnaw only delays' point is real, but it survives less than half as often, so Gnaw still comes out a few points ahead. Gatekeeper is clearly worst. Against their actual hand (2 Guttersnipe, Temper, Grab, Robbery, then Lava Dart and Fireblast on top) every line loses. Caveats: pilots are rules of thumb, red never burns our blockers, and the result depends on keeping Gnaw mana up later (holding it at 12 life or less was best for every line)."
   },
   {
    "id": "pt-112db33d8d",
@@ -3931,7 +3931,7 @@
    "code": "",
    "notes": "",
    "excluded": false,
-   "review": "No rules slips. Two Mutts were in play (one hard-cast on turn 6, one unearthed on turn 7) and they Bolted both in response to Dread Return. That was correct (Jeff's point): with both Mutts alive, Giant for 13 would leave Ent, Giant and two Mutts, and the second Dread Return in our yard could flash back on the other milled Giant for lethal. Killing both Mutts left only 2 bodies, one short of the flashback. Turn 5 Dread Return on Ent (plus Food) rather than Giant for about 8 kept our life high and matches what has worked vs burn. Gnaw for 14 and 24, then Giant for 13 on turn 7 and the second Giant on turn 8 to finish."
+   "review": "No rules slips. Two Mutts were in play (one hard-cast on turn 6, one unearthed on turn 7) and they Bolted both in response to Dread Return. That was correct (the player's point): with both Mutts alive, Giant for 13 would leave Ent, Giant and two Mutts, and the second Dread Return in our yard could flash back on the other milled Giant for lethal. Killing both Mutts left only 2 bodies, one short of the flashback. Turn 5 Dread Return on Ent (plus Food) rather than Giant for about 8 kept our life high and matches what has worked vs burn. Gnaw for 14 and 24, then Giant for 13 on turn 7 and the second Giant on turn 8 to finish."
   },
   {
    "id": "pt-929a923186",
@@ -3954,7 +3954,7 @@
    "code": "",
    "notes": "",
    "excluded": false,
-   "review": "One slip: on their turn 3 Voldaren Epicure appeared by misclick (Jeff meant to add a Human token), so its ping and attack aren't real. Jeff doesn't think it changed the result. Otherwise clean. Turn 3 Dread Return flashback on Generous Ent was the key play: Ent walled the ground and its Food bought 3 life. Gnaw for 22 at 6 life on turn 5 matched our burn rule, and Dread Return from hand plus flashback (two Giants for 13 each) won on turn 7. Their side: holding Lightning Bolt all game was odd for an aggro deck. Bolting our face or a blocker on turn 4-5 was better, though Gnaw would still have outgained it."
+   "review": "One slip: on their turn 3 Voldaren Epicure appeared by misclick (the player meant to add a Human token), so its ping and attack aren't real. The player doesn't think it changed the result. Otherwise clean. Turn 3 Dread Return flashback on Generous Ent was the key play: Ent walled the ground and its Food bought 3 life. Gnaw for 22 at 6 life on turn 5 matched our burn rule, and Dread Return from hand plus flashback (two Giants for 13 each) won on turn 7. Their side: holding Lightning Bolt all game was odd for an aggro deck. Bolting our face or a blocker on turn 4-5 was better, though Gnaw would still have outgained it."
   },
   {
    "id": "pt-0a8e08caa4",
@@ -3977,7 +3977,7 @@
    "code": "",
    "notes": "Would a rally pilot have bolted the plant token?",
    "excluded": false,
-   "review": "Clean apart from an unexplained Mutt death in main 2 (no effect; it was unearthed). We took 5 on turn 3 without chump-blocking with the two Plants, keeping them as Dread Return fodder, which was fine at 15 life. Gnaw for 38 at 7 life (19 creatures in the yard) ended the race. Jeff's question, would a Rally pilot Bolt the Plant? It was a gamble, not a clear miss. In the actual game the lone Plant was our only way to get red from Holdout for the Mutt unearth that dredged into Gnaw, so Bolting it at their end step would likely have won. But any green mill creature in hand (Wayfinder, Greeter, Druid) beats it: 2 mana mills Gnaw, and the other 3 lands flash it back with no red needed. They couldn't see our hand, so holding the Bolt (Jeff: to clear blockers later) was reasonable."
+   "review": "Clean apart from an unexplained Mutt death in main 2 (no effect; it was unearthed). We took 5 on turn 3 without chump-blocking with the two Plants, keeping them as Dread Return fodder, which was fine at 15 life. Gnaw for 38 at 7 life (19 creatures in the yard) ended the race. The player's question, would a Rally pilot Bolt the Plant? It was a gamble, not a clear miss. In the actual game the lone Plant was our only way to get red from Holdout for the Mutt unearth that dredged into Gnaw, so Bolting it at their end step would likely have won. But any green mill creature in hand (Wayfinder, Greeter, Druid) beats it: 2 mana mills Gnaw, and the other 3 lands flash it back with no red needed. They couldn't see our hand, so holding the Bolt (the player: to clear blockers later) was reasonable."
   },
   {
    "id": "pt-52296272d8",
@@ -4023,7 +4023,7 @@
    "code": "",
    "notes": "[Logged by Claude: log ended without a result or End line; attack 3, Gatekeeper pings 2 and two Giant triggers of 13 exceed the opponent's 20, so recorded as W T5.]",
    "excluded": false,
-   "review": "Log had no result; recorded as W T5 (3 combat + 2 Gatekeeper pings + two Giants for 13 each into 20). Turn 4 was the key: we kept Wayfinder and the Plant home as Dread Return fodder and chumped with Spawn and Mutt, falling to 2 against 17 power. Their attackers were then tapped, so Wayfinder and the unearthed Gatekeeper swung freely, and the double Dread Return was exactly enough. Jeff's lesson agrees with the data: vs Rally, reanimating Ent early would cost 3 blockers against a go-wide board, so keep bodies and win in one turn."
+   "review": "Log had no result; recorded as W T5 (3 combat + 2 Gatekeeper pings + two Giants for 13 each into 20). Turn 4 was the key: we kept Wayfinder and the Plant home as Dread Return fodder and chumped with Spawn and Mutt, falling to 2 against 17 power. Their attackers were then tapped, so Wayfinder and the unearthed Gatekeeper swung freely, and the double Dread Return was exactly enough. The player's lesson agrees with the data: vs Rally, reanimating Ent early would cost 3 blockers against a go-wide board, so keep bodies and win in one turn."
   },
   {
    "id": "pt-413ce18d83",
@@ -4161,7 +4161,7 @@
    "code": "",
    "notes": "[Logged by Claude: log ended mid-turn after 7 combat damage took us from 7 to 0, so recorded as L T4.]",
    "excluded": true,
-   "review": "Rules error that decided the game: Goblin Tomb Raider only gets +1/+0 and haste while its controller has an artifact, and they had only Mountains. The Raiders attacked the turn they were cast (their turns 2 and 3) as 2/1s, for 8 illegal damage. Correctly we'd be at 15 before their turn 4 and survive that swing at 8. Our side: on turn 3 at 7 life, flashing back Gnaw (Holdout, Forest and the Spawn, 5 creatures in the yard = +10) beat Wayfinder plus Garden. That puts us at 17, so even the logged turn 4 swing (7 through, maybe 3 more with one blocker fewer) leaves us alive. When their board power is at or above our life, Gnaw first. Excluded from stats pending Jeff's call."
+   "review": "Rules error that decided the game: Goblin Tomb Raider only gets +1/+0 and haste while its controller has an artifact, and they had only Mountains. The Raiders attacked the turn they were cast (their turns 2 and 3) as 2/1s, for 8 illegal damage. Correctly we'd be at 15 before their turn 4 and survive that swing at 8. Our side: on turn 3 at 7 life, flashing back Gnaw (Holdout, Forest and the Spawn, 5 creatures in the yard = +10) beat Wayfinder plus Garden. That puts us at 17, so even the logged turn 4 swing (7 through, maybe 3 more with one blocker fewer) leaves us alive. When their board power is at or above our life, Gnaw first. Excluded from stats pending the player's call."
   },
   {
    "id": "pt-a1b75a994a",
@@ -4182,7 +4182,7 @@
    "archetype": "Mono Red Rally",
    "matchResult": "",
    "code": "",
-   "notes": "[Logged by Claude: app header said G1; Jeff labelled it G4.]",
+   "notes": "[Logged by Claude: app header said G1; the player labelled it G4.]",
    "excluded": false,
    "review": "Rules and mana check out this time: the Synthesizer turned the Tomb Raider on, so its haste and +1/+0 were legal (it was even under-logged by 1 on their turn 2). This was Rally's nut curve: Synthesizer into Bushwhacker on 2, Percussionist plus End the Festivities on 3 (killing Wayfinder), and kicked Bushwhacker with Chain Lightning on Gatekeeper on 4 for 9. That's 14 damage over their turns 3 and 4 with removal for each of our blockers. Our play was fine. Wayfinder on 2 and Gatekeeper on 3 were the only plays, and the hand had no Gnaw or Imp to stabilise. At 5 life on turn 4, Greeter plus Mutt gave two blockers against exactly 5 power, and they had the Bolt. Conceding at 1 into Rally (two hasty tokens plus 3 attackers against 3 small blockers) was right. Their pilot was sharp: removal went on blockers every turn, and they never wasted burn on our face."
   },
@@ -4205,7 +4205,7 @@
    "archetype": "Mono Red Rally",
    "matchResult": "",
    "code": "",
-   "notes": "[Jeff: played with the 2 Winding Way list; queued before the app deck switch.]",
+   "notes": "[the player: played with the 2 Winding Way list; queued before the app deck switch.]",
    "excluded": false,
    "review": "Win through two opponent slips, both in their favour. The Tomb Raider attacked on their turn 2 with no artifact out, so no haste: 3 illegal damage. On turn 3 they made two land drops (Great Furnace plus a Mountain off Wrenn's Resolve). Casting the exiled Synthesizer on turn 4 was legal, because Wrenn's Resolve lasts until the end of their next turn (corrected; an earlier version of this note called it a slip). Correct play has us about 3 life higher and them a mana down on turn 3. Our side was very good. Turn 3 got Gatekeeper out on 2 untapped lands by tapping the Spawn for Holdout's red and then sacrificing it. Turn 5 at 3 life was the textbook Gnaw engine: unearth Mutt, discard Giant, dredge Imp to find Gnaw, attack with the Mutt that gets exiled anyway, then flash back Gnaw for 22. Turn 6 was right not to Dread Return yet. The Giant would have hit for about 15-16 into 18, and the 3 bodies were worth more as fodder. Turn 7: Gatekeeper unearth ping plus a 17-point Giant was exactly 18. The Rally lesson holds: keep bodies, then kill in one turn."
   },
@@ -4343,7 +4343,7 @@
    "archetype": "Azorius Control",
    "matchResult": "W-2-1",
    "code": "L10-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, T4). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter | Jeff (match): \"I really like repurposer/gatekeeper as a combo\"",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, T4). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter | the player (match): \"I really like repurposer/gatekeeper as a combo\"",
    "excluded": false,
    "review": "Repurposer list, on the draw. Repurposer plus Gatekeeper did what you hoped. On turn 5 a recast Repurposer pinged twice (itself plus its Spawn). On turn 6 their Abjure countered the first Dread Return, but the Repurposers sacrificed to it left Spawns behind (more pings), so a second flashback on Giant still had its three bodies and won. Fiend spot: their turn 3 Counterspell on Gatekeeper and the Abjure were the cards to take."
   },
@@ -4366,9 +4366,9 @@
    "archetype": "Azorius Control",
    "matchResult": "W-2-1",
    "code": "L10-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, Opp turn after T3, T8). Sideboard: 4x Gnaw to the Bone, 2x Lotleth Giant, 3x Faerie Macabre, 1x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 2x Dread Return. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown) | Jeff ",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2, Opp turn after T3, T8). Sideboard: 4x Gnaw to the Bone, 2x Lotleth Giant, 3x Faerie Macabre, 1x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 2x Dread Return. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown) | the player ",
    "excluded": false,
-   "review": "Repurposer list, on the draw, from a mulligan to 5. Murmuring Mystic (their turn 4) won this: every spell made a 1/1 flying Bird, and the Birds blocked Giant and took you from 16 to 5. Dread Return on Giant on turn 7 (sacrificing Repurposer, which left a Spawn) took them from 23 to 7, but Cryogen Relic stunned Giant and Campfire gained life. Board: Hunters, Repurposer, Vandals and Grudge in; all Gnaws, 2 Giants and 2 Dread Returns out, and Fang Dragon stayed in the sideboard. Questions: Forktail Sweep kills every Bird, so would Fang Dragon have earned a slot here? And would one Gnaw have helped, per your keep-one rule for grindy matchups? Fiend spot: a turn 3 Fiend takes Mystic before it lands."
+   "review": "Repurposer list, on the draw, from a mulligan to 5. Murmuring Mystic (their turn 4) won this: every spell made a 1/1 flying Bird, and the Birds blocked Giant and took you from 16 to 5. Dread Return on Giant on turn 7 (sacrificing Repurposer, which left a Spawn) took them from 23 to 7, but Cryogen Relic stunned Giant and Campfire gained life. Board: Hunters, Repurposer, Vandals and Grudge in; all Gnaws, 2 Giants and 2 Dread Returns out, and Fang Dragon stayed in the sideboard. Your view: against control we're the beatdown and can't win a long game against their card advantage, so Gnaw is insurance for midrange matchups, not this one. Fiend spot: a turn 3 Fiend takes Mystic before it lands."
   },
   {
    "id": "mo-fbf593898f",
@@ -4389,9 +4389,9 @@
    "archetype": "Azorius Control",
    "matchResult": "W-2-1",
    "code": "L10-M1",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Gnaw to the Bone, 3x Faerie Macabre, 2x Ancient Grudge, 4x Malevolent Rumble, 2x Avenging Hunter | Jeff (match): \"I really like repurposer/gatekeeper as a combo\"",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, Opp turn after T2). Sideboard: 4x Gnaw to the Bone, 3x Faerie Macabre, 2x Ancient Grudge, 4x Malevolent Rumble, 2x Avenging Hunter | the player (match): \"I really like repurposer/gatekeeper as a combo\"",
    "excluded": false,
-   "review": "Repurposer list, on the play, from a mulligan to 6. Abjure countered the hard-cast Gatekeeper and Dispatch exiled Repurposer, but the double Gatekeeper unearth on turn 6 (pinging off each other and Mutt) plus Dread Return on Ent took them to 11, and the turn 7 attacks took them to 3. They answered Mutt with Abjure and exiled Ent and Mutt with Dispatch, but the Greeter attack and an Imp got there, and they conceded at 2. Good, patient play through three Relic activations. Fiend spot: their turn 5 Abjure on Gatekeeper."
+   "review": "Repurposer list, on the play, from a mulligan to 6. Abjure countered the hard-cast Gatekeeper and Dispatch exiled Repurposer, but the double Gatekeeper unearth on turn 6 (pinging off each other and Mutt) plus Dread Return on Ent took them to 11, and the turn 7 attacks took them to 3. They answered Mutt with Abjure and exiled Ent and Mutt with Dispatch, but the Greeter attack and an Imp got there, and they conceded at 2. Good, patient play through three Relic activations. Fiend spot: their turn 5 Abjure on Gatekeeper. Board: Fang Dragon in as an extra big threat (Forktail Sweep also clears Bird tokens). Your regret: not finding room for Avenging Hunter here. It's very strong against creature-light control and probably deserves the slot over a couple of Dragons."
   },
   {
    "id": "mo-8392b76fbe",
@@ -4872,7 +4872,7 @@
    "archetype": "Mono Red Madness",
    "matchResult": "L-0-2",
    "code": "L8-M3",
-   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T2, Opp turn after T2, T3). Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre | Jeff: took a risky line, skipped the T5 Gnaw to dig for a 5th land so the Gnaw would be ",
+   "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T2, Opp turn after T2, T3). Sideboard: 2x Forktail Sweep, 2x Fang Dragon, 1x Death Spark, 3x Mesmeric Fiend, 2x Masked Vandal, 2x Ancient Grudge, 2x Gnaw to the Bone, 2x Rotten Reunion, 1x Faerie Macabre | the player: took a risky line, skipped the T5 Gnaw to dig for a 5th land so the Gnaw would be ",
    "excluded": false,
    "review": "Turbo Dredge v2, on the play. Your lands came in tapped early (Ridgeline, then Mire), so the first real turn was turn 3 (Imp). On turn 4, Gnaw would only have gained 2 (one creature card in the yard), so Wayfinder plus Vandal was fine. On turn 5 you cast Wayfinder first to dig for a 5th land, so Gnaw could come after it for more. That's reasonable: about 69% to hit a land in 4 cards, for a Gnaw of around 10 plus a bigger yard. Gnaw first was a sure 6 (10 up to 16) and likely survives their 7-damage turn, so it's the safer line. Yours had higher variance for about the same expected life. It missed."
   },
@@ -5631,7 +5631,7 @@
    "archetype": "Dimir Faeries",
    "matchResult": "",
    "code": "",
-   "notes": "Jeff: a thorough beating by Faeries; draws like that are hard for any deck to beat.",
+   "notes": "The player: a thorough beating by Faeries; draws like that are hard for any deck to beat.",
    "excluded": false,
    "review": ""
   },
