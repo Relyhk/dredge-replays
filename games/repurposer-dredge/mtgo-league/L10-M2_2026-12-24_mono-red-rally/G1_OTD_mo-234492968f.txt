@@ -1,0 +1,100 @@
+G1 | vs Unknown | 2026-12-24 | OTD | W
+Format: 10
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Khalni Garden, Holdout Settlement, Winding Way, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--Opp--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1--
+uk: 
+dr: Town Greeter
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: Great Furnace, Rally at the Hornburg
+co: Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2--
+uk: 
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Generous Ent, Stinkweed Imp, Winding Way, Holdout Settlement, Survivors' Encampment)
+co: 
+m2: 
+et: 
+[Life H 16 / O 20]
+--Opp--
+uk: 
+dr: Unknown
+m1: discard Mountain, Blood to GY, Blood activated, Mountain, Rally at the Hornburg, Blood to GY
+co: Human Soldier Token attacks, Human Soldier Token attacks, Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Block Human Soldier Token with Scrapwork Mutt, // hero: Scrapwork Mutt to GY //
+m2: 
+et: 
+[Life H 12 / O 20]
+--T3--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return, Malevolent Rumble, Molten Gatekeeper, Dread Return, Eldrazi Repurposer)
+m1: Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Generous Ent, Town Greeter, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a Eldrazi Spawn token, Survivors' Encampment, Unearth Molten Gatekeeper (haste, exile at EOT)
+co: Molten Gatekeeper attacks
+m2: flashback Dread Return, Sac Molten Gatekeeper, Sac Eldrazi Spawn, Sac Plant, Generous Ent returns to battlefield, Generous Ent creates a Food token
+et: 
+[Life H 12 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Mountain
+co: Human Soldier Token attacks, Human Soldier Token attacks, Human Soldier Token attacks, Voldaren Epicure attacks, Block Voldaren Epicure with Generous Ent
+m2: 
+et: 
+[Life H 12 / O 18]
+--T4--
+uk: 
+dr: Generous Ent
+m1: Town Greeter, // opp: Voldaren Epicure to GY //, Town Greeter mills 4: Winding Way, Survivors' Encampment, Forest, Gnaw to the Bone, Town Greeter picks Forest, Forest
+co: 
+m2: 
+et: 
+[Life H 9 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: Voldaren Epicure, Blood to GY, Voldaren Epicure creates a Blood token, discard Mountain, Blood activated, Mountain, // hero: Food to GY, Food activated //
+co: 
+m2: 
+et: 
+[Life H 8 / O 18]
+--T5--
+uk: 
+dr: Satyr Wayfinder
+m1: Town Greeter, Town Greeter mills 4: Stinkweed Imp, Dread Return, Forest, Forest, Town Greeter picks Forest, Forest, flashback Gnaw to the Bone
+co: 
+m2: 
+et: 
+[Life H 23 / O 18]
+--Opp--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 23 / O 18]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Satyr Wayfinder, Holdout Settlement, Holdout Settlement, Dread Return, Molten Gatekeeper, Malevolent Rumble. Bottomed: Molten Gatekeeper. Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================
