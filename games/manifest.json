@@ -4414,7 +4414,7 @@
    "code": "",
    "notes": "",
    "excluded": false,
-   "review": "Win on turn 7. The engine worked: Mutt into Imp dredge twice, Gnaw flashback for 16, and Dread Return on Giant for 8 on turn 4 (20 to 10). Later Giant got Fireblasted, so the second flashback on turn 7 with Gatekeeper pings finished it (15 + pings). Rules slip on our side: the turn 2 Mutt had no red source. Encampment only makes colour by tapping a creature, and none was in play, and the upkeep Ent cycle left only 1 mana anyway. That set up the Imp engine a turn early. Your Repurposer lesson is right. Dread Return on Repurposer gives no cast trigger, but its entering and the Spawn it makes on death each trigger Gatekeeper, and the Spawn is extra fodder or a colourless mana."
+   "review": "Win on turn 7. The engine worked: Mutt into Imp dredge twice, Gnaw flashback for 16, and Dread Return on Giant for 8 on turn 4 (20 to 10). Later Giant got Fireblasted, so the second flashback on turn 7 with Gatekeeper pings finished it (15 + pings). Mana note: Mutt costs 2 generic from hand (red is only for unearth), so the turn 2 Mutt was fine. The only question is the Ent cycle logged in our turn 2 upkeep. Done then, it leaves us 1 mana short. Done on their turn 1 with Encampment, it's legal. Your Repurposer lesson is right. Dread Return on Repurposer gives no cast trigger, but its entering and the Spawn it makes on death each trigger Gatekeeper, and the Spawn is extra fodder or a colourless mana."
   },
   {
    "id": "pt-3b499f6aaf",
@@ -4460,7 +4460,7 @@
    "code": "",
    "notes": "",
    "excluded": false,
-   "review": "Win on turn 6. Repurposer earned its slot here: it hit for 3 alongside an unearthed Gatekeeper, then went to Dread Return as fodder and left a Spawn behind. Ent off Dread Return on turn 4, plus two Spawns and the Food (+3), absorbed their Fiery Temper turn. Gnaw for 6 and Ent beats closed it. Rules slip: turn 6 needed 3 red (Mutt, Gatekeeper unearth, Mutt unearth) but there were only 2 red sources (Ridgeline, and Holdout via Greeter). They were dead to the Giant flashback either way."
+   "review": "Win on turn 6. Repurposer earned its slot here: it hit for 3 alongside an unearthed Gatekeeper, then went to Dread Return as fodder and left a Spawn behind. Ent off Dread Return on turn 4, plus two Spawns and the Food (+3), absorbed their Fiery Temper turn. Gnaw for 6 and Ent beats closed it. Mana checks out: Mutt is 2 generic from hand, so turn 6 needed only 2 red (Ridgeline, and Holdout via Greeter)."
   },
   {
    "id": "pt-ff6aa34088",
