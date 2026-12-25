@@ -6,7 +6,8 @@
   const PH = ['uk', 'dr', 'm1', 'co', 'm2', 'et'];
   const PH_SHORT = { uk: 'UPK', dr: 'DRW', m1: 'M1', co: 'CMB', m2: 'M2', et: 'END' };
 
-  let manifest = null, cards = {}, filt = { deck: 'all', type: 'all', pd: 'all', arch: new URLSearchParams(location.search).get('arch') || 'all', q: '' };
+  const params = new URLSearchParams(location.search); // ?arch= and ?deck= come from the primer's links
+  let manifest = null, cards = {}, filt = { deck: params.get('deck') || 'all', type: 'all', pd: 'all', arch: params.get('arch') || 'all', q: '' };
   let R = null; // current replay {meta, game, steps, i}
 
   // ---------- data ----------

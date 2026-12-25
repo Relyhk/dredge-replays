@@ -1,6 +1,9 @@
 /* Matchup primer page. Colors and the top bar come from style.css. */
 .primer main { max-width: 860px; margin: 0 auto; padding: 14px 12px 60px; }
 .primer a:focus-visible, .primer button:focus-visible, .primer summary:focus-visible, .primer input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.p-version { margin: 0 0 18px; display: grid; gap: 8px; }
+.p-version .filter-row { flex-wrap: wrap; }
+.p-version button { min-height: 38px; }
 #p-basics h2, .p-group { font-size: 15px; margin: 0 0 8px; }
 .p-group { margin: 26px 0 10px; }
 #p-basics ul, .p-sec ul { margin: 0; padding-left: 18px; }
@@ -36,4 +39,7 @@
 .p-open { color: var(--gold); }
 .p-side { grid-column: 1 / -1; }
 .p-side p { margin: 0 0 6px; line-height: 1.45; }
-@media (min-width: 700px) { .p-body { grid-template-columns: 1fr 1fr; } }
+.p-plans { display: grid; gap: 12px 26px; }
+.p-plan h5 { margin: 0 0 4px; font-size: 13px; color: var(--gold); }
+.p-side .p-theory { color: var(--dim); font-size: 13px; }
+@media (min-width: 700px) { .p-plans { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); } .p-body { grid-template-columns: 1fr 1fr; } }
