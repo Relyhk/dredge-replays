@@ -117,5 +117,5 @@ dr: (dredge)
 m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Sac Circle of the Land Druid, Sac Circle of the Land Druid, Sac Stinkweed Imp, flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Stinkweed Imp) @ Lotleth Giant // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Khalni Garden returned to hand // Circle of the Land Druid dies — return a land from GY to hand resolves, Natural Recovery: Survivors' Encampment returned to hand // flashback Dread Return (sacrificed Circle of the Land Druid, Circle of the Land Druid, Stinkweed Imp) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 17 damage (17 creatures in GY)
 
 End: Opp concedes T7.
-Notes: [Jeff: played with the 2 Winding Way list; queued before the app deck switch.]
+Notes: [the player: played with the 2 Winding Way list; queued before the app deck switch.]
 ==================

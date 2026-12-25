@@ -93,5 +93,5 @@ dr: Rally at the Hornburg
 m1: Rally at the Hornburg
 
 End: Hero concedes T6.
-Notes: [Logged by Claude: app header said G1; Jeff labelled it G4.]
+Notes: [Logged by Claude: app header said G1; the player labelled it G4.]
 ==================
