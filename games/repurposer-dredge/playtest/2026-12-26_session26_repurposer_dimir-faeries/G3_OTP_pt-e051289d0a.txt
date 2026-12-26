@@ -1,0 +1,128 @@
+G3 | vs [13.0%] Dimir Faeries | 2026-12-26 | OTP | W
+--0--
+Mull?: 0
+Hand: Holdout Settlement, 2x Malevolent Rumble, Satyr Wayfinder, Lotleth Giant, Dread Return, Forest
+--Opp--
+O.Mull?: 0
+O.Hand: Augur of Bolas, Plunder the Trollshaws, Island, Faerie Seer, Bojuka Bog, Counterspell, Snuff Out
+SEED_H: Molten Gatekeeper|Molten Gatekeeper|Forest|Stinkweed Imp|Lotleth Giant|Lotleth Giant|Holdout Settlement|Scrapwork Mutt|Forest|Scrapwork Mutt|Generous Ent|Survivors' Encampment|Town Greeter|Eldrazi Repurposer|Khalni Garden|Winding Way|Satyr Wayfinder|Malevolent Rumble|Forest|Wooded Ridgeline|Khalni Garden|Khalni Garden|Dread Return|Scrapwork Mutt|Town Greeter|Eldrazi Repurposer|Lotleth Giant|Stinkweed Imp|Gnaw to the Bone|Forest|Satyr Wayfinder|Holdout Settlement|Generous Ent|Generous Ent|Dread Return|Survivors' Encampment|Scrapwork Mutt|Generous Ent|Malevolent Rumble|Molten Gatekeeper|Molten Gatekeeper|Survivors' Encampment|Haunted Mire|Winding Way|Satyr Wayfinder|Stinkweed Imp|Stinkweed Imp|Khalni Garden|Town Greeter|Town Greeter|Winding Way|Dread Return|Gnaw to the Bone
+SEED_O: Cast Down|Thorn of the Black Rose|Baleful Strix|Counterspell|Contaminated Aquifer|Snuff Out|Island|Baleful Strix|Snuff Out|Contaminated Landscape|Island|Extract a Confession|Counterspell|Cast Down|Contaminated Aquifer|Faerie Seer|Baleful Strix|Swamp|Lórien Revealed|Faerie Seer|Spellstutter Sprite|Contaminated Aquifer|Snuff Out|Dispel|Ninja of the Deep Hours|Cast Down|Island|Island|Mukotai Ambusher|Plunder the Trollshaws|Ninja of the Deep Hours|Counterspell|Contaminated Aquifer|Island|Island|Island|Brainstorm|Lórien Revealed|Brainstorm|Bojuka Bog|Spellstutter Sprite|Augur of Bolas|Island|Island|Spellstutter Sprite|Lórien Revealed|Dispel|Thorn of the Black Rose|Brainstorm|Arms of Hadar|Baleful Strix|Lórien Revealed|Augur of Bolas
+--T1--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Cast Down
+m1: Island, Faerie Seer // Faerie Seer ETB resolves, scry 2 (Thorn of the Black Rose, Baleful Strix to bottom)
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Stinkweed Imp, Lotleth Giant, Forest, Malevolent Rumble picks Forest, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Counterspell
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (4 cards)
+co: Faerie Seer attacks, Combat damage: 1 to Hero (Faerie Seer)
+m2:
+et:
+[Life H 19 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Scrapwork Mutt ★, Forest, Scrapwork Mutt ★, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Sac Eldrazi Spawn, Sac Eldrazi Spawn, Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 19 / O 20]
+--Opp--
+uk:
+dr: Contaminated Aquifer
+m1: Contaminated Aquifer [tapped]
+co: Faerie Seer attack, Combat damage: 1 to Hero (Faerie Seer)
+m2:
+et:
+[Life H 18 / O 20]
+--T4--
+uk:
+dr: Generous Ent
+m1: Holdout Settlement mana ability (colored, tapped Molten Gatekeeper), Satyr Wayfinder // opp: Cast Down @ Molten Gatekeeper // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Survivors' Encampment, Town Greeter, Eldrazi Repurposer, Khalni Garden, Satyr Wayfinder picks Khalni Garden, Cycle Generous Ent, search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 18 / O 20]
+--Opp--
+uk:
+dr: Snuff Out
+m1: [advice for Opp]
+co: Faerie Seer attack, Combat damage: 1 to Hero (Faerie Seer)
+m2: Augur of Bolas // Augur of Bolas resolves // Augur of Bolas ETB resolves, reveal Snuff Out, Snuff Out to hand, rest to bottom (Island, Baleful Strix)
+et:
+[Life H 17 / O 20]
+--T5--
+uk:
+dr: Winding Way
+m1: Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Satyr Wayfinder | Holdout Settlement | Scrapwork Mutt | Survivors' Encampment → hand: Satyr Wayfinder | Scrapwork Mutt; GY: Holdout Settlement | Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Scrapwork Mutt ★, Town Greeter, Haunted Mire, Satyr Wayfinder picks Haunted Mire, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 17 / O 20]
+--Opp--
+uk:
+dr: Contaminated Landscape
+m1: Contaminated Landscape
+co: Faerie Seer attacks, Combat damage: 1 to Hero (Faerie Seer)
+m2:
+et:
+[Life H 16 / O 20]
+--T6--
+uk:
+dr: Forest
+m1: Scrapwork Mutt // [advice for Opp] // Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Eldrazi Repurposer), Eldrazi Repurposer // [advice for Opp] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Eldrazi Repurposer resolves, Holdout Settlement
+co:
+m2:
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves // opp: Contaminated Landscape activated, Sac Contaminated Landscape // Contaminated Landscape activated resolves // opp: Island [tapped] [put into play], shuffle library
+[Life H 16 / O 20]
+--Opp--
+uk:
+dr: Thorn of the Black Rose
+m1:
+co:
+m2:
+et:
+[Life H 16 / O 20]
+--T7--
+uk:
+dr: Khalni Garden
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Unearth Scrapwork Mutt (haste, exile at EOT) (OL-4) // opp: Snuff Out @ Molten Gatekeeper // Snuff Out @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Stinkweed Imp), Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Town Greeter, Malevolent Rumble, Satyr Wayfinder, Forest), Forest, Sac Eldrazi Spawn, Stinkweed Imp
+co: Eldrazi Repurposer attacks // opp: Block Eldrazi Repurposer with Faerie Seer, Faerie Seer dies in combat // hero: Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Stinkweed Imp, flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Stinkweed Imp) @ Lotleth Giant (OL-4) // opp: Snuff Out @ Satyr Wayfinder // Snuff Out @ Satyr Wayfinder resolves, Satyr Wayfinder dies (OL-4) // opp: Snuff Out @ Satyr Wayfinder // Snuff Out @ Satyr Wayfinder resolves, Satyr Wayfinder dies // opp: Counterspell @ Dread Return // Counterspell @ Dread Return resolves, [flashback Dread Return (sacrificed Scrapwork Mutt, Scrapwork Mutt, Stinkweed Imp) @ Lotleth Giant countered]
+m2:
+et:
+[Life H 16 / O 8]
+--Opp--
+uk:
+dr: Snuff Out
+m1: [advice for Opp]
+co:
+m2:
+et:
+[Life H 16 / O 8]
+--T8--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Dread Return ★, Satyr Wayfinder, Dread Return ★, Malevolent Rumble, Stinkweed Imp)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Khalni Garden [tapped] // [advice for Opp] (OL-4) // opp: Snuff Out @ Molten Gatekeeper // hero: Holdout Settlement mana ability (colored, tapped Molten Gatekeeper) // Snuff Out @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Khalni Garden // Hero draws 1 (Generous Ent), Sac Scrapwork Mutt, Sac Eldrazi Repurposer, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Repurposer, Scrapwork Mutt) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // opp: Counterspell @ Dread Return // Counterspell @ Dread Return resolves, [flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Repurposer, Scrapwork Mutt) @ Lotleth Giant countered], Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Survivors' Encampment, Town Greeter, Generous Ent, Gnaw to the Bone ★), Sac Plant, Sac Eldrazi Spawn, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant, Eldrazi Spawn, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Eldrazi Spawn, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+
+End: Opp concedes T8.
+==================
