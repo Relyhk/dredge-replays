@@ -1,6 +1,6 @@
 {
  "title": "Matchup Primer",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "builds": [
   {
    "id": "gatekeeper-dredge",
@@ -58,7 +58,7 @@
    "strong": [
     "Giant's damage. It happens on entering, so removal is too late, and Snuff Out can't target Giant or Imp because they're black.",
     {
-     "text": "Molten Gatekeeper. It soaks up Cast Down and Snuff Out, then comes back with unearth.",
+     "text": "Molten Gatekeeper. It soaks up Cast Down and Snuff Out, then comes back with unearth. Two at once ping for 5-8 in a turn; that won twice after Bog took the Giant plan {pt-c652f1759a} {pt-e2a8f158ee}.",
      "needs": [
       "Molten Gatekeeper"
      ]
@@ -71,7 +71,7 @@
     "Thorn of the Black Rose (monarch) and Campfire win the long game for them. Post-board they add Relic and Arms of Hadar (-2/-2 to our team) to the two main Bogs {mo-2c7c9a1a0e}.",
     "Holdout Settlement and Survivors' Encampment make colors only by tapping a creature. When those are a hand's only lands, the counters on our first creature leave us colorless {mo-3d37a75e2b}."
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   {
    "id": "mono-red-madness",

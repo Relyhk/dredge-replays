@@ -1,0 +1,129 @@
+G1 | vs [13.0%] Dimir Faeries | 2026-12-26 | OTP | W
+--0--
+Mull?: 0
+Hand: Molten Gatekeeper, 2x Winding Way, Khalni Garden, Stinkweed Imp, Haunted Mire, Satyr Wayfinder
+--Opp--
+O.Mull?: 0
+O.Hand: Augur of Bolas, Counterspell, Plunder the Trollshaws, Bojuka Bog, Contaminated Aquifer, Snuff Out, Faerie Seer
+SEED_H: Forest|Khalni Garden|Lotleth Giant|Dread Return|Holdout Settlement|Lotleth Giant|Town Greeter|Molten Gatekeeper|Gnaw to the Bone|Satyr Wayfinder|Town Greeter|Generous Ent|Scrapwork Mutt|Forest|Khalni Garden|Lotleth Giant|Generous Ent|Scrapwork Mutt|Generous Ent|Malevolent Rumble|Eldrazi Repurposer|Forest|Survivors' Encampment|Eldrazi Repurposer|Survivors' Encampment|Town Greeter|Dread Return|Stinkweed Imp|Survivors' Encampment|Scrapwork Mutt|Malevolent Rumble|Winding Way|Malevolent Rumble|Town Greeter|Forest|Stinkweed Imp|Malevolent Rumble|Holdout Settlement|Lotleth Giant|Dread Return|Generous Ent|Scrapwork Mutt|Khalni Garden|Satyr Wayfinder|Satyr Wayfinder|Stinkweed Imp|Molten Gatekeeper|Wooded Ridgeline|Forest|Gnaw to the Bone|Molten Gatekeeper|Dread Return|Holdout Settlement
+SEED_O: Spellstutter Sprite|Counterspell|Island|Baleful Strix|Cast Down|Faerie Seer|Dispel|Lórien Revealed|Arms of Hadar|Extract a Confession|Dispel|Spellstutter Sprite|Contaminated Aquifer|Island|Island|Snuff Out|Baleful Strix|Ninja of the Deep Hours|Augur of Bolas|Island|Island|Lórien Revealed|Brainstorm|Island|Swamp|Contaminated Aquifer|Counterspell|Thorn of the Black Rose|Mukotai Ambusher|Ninja of the Deep Hours|Snuff Out|Thorn of the Black Rose|Counterspell|Contaminated Aquifer|Cast Down|Baleful Strix|Island|Island|Cast Down|Brainstorm|Plunder the Trollshaws|Island|Contaminated Landscape|Augur of Bolas|Lórien Revealed|Baleful Strix|Lórien Revealed|Bojuka Bog|Spellstutter Sprite|Faerie Seer|Island|Brainstorm|Snuff Out
+--T1--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Spellstutter Sprite
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T2--
+uk:
+dr: Forest
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Khalni Garden, Lotleth Giant, Dread Return ★, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Counterspell
+m1: Faerie Seer @ Hero // Faerie Seer @ Hero resolves // Faerie Seer ETB resolves, scry 2 (Island on top; Baleful Strix to bottom), Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (3 cards)
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--T3--
+uk:
+dr: Lotleth Giant
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Molten Gatekeeper
+co:
+m2:
+et:
+[Life H 20 / O 20]
+--Opp--
+uk:
+dr: Island
+m1: Island
+co: Faerie Seer attack, Combat damage: 1 to Hero (Faerie Seer)
+m2:
+et:
+[Life H 19 / O 20]
+--T4--
+uk:
+dr: Town Greeter
+m1:
+co: Satyr Wayfinder, Molten Gatekeeper attack // opp: Snuff Out @ Molten Gatekeeper (OL-4) // Snuff Out @ Molten Gatekeeper resolves, Molten Gatekeeper dies, Combat damage: 1 to Opp (Satyr Wayfinder, Molten Gatekeeper)
+m2: Stinkweed Imp // Stinkweed Imp resolves, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et: // opp: Plunder the Trollshaws // Plunder the Trollshaws resolves
+[Life H 19 / O 15]
+--Opp--
+uk:
+dr: Cast Down
+m1:
+co:
+m2:
+et:
+[Life H 19 / O 15]
+--T5--
+uk:
+dr: Molten Gatekeeper
+m1:
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2: Town Greeter // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves, [Town Greeter countered], Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Gnaw to the Bone | Satyr Wayfinder | Town Greeter | Generous Ent → hand: Satyr Wayfinder | Town Greeter | Generous Ent; GY: Gnaw to the Bone
+et:
+[Life H 19 / O 14]
+--Opp--
+uk:
+dr: Faerie Seer
+m1: Augur of Bolas // Augur of Bolas ETB resolves, reveal Lórien Revealed, Lórien Revealed to hand, rest to bottom (Dispel, Arms of Hadar), Cycle Lórien Revealed, search, Island to hand, shuffle library, Island, Faerie Seer // Faerie Seer ETB resolves, scry 2 (Ninja of the Deep Hours, Contaminated Landscape on top)
+co:
+m2:
+et:
+[Life H 19 / O 14]
+--T6--
+uk:
+dr: Scrapwork Mutt
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Khalni Garden, Lotleth Giant, Generous Ent, Forest, Town Greeter picks Forest, Forest, Holdout Settlement mana ability (colored, tapped Plant), Molten Gatekeeper
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2:
+et:
+[Life H 19 / O 13]
+--Opp--
+uk:
+dr: Ninja of the Deep Hours
+m1:
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Faerie Seer attacks // hero: Block Spellstutter Sprite with Stinkweed Imp // opp: Ninja of the Deep Hours [put into play], Faerie Seer returns to hand, Combat damage: 3 to Hero (Faerie Seer, Ninja of the Deep Hours), Spellstutter Sprite dies in combat // Ninja of the Deep Hours draw resolves, Ninja of the Deep Hours: draw Contaminated Landscape
+m2: Contaminated Landscape
+et:
+[Life H 16 / O 13]
+--T7--
+uk:
+dr: Scrapwork Mutt
+m1: Holdout Settlement mana ability (colored, tapped Plant), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Satyr Wayfinder // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Malevolent Rumble, Eldrazi Repurposer, Forest, Satyr Wayfinder picks Forest, Forest, Scrapwork Mutt // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Scrapwork Mutt // Hero draws 1 (Survivors' Encampment)
+co: Satyr Wayfinder, Stinkweed Imp, Town Greeter, Molten Gatekeeper, Molten Gatekeeper attack // opp: Block Satyr Wayfinder with Augur of Bolas, Cast Down @ Molten Gatekeeper // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies, Combat damage: 4 to Opp (Stinkweed Imp, Town Greeter, Molten Gatekeeper, Molten Gatekeeper), Satyr Wayfinder dies in combat
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step) // opp: Contaminated Landscape activated, Sac Contaminated Landscape // Contaminated Landscape activated resolves // opp: Swamp [tapped] [put into play], shuffle library
+[Life H 16 / O 4]
+--Opp--
+uk:
+dr: Baleful Strix
+m1: Baleful Strix // Baleful Strix ETB resolves, draw Augur of Bolas (Baleful Strix)
+co:
+m2:
+et:
+[Life H 16 / O 4]
+--T8--
+uk:
+dr: Eldrazi Repurposer
+m1: Survivors' Encampment, Holdout Settlement mana ability (colored, tapped Plant), Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Survivors' Encampment mana ability (colored, tapped Town Greeter), Unearth Scrapwork Mutt (haste, exile at EOT) // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves // Scrapwork Mutt ETB resolves (no discard), Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // opp: Counterspell @ Eldrazi Repurposer // Counterspell @ Eldrazi Repurposer resolves, [Eldrazi Repurposer countered], Sac Eldrazi Spawn, Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Survivors' Encampment | Town Greeter | Dread Return | Stinkweed Imp → hand: Town Greeter | Stinkweed Imp; GY: Survivors' Encampment | Dread Return
+
+End: Opp concedes T8.
+==================
+
