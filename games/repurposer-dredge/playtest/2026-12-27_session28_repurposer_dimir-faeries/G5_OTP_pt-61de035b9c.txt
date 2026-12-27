@@ -1,0 +1,144 @@
+G5 | vs [13.0%] Dimir Faeries | 2026-12-27 | OTP | W
+--0--
+Mull?: 0
+Hand: Molten Gatekeeper, 2x Forest, Survivors' Encampment, Winding Way, Town Greeter, Eldrazi Repurposer
+--Opp--
+O.Mull?: 2
+O.Hand: Counterspell, Cast Down, Spellstutter Sprite, Snuff Out, Lórien Revealed, Bojuka Bog, Contaminated Aquifer
+SEED_H: Satyr Wayfinder|Khalni Garden|Forest|Town Greeter|Dread Return|Lotleth Giant|Winding Way|Molten Gatekeeper|Lotleth Giant|Molten Gatekeeper|Malevolent Rumble|Khalni Garden|Stinkweed Imp|Satyr Wayfinder|Scrapwork Mutt|Eldrazi Repurposer|Survivors' Encampment|Malevolent Rumble|Town Greeter|Scrapwork Mutt|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder|Malevolent Rumble|Lotleth Giant|Khalni Garden|Generous Ent|Dread Return|Wooded Ridgeline|Malevolent Rumble|Stinkweed Imp|Dread Return|Forest|Holdout Settlement|Survivors' Encampment|Generous Ent|Dread Return|Haunted Mire|Stinkweed Imp|Gnaw to the Bone|Molten Gatekeeper|Holdout Settlement|Satyr Wayfinder|Winding Way|Forest|Stinkweed Imp|Town Greeter|Generous Ent|Khalni Garden|Generous Ent|Lotleth Giant|Scrapwork Mutt|Gnaw to the Bone
+SEED_O: Snuff Out|Ninja of the Deep Hours|Swamp|Snuff Out|Island|Thorn of the Black Rose|Brainstorm|Cast Down|Island|Faerie Seer|Spellstutter Sprite|Augur of Bolas|Ninja of the Deep Hours|Extract a Confession|Counterspell|Counterspell|Baleful Strix|Snuff Out|Spellstutter Sprite|Arms of Hadar|Island|Brainstorm|Faerie Seer|Augur of Bolas|Island|Baleful Strix|Contaminated Landscape|Cast Down|Contaminated Aquifer|Counterspell|Plunder the Trollshaws|Dispel|Contaminated Aquifer|Lórien Revealed|Mukotai Ambusher|Contaminated Aquifer|Island|Plunder the Trollshaws|Baleful Strix|Island|Lórien Revealed|Island|Island|Island|Brainstorm|Thorn of the Black Rose|Island|Baleful Strix|Bojuka Bog|Lórien Revealed|Dispel|Faerie Seer|Augur of Bolas
+--T1-H--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Snuff Out [hand 8 / lib 52]
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Satyr Wayfinder [hand 7 / lib 52]
+m1: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Town Greeter, Dread Return ★, Khalni Garden, Satyr Wayfinder picks Khalni Garden, tap Forest + Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Ninja of the Deep Hours [hand 8 / lib 51], Cycle Lórien Revealed [paid Contaminated Aquifer / 0 lands left], search, Contaminated Aquifer to hand, shuffle library
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 50 / gy 1 / exile 0 / board 2]
+--T3-H--
+uk:
+dr: Lotleth Giant [hand 7 / lib 47]
+m1: Forest, Survivors' Encampment mana ability (colored, tapped Satyr Wayfinder), Molten Gatekeeper [paid Survivors' Encampment + 2x Forest / 0 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 3 / exile 0 / board 5 | O hand 7 / lib 50 / gy 1 / exile 0 / board 2]
+--T3-O--
+uk:
+dr: Swamp [hand 8 / lib 49]
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 3 / exile 0 / board 5 | O hand 7 / lib 49 / gy 1 / exile 0 / board 3]
+--T4-H--
+uk:
+dr: Winding Way [hand 6 / lib 46]
+m1:
+co: Satyr Wayfinder, Molten Gatekeeper attack, Combat damage: 3 to Opp (Satyr Wayfinder, Molten Gatekeeper)
+m2: [rewind 20], Eldrazi Repurposer [paid 2x Forest + Survivors' Encampment / 0 lands left] // opp: Cast Down @ Molten Gatekeeper [paid Contaminated Aquifer + Swamp / 1 land left] // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Eldrazi Repurposer resolves, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Satyr Wayfinder, Sac Eldrazi Spawn, Sac Plant, flashback Dread Return (sacrificed Satyr Wayfinder, Eldrazi Spawn, Plant) @ Molten Gatekeeper // flashback Dread Return (sacrificed Satyr Wayfinder, Eldrazi Spawn, Plant) @ Molten Gatekeeper resolves, Molten Gatekeeper returns to battlefield
+et:
+[Life H 20 / O 17]
+[Cards H hand 4 / lib 46 / gy 3 / exile 1 / board 6 | O hand 6 / lib 49 / gy 2 / exile 0 / board 3]
+--T4-O--
+uk:
+dr: Snuff Out [hand 7 / lib 48]
+m1: [rewind 3], Snuff Out (paid 4 life) @ Molten Gatekeeper (OL-4) // Snuff Out (paid 4 life) @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies // opp: Snuff Out (paid 4 life) @ Eldrazi Repurposer (OL-4) // Snuff Out (paid 4 life) @ Eldrazi Repurposer resolves // hero: Eldrazi Repurposer dies // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token // opp: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (5 cards)
+co:
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 4 / lib 46 / gy 0 / exile 6 / board 4 | O hand 4 / lib 48 / gy 4 / exile 0 / board 4]
+--T5-H--
+uk:
+dr: Molten Gatekeeper [hand 5 / lib 45]
+m1: Winding Way [paid 2x Forest / 2 lands left] // [advice for Opp] // opp: Counterspell @ Winding Way // Counterspell @ Winding Way resolves, [Winding Way countered], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Molten Gatekeeper [paid Survivors' Encampment + Khalni Garden + Eldrazi Spawn / 0 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 3 / lib 45 / gy 1 / exile 6 / board 5 | O hand 3 / lib 48 / gy 5 / exile 0 / board 4]
+--T5-O--
+uk:
+dr: Counterspell [hand 4 / lib 47]
+m1:
+co:
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 3 / lib 45 / gy 1 / exile 6 / board 5 | O hand 4 / lib 47 / gy 5 / exile 0 / board 4]
+--T6-H--
+uk:
+dr: Lotleth Giant [hand 4 / lib 44]
+m1:
+co: Molten Gatekeeper attack // [advice for Opp] // [rewind 1] // opp: Snuff Out @ Molten Gatekeeper [paid Swamp + Bojuka Bog + 2x Contaminated Aquifer / 0 lands left] // Snuff Out @ Molten Gatekeeper resolves, Molten Gatekeeper dies, tap Forest + Khalni Garden
+m2: Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Molten Gatekeeper | Malevolent Rumble | Khalni Garden | Stinkweed Imp → hand: Molten Gatekeeper | Stinkweed Imp; GY: Malevolent Rumble | Khalni Garden, Town Greeter [paid Forest + Survivors' Encampment / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Satyr Wayfinder, Scrapwork Mutt ★, Eldrazi Repurposer, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Survivors' Encampment
+et:
+[Life H 20 / O 9]
+[Cards H hand 4 / lib 36 / gy 8 / exile 6 / board 6 | O hand 3 / lib 47 / gy 6 / exile 0 / board 4]
+--T6-O--
+uk:
+dr: Spellstutter Sprite [hand 4 / lib 46]
+m1:
+co:
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 4 / lib 36 / gy 8 / exile 6 / board 6 | O hand 4 / lib 46 / gy 6 / exile 0 / board 4]
+--T7-H--
+uk:
+dr: Malevolent Rumble [hand 5 / lib 35]
+m1: [rewind 1], Survivors' Encampment mana ability (colored, tapped Town Greeter), Molten Gatekeeper [paid Survivors' Encampment + 2x Forest / 2 lands left] // opp: Counterspell @ Molten Gatekeeper // Counterspell @ Molten Gatekeeper resolves, [Molten Gatekeeper countered] // [rewind 2], Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Town Greeter, Scrapwork Mutt ★, Holdout Settlement, Scrapwork Mutt ★, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap Khalni Garden + Survivors' Encampment
+co:
+m2:
+et: // opp: Spellstutter Sprite // Spellstutter Sprite ETB resolves
+[Life H 20 / O 9]
+[Cards H hand 4 / lib 31 / gy 13 / exile 6 / board 6 | O hand 2 / lib 46 / gy 7 / exile 0 / board 5]
+--T7-O--
+uk:
+dr: Island [hand 3 / lib 45]
+m1: Island
+co: Spellstutter Sprite attacks, Ninja of the Deep Hours [put into play], Spellstutter Sprite returns to hand [paid Island + Bojuka Bog / 3 lands left], Combat damage: 2 to Hero (Ninja of the Deep Hours) // Ninja of the Deep Hours draw resolves, Ninja of the Deep Hours: draw Brainstorm [hand 3 / lib 44], Brainstorm [paid Contaminated Aquifer / 2 lands left] // Brainstorm resolves, draw Brainstorm (Brainstorm) [hand 3 / lib 43], draw Island (Brainstorm) [hand 4 / lib 42], draw Brainstorm (Brainstorm) [hand 5 / lib 41], Brainstorm to top of library, Island to top of library
+m2:
+et:
+[Life H 18 / O 9]
+[Cards H hand 4 / lib 31 / gy 13 / exile 6 / board 6 | O hand 3 / lib 43 / gy 8 / exile 0 / board 6]
+--T8-H--
+uk:
+dr: Satyr Wayfinder [hand 5 / lib 30]
+m1: Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // [rewind 1], Scrapwork Mutt [paid 2x Forest / 2 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Lotleth Giant, Khalni Garden, Generous Ent, Dread Return ★) [hand 4 / lib 25], Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Khalni Garden / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Wooded Ridgeline) [hand 4 / lib 24]
+co: Town Greeter, Molten Gatekeeper, Scrapwork Mutt attack // opp: Spellstutter Sprite, Block Scrapwork Mutt with Spellstutter Sprite // hero: Combat damage: 3 to Opp (Town Greeter, Molten Gatekeeper) // opp: Spellstutter Sprite dies in combat // hero: Scrapwork Mutt dies in combat // Scrapwork Mutt exiled (unearth — would leave battlefield)
+m2: Sac Town Greeter, Sac Eldrazi Spawn, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Town Greeter, Eldrazi Spawn, Molten Gatekeeper) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Eldrazi Spawn, Molten Gatekeeper) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY)
+
+End: Opp concedes T8.
+==================
