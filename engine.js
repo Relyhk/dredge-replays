@@ -17,7 +17,23 @@
     }).filter(Boolean);
   }
 
+  // log format v18/v19 (2026-12-26): map the new markup back to the older shape the parser reads
+  // (same rules as game_logs/tools/library_count.py normalize_v18)
+  function normalizeV18(text) {
+    if (!/^--T\d+-[HO]--/m.test(text)) return text;
+    return text.replace(/\r\n/g, '\n')
+      .replace(/^--T(\d+)-H--[ \t]*$/gm, '--T$1--')
+      .replace(/^--T\d+-O--[ \t]*$/gm, '--Opp--')
+      .replace(/^\[Cards [^\n]*\n?/gm, '')
+      .replace(/ \[hand \d+ \/ lib \d+\]/g, '')
+      .replace(/ \[paid [^\]]*\]/g, '')
+      .replace(/\[(?:rewind[^\]]*|advice for Opp)\](?:, | \/\/ |$)/gm, '')
+      .replace(/(, |(?<=: ))tap [^,\/\n]+?(?=, | \/\/|$)/gm, '')
+      .replace(/(?<=: ), /g, '')
+      .replace(/ \/\/(?: \/\/)+/g, ' //');
+  }
   function parseGame(text) {
+    text = normalizeV18(text);
     const lines = text.split(/\r?\n/);
     const g = { header: lines[0] || '', sections: [], heroHand: [], oppHand: null,
       heroMulls: 0, oppMulls: 0, seedH: null, seedO: null, end: '', grades: '', problems: '', notes: '' };
