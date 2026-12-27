@@ -1,6 +1,6 @@
 {
  "title": "Matchup Primer",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "builds": [
   {
    "id": "gatekeeper-dredge",
@@ -67,11 +67,11 @@
    ],
    "beware": [
     "2 Bojuka Bog main. If they're holding it, skipping a mill is fine.",
-    "Removal on our small creatures can leave us short of the three bodies for flashback {pt-fb56aabfa7}.",
+    "Play around Snuff Out, which is free for them. Don't start an unearth chain or a Dread Return that loses to one or two removal spells, above all when Holdout and Encampment need those same creatures for colored mana {pt-e051289d0a} {pt-fb56aabfa7} {mo-3d37a75e2b}.",
     "Thorn of the Black Rose (monarch) and Campfire win the long game for them. Post-board they add Relic and Arms of Hadar (-2/-2 to our team) to the two main Bogs {mo-2c7c9a1a0e}.",
-    "Holdout Settlement and Survivors' Encampment make colors only by tapping a creature. When those are a hand's only lands, the counters on our first creature leave us colorless {mo-3d37a75e2b}."
+    "Dread Return on Generous Ent is a poor trade here: three bodies and a turn for a creature that deathtouch fliers, Cast Down and Snuff Out all answer. Every reanimated Ent in our Faeries games was gone within a turn {mo-125186a2a8} {pt-9c9c578ee9}."
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   {
    "id": "mono-red-madness",
