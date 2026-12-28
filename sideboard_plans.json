@@ -2098,7 +2098,7 @@
     {
      "when": "",
      "in": [
-      "2 Fang Dragon",
+      "2 Gnaw to the Bone",
       "2 Masked Vandal"
      ],
      "out": [
@@ -2106,7 +2106,7 @@
      ]
     }
    ],
-   "notes": "",
+   "notes": "Gnaw keeps us out of their combo kill until we can win in one turn. Gatekeeper is too slow here.",
    "basis": "theory"
   },
   "gatekeeper-dredge": {
@@ -2123,7 +2123,7 @@
      ]
     }
    ],
-   "notes": "",
+   "notes": "Death Spark kills Tireless Tribe, and Gnaw keeps us out of their combo kill.",
    "basis": "games"
   },
   "turbo-dredge": {
@@ -2131,7 +2131,7 @@
     {
      "when": "",
      "in": [
-      "2 Fang Dragon",
+      "2 Gnaw to the Bone",
       "2 Masked Vandal"
      ],
      "out": [
@@ -2139,7 +2139,7 @@
      ]
     }
    ],
-   "notes": "",
+   "notes": "Gnaw keeps us out of their combo kill until we can win in one turn.",
    "basis": "theory"
   }
  },

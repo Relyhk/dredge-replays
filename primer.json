@@ -1229,13 +1229,14 @@
    "id": "boros-tireless-tribe",
    "name": "Boros Tireless Tribe",
    "share": null,
-   "pace": "race",
-   "headline": "Race the combo and rebuild after Thraben Charm.",
+   "pace": "survive",
+   "headline": "Gnaw out of lethal range first, then assemble a kill.",
    "archetypes": [
     "Boros Tireless Tribe"
    ],
    "speed": [
-    "Inside Out on Tireless Tribe kills from 20 or more, as early as turn 3 or 4 {mo-a9dce777c8} {mo-d8543e3093}. Our wins were Giant Dread Returns on turns 5 to 8, or a big Gnaw {mo-5fe45ad058}."
+    "Their biggest hit is about 4 per card in hand plus 1, plus 4 if Aurora Eidolon is in their graveyard. Inside Out draws a card, and casting it returns Eidolon. Stay above that with Gnaw, then win. A pitch-8 hit dealt 33 {mo-65d157f73a}.",
+    "Inside Out on Tireless Tribe can kill from 20 as early as turn 3 or 4 {mo-a9dce777c8} {mo-d8543e3093}. Our wins were Giant Dread Returns on turns 5 to 8, or a big Gnaw {mo-5fe45ad058}."
    ],
    "stop": [
     "Tireless Tribe with Inside Out. Each card they pitch is +4 damage. Once Inside Out resolves, Tribe has 1 toughness, but we have no instant to punish it.",
@@ -1245,11 +1246,11 @@
    "strong": [
     "Keeping an untapped blocker every turn until they've used Escape Tunnel. Block Tribe whenever they could have Inside Out. Prefer bodies that survive Bolt, like Repurposer's Spawn {mo-d8543e3093}.",
     "Rebuilding: after Thraben Charm exiled the yard, Rumble and Druid set up a second Giant {mo-0f8300d83f}.",
-    "Gnaw for a lot of life. A pitch-8 kill dealt 33 {mo-65d157f73a}."
+    "Gnaw to the Bone, as much as possible. It's an instant: cast it in response to Thraben Charm so the yard counts first."
    ],
    "beware": [
     "Thraben Charm exiles our yard at instant speed, often in response to Dread Return.",
-    "Forktail Sweep and Gatekeeper pings don't kill Tribe. They discard for +0/+4, though each card pitched is 4 less damage."
+    "Fang Dragon was poor here. Forktail Sweep and Gatekeeper pings don't kill Tribe, because they discard for +0/+4."
    ],
    "updated": "2026-12-28",
    "note": "Two live matches so far."
