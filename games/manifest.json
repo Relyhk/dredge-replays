@@ -4437,7 +4437,7 @@
    "code": "C0021",
    "notes": "Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Avenging Hunter, 2x Gnaw to the Bone, 4x Molten Gatekeeper, 3x Faerie Macabre, 2x Ancient Grudge, 1x Fang Dragon, 1x Eldrazi Repurposer",
    "excluded": false,
-   "review": "Repurposer list, casual, on the draw. Lost to Tireless Tribe plus Inside Out on turn 4, from 20 life, with no blocker on your side. Two spots to look at. Turn 3 (theirs): Wayfinder blocked the 1/1 Tribe and died, because they pitch a card for +0/+4. That cost them one recursive Eidolon and cost you your only blocker. Taking 1 damage keeps a body that stops the Inside Out attack. Turn 3 (yours): Mutt plus cycling Ent ran into Bolt. Repurposer (a 3/3 plus a Spawn) would have left a blocker even after a Bolt, and they had already used their Escape Tunnel on turn 1. Against this deck, an untapped blocker each turn matters more than speed until they show the Tunnel. Was there a reason to send in Wayfinder?"
+   "review": "Repurposer list, casual, on the draw. Lost to Tireless Tribe plus Inside Out on turn 4, from 20 life, with no blocker on your side. The Wayfinder block on their turn 3 was right. They had 6 cards and Garrison mana, so Inside Out plus 5 discards was 21 damage if Tribe went unblocked. The spot to look at is your turn 3: Mutt plus cycling Ent ran into Bolt. Repurposer (a 3/3 plus a Spawn, and another Spawn when it dies) would have left a blocker even through a Bolt, and they had already used their Escape Tunnel on turn 1. Against this deck, an untapped blocker every turn matters more than speed until they show the Tunnel."
   },
   {
    "id": "mo-65d157f73a",
