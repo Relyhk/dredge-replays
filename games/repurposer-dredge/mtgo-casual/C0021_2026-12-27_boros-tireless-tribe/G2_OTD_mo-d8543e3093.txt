@@ -1,0 +1,68 @@
+G2 | vs Unknown | 2026-12-27 | OTD | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Masked Vandal, 2x Scrapwork Mutt, Generous Ent, Dread Return, Eldrazi Repurposer
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Escape Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Wooded Ridgeline
+m1: Wooded Ridgeline, // opp: Escape Tunnel to GY, Escape Tunnel activated //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Tireless Tribe, Boros Garrison, Return Plains to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Fang Dragon, Stinkweed Imp, Malevolent Rumble, Masked Vandal (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: 
+co: Tireless Tribe attacks, Block Tireless Tribe with Satyr Wayfinder, discard Aurora Eidolon, Tireless Tribe activated, // hero: Satyr Wayfinder to GY //
+m2: Mountain
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Holdout Settlement
+m1: Cycle Generous Ent, Forest, Scrapwork Mutt, discard Dread Return, Dredge Stinkweed Imp (mill 5: Generous Ent, Survivors' Encampment, Survivors' Encampment, Malevolent Rumble, Forest), // opp: Lightning Bolt //, // hero: Scrapwork Mutt to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: 
+co: Tireless Tribe attacks, discard Plains, Tireless Tribe activated, discard Mountain, Tireless Tribe activated, discard Inside Out, Tireless Tribe activated
+m2: Inside Out, Return Aurora Eidolon to hand, discard Aurora Eidolon, Tireless Tribe activated, discard Wind-Scarred Crag, Tireless Tribe activated
+et: 
+[Life H -1 / O 20]
+
+End: Hero concedes T4.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Avenging Hunter, 2x Gnaw to the Bone, 4x Molten Gatekeeper, 3x Faerie Macabre, 2x Ancient Grudge, 1x Fang Dragon, 1x Eldrazi Repurposer
+==================

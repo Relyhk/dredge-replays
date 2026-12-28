@@ -1,0 +1,108 @@
+G3 | vs Unknown | 2026-12-27 | OTP | L
+Format: 18
+--0--
+Mull?: 1
+Hand: Stinkweed Imp, Survivors' Encampment, Forest, Dread Return, Eldrazi Repurposer, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Plains, Tireless Tribe
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Forest
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Generous Ent, Dread Return, Town Greeter, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Mountain
+co: Tireless Tribe attacks, Block Tireless Tribe with Town Greeter, discard Aurora Eidolon, Tireless Tribe activated, // hero: Town Greeter to GY //
+m2: Pursue the Past, Return Aurora Eidolon to hand, discard Aurora Eidolon
+et: 
+[Life H 20 / O 22]
+--T3-H--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Wind-Scarred Crag
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T4-H--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, Malevolent Rumble reveals Lotleth Giant, Lotleth Giant, Fang Dragon, Stinkweed Imp, Malevolent Rumble picks Fang Dragon, Malevolent Rumble creates a Eldrazi Spawn token, Forest, token to GY, Stinkweed Imp, // opp: Thraben Charm choosing "Exile any number of target players' graveyards." //
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T4-O--
+uk: 
+dr: Unknown
+m1: discard Twinned Vision, Tireless Tribe activated, discard Tireless Tribe, flashback Twinned Vision, Return Aurora Eidolon to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+--T5-H--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way (creature): reveals 4: Stinkweed Imp | Malevolent Rumble | Khalni Garden | Satyr Wayfinder → hand: Stinkweed Imp | Satyr Wayfinder; GY: Malevolent Rumble | Khalni Garden, Satyr Wayfinder, Satyr Wayfinder reveals Masked Vandal, Khalni Garden, Malevolent Rumble, Town Greeter (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token
+co: Stinkweed Imp attacks, Eldrazi Repurposer attacks, Block Eldrazi Repurposer with Tireless Tribe, Block Eldrazi Repurposer with Tireless Tribe, // opp: discard Aurora Eidolon, Tireless Tribe activated //
+m2: 
+et: 
+[Life H 20 / O 22]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Thrilling Discovery, Return Aurora Eidolon to hand, discard Aurora Eidolon, discard Tireless Tribe, Escape Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 24]
+--T6-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Dread Return, Town Greeter returns to battlefield, Town Greeter mills 4: Haunted Mire, Dread Return, Gnaw to the Bone, Gnaw to the Bone, Town Greeter picks Haunted Mire, flashback Dread Return, Sac Eldrazi Repurposer, Sac Stinkweed Imp, Sac Satyr Wayfinder, Masked Vandal returns to battlefield, Eldrazi Repurposer creates a Eldrazi Spawn token, Haunted Mire, flashback Dread Return, token to GY, // opp: Escape Tunnel to GY //, Sac Town Greeter, Sac token, Sac Masked Vandal, Satyr Wayfinder returns to battlefield, Satyr Wayfinder reveals Stinkweed Imp, Winding Way, Malevolent Rumble, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, // opp: Escape Tunnel activated //, flashback Gnaw to the Bone, token to GY
+co: 
+m2: 
+et: 
+[Life H 30 / O 24]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Escape Tunnel, Escape Tunnel to GY
+co: Tireless Tribe attacks, Escape Tunnel (Target creature with power 2 or less can't be blocked this turn.) targeting Tireless Tribe activated, discard Fiery Cannonade, Tireless Tribe activated, discard Inside Out, Tireless Tribe activated, discard Escape Tunnel, Tireless Tribe activated, discard Fling, Tireless Tribe activated, discard Lightning Bolt, Tireless Tribe activated
+m2: Inside Out, Return Aurora Eidolon to hand, discard Aurora Eidolon, Tireless Tribe activated, discard Pursue the Past, Tireless Tribe activated, discard Thraben Charm, Tireless Tribe activated
+et: 
+[Life H -3 / O 24]
+
+End: Hero concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Gnaw to the Bone, Scrapwork Mutt, Scrapwork Mutt, Dread Return, Malevolent Rumble, Malevolent Rumble, Town Greeter. Bottomed: Lotleth Giant. Sideboard: 2x Avenging Hunter, 2x Gnaw to the Bone, 4x Molten Gatekeeper, 3x Faerie Macabre, 2x Ancient Grudge, 1x Fang Dragon, 1x Eldrazi Repurposer. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================
