@@ -1,0 +1,81 @@
+G4 | vs [06.1%] Mono Red Rally | 2026-12-28 | OTP | L
+--0--
+Mull?: 1
+Hand: 2x Molten Gatekeeper, Khalni Garden, Gnaw to the Bone, Haunted Mire, Satyr Wayfinder, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: Goblin Tomb Raider, 2x Mountain, Clockwork Percussionist, Great Furnace, Galvanic Blast, Voldaren Epicure
+SEED_H: Stinkweed Imp|Generous Ent|Lotleth Giant|Molten Gatekeeper|Scrapwork Mutt|Winding Way|Satyr Wayfinder|Holdout Settlement|Satyr Wayfinder|Dread Return|Malevolent Rumble|Forest|Khalni Garden|Malevolent Rumble|Stinkweed Imp|Dread Return|Generous Ent|Town Greeter|Town Greeter|Khalni Garden|Satyr Wayfinder|Lotleth Giant|Lotleth Giant|Survivors' Encampment|Holdout Settlement|Forest|Winding Way|Forest|Forest|Forest|Stinkweed Imp|Eldrazi Repurposer|Scrapwork Mutt|Dread Return|Winding Way|Survivors' Encampment|Khalni Garden|Holdout Settlement|Town Greeter|Wooded Ridgeline|Lotleth Giant|Malevolent Rumble|Malevolent Rumble|Dread Return|Stinkweed Imp|Scrapwork Mutt|Generous Ent|Gnaw to the Bone|Eldrazi Repurposer|Molten Gatekeeper|Generous Ent|Scrapwork Mutt|Survivors' Encampment
+SEED_O: Voldaren Epicure|Mountain|Mountain|Goblin Tomb Raider|Galvanic Blast|Goblin Tomb Raider|Mountain|Lightning Bolt|Burning-Tree Emissary|Rally at the Hornburg|Experimental Synthesizer|Chain Lightning|Goblin Bushwhacker|Burning-Tree Emissary|End the Festivities|Goblin Bushwhacker|Great Furnace|Burning-Tree Emissary|Wrenn's Resolve|Mountain|Mountain|Lightning Bolt|Voldaren Epicure|Galvanic Blast|Lightning Bolt|Great Furnace|Mountain|Goblin Bushwhacker|Mountain|Wrenn's Resolve|Clockwork Percussionist|Clockwork Percussionist|Wrenn's Resolve|Galvanic Blast|Mountain|Great Furnace|Burning-Tree Emissary|Voldaren Epicure|Rally at the Hornburg|Lightning Bolt|Experimental Synthesizer|Chain Lightning|Clockwork Percussionist|Mountain|Mountain|Wrenn's Resolve|Rally at the Hornburg|Mountain|Goblin Bushwhacker|Goblin Tomb Raider|Experimental Synthesizer|Mountain|Rally at the Hornburg
+--T1-H--
+uk: 
+dr: 
+m1: Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk: 
+dr: Voldaren Epicure [hand 8 / lib 52]
+m1: Great Furnace, Goblin Tomb Raider
+co: Goblin Tomb Raider attack, Combat damage: 2 to Hero (Goblin Tomb Raider)
+m2: 
+et: 
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk: 
+dr: Stinkweed Imp [hand 7 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 52 / gy 0 / exile 0 / board 2 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk: 
+dr: Mountain [hand 7 / lib 51]
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token, Clockwork Percussionist
+co: Goblin Tomb Raider, Clockwork Percussionist attack, Combat damage: 3 to Hero (Goblin Tomb Raider, Clockwork Percussionist), tap Mountain + Great Furnace
+m2: 
+et: 
+[Life H 14 / O 20]
+[Cards H hand 6 / lib 52 / gy 0 / exile 0 / board 2 | O hand 4 / lib 51 / gy 0 / exile 0 / board 5]
+--T3-H--
+uk: 
+dr: Generous Ent [hand 7 / lib 51], Cycle Generous Ent [paid Khalni Garden / 1 land left], search, Forest to hand, shuffle library
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Stinkweed Imp, Malevolent Rumble, Winding Way, tap Forest + Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+[Cards H hand 5 / lib 46 / gy 5 / exile 0 / board 4 | O hand 4 / lib 51 / gy 0 / exile 0 / board 5]
+--T3-O--
+uk: 
+dr: Mountain [hand 5 / lib 50]
+m1: 
+co: Goblin Tomb Raider, Voldaren Epicure, Clockwork Percussionist attack // hero: Block Voldaren Epicure with Town Greeter // opp: Combat damage: 3 to Hero (Goblin Tomb Raider, Clockwork Percussionist) // hero: Town Greeter dies in combat // opp: Voldaren Epicure dies in combat
+m2: Blood activated [paid Mountain / 1 land left], discard Mountain, Sac Blood // Blood activated resolves, draw Goblin Tomb Raider (Blood) [hand 5 / lib 49], Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token, tap Mountain
+et: 
+[Life H 10 / O 20]
+[Cards H hand 5 / lib 46 / gy 6 / exile 0 / board 3 | O hand 3 / lib 49 / gy 2 / exile 0 / board 6]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Holdout Settlement, Satyr Wayfinder, Khalni Garden, Town Greeter) [hand 6 / lib 41]
+m1: Satyr Wayfinder [paid Forest + Khalni Garden / 1 land left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Survivors' Encampment, Generous Ent, Winding Way, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 10 / O 20]
+[Cards H hand 5 / lib 37 / gy 13 / exile 0 / board 5 | O hand 3 / lib 49 / gy 2 / exile 0 / board 6]
+--T4-O--
+uk: 
+dr: Galvanic Blast [hand 4 / lib 48]
+m1: Goblin Tomb Raider [paid Mountain / 2 lands left]
+co: Goblin Tomb Raider, Clockwork Percussionist, Voldaren Epicure, Goblin Tomb Raider attack // hero: Block Voldaren Epicure with Satyr Wayfinder, Block Goblin Tomb Raider with Plant // opp: Galvanic Blast @ Hero, Galvanic Blast @ Hero // Galvanic Blast @ Hero resolves (HL-4) // Galvanic Blast @ Hero resolves (HL-4), Combat damage: 3 to Hero (Clockwork Percussionist, Goblin Tomb Raider) // hero: Satyr Wayfinder dies in combat // opp: Voldaren Epicure dies in combat // hero: Plant dies in combat
+
+End: Hero concedes T4.
+==================
+

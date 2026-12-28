@@ -6,15 +6,15 @@
      "when": "",
      "in": [
       "2 Ancient Grudge",
-      "2 Fang Dragon"
+      "1 Eldrazi Repurposer"
      ],
      "out": [
       "2 Gnaw to the Bone",
-      "2 Winding Way"
+      "1 Lotleth Giant"
      ]
     }
    ],
-   "notes": "Grudge answers Relic and Campfire. Dragons close the game, and Sweep kills Seer, Sprite and Strix.",
+   "notes": "Keep the sideboarding light. Grudge answers Relic and Campfire, and can kill Baleful Strix if we need to attack through it. The third Repurposer is hard for them to block, survives Arms of Hadar, and leaves a Spawn even if it's countered.",
    "basis": "theory"
   },
   "gatekeeper-dredge": {
