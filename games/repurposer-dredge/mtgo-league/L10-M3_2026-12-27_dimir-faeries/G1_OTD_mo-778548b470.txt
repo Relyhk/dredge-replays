@@ -1,0 +1,92 @@
+G1 | vs Unknown | 2026-12-27 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Holdout Settlement, Forest, 2x Lotleth Giant, Scrapwork Mutt, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Forest, // opp: Cycle Lórien Revealed //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Town Greeter, Generous Ent, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Lórien Revealed, Island, Baleful Strix
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Forest
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: Baleful Strix attacks, Return Baleful Strix to hand
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Stinkweed Imp
+m1: Satyr Wayfinder, Molten Gatekeeper triggered, Satyr Wayfinder reveals Khalni Garden, Malevolent Rumble, Lotleth Giant, Molten Gatekeeper (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, Forest, Scrapwork Mutt, Molten Gatekeeper triggered, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Gnaw to the Bone, Malevolent Rumble, Malevolent Rumble, Holdout Settlement)
+co: Molten Gatekeeper attacks, Satyr Wayfinder attacks
+m2: 
+et: 
+[Life H 17 / O 21]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Island
+co: Mukotai Ambusher attacks, Block Mukotai Ambusher with Scrapwork Mutt, Mukotai Ambusher to GY
+m2: Augur of Bolas, Baleful Strix
+et: 
+[Life H 17 / O 21]
+--T5-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Stinkweed Imp, Survivors' Encampment, Dread Return, Molten Gatekeeper)
+m1: Scrapwork Mutt, // opp: Snuff Out by paying 4 life //, // hero: Molten Gatekeeper to GY //, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Khalni Garden, Khalni Garden, Malevolent Rumble, Scrapwork Mutt, Dread Return), Khalni Garden, Khalni Garden creates a Plant token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Haunted Mire, Generous Ent, Stinkweed Imp, Gnaw to the Bone), flashback Dread Return, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered, flashback Dread Return, Scrapwork Mutt to exile, Sac Scrapwork Mutt, Sac Lotleth Giant, Sac Plant, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 17 / O -9]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================

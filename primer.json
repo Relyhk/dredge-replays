@@ -53,7 +53,7 @@
     "Counterspell is what matters. Cast a Dread Return or another must-answer spell from hand first, then flash back the real one {pt-6e4ba8604f}. With two Dread Returns in the yard, one open Counterspell isn't enough {pt-e051289d0a}.",
     "Faeries on the battlefield power Spellstutter Sprite. Count them before casting Dread Return (it costs 4).",
     "Faerie Seer and Baleful Strix together are the best window for a small sweep {mo-1879aec20c}.",
-    "Watch their open mana. When they tap low (a hard-cast Snuff Out, a main-phase Lórien Revealed), flash back Dread Return that turn: with one land open they can't Sprite or Counterspell {pt-4eece71b4f}."
+    "Watch their open mana. When they tap low (a hard-cast Snuff Out, a main-phase Lórien Revealed), flash back Dread Return that turn: with one land open they can't Sprite or Counterspell {pt-4eece71b4f}. Gatekeeper beats that draw out Snuff Out first work too {mo-778548b470}."
    ],
    "strong": [
     "Giant's damage. It happens on entering, so removal is too late, and Snuff Out can't target Giant or Imp because they're black.",
@@ -71,7 +71,7 @@
     "Thorn of the Black Rose (monarch) and Campfire win the long game for them. Post-board they add Relic and Arms of Hadar (-2/-2 to our team) to the two main Bogs {mo-2c7c9a1a0e}.",
     "Dread Return on Generous Ent is a poor trade here: three bodies and a turn for a creature that deathtouch fliers, Cast Down and Snuff Out all answer. Every reanimated Ent in our Faeries games was gone within a turn {mo-125186a2a8} {pt-9c9c578ee9}."
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "mono-red-madness",
@@ -1235,21 +1235,24 @@
     "Boros Tireless Tribe"
    ],
    "speed": [
-    "Inside Out on Tireless Tribe can kill on turn 3 {mo-a9dce777c8}. Our wins were turn 5 and 8 Dread Returns on Giant."
+    "Inside Out on Tireless Tribe kills from 20 or more, as early as turn 3 or 4 {mo-a9dce777c8} {mo-d8543e3093}. Our wins were Giant Dread Returns on turns 5 to 8, or a big Gnaw {mo-5fe45ad058}."
    ],
    "stop": [
-    "Tireless Tribe with Inside Out. Kill the Tribe before they untap with it if you can.",
+    "Tireless Tribe with Inside Out. Each card they pitch is +4 damage. Once Inside Out resolves, Tribe has 1 toughness, but we have no instant to punish it.",
+    "Escape Tunnel makes Tribe unblockable, and Thraben Charm exiles our yard {mo-65d157f73a}.",
     "Twinned Vision and Pursue the Past are their card flow."
    ],
    "strong": [
+    "Keeping an untapped blocker until they've used Escape Tunnel. Don't chump-trade with Tribe early: they pitch one card, and you lose the blocker {mo-d8543e3093}.",
     "Rebuilding: after Thraben Charm exiled the yard, Rumble and Druid set up a second Giant {mo-0f8300d83f}.",
-    "A hard-cast Giant as the finisher once the yard is refilled."
+    "Gnaw for a lot of life. A pitch-8 kill dealt 33 {mo-65d157f73a}."
    ],
    "beware": [
-    "Thraben Charm exiles our yard at instant speed, often in response to Dread Return."
+    "Thraben Charm exiles our yard at instant speed, often in response to Dread Return.",
+    "Forktail Sweep and Gatekeeper pings don't kill Tribe. They discard for +0/+4, though each card pitched is 4 less damage."
    ],
-   "updated": "2026-12-24",
-   "note": "One live match so far."
+   "updated": "2026-12-28",
+   "note": "Two live matches so far."
   },
   {
    "id": "rakdos-madness",

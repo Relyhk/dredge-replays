@@ -1,0 +1,116 @@
+G2 | vs Unknown | 2026-12-27 | OTD | W
+Format: 18
+--0--
+Mull?: 1
+Hand: Ancient Grudge, Satyr Wayfinder, Scrapwork Mutt, Generous Ent, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 2
+O.Hand: 5x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Lotleth Giant
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Island, Baleful Strix
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Survivors' Encampment
+m1: Forest, Town Greeter, Town Greeter mills 4: Stinkweed Imp, Lotleth Giant, Winding Way, Satyr Wayfinder
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Contaminated Landscape
+co: Baleful Strix attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T3-H--
+uk: 
+dr: Forest
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Eldrazi Repurposer, Satyr Wayfinder, Town Greeter (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, Forest
+co: Town Greeter attacks, // opp: Brainstorm, Spellstutter Sprite, Block Town Greeter with Spellstutter Sprite //, Town Greeter to GY, // opp: Spellstutter Sprite to GY //
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Swamp, Thorn of the Black Rose
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Holdout Settlement, Generous Ent, Dread Return, Dread Return)
+m1: Survivors' Encampment, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Molten Gatekeeper, Lotleth Giant, Malevolent Rumble, Stinkweed Imp), Cycle Generous Ent, Unearth Molten Gatekeeper (haste, exile at EOT), flashback Dread Return, // opp: Contaminated Landscape to GY //, Sac Scrapwork Mutt, Sac Molten Gatekeeper, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 19 / O 9]
+--T5-O--
+uk: Contaminated Landscape activated
+dr: Unknown
+m1: Bojuka Bog
+co: 
+m2: 
+et: 
+[Life H 19 / O 9]
+--T5-H--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 19 / O 9]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer
+co: 
+m2: 
+et: 
+[Life H 19 / O 9]
+--T6-H--
+uk: 
+dr: Malevolent Rumble
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered] //, Ancient Grudge, // opp: Dispel, [Ancient Grudge countered] //, flashback Ancient Grudge, // opp: Baleful Strix to GY //
+co: Stinkweed Imp attacks, Lotleth Giant attacks, Block Lotleth Giant with Thorn of the Black Rose, // opp: Thorn of the Black Rose to GY //, Lotleth Giant to GY
+m2: 
+et: 
+[Life H 19 / O 8]
+--T7-O--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 19 / O 8]
+
+End: Opp concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T6). Mulligan 1 hand: Stinkweed Imp, Ancient Grudge, Khalni Garden, Lotleth Giant, Generous Ent, Generous Ent, Eldrazi Repurposer. Bottomed: Scrapwork Mutt. Sideboard: 4x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Winding Way, 1x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================

@@ -1,0 +1,116 @@
+G1 | vs Unknown | 2026-12-27 | OTP | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Holdout Settlement, Forest, Haunted Mire, Scrapwork Mutt, Molten Gatekeeper, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Escape Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Town Greeter, // opp: Escape Tunnel to GY //, Town Greeter mills 4: Molten Gatekeeper, Gnaw to the Bone, Dread Return, Malevolent Rumble, // opp: Escape Tunnel activated //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Lightning Bolt, // hero: Town Greeter to GY //, Boros Garrison, Return Mountain to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Survivors' Encampment
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Scrapwork Mutt, Holdout Settlement, Stinkweed Imp (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Mountain, Thrilling Discovery, discard Sneaky Snacker, discard Twinned Vision
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Town Greeter, Eldrazi Repurposer, Molten Gatekeeper, Khalni Garden)
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 22]
+--T4-O--
+uk: 
+dr: Unknown
+m1: 
+co: Sneaky Snacker attacks
+m2: Thrilling Discovery, discard Loran's Escape, discard Sandstorm Eidolon, Fields of Strife, Lightning Bolt, // hero: Molten Gatekeeper to GY //
+et: 
+[Life H 18 / O 24]
+--T5-H--
+uk: 
+dr: Dread Return
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Winding Way, Dread Return, Holdout Settlement, Generous Ent), Survivors' Encampment, Molten Gatekeeper
+co: Satyr Wayfinder attacks
+m2: 
+et: 
+[Life H 18 / O 23]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Tireless Tribe, Escape Tunnel
+co: Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 16 / O 23]
+--T6-H--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Winding Way, Generous Ent, Satyr Wayfinder, Winding Way, Stinkweed Imp)
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Scrapwork Mutt attacks, Block Molten Gatekeeper with Tireless Tribe, // opp: discard Aurora Eidolon, Tireless Tribe activated //
+m2: flashback Dread Return, Sac Scrapwork Mutt, Sac Scrapwork Mutt, Sac Satyr Wayfinder, Generous Ent returns to battlefield, // opp: discard Fling, flashback Twinned Vision //, flashback Gnaw to the Bone, // opp: Return Sandstorm Eidolon to hand, Return Aurora Eidolon to hand //, Molten Gatekeeper triggered, Generous Ent creates a Food token
+et: 
+[Life H 42 / O 17]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Mountain, discard Sneaky Snacker, Tireless Tribe activated
+co: Sneaky Snacker attacks, Block Sneaky Snacker with Generous Ent, discard Twinned Vision, Tireless Tribe activated, discard Loran's Escape, Sneaky Snacker to GY
+m2: flashback Twinned Vision
+et: 
+[Life H 42 / O 17]
+--T7-H--
+uk: 
+dr: 
+m1: 
+co: 
+m2: 
+et: 
+[Life H 42 / O 17]
+
+End: Opp concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T6). Sideboard: 2x Avenging Hunter, 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon, 1x Eldrazi Repurposer
+==================
