@@ -1,0 +1,187 @@
+G4 | vs [13.0%] Dimir Faeries | 2026-12-28 | OTD | W
+--0--
+Mull?: 1
+Hand: Malevolent Rumble, Winding Way, Khalni Garden, Dread Return, Scrapwork Mutt, Holdout Settlement, Satyr Wayfinder
+--Opp--
+O.Mull?: 0
+O.Hand: Brainstorm, 2x Island, Contaminated Landscape, 2x Augur of Bolas, Contaminated Aquifer
+SEED_H: Molten Gatekeeper|Lotleth Giant|Town Greeter|Survivors' Encampment|Molten Gatekeeper|Winding Way|Holdout Settlement|Generous Ent|Lotleth Giant|Satyr Wayfinder|Malevolent Rumble|Forest|Malevolent Rumble|Gnaw to the Bone|Dread Return|Town Greeter|Generous Ent|Town Greeter|Generous Ent|Town Greeter|Scrapwork Mutt|Khalni Garden|Lotleth Giant|Forest|Satyr Wayfinder|Stinkweed Imp|Stinkweed Imp|Satyr Wayfinder|Survivors' Encampment|Molten Gatekeeper|Holdout Settlement|Gnaw to the Bone|Lotleth Giant|Dread Return|Dread Return|Winding Way|Molten Gatekeeper|Haunted Mire|Eldrazi Repurposer|Khalni Garden|Survivors' Encampment|Khalni Garden|Stinkweed Imp|Forest|Scrapwork Mutt|Malevolent Rumble|Forest|Generous Ent|Wooded Ridgeline|Scrapwork Mutt|Eldrazi Repurposer|Stinkweed Imp|Forest
+SEED_O: Thorn of the Black Rose|Plunder the Trollshaws|Cast Down|Thorn of the Black Rose|Cast Down|Faerie Seer|Contaminated Aquifer|Island|Arms of Hadar|Extract a Confession|Ninja of the Deep Hours|Island|Bojuka Bog|Swamp|Bojuka Bog|Contaminated Aquifer|Baleful Strix|Snuff Out|Cast Down|Plunder the Trollshaws|Baleful Strix|Dispel|Brainstorm|Island|Augur of Bolas|Island|Spellstutter Sprite|Lórien Revealed|Faerie Seer|Brainstorm|Counterspell|Island|Counterspell|Baleful Strix|Ninja of the Deep Hours|Contaminated Aquifer|Mukotai Ambusher|Dispel|Spellstutter Sprite|Lórien Revealed|Snuff Out|Island|Snuff Out|Lórien Revealed|Snuff Out|Island|Counterspell|Faerie Seer|Spellstutter Sprite|Island|Counterspell|Lórien Revealed|Baleful Strix
+--T1-O--
+uk:
+dr: [rewind 7]
+m1: Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Molten Gatekeeper [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Thorn of the Black Rose [hand 7 / lib 52]
+m1: Island, Augur of Bolas // Augur of Bolas ETB resolves, reveal Cast Down, Cast Down to hand, rest to bottom (Plunder the Trollshaws, Thorn of the Black Rose)
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Lotleth Giant [hand 8 / lib 51]
+m1: Holdout Settlement, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Town Greeter, Survivors' Encampment, Winding Way, Molten Gatekeeper ★, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap Holdout Settlement + Khalni Garden
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Cast Down [hand 7 / lib 50]
+m1: Contaminated Landscape
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 6 / lib 50 / gy 0 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Holdout Settlement [hand 8 / lib 46]
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Holdout Settlement mana ability (colored, tapped Plant), Molten Gatekeeper [paid 2x Holdout Settlement + Khalni Garden / 0 lands left]
+co:
+m2:
+et: // opp: Brainstorm [paid Island / 2 lands left] // Brainstorm resolves // opp: draw Faerie Seer (Brainstorm) [hand 6 / lib 49], draw Contaminated Aquifer (Brainstorm) [hand 7 / lib 48], draw Island (Brainstorm) [hand 8 / lib 47], Thorn of the Black Rose to top of library, Contaminated Aquifer to top of library // [rewind 4] // opp: Contaminated Landscape activated, Sac Contaminated Landscape // Contaminated Landscape activated resolves // opp: Swamp [tapped] [put into play], shuffle library
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 46 / gy 4 / exile 0 / board 4 | O hand 6 / lib 48 / gy 2 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Spellstutter Sprite [hand 7 / lib 47]
+m1: Island, Faerie Seer [paid Island / 3 lands left] // Faerie Seer ETB resolves, scry 2 (Counterspell on top; Island to bottom)
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 46 / gy 4 / exile 0 / board 4 | O hand 5 / lib 47 / gy 2 / exile 0 / board 6]
+--T4-H--
+uk:
+dr: Generous Ent [hand 7 / lib 45]
+m1: [rewind 1], Satyr Wayfinder [paid Khalni Garden + Holdout Settlement / 1 land left] // opp: Cast Down @ Molten Gatekeeper // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Satyr Wayfinder, Malevolent Rumble, Forest, Satyr Wayfinder picks Forest, Forest, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Molten Gatekeeper [paid Holdout Settlement + Eldrazi Spawn + Forest / 0 lands left] // opp: tap Island + Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 41 / gy 8 / exile 0 / board 6 | O hand 4 / lib 47 / gy 3 / exile 0 / board 6]
+--T5-O--
+uk:
+dr: Counterspell [hand 5 / lib 46]
+m1: Island
+co: Faerie Seer attacks, Combat damage: 1 to Hero (Faerie Seer)
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 5 / lib 41 / gy 8 / exile 0 / board 6 | O hand 4 / lib 46 / gy 3 / exile 0 / board 7]
+--T5-H--
+uk:
+dr: Malevolent Rumble [hand 6 / lib 40], tap Forest + Holdout Settlement
+m1: Malevolent Rumble // [rewind 3] // opp: Spellstutter Sprite [paid Swamp + Island / 3 lands left] // Spellstutter Sprite ETB resolves, [Malevolent Rumble countered], Cycle Generous Ent [paid Holdout Settlement / 1 land left], search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co:
+m2:
+et: // opp: Cast Down @ Molten Gatekeeper // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies
+[Life H 19 / O 20]
+[Cards H hand 4 / lib 39 / gy 11 / exile 0 / board 6 | O hand 2 / lib 46 / gy 4 / exile 0 / board 8]
+--T6-O--
+uk:
+dr: Lórien Revealed [hand 3 / lib 45]
+m1: Augur of Bolas [paid Island + Swamp / 3 lands left] // Augur of Bolas ETB resolves, reveal Dispel, Dispel to hand, rest to bottom (Baleful Strix, Contaminated Aquifer)
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Combat damage: 2 to Hero (Faerie Seer, Spellstutter Sprite)
+m2:
+et:
+[Life H 17 / O 20]
+[Cards H hand 4 / lib 39 / gy 11 / exile 0 / board 6 | O hand 3 / lib 44 / gy 4 / exile 0 / board 9]
+--T6-H--
+uk:
+dr: Malevolent Rumble [hand 5 / lib 38]
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Malevolent Rumble [paid Forest + Khalni Garden / 2 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Forest, Scrapwork Mutt ★, Generous Ent, Molten Gatekeeper ★, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a 0/1 Eldrazi Spawn token // Molten Gatekeeper deals 1 damage resolves (OL-1), Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Molten Gatekeeper [paid 2x Holdout Settlement + Eldrazi Spawn / 0 lands left] // Molten Gatekeeper resolves // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co:
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 17 / O 18]
+[Cards H hand 4 / lib 34 / gy 14 / exile 1 / board 7 | O hand 3 / lib 44 / gy 4 / exile 0 / board 9]
+--T7-O--
+uk:
+dr: Counterspell [hand 4 / lib 43]
+m1:
+co: [rewind 4], Faerie Seer attacks, Spellstutter Sprite attacks, Combat damage: 2 to Hero (Faerie Seer, Spellstutter Sprite)
+m2:
+et:
+[Life H 15 / O 18]
+[Cards H hand 4 / lib 34 / gy 14 / exile 1 / board 7 | O hand 4 / lib 43 / gy 4 / exile 0 / board 9]
+--T7-H--
+uk:
+dr: Dread Return [hand 5 / lib 33], Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Holdout Settlement mana ability (colored, tapped Plant), tap 2x Holdout Settlement + Forest + Khalni Garden
+m1: Dread Return @ Lotleth Giant // opp: Counterspell @ Dread Return [paid 2x Island / 3 lands left] // Counterspell @ Dread Return resolves, [Dread Return @ Lotleth Giant countered]
+co:
+m2:
+et:
+[Life H 15 / O 18]
+[Cards H hand 4 / lib 33 / gy 15 / exile 1 / board 7 | O hand 3 / lib 43 / gy 5 / exile 0 / board 9]
+--T8-O--
+uk:
+dr: Contaminated Aquifer [hand 4 / lib 42]
+m1: Contaminated Aquifer [tapped]
+co: Faerie Seer attacks, Spellstutter Sprite attacks, Combat damage: 2 to Hero (Faerie Seer, Spellstutter Sprite)
+m2:
+et:
+[Life H 13 / O 18]
+[Cards H hand 4 / lib 33 / gy 15 / exile 1 / board 7 | O hand 3 / lib 42 / gy 5 / exile 0 / board 10]
+--T8-H--
+uk:
+dr: Scrapwork Mutt [hand 5 / lib 32], Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Holdout Settlement mana ability (colored, tapped Plant), tap Forest + 2x Holdout Settlement + Khalni Garden
+m1: Dread Return @ Lotleth Giant // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 6 damage (6 creatures in GY)
+co:
+m2:
+et:
+[Life H 13 / O 11]
+[Cards H hand 4 / lib 32 / gy 15 / exile 1 / board 8 | O hand 3 / lib 42 / gy 5 / exile 0 / board 10]
+--T9-O--
+uk:
+dr: Lórien Revealed [hand 4 / lib 41]
+m1: [rewind 6], Cycle Lórien Revealed [paid Swamp / 5 lands left], search, Contaminated Aquifer to hand, shuffle library, Contaminated Aquifer [tapped]
+co:
+m2:
+et:
+[Life H 13 / O 11]
+[Cards H hand 4 / lib 32 / gy 15 / exile 1 / board 8 | O hand 3 / lib 40 / gy 6 / exile 0 / board 11]
+--T9-H--
+uk:
+dr: Gnaw to the Bone [hand 5 / lib 31]
+m1: [rewind 1], Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Holdout Settlement mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Khalni Garden / 2 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Eldrazi Repurposer) [hand 5 / lib 30] // [rewind 1], Scrapwork Mutt [paid Forest + Holdout Settlement / 0 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Dread Return) [hand 4 / lib 29]
+co: Satyr Wayfinder, Molten Gatekeeper, Lotleth Giant, Molten Gatekeeper, Scrapwork Mutt attack // opp: Block Scrapwork Mutt with Augur of Bolas, Block Satyr Wayfinder with Augur of Bolas, Block Lotleth Giant with Spellstutter Sprite // hero: Combat damage: 4 to Opp (Molten Gatekeeper, Molten Gatekeeper), Scrapwork Mutt dies in combat // Scrapwork Mutt exiled (unearth — would leave battlefield), Satyr Wayfinder dies in combat // opp: Spellstutter Sprite dies in combat
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 13 / O 2]
+[Cards H hand 4 / lib 29 / gy 16 / exile 3 / board 8 | O hand 3 / lib 40 / gy 7 / exile 0 / board 10]
+--T10-O--
+uk:
+dr: Spellstutter Sprite [hand 4 / lib 39]
+m1: [rewind 1], Lórien Revealed [paid Contaminated Aquifer + 3x Island + Swamp / 2 lands left] // Lórien Revealed resolves, draw Island (Lórien Revealed) [hand 4 / lib 38], draw Plunder the Trollshaws (Lórien Revealed) [hand 5 / lib 37], draw Baleful Strix (Lórien Revealed) [hand 6 / lib 36], Island
+co:
+m2:
+et:
+[Life H 13 / O 2]
+[Cards H hand 4 / lib 29 / gy 16 / exile 3 / board 8 | O hand 5 / lib 36 / gy 8 / exile 0 / board 11]
+--T10-H--
+uk:
+dr: Town Greeter [hand 5 / lib 28] // [rewind 1], tap Forest + Holdout Settlement + Khalni Garden
+m1: Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // opp: Counterspell @ Eldrazi Repurposer // Counterspell @ Eldrazi Repurposer resolves, [Eldrazi Repurposer countered] // Molten Gatekeeper deals 1 damage resolves (OL-1), Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Sac Eldrazi Spawn, Sac Plant, Sac Lotleth Giant, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Plant, Lotleth Giant, Scrapwork Mutt) @ Lotleth Giant [paid Holdout Settlement / 1 land left] // flashback Dread Return (sacrificed Plant, Lotleth Giant, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1)
+
+End: Opp concedes T10.
+==================
