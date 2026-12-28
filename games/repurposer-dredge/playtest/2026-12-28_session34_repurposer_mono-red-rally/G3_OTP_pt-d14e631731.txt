@@ -1,0 +1,143 @@
+G3 | vs [06.1%] Mono Red Rally | 2026-12-28 | OTP | W
+--0--
+Mull?: 1
+Hand: 2x Winding Way, Molten Gatekeeper, Survivors' Encampment, Scrapwork Mutt, Haunted Mire, Satyr Wayfinder
+--Opp--
+O.Mull?: 1
+O.Hand: 2x Burning-Tree Emissary, Great Furnace, Mountain, Voldaren Epicure, Galvanic Blast, Lightning Bolt
+SEED_H: Holdout Settlement|Stinkweed Imp|Satyr Wayfinder|Survivors' Encampment|Khalni Garden|Malevolent Rumble|Lotleth Giant|Lotleth Giant|Generous Ent|Generous Ent|Malevolent Rumble|Malevolent Rumble|Forest|Forest|Winding Way|Town Greeter|Generous Ent|Survivors' Encampment|Holdout Settlement|Forest|Gnaw to the Bone|Malevolent Rumble|Molten Gatekeeper|Lotleth Giant|Scrapwork Mutt|Khalni Garden|Town Greeter|Khalni Garden|Town Greeter|Stinkweed Imp|Scrapwork Mutt|Lotleth Giant|Forest|Town Greeter|Dread Return|Scrapwork Mutt|Gnaw to the Bone|Eldrazi Repurposer|Stinkweed Imp|Holdout Settlement|Molten Gatekeeper|Dread Return|Stinkweed Imp|Satyr Wayfinder|Wooded Ridgeline|Molten Gatekeeper|Forest|Generous Ent|Eldrazi Repurposer|Dread Return|Satyr Wayfinder|Khalni Garden|Dread Return
+SEED_O: Voldaren Epicure|Wrenn's Resolve|Great Furnace|Mountain|Goblin Bushwhacker|Galvanic Blast|Lightning Bolt|Chain Lightning|Mountain|Burning-Tree Emissary|Mountain|Voldaren Epicure|Wrenn's Resolve|Mountain|Mountain|Rally at the Hornburg|Clockwork Percussionist|Voldaren Epicure|Goblin Bushwhacker|Burning-Tree Emissary|Goblin Bushwhacker|End the Festivities|Mountain|Goblin Tomb Raider|Mountain|Lightning Bolt|Clockwork Percussionist|Rally at the Hornburg|Chain Lightning|Wrenn's Resolve|Mountain|Mountain|Mountain|Goblin Tomb Raider|Clockwork Percussionist|Goblin Tomb Raider|Experimental Synthesizer|Clockwork Percussionist|Great Furnace|Wrenn's Resolve|Rally at the Hornburg|Goblin Bushwhacker|Great Furnace|Goblin Tomb Raider|Mountain|Mountain|Mountain|Experimental Synthesizer|Galvanic Blast|Experimental Synthesizer|Lightning Bolt|Rally at the Hornburg|Galvanic Blast
+--T1-H--
+uk: 
+dr: 
+m1: Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk: 
+dr: Voldaren Epicure [hand 8 / lib 52]
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk: 
+dr: Holdout Settlement [hand 7 / lib 52]
+m1: Holdout Settlement, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Stinkweed Imp, Satyr Wayfinder, Survivors' Encampment, Khalni Garden, Satyr Wayfinder picks Khalni Garden, tap Haunted Mire + Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk: 
+dr: Wrenn's Resolve [hand 7 / lib 51]
+m1: Great Furnace
+co: Voldaren Epicure attack // hero: Block Voldaren Epicure with Satyr Wayfinder, Satyr Wayfinder dies in combat // opp: Voldaren Epicure dies in combat
+m2: Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Burning-Tree Emissary adds {R}{G}, Burning-Tree Emissary [paid Great Furnace + Mountain / 0 lands left] // Burning-Tree Emissary ETB resolves, Burning-Tree Emissary adds {R}{G}, Wrenn's Resolve // Wrenn's Resolve resolves, Exile Great Furnace from library (Wrenn's Resolve), Exile Mountain from library (Wrenn's Resolve)
+et: 
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 3 / lib 49 / gy 2 / exile 2 / board 4]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Lotleth Giant, Lotleth Giant, Generous Ent, Generous Ent) [hand 7 / lib 43]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Scrapwork Mutt [paid Haunted Mire + Holdout Settlement / 0 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Malevolent Rumble, Forest, Forest, Winding Way) [hand 5 / lib 38]
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+[Cards H hand 5 / lib 38 / gy 13 / exile 0 / board 4 | O hand 3 / lib 49 / gy 2 / exile 2 / board 4]
+--T3-O--
+uk: 
+dr: Goblin Bushwhacker [hand 4 / lib 48]
+m1: play Great Furnace from exile, Lightning Bolt @ Scrapwork Mutt [paid Mountain / 2 lands left] // Lightning Bolt @ Scrapwork Mutt resolves // Lightning Bolt deals 3 damage to Scrapwork Mutt // hero: Scrapwork Mutt dies // opp: Goblin Bushwhacker (kicked) [paid 2x Great Furnace / 0 lands left] // Goblin Bushwhacker (kicked) resolves // Goblin Bushwhacker ETB resolves, creatures get +1/+0 and haste (Goblin Bushwhacker)
+co: Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker attack, Combat damage: 8 to Hero (Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker)
+m2: 
+et: 
+[Life H 11 / O 20]
+[Cards H hand 5 / lib 38 / gy 14 / exile 0 / board 3 | O hand 2 / lib 48 / gy 3 / exile 1 / board 6]
+--T4-H--
+uk: 
+dr: Town Greeter [hand 6 / lib 37] // [rewind 1], tap Holdout Settlement + Khalni Garden
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Holdout Settlement, Forest, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Winding Way [paid Haunted Mire + Survivors' Encampment / 0 lands left] // Winding Way resolves // Winding Way (creature): reveals 4: Gnaw to the Bone | Malevolent Rumble | Molten Gatekeeper | Lotleth Giant → hand: Molten Gatekeeper | Lotleth Giant; GY: Gnaw to the Bone | Malevolent Rumble
+co: 
+m2: 
+et: 
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 29 / gy 20 / exile 0 / board 5 | O hand 2 / lib 48 / gy 3 / exile 1 / board 6]
+--T4-O--
+uk: 
+dr: Galvanic Blast [hand 3 / lib 47]
+m1: 
+co: Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker attack // hero: Block Burning-Tree Emissary with Plant, Block Burning-Tree Emissary with Town Greeter // opp: Combat damage: 1 to Hero (Goblin Bushwhacker) // hero: Plant dies in combat, Town Greeter dies in combat // opp: tap Mountain
+m2: Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+et: 
+[Life H 9 / O 20]
+[Cards H hand 6 / lib 29 / gy 21 / exile 0 / board 4 | O hand 2 / lib 47 / gy 3 / exile 1 / board 7]
+--T5-H--
+uk: 
+dr: Scrapwork Mutt [hand 7 / lib 28]
+m1: Survivors' Encampment, Scrapwork Mutt [paid Survivors' Encampment + Khalni Garden / 3 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Town Greeter, Khalni Garden, Town Greeter, Stinkweed Imp) [hand 5 / lib 23], flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 24 life (12 creatures in GY), tap Haunted Mire + Holdout Settlement + Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 33 / O 20]
+[Cards H hand 5 / lib 23 / gy 25 / exile 1 / board 6 | O hand 2 / lib 47 / gy 3 / exile 1 / board 7]
+--T5-O--
+uk: 
+dr: Lightning Bolt [hand 3 / lib 46]
+m1: Lightning Bolt @ Scrapwork Mutt [paid Mountain / 2 lands left] // Lightning Bolt @ Scrapwork Mutt resolves // Lightning Bolt deals 3 damage to Scrapwork Mutt // hero: Scrapwork Mutt dies
+co: Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure attack, Combat damage: 6 to Hero (Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure)
+m2: 
+et: 
+[Life H 27 / O 20]
+[Cards H hand 5 / lib 23 / gy 26 / exile 1 / board 5 | O hand 2 / lib 46 / gy 4 / exile 1 / board 7]
+--T6-H--
+uk: 
+dr: Scrapwork Mutt [hand 6 / lib 22]
+m1: Scrapwork Mutt [paid Survivors' Encampment + Holdout Settlement / 3 lands left] // Scrapwork Mutt ETB resolves, discard Molten Gatekeeper, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Forest, Town Greeter, Dread Return ★, Scrapwork Mutt ★) [hand 5 / lib 17], Stinkweed Imp [paid Khalni Garden + Haunted Mire + 2x Survivors' Encampment / 0 lands left]
+co: 
+m2: 
+et: 
+[Life H 27 / O 20]
+[Cards H hand 4 / lib 17 / gy 31 / exile 1 / board 7 | O hand 2 / lib 46 / gy 4 / exile 1 / board 7]
+--T6-O--
+uk: 
+dr: Chain Lightning [hand 3 / lib 45]
+m1: Chain Lightning @ Stinkweed Imp [paid Mountain / 2 lands left] // Chain Lightning @ Stinkweed Imp resolves // Chain Lightning deals 3 damage to Stinkweed Imp // hero: Stinkweed Imp dies // opp: Galvanic Blast @ Scrapwork Mutt // Galvanic Blast @ Scrapwork Mutt resolves // Galvanic Blast deals 4 damage to Scrapwork Mutt // hero: Scrapwork Mutt dies // opp: tap Great Furnace
+co: Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure attack, Combat damage: 6 to Hero (Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure)
+m2: 
+et: 
+[Life H 21 / O 20]
+[Cards H hand 4 / lib 17 / gy 33 / exile 1 / board 5 | O hand 1 / lib 45 / gy 6 / exile 1 / board 7]
+--T7-H--
+uk: 
+dr: Gnaw to the Bone [hand 5 / lib 16], Gnaw to the Bone [paid Haunted Mire + Holdout Settlement + Survivors' Encampment / 2 lands left] // Gnaw to the Bone resolves // Gnaw to the Bone: gain 36 life (18 creatures in GY)
+m1: 
+co: 
+m2: 
+et: 
+[Life H 57 / O 20]
+[Cards H hand 4 / lib 16 / gy 34 / exile 1 / board 5 | O hand 1 / lib 45 / gy 6 / exile 1 / board 7]
+--T7-O--
+uk: 
+dr: Mountain [hand 2 / lib 44]
+m1: Blood activated, discard Mountain, Sac Blood // Blood activated resolves, draw Burning-Tree Emissary (Blood) [hand 2 / lib 43], tap Mountain
+co: Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure attack, Combat damage: 6 to Hero (Burning-Tree Emissary, Burning-Tree Emissary, Goblin Bushwhacker, Voldaren Epicure)
+m2: 
+et: 
+[Life H 51 / O 20]
+[Cards H hand 4 / lib 16 / gy 34 / exile 1 / board 5 | O hand 2 / lib 43 / gy 7 / exile 1 / board 7]
+--T8-H--
+uk: 
+dr: Eldrazi Repurposer [hand 5 / lib 15], tap Haunted Mire + Khalni Garden + Survivors' Encampment
+m1: Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves, Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 1 land left] // opp: Galvanic Blast @ Eldrazi Spawn // hero: Holdout Settlement mana ability (colored, tapped Eldrazi Repurposer), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn // Galvanic Blast @ Eldrazi Spawn fizzles // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Eldrazi Spawn / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Holdout Settlement, Molten Gatekeeper ★, Dread Return ★, Stinkweed Imp) [hand 4 / lib 10], Sac Eldrazi Repurposer, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Eldrazi Repurposer, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Eldrazi Repurposer, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 19 damage (19 creatures in GY)
+
+End: Opp concedes T8.
+==================
+

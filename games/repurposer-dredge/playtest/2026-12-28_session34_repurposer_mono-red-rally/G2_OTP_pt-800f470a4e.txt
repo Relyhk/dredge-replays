@@ -1,0 +1,143 @@
+G2 | vs [06.1%] Mono Red Rally | 2026-12-28 | OTP | W
+--0--
+Mull?: 1
+Hand: Scrapwork Mutt, Generous Ent, Eldrazi Repurposer, Gnaw to the Bone, Haunted Mire, Forest, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: 3x Mountain, Voldaren Epicure, Lightning Bolt, Experimental Synthesizer, Galvanic Blast
+SEED_H: Malevolent Rumble|Town Greeter|Satyr Wayfinder|Stinkweed Imp|Town Greeter|Khalni Garden|Winding Way|Generous Ent|Town Greeter|Molten Gatekeeper|Generous Ent|Forest|Lotleth Giant|Lotleth Giant|Khalni Garden|Holdout Settlement|Molten Gatekeeper|Forest|Survivors' Encampment|Forest|Survivors' Encampment|Winding Way|Satyr Wayfinder|Satyr Wayfinder|Satyr Wayfinder|Dread Return|Winding Way|Survivors' Encampment|Scrapwork Mutt|Khalni Garden|Stinkweed Imp|Generous Ent|Lotleth Giant|Dread Return|Dread Return|Lotleth Giant|Malevolent Rumble|Eldrazi Repurposer|Holdout Settlement|Malevolent Rumble|Gnaw to the Bone|Malevolent Rumble|Holdout Settlement|Scrapwork Mutt|Molten Gatekeeper|Town Greeter|Stinkweed Imp|Dread Return|Scrapwork Mutt|Stinkweed Imp|Khalni Garden|Forest|Wooded Ridgeline
+SEED_O: Mountain|Galvanic Blast|Lightning Bolt|Experimental Synthesizer|Wrenn's Resolve|Clockwork Percussionist|Rally at the Hornburg|Chain Lightning|Mountain|Mountain|Goblin Tomb Raider|Great Furnace|Mountain|Mountain|Goblin Bushwhacker|End the Festivities|Mountain|Rally at the Hornburg|Great Furnace|Mountain|Experimental Synthesizer|Voldaren Epicure|Burning-Tree Emissary|Wrenn's Resolve|Burning-Tree Emissary|Burning-Tree Emissary|Goblin Bushwhacker|Rally at the Hornburg|Mountain|Rally at the Hornburg|Clockwork Percussionist|Clockwork Percussionist|Wrenn's Resolve|Great Furnace|Goblin Tomb Raider|Burning-Tree Emissary|Lightning Bolt|Goblin Bushwhacker|Clockwork Percussionist|Galvanic Blast|Voldaren Epicure|Wrenn's Resolve|Goblin Tomb Raider|Mountain|Great Furnace|Voldaren Epicure|Mountain|Lightning Bolt|Goblin Tomb Raider|Chain Lightning|Mountain|Galvanic Blast|Goblin Bushwhacker
+--T1-H--
+uk: 
+dr: 
+m1: Haunted Mire [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk: 
+dr: Mountain [hand 8 / lib 52]
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk: 
+dr: Malevolent Rumble [hand 7 / lib 52]
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Stinkweed Imp, Town Greeter, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap Forest + Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk: 
+dr: Galvanic Blast [hand 7 / lib 51]
+m1: [rewind 1], Experimental Synthesizer [paid Mountain / 0 lands left] // Experimental Synthesizer ETB resolves, Exile Lightning Bolt from library (Experimental Synthesizer), Mountain, cast Lightning Bolt from exile @ Eldrazi Spawn [paid Mountain / 0 lands left] // [rewind 1] // hero: Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Cycle Generous Ent [paid Eldrazi Spawn / 0 lands left], search, Forest to hand, shuffle library // cast Lightning Bolt from exile @ Eldrazi Spawn fizzles
+co: Voldaren Epicure attack, Combat damage: 1 to Hero (Voldaren Epicure)
+m2: 
+et: 
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 47 / gy 5 / exile 0 / board 2 | O hand 5 / lib 50 / gy 1 / exile 0 / board 4]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Dread Return ★, Holdout Settlement, Holdout Settlement, Scrapwork Mutt ★, Malevolent Rumble) [hand 7 / lib 42]
+m1: Forest, Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves, tap 2x Forest + Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 42 / gy 9 / exile 0 / board 4 | O hand 5 / lib 50 / gy 1 / exile 0 / board 4]
+--T3-O--
+uk: 
+dr: Experimental Synthesizer [hand 6 / lib 49]
+m1: Experimental Synthesizer [paid Mountain / 1 land left] // Experimental Synthesizer ETB resolves, Exile Wrenn's Resolve from library (Experimental Synthesizer), Mountain, cast Wrenn's Resolve from exile [paid 2x Mountain / 0 lands left] // cast Wrenn's Resolve from exile resolves, Exile Clockwork Percussionist from library (Wrenn's Resolve), Exile Rally at the Hornburg from library (Wrenn's Resolve)
+co: 
+m2: 
+et: 
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 42 / gy 9 / exile 0 / board 4 | O hand 4 / lib 46 / gy 2 / exile 2 / board 6]
+--T4-H--
+uk: 
+dr: Stinkweed Imp [hand 6 / lib 41], tap 2x Forest
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Forest, Molten Gatekeeper ★, Winding Way, Khalni Garden, Town Greeter picks Khalni Garden, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Scrapwork Mutt [paid Haunted Mire + Eldrazi Spawn / 0 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Satyr Wayfinder, Molten Gatekeeper ★, Dread Return ★, Town Greeter) [hand 5 / lib 32], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Town Greeter, Sac Scrapwork Mutt, Sac Plant, flashback Dread Return (sacrificed Town Greeter, Scrapwork Mutt, Plant) @ Generous Ent // flashback Dread Return (sacrificed Town Greeter, Scrapwork Mutt, Plant) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: Eldrazi Repurposer attack, Combat damage: 3 to Opp (Eldrazi Repurposer)
+m2: 
+et: 
+[Life H 18 / O 17]
+[Cards H hand 4 / lib 32 / gy 17 / exile 1 / board 6 | O hand 4 / lib 46 / gy 2 / exile 2 / board 6]
+--T4-O--
+uk: 
+dr: Chain Lightning [hand 5 / lib 45], tap Mountain
+m1: cast Clockwork Percussionist from exile // cast Clockwork Percussionist from exile resolves, cast Rally at the Hornburg from exile // cast Rally at the Hornburg from exile resolves, creates a 1/1 Human Soldier token, creates a 1/1 Human Soldier token, Mountain, tap 2x Mountain
+co: 
+m2: 
+et: 
+[Life H 18 / O 17]
+[Cards H hand 4 / lib 32 / gy 17 / exile 1 / board 6 | O hand 4 / lib 45 / gy 3 / exile 0 / board 8]
+--T5-H--
+uk: 
+dr: Malevolent Rumble [hand 5 / lib 31]
+m1: Malevolent Rumble [paid Forest + Khalni Garden / 2 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Dread Return ★, Stinkweed Imp, Lotleth Giant, Scrapwork Mutt ★, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token // [rewind 3], Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Forest, Generous Ent, Winding Way, Khalni Garden) [hand 4 / lib 22], Sac Eldrazi Repurposer, Sac Eldrazi Spawn, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Eldrazi Repurposer, Eldrazi Spawn, Scrapwork Mutt) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Eldrazi Repurposer, Eldrazi Spawn, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 14 damage (14 creatures in GY), tap Forest
+co: 
+m2: 
+et: 
+[Life H 18 / O 3]
+[Cards H hand 4 / lib 22 / gy 26 / exile 2 / board 6 | O hand 4 / lib 45 / gy 3 / exile 0 / board 8]
+--T5-O--
+uk: 
+dr: Mountain [hand 5 / lib 44]
+m1: Mountain, Experimental Synthesizer activated, Sac Experimental Synthesizer // Experimental Synthesizer activated resolves, creates a 2/2 Samurai token // Experimental Synthesizer LTB resolves, Exile Mountain from library (Experimental Synthesizer), play Mountain from exile // [rewind 5] // hero: tap Haunted Mire // opp: tap 3x Mountain
+co: [rewind 6]
+m2: Galvanic Blast @ Generous Ent [paid Mountain / 2 lands left], Lightning Bolt @ Generous Ent [paid Mountain / 1 land left] // Lightning Bolt @ Generous Ent resolves // Lightning Bolt deals 3 damage to Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent // hero: Generous Ent dies // opp: Chain Lightning @ Eldrazi Spawn [paid Mountain / 0 lands left] // Chain Lightning @ Eldrazi Spawn resolves // Chain Lightning deals 3 damage to Eldrazi Spawn // hero: Eldrazi Spawn dies
+et: 
+[Life H 18 / O 3]
+[Cards H hand 4 / lib 22 / gy 27 / exile 2 / board 5 | O hand 1 / lib 43 / gy 7 / exile 0 / board 9]
+--T6-H--
+uk: 
+dr: Generous Ent [hand 5 / lib 21], Cycle Generous Ent [paid Khalni Garden / 3 lands left], search, Wooded Ridgeline to hand, shuffle library
+m1: Wooded Ridgeline [tapped], Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 32 life (16 creatures in GY)
+co: 
+m2: 
+et: 
+[Life H 50 / O 3]
+[Cards H hand 3 / lib 20 / gy 29 / exile 2 / board 6 | O hand 1 / lib 43 / gy 7 / exile 0 / board 9]
+--T6-O--
+uk: 
+dr: Goblin Tomb Raider [hand 2 / lib 42], Blood, tap Mountain
+m1: Goblin Tomb Raider
+co: Goblin Tomb Raider attacks, Samurai attacks, Human Soldier attacks, Human Soldier attacks, Clockwork Percussionist attacks, Combat damage: 7 to Hero (Goblin Tomb Raider, Samurai, Human Soldier, Human Soldier, Clockwork Percussionist)
+m2: 
+et: 
+[Life H 43 / O 3]
+[Cards H hand 3 / lib 20 / gy 29 / exile 2 / board 6 | O hand 1 / lib 42 / gy 7 / exile 0 / board 10]
+--T7-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Malevolent Rumble, Dread Return ★, Holdout Settlement, Molten Gatekeeper ★) [hand 4 / lib 15] // [rewind 2], tap Wooded Ridgeline
+m1: [rewind 2], Stinkweed Imp [paid Haunted Mire + 2x Forest / 1 land left], Unearth Molten Gatekeeper (haste, exile at EOT) // opp: Galvanic Blast @ Stinkweed Imp // Galvanic Blast @ Stinkweed Imp resolves // Galvanic Blast deals 4 damage to Stinkweed Imp, Stinkweed Imp dies // Unearth Molten Gatekeeper (haste, exile at EOT) resolves
+co: Lotleth Giant, Molten Gatekeeper attack // opp: Block Lotleth Giant with Voldaren Epicure // hero: Combat damage: 2 to Opp (Molten Gatekeeper) // opp: Voldaren Epicure dies in combat
+m2: 
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 43 / O 1]
+[Cards H hand 3 / lib 15 / gy 33 / exile 3 / board 6 | O hand 0 / lib 42 / gy 9 / exile 0 / board 9]
+--T7-O--
+uk: 
+dr: Great Furnace [hand 1 / lib 41]
+m1: Experimental Synthesizer activated, Sac Experimental Synthesizer // Experimental Synthesizer activated resolves, creates a 2/2 Samurai token // Experimental Synthesizer LTB resolves, Exile Mountain from library (Experimental Synthesizer), Blood activated [paid 4x Mountain / 2 lands left], discard Great Furnace, Sac Blood // Blood activated resolves, draw Mountain (Blood) [hand 1 / lib 39], Blood activated [paid Mountain / 1 land left], discard Mountain, Sac Blood // Blood activated resolves, draw Goblin Bushwhacker (Blood) [hand 1 / lib 38], play Mountain from exile, Goblin Bushwhacker (kicked) [paid 2x Mountain / 0 lands left] // Goblin Bushwhacker (kicked) resolves // Goblin Bushwhacker ETB resolves, creatures get +1/+0 and haste (Goblin Bushwhacker)
+co: Goblin Bushwhacker attacks, Samurai attacks, Goblin Tomb Raider attacks, Human Soldier attacks, Samurai attacks, Human Soldier attacks, Clockwork Percussionist attacks, Combat damage: 17 to Hero (Goblin Bushwhacker, Samurai, Goblin Tomb Raider, Human Soldier, Samurai, Human Soldier, Clockwork Percussionist)
+m2: 
+et: 
+[Life H 26 / O 1]
+[Cards H hand 3 / lib 15 / gy 33 / exile 3 / board 6 | O hand 0 / lib 38 / gy 12 / exile 0 / board 10]
+--T8-H--
+uk: [rewind 5]
+dr: Forest [hand 4 / lib 14]
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Stinkweed Imp [paid Wooded Ridgeline + 2x Forest + Haunted Mire / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1)
+
+End: Opp concedes T8.
+==================
+
