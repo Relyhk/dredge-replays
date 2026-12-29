@@ -210,7 +210,7 @@
     const j = await ask('judge', states, acts, won); if (ep !== epoch || !done) return;
     const next = nextId(), nextB = next ? `<a class="big go" href="#/p/${next}">Next puzzle</a>` : '<a class="big go" href="#/">All puzzles</a>';
     const plays = k => `${k} play${k === 1 ? '' : 's'}`;
-    const game = `<p class="dimt">${esc(P.result)} <a style="color:var(--gold)" href="index.html${P.replay}">See this turn in the replay</a></p>`;
+    const game = `<p class="dimt">${esc(P.result)}${P.answer ? ' ' + esc(P.answer) : ''} <a style="color:var(--gold)" href="index.html${P.replay}">See this turn in the replay</a></p>`;
     if (won) {
       save(P.id, helped ? 'helped' : j.sure ? 'solved' : 'lucky');
       const slip = j.slip >= 0 && j.slip < acts.length ? acts[j.slip] : null;
