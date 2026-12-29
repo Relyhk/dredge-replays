@@ -1,0 +1,92 @@
+G3 | vs Unknown | 2026-12-28 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, Satyr Wayfinder, Holdout Settlement, Forest, Scrapwork Mutt, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Cycle Imposing Vantasaur, Great Furnace
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Ancient Grudge, // opp: Cycle Drannith Healer, Great Furnace to GY //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Street Wraith, Cycle Drannith Healer, Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T3-H--
+uk: 
+dr: Forest
+m1: Malevolent Rumble, Malevolent Rumble reveals Generous Ent, Town Greeter, Survivors' Encampment, Ancient Grudge, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Eldrazi Spawn to GY, Town Greeter, Town Greeter mills 4: Forest, Molten Gatekeeper, Forest, Scrapwork Mutt, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Cycle Drannith Stinger, Cycle Drannith Stinger, Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T4-H--
+uk: 
+dr: Lotleth Giant
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Winding Way, Malevolent Rumble, Faerie Macabre, Faerie Macabre (a land may go to hand, rest to graveyard), Forest, Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Wooded Ridgeline, Lotleth Giant, Survivors' Encampment (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Dark Ritual, Cycle Imposing Vantasaur, Cabal Ritual, Cycle Drannith Stinger, Dark Ritual, Lotus Petal, Reaping the Graves, Return Street Wraith to hand, Cycle Street Wraith, Cycle Imposing Vantasaur, Cycle Drannith Healer, Return Drannith Healer to hand, Cycle Drannith Healer, Cycle Street Wraith, Dark Ritual, Lotus Petal to GY, Rowan's Grim Search with Bargain, Return Drannith Healer to hand, Return Drannith Stinger to hand, Return Drannith Stinger to hand, Great Furnace, Cabal Ritual, Cycle Drannith Healer, Cycle Drannith Stinger, Cycle Drannith Stinger, Page, Loose Leaf
+co: 
+m2: 
+et: 
+[Life H 20 / O 11]
+--T5-H--
+uk: 
+dr: Dread Return
+m1: flashback Ancient Grudge, // opp: Page, Loose Leaf to GY //
+co: Satyr Wayfinder attacks, Satyr Wayfinder attacks
+m2: Survivors' Encampment, Dread Return, Molten Gatekeeper returns to battlefield, flashback Dread Return, Sac Town Greeter, Sac Satyr Wayfinder, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered, Molten Gatekeeper triggered
+et: 
+[Life H 20 / O 0]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Gnaw to the Bone, 2x Masked Vandal, 1x Winding Way, 3x Fang Dragon, 3x Eldrazi Repurposer, 2x Avenging Hunter
+==================

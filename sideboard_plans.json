@@ -1420,7 +1420,7 @@
   "repurposer-dredge": {
    "boards": [
     {
-     "when": "",
+     "when": "On the play",
      "in": [
       "3 Faerie Macabre"
      ],
@@ -1428,10 +1428,22 @@
       "2 Gnaw to the Bone",
       "1 Winding Way"
      ]
+    },
+    {
+     "when": "On the draw",
+     "in": [
+      "3 Faerie Macabre",
+      "2 Ancient Grudge"
+     ],
+     "out": [
+      "2 Gnaw to the Bone",
+      "1 Winding Way",
+      "2 Eldrazi Repurposer"
+     ]
     }
    ],
-   "notes": "Macabre exiles the cards they want back from the graveyard.",
-   "basis": "theory"
+   "notes": "Macabre exiles the cycled creatures they want back from the graveyard. Grudge hits their artifact lands and Page, Loose Leaf.",
+   "basis": "games"
   },
   "gatekeeper-dredge": {
    "boards": [
