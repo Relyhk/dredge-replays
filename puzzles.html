@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161c">
+<title>Lethal Puzzles</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="puzzles.css">
+</head>
+<body>
+<section id="list" class="hidden">
+  <header class="topbar"><h1>Lethal puzzles</h1><a class="navlink" href="index.html">Replays</a></header>
+  <div class="wrap">
+    <p class="intro">You have lethal this turn. Find it. Each spot comes from one of your own games.</p>
+    <details class="rules"><summary>How these work</summary>
+      <ul>
+        <li>It is your main phase, and you have already drawn for the turn.</li>
+        <li>The opponent can block, but has no tricks, removal or counterspells.</li>
+        <li>There is always a kill that works no matter what is in your library. The library is shuffled each time you start, so a kill that needs a lucky mill is marked as lucky.</li>
+        <li>Tap a card to use it. Tap a land first if you want to choose the mana yourself. Undo is free.</li>
+      </ul></details>
+    <div id="plist"></div>
+  </div>
+</section>
+<section id="play" class="hidden">
+  <header class="topbar">
+    <a class="icon back" href="#/" aria-label="Back to puzzles">‹</a>
+    <div class="title-wrap"><div id="p-title"></div><div class="sub" id="p-sub"></div></div>
+    <button class="icon" id="b-log" aria-label="What happened this turn">☰</button>
+  </header>
+  <main id="pboard"></main>
+  <nav id="pbar"></nav>
+</section>
+<div id="psheet" class="sheet hidden"><div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="ps-title"><div class="sheet-head"><b id="ps-title"></b><button class="icon" id="ps-close" aria-label="Close">✕</button></div><div id="ps-body"></div></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="puzzle-engine.js"></script>
+<script src="puzzles.js"></script>
+</body>
+</html>
