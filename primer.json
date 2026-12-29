@@ -891,28 +891,40 @@
    "name": "Cycle Storm",
    "share": 0.8,
    "pace": "race",
-   "headline": "Another race. They also use the graveyard, so hate hits both of us.",
+   "headline": "A race against a turn 4 or 5 combo. Sideboarded graveyard hate and Grudge buy the turn we need.",
    "archetypes": [
     "Cycle Storm"
    ],
    "speed": [
-    "Fastest Giant wins. They barely interact with us.",
-    "Drannith Stinger pings on every cycle, so their kill can come from any life total."
+    "They went off on turn 4 in game 1, before our Giant was ready {mo-8e34223de8}. Our wins were turn 5 Dread Returns on Giant {mo-9b78d3cfaf} {mo-b9408e8d48}.",
+    "Street Wraith costs them 2 life each, so they often sit lower than you think. Count Giant damage every turn."
    ],
    "stop": [
-    "Their graveyard. Songs of the Damned and Reaping the Graves both count on creatures there.",
-    "Drannith Stinger is the kill. Removing it in response to a cycle slows them a lot.",
-    "Drannith Healer pads their life during the big turn."
+    "Their graveyard. Reaping the Graves and Songs of the Damned count the creatures there.",
+    "Drannith Stinger: it pings for every cycle once it's on the battlefield.",
+    "Their mana: rituals, Lotus Petal, artifact lands and Page, Loose Leaf."
    ],
    "strong": [
-    "Gnaw to the Bone in response to a long cycling turn.",
-    "Instant-speed graveyard removal in the middle of their turn."
+    {
+     "text": "Faerie Macabre on their Drannith Stingers in the graveyard, before Reaping the Graves returns them. Their big turn then fell short {mo-9b78d3cfaf}.",
+     "needs": [
+      "Faerie Macabre"
+     ]
+    },
+    {
+     "text": "Ancient Grudge on an artifact land early, then the flashback on Page, Loose Leaf {mo-b9408e8d48}.",
+     "needs": [
+      "Ancient Grudge"
+     ]
+    },
+    "Hard-cast Dread Return for the third body, then flash back Dread Return on Giant."
    ],
    "beware": [
-    "Faerie Macabre after sideboarding.",
-    "Healer life can push Giant out of range."
+    "No main-deck interaction: game 1 is a pure race.",
+    "Drannith Healer gains them life during the big turn, which can push Giant out of range."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-29",
+   "note": "One league match so far (2-1, Repurposer list)."
   },
   {
    "id": "temur-control",

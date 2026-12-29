@@ -1,0 +1,108 @@
+G2 | vs Unknown | 2026-12-28 | OTP | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Faerie Macabre, Khalni Garden, Survivors' Encampment, Forest, Generous Ent, Dread Return, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: (unknown)
+m1: Forest, Town Greeter, Town Greeter mills 4: Lotleth Giant, Malevolent Rumble, Eldrazi Repurposer, Generous Ent
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Great Furnace
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Satyr Wayfinder, Town Greeter, Holdout Settlement (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Holdout Settlement, Holdout Settlement
+co: Town Greeter attacks, // opp: Cycle Drannith Healer, Cycle Drannith Stinger //
+m2: 
+et: 
+[Life H 20 / O 19]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Drannith Stinger, // hero: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Drannith Stinger and Drannith Stinger activated, Cycle Generous Ent //, Vault of Whispers
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-H--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment
+co: Satyr Wayfinder attacks, Town Greeter attacks, Cycle Generous Ent, // opp: Cycle Barren Moor //
+m2: 
+et: 
+[Life H 20 / O 17]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Lotus Petal
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-H--
+uk: 
+dr: Holdout Settlement
+m1: 
+co: Satyr Wayfinder attacks, Satyr Wayfinder to GY
+m2: Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, Wooded Ridgeline, Plant to GY, Town Greeter to GY
+et: 
+[Life H 20 / O 8]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Dark Ritual, Reaping the Graves, Vault of Whispers to GY, Lotus Petal to GY, Return Drannith Healer to hand, Dark Ritual, Cycle Drannith Healer, Cycle Barren Moor, Cabal Ritual, Rowan's Grim Search with Bargain, Cycle Street Wraith, Vault of Whispers, Songs of the Damned, Rowan's Grim Search with Bargain, Songs of the Damned, Reaping the Graves, Return Imposing Vantasaur to hand, Cycle Imposing Vantasaur, Return Imposing Vantasaur to hand, Cycle Imposing Vantasaur, Cabal Ritual, Return Monstrous Carabid to hand, Return Drannith Healer to hand, Return Street Wraith to hand, Lotus Petal, Drannith Healer, Cycle Monstrous Carabid, Drannith Healer triggered, Cycle Street Wraith, Drannith Healer triggered, Page, Loose Leaf, discard Page, Loose Leaf, Page, Loose Leaf activated, Page, Loose Leaf reveals Great Furnace, Monstrous Carabid, Dark Ritual
+co: 
+m2: 
+et: 
+[Life H 20 / O 2]
+--T6-H--
+uk: 
+dr: Stinkweed Imp
+m1: 
+co: Lotleth Giant attacks, Generous Ent attacks, Block Generous Ent with Drannith Healer, Block Lotleth Giant with Page, Loose Leaf, // opp: Page, Loose Leaf to GY //
+m2: Forest, Food to GY, Food activated
+et: 
+[Life H 23 / O 2]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Dark Ritual, Cycle Barren Moor, Songs of the Damned, Reaping the Graves, Return Imposing Vantasaur to hand, Cycle Imposing Vantasaur, Return Drannith Healer to hand, Cycle Drannith Healer, Return Imposing Vantasaur to hand, Cycle Imposing Vantasaur
+co: 
+m2: 
+et: 
+[Life H 23 / O 2]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T3, T4). Sideboard: 4x Gnaw to the Bone, 2x Masked Vandal, 1x Winding Way, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

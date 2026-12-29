@@ -1,0 +1,68 @@
+G1 | vs Unknown | 2026-12-28 | OTD | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Survivors' Encampment, Forest, Lotleth Giant, Dread Return, Molten Gatekeeper, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Lotleth Giant
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Cycle Imposing Vantasaur, Cycle Street Wraith, Barren Moor
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T2-H--
+uk: 
+dr: Forest
+m1: Survivors' Encampment, Town Greeter, Town Greeter mills 4: Generous Ent, Forest, Winding Way, Malevolent Rumble, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Horror of the Broken Lands, Great Furnace
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T3-H--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble, Malevolent Rumble reveals Winding Way, Stinkweed Imp, Eldrazi Repurposer, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Molten Gatekeeper, Haunted Mire, Dread Return (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Haunted Mire
+co: Town Greeter attacks, // opp: Cycle Drannith Stinger, Cycle Drannith Healer, Cycle Street Wraith //
+m2: 
+et: 
+[Life H 20 / O 15]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Cycle Drannith Healer, Dark Ritual, Cabal Ritual, Cycle Drannith Stinger, Vault of Whispers, Rowan's Grim Search with Bargain, Dark Ritual, Page, Loose Leaf, discard Page, Loose Leaf, Page, Loose Leaf activated, Page, Loose Leaf reveals Vault of Whispers, Monstrous Carabid, Reaping the Graves, Lotus Petal, Reaping the Graves, Return Page, Loose Leaf to hand, discard Page, Loose Leaf, Page, Loose Leaf activated, Songs of the Damned, Return Street Wraith to hand, Cycle Street Wraith, Cycle Drannith Healer, Return Street Wraith to hand, Cycle Street Wraith, Return Drannith Healer to hand, Cycle Drannith Healer, Return Drannith Healer to hand, Cycle Drannith Healer, discard Page, Loose Leaf, Page, Loose Leaf activated, Rowan's Grim Search with Bargain, Return Drannith Stinger to hand, Cycle Drannith Stinger, Return Drannith Stinger to hand, Cycle Drannith Stinger, Songs of the Damned, Cycle Monstrous Carabid, Cabal Ritual, Reaping the Graves
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+
+End: Hero concedes T4.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T3). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Forktail Sweep, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter
+==================
