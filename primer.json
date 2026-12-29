@@ -147,7 +147,7 @@
     "Don't spend three creatures on an early Dread Return. They go wide and we need the blockers {pt-c08d23f0a7}.",
     "When their power on board is at or above our life, Gnaw comes before anything else {pt-e35197b146}. On turn 4 at 10 life, a Wayfinder instead of an 8-point Gnaw lost to two Galvanic Blasts and an attack {pt-85acd7ec0f}.",
     {
-     "text": "Kill all at once: unearths and Khalni Garden for Gatekeeper pings, then Giant {pt-413ce18d83}.",
+     "text": "Kill all at once: unearths and Khalni Garden for Gatekeeper pings, then Giant {pt-413ce18d83}. Unearth Gatekeeper before you make Plants or Spawns, so each new body pings {pt-d7329cf851}.",
      "needs": [
       "Molten Gatekeeper"
      ]
@@ -173,7 +173,7 @@
     "Holdout Settlement and Survivors' Encampment need an untapped creature for colored mana. Protect at least one body.",
     "Relic of Progenitus after sideboarding shuts off Gnaw."
    ],
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "id": "spy-combo",
