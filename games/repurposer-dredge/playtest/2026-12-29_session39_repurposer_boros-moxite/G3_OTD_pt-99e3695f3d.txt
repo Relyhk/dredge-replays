@@ -1,0 +1,189 @@
+G3 | vs [05.8%] Boros Moxite | 2026-12-29 | OTD | L
+--0--
+Mull?: 0
+Hand: Malevolent Rumble, Molten Gatekeeper, Holdout Settlement, Dread Return, Lotleth Giant, Generous Ent, Survivors' Encampment
+--Opp--
+O.Mull?: 0
+O.Hand: Great Furnace, Glint Hawk, Galvanic Blast, Lembas, Ancient Den, Thraben Charm, Lightning Bolt
+SEED_H: Town Greeter|Holdout Settlement|Stinkweed Imp|Winding Way|Lotleth Giant|Winding Way|Dread Return|Stinkweed Imp|Generous Ent|Forest|Generous Ent|Survivors' Encampment|Gnaw to the Bone|Eldrazi Repurposer|Stinkweed Imp|Satyr Wayfinder|Forest|Scrapwork Mutt|Forest|Holdout Settlement|Stinkweed Imp|Malevolent Rumble|Winding Way|Town Greeter|Molten Gatekeeper|Wooded Ridgeline|Haunted Mire|Town Greeter|Satyr Wayfinder|Molten Gatekeeper|Khalni Garden|Survivors' Encampment|Lotleth Giant|Khalni Garden|Scrapwork Mutt|Satyr Wayfinder|Scrapwork Mutt|Khalni Garden|Satyr Wayfinder|Forest|Scrapwork Mutt|Malevolent Rumble|Generous Ent|Town Greeter|Malevolent Rumble|Forest|Khalni Garden|Lotleth Giant|Dread Return|Eldrazi Repurposer|Gnaw to the Bone|Dread Return|Molten Gatekeeper
+SEED_O: Great Furnace|Boros Garrison|Ancient Den|Lembas|Ragged Short Spear|Great Furnace|Prismatic Strands|Kor Skyfisher|Ancient Den|Bojuka Bog|Pursue the Past|Melded Moxite|Ragged Short Spear|Dispatch|Pursue the Past|Wind-Scarred Crag|Melded Moxite|Glint Hawk|Wind-Scarred Crag|Glint Hawk|Rustvale Bridge|Melded Moxite|Prismatic Strands|Plains|Kor Skyfisher|Wind-Scarred Crag|Rustvale Bridge|Dispatch|Dispatch|Glint Hawk|Dispatch|Pursue the Past|Kor Skyfisher|Galvanic Blast|Great Furnace|Mountain|Plains|Sneaky Snacker|Kor Skyfisher|Boros Garrison|Lightning Bolt|Sneaky Snacker|Ragged Short Spear|Pursue the Past|Rustvale Bridge|Mountain|Galvanic Blast|Melded Moxite|Sneaky Snacker|Sneaky Snacker|Galvanic Blast|Thraben Charm|Makeshift Munitions
+--T1-O--
+uk: 
+dr: 
+m1: Great Furnace
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk: 
+dr: Town Greeter [hand 8 / lib 52]
+m1: Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk: 
+dr: Great Furnace [hand 7 / lib 52]
+m1: Ancient Den, Lembas // Lembas ETB resolves, scry 1 (Boros Garrison to bottom), draw Ancient Den (Lembas) [hand 6 / lib 51]
+co: 
+m2: 
+et: [rewind 3] // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 51 / gy 1 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk: 
+dr: Lotleth Giant [hand 8 / lib 50]
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Scrapwork Mutt ★, Eldrazi Repurposer, Winding Way, Town Greeter, tap Forest + Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 46 / gy 5 / exile 0 / board 3 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk: 
+dr: Lembas [hand 7 / lib 50]
+m1: Lembas [paid Great Furnace + Ancient Den / 0 lands left] // Lembas ETB resolves, scry 1 (Ragged Short Spear on top), draw Ragged Short Spear (Lembas) [hand 7 / lib 49], Ancient Den, Glint Hawk [paid Ancient Den / 0 lands left] // Glint Hawk ETB resolves, Lembas returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 46 / gy 5 / exile 0 / board 3 | O hand 6 / lib 49 / gy 0 / exile 0 / board 5]
+--T3-H--
+uk: 
+dr: Wooded Ridgeline [hand 7 / lib 45]
+m1: Holdout Settlement, Survivors' Encampment mana ability (colored, tapped Town Greeter), Molten Gatekeeper [paid Survivors' Encampment + Forest + Holdout Settlement / 0 lands left]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 45 / gy 5 / exile 0 / board 5 | O hand 6 / lib 49 / gy 0 / exile 0 / board 5]
+--T4-O--
+uk: 
+dr: Great Furnace [hand 7 / lib 48]
+m1: Great Furnace, Lembas [paid 2x Great Furnace / 2 lands left] // Lembas ETB resolves, scry 1 (Prismatic Strands on top), draw Prismatic Strands (Lembas) [hand 6 / lib 47]
+co: Glint Hawk attack, Combat damage: 2 to Hero (Glint Hawk)
+m2: tap Ancient Den
+et: 
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 45 / gy 5 / exile 0 / board 5 | O hand 6 / lib 47 / gy 0 / exile 0 / board 7]
+--T4-H--
+uk: 
+dr: Gnaw to the Bone [hand 6 / lib 44]
+m1: Malevolent Rumble [paid Forest + Holdout Settlement / 1 land left] // opp: Lightning Bolt @ Molten Gatekeeper [paid Great Furnace / 1 land left] // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper, Molten Gatekeeper dies // [rewind 1] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Dread Return ★, Satyr Wayfinder, Scrapwork Mutt ★, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Wooded Ridgeline [tapped], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 0 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves
+co: Molten Gatekeeper attacks, Combat damage: 2 to Opp (Molten Gatekeeper)
+m2: Sac Town Greeter, Sac Eldrazi Spawn, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Town Greeter, Eldrazi Spawn, Molten Gatekeeper) @ Generous Ent // flashback Dread Return (sacrificed Town Greeter, Eldrazi Spawn, Molten Gatekeeper) @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+et: 
+[Life H 18 / O 18]
+[Cards H hand 5 / lib 40 / gy 8 / exile 2 / board 5 | O hand 5 / lib 47 / gy 1 / exile 0 / board 7]
+--T5-O--
+uk: 
+dr: Kor Skyfisher [hand 6 / lib 46]
+m1: Great Furnace, Ragged Short Spear [paid 2x Great Furnace / 3 lands left] // Ragged Short Spear ETB resolves, discard Prismatic Strands // Opp draws 2 (Ancient Den, Bojuka Bog) [hand 5 / lib 44]
+co: 
+m2: 
+et: 
+[Life H 18 / O 18]
+[Cards H hand 5 / lib 40 / gy 8 / exile 2 / board 5 | O hand 5 / lib 44 / gy 2 / exile 0 / board 9]
+--T5-H--
+uk: 
+dr: Eldrazi Repurposer [hand 6 / lib 39]
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 3 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Eldrazi Repurposer [paid Forest + Holdout Settlement + Survivors' Encampment / 0 lands left] // opp: Galvanic Blast @ Molten Gatekeeper [paid Great Furnace / 2 lands left] // Galvanic Blast @ Molten Gatekeeper resolves // Galvanic Blast deals 4 damage to Molten Gatekeeper, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Eldrazi Repurposer resolves
+co: Generous Ent attack, Combat damage: 5 to Opp (Generous Ent)
+m2: 
+et: // opp: Lembas activated, Sac Lembas // Lembas activated resolves (OL+3) // Lembas to graveyard resolves // opp: shuffle Lembas into library
+[Life H 18 / O 16]
+[Cards H hand 5 / lib 39 / gy 7 / exile 3 / board 6 | O hand 4 / lib 45 / gy 3 / exile 0 / board 8]
+--T6-O--
+uk: 
+dr: Prismatic Strands [hand 5 / lib 44]
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (7 cards), Kor Skyfisher [paid Great Furnace + Ancient Den / 3 lands left] // Kor Skyfisher ETB resolves, Lembas returns to hand, Lembas [paid 2x Great Furnace / 1 land left] // Lembas ETB resolves, scry 1 (Galvanic Blast on top), draw Galvanic Blast (Lembas) [hand 4 / lib 43]
+co: 
+m2: 
+et: 
+[Life H 18 / O 16]
+[Cards H hand 5 / lib 39 / gy 0 / exile 10 / board 6 | O hand 4 / lib 43 / gy 3 / exile 0 / board 10]
+--T6-H--
+uk: 
+dr: Molten Gatekeeper [hand 6 / lib 38]
+m1: Molten Gatekeeper [paid Wooded Ridgeline + Survivors' Encampment + Holdout Settlement / 1 land left]
+co: Generous Ent attacks, Combat damage: 5 to Opp (Generous Ent)
+m2: 
+et: 
+[Life H 18 / O 11]
+[Cards H hand 5 / lib 38 / gy 0 / exile 10 / board 7 | O hand 4 / lib 43 / gy 3 / exile 0 / board 10]
+--T7-O--
+uk: 
+dr: Galvanic Blast [hand 5 / lib 42]
+m1: Ancient Den
+co: 
+m2: 
+et: 
+[Life H 18 / O 11]
+[Cards H hand 5 / lib 38 / gy 0 / exile 10 / board 7 | O hand 4 / lib 42 / gy 3 / exile 0 / board 11]
+--T7-H--
+uk: 
+dr: Forest [hand 6 / lib 37] // [rewind 2]
+m1: Scrapwork Mutt [paid Forest + Survivors' Encampment / 2 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Holdout Settlement) [hand 5 / lib 36], Holdout Settlement
+co: 
+m2: 
+et: // opp: Galvanic Blast @ Generous Ent, Galvanic Blast @ Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent, Generous Ent dies
+[Life H 18 / O 10]
+[Cards H hand 4 / lib 36 / gy 2 / exile 10 / board 8 | O hand 2 / lib 42 / gy 5 / exile 0 / board 11]
+--T8-O--
+uk: [rewind 1], Lembas activated, Sac Lembas // Lembas activated resolves (OL+3) // Lembas to graveyard resolves, shuffle Lembas into library
+dr: Glint Hawk [hand 3 / lib 42]
+m1: 
+co: Glint Hawk attacks, Combat damage: 2 to Hero (Glint Hawk)
+m2: Glint Hawk [paid Ancient Den / 6 lands left] // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, Ragged Short Spear [paid Bojuka Bog + Great Furnace / 4 lands left] // Ragged Short Spear ETB resolves, discard Prismatic Strands // Opp draws 2 (Rustvale Bridge, Glint Hawk) [hand 3 / lib 40], Glint Hawk [paid Ancient Den / 3 lands left] // Glint Hawk ETB resolves, Ragged Short Spear returns to hand
+et: [rewind 1] // hero: flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 2 life (1 creatures in GY)
+[Life H 18 / O 13]
+[Cards H hand 4 / lib 36 / gy 1 / exile 11 / board 8 | O hand 3 / lib 40 / gy 6 / exile 0 / board 11]
+--T8-H--
+uk: 
+dr: Generous Ent [hand 5 / lib 35]
+m1: Forest, Generous Ent [paid 2x Forest + 2x Holdout Settlement + Survivors' Encampment + Wooded Ridgeline / 0 lands left] // Generous Ent resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 18 / O 12]
+[Cards H hand 3 / lib 35 / gy 1 / exile 11 / board 10 | O hand 3 / lib 40 / gy 6 / exile 0 / board 11]
+--T9-O--
+uk: 
+dr: Dispatch [hand 4 / lib 39]
+m1: 
+co: Glint Hawk attacks, Glint Hawk attacks, Glint Hawk attacks, Combat damage: 6 to Hero (Glint Hawk, Glint Hawk, Glint Hawk)
+m2: Ragged Short Spear [paid 2x Great Furnace / 5 lands left] // Ragged Short Spear ETB resolves, discard Rustvale Bridge // Opp draws 2 (Rustvale Bridge, Thraben Charm) [hand 4 / lib 37]
+et: 
+[Life H 12 / O 12]
+[Cards H hand 3 / lib 35 / gy 1 / exile 11 / board 10 | O hand 4 / lib 37 / gy 7 / exile 0 / board 12]
+--T9-H--
+uk: 
+dr: Malevolent Rumble [hand 4 / lib 34]
+m1: 
+co: Eldrazi Repurposer attacks, Generous Ent attacks, Molten Gatekeeper attacks, Scrapwork Mutt attacks // opp: Block Scrapwork Mutt with Kor Skyfisher, Thraben Charm @ Generous Ent [paid 2x Ancient Den / 3 lands left] // Thraben Charm @ Generous Ent resolves // Thraben Charm deals 8 damage to Generous Ent, Generous Ent dies // opp: Dispatch @ Molten Gatekeeper // Dispatch @ Molten Gatekeeper resolves, Exile Molten Gatekeeper, Combat damage: 3 to Opp (Eldrazi Repurposer, Generous Ent, Molten Gatekeeper), Scrapwork Mutt dies in combat
+m2: Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Lotleth Giant [paid 2x Forest + 2x Holdout Settlement + Survivors' Encampment + Wooded Ridgeline + Eldrazi Spawn / 0 lands left] // Lotleth Giant ETB resolves // Lotleth Giant deals 3 damage (3 creatures in GY)
+et: 
+[Life H 12 / O 6]
+[Cards H hand 3 / lib 34 / gy 3 / exile 12 / board 8 | O hand 2 / lib 37 / gy 9 / exile 0 / board 12]
+--T10-O--
+uk: 
+dr: Kor Skyfisher [hand 3 / lib 36]
+m1: 
+co: Glint Hawk attacks, Glint Hawk attacks, Glint Hawk attacks, Combat damage: 6 to Hero (Glint Hawk, Glint Hawk, Glint Hawk) // [rewind 3], tap Ancient Den + Bojuka Bog
+m2: Kor Skyfisher // Kor Skyfisher ETB resolves, Glint Hawk returns to hand, Glint Hawk [paid Ancient Den / 4 lands left] // Glint Hawk ETB resolves, Ragged Short Spear returns to hand, Ragged Short Spear [paid 2x Great Furnace / 2 lands left] // Ragged Short Spear ETB resolves, discard Rustvale Bridge // Opp draws 2 (Pursue the Past, Wind-Scarred Crag) [hand 3 / lib 34] // [rewind 26], Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+et: 
+[Life H 6 / O 7]
+[Cards H hand 3 / lib 34 / gy 3 / exile 12 / board 8 | O hand 2 / lib 34 / gy 10 / exile 0 / board 14]
+--T10-H--
+uk: 
+dr: Generous Ent [hand 4 / lib 33]
+m1: [rewind 7], Malevolent Rumble [paid 2x Forest / 4 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Scrapwork Mutt ★, Haunted Mire, Khalni Garden, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Unearth Scrapwork Mutt (haste, exile at EOT) [paid Wooded Ridgeline + Survivors' Encampment / 2 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Malevolent Rumble) [hand 4 / lib 28], Holdout Settlement, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Holdout Settlement mana ability (colored, tapped Lotleth Giant), Dread Return @ Generous Ent [paid 3x Holdout Settlement / 0 lands left] // opp: Thraben Charm @ Hero // Thraben Charm @ Hero resolves, Exile Generous Ent from graveyard, Exile Generous Ent from graveyard, Exile Scrapwork Mutt from graveyard, Exile Haunted Mire from graveyard, Exile Khalni Garden from graveyard, Exile Malevolent Rumble from graveyard, Exile Lotleth Giant from graveyard // Dread Return @ Generous Ent fizzles
+
+End: Hero concedes T10.
+Notes: Tried to survive by animating 2 ents and then having 2 spawn to sac a food.
+==================
+

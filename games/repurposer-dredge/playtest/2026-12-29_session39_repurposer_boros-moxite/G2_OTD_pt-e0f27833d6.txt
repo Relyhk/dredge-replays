@@ -1,0 +1,152 @@
+G2 | vs [05.8%] Boros Moxite | 2026-12-29 | OTD | L
+--0--
+Mull?: 3
+Hand: Wooded Ridgeline, Molten Gatekeeper, Gnaw to the Bone, Haunted Mire, Generous Ent, Scrapwork Mutt, Forest
+--Opp--
+O.Mull?: 0
+O.Hand: Glint Hawk, Ancient Den, Dispatch, Melded Moxite, Wind-Scarred Crag, Makeshift Munitions, Kor Skyfisher
+SEED_H: Town Greeter|Lotleth Giant|Winding Way|Scrapwork Mutt|Molten Gatekeeper|Lotleth Giant|Generous Ent|Survivors' Encampment|Town Greeter|Scrapwork Mutt|Holdout Settlement|Forest|Khalni Garden|Winding Way|Dread Return|Satyr Wayfinder|Dread Return|Khalni Garden|Khalni Garden|Eldrazi Repurposer|Satyr Wayfinder|Malevolent Rumble|Gnaw to the Bone|Stinkweed Imp|Stinkweed Imp|Lotleth Giant|Generous Ent|Town Greeter|Dread Return|Stinkweed Imp|Satyr Wayfinder|Molten Gatekeeper|Malevolent Rumble|Town Greeter|Scrapwork Mutt|Satyr Wayfinder|Eldrazi Repurposer|Survivors' Encampment|Dread Return|Malevolent Rumble|Holdout Settlement|Forest|Forest|Forest|Generous Ent|Holdout Settlement|Malevolent Rumble|Winding Way|Lotleth Giant|Stinkweed Imp|Khalni Garden|Survivors' Encampment|Molten Gatekeeper
+SEED_O: Prismatic Strands|Lightning Bolt|Galvanic Blast|Bojuka Bog|Great Furnace|Pursue the Past|Sneaky Snacker|Dispatch|Ragged Short Spear|Melded Moxite|Mountain|Sneaky Snacker|Boros Garrison|Ragged Short Spear|Thraben Charm|Rustvale Bridge|Melded Moxite|Lembas|Sneaky Snacker|Lembas|Galvanic Blast|Pursue the Past|Prismatic Strands|Great Furnace|Galvanic Blast|Mountain|Kor Skyfisher|Plains|Boros Garrison|Sneaky Snacker|Lightning Bolt|Rustvale Bridge|Great Furnace|Wind-Scarred Crag|Dispatch|Glint Hawk|Pursue the Past|Ancient Den|Glint Hawk|Melded Moxite|Rustvale Bridge|Ragged Short Spear|Ancient Den|Wind-Scarred Crag|Great Furnace|Kor Skyfisher|Glint Hawk|Thraben Charm|Dispatch|Pursue the Past|Galvanic Blast|Kor Skyfisher|Plains
+--T1-O--
+uk: 
+dr: 
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk: 
+dr: Town Greeter [hand 8 / lib 52]
+m1: [rewind 1], Wooded Ridgeline [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk: 
+dr: Prismatic Strands [hand 7 / lib 52]
+m1: Ancient Den, Melded Moxite // Melded Moxite ETB resolves, discard Prismatic Strands // Opp draws 2 (Lightning Bolt, Galvanic Blast) [hand 6 / lib 50], tap Ancient Den + Wind-Scarred Crag
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 50 / gy 1 / exile 0 / board 3]
+--T2-H--
+uk: 
+dr: Lotleth Giant [hand 8 / lib 51]
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Winding Way, Scrapwork Mutt ★, Molten Gatekeeper ★, Lotleth Giant, tap Forest + Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 6 / lib 50 / gy 1 / exile 0 / board 3]
+--T3-O--
+uk: 
+dr: Bojuka Bog [hand 7 / lib 49]
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (4 cards), Glint Hawk [paid Ancient Den / 1 land left] // Glint Hawk ETB resolves, Melded Moxite returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 6 / lib 47 / gy 0 / exile 4 / board 3 | O hand 6 / lib 49 / gy 1 / exile 0 / board 4]
+--T3-H--
+uk: 
+dr: Generous Ent [hand 7 / lib 46]
+m1: Haunted Mire [tapped], Scrapwork Mutt [paid Forest + Wooded Ridgeline / 0 lands left] // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Survivors' Encampment) [hand 5 / lib 45]
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 5 / lib 45 / gy 1 / exile 4 / board 5 | O hand 6 / lib 49 / gy 1 / exile 0 / board 4]
+--T4-O--
+uk: 
+dr: Great Furnace [hand 7 / lib 48]
+m1: Great Furnace, Melded Moxite [paid Great Furnace + Bojuka Bog / 2 lands left] // Melded Moxite ETB resolves, discard Makeshift Munitions // Opp draws 2 (Pursue the Past, Sneaky Snacker) [hand 6 / lib 46]
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 5 / lib 45 / gy 1 / exile 4 / board 5 | O hand 6 / lib 46 / gy 2 / exile 0 / board 6]
+--T4-H--
+uk: 
+dr: Town Greeter [hand 6 / lib 44], tap Wooded Ridgeline + Haunted Mire + Forest
+m1: Molten Gatekeeper, Survivors' Encampment
+co: 
+m2: 
+et: // opp: Dispatch @ Molten Gatekeeper [paid Ancient Den / 1 land left] // Dispatch @ Molten Gatekeeper resolves, Exile Molten Gatekeeper
+[Life H 20 / O 21]
+[Cards H hand 4 / lib 44 / gy 1 / exile 5 / board 6 | O hand 5 / lib 46 / gy 3 / exile 0 / board 6]
+--T5-O--
+uk: 
+dr: Dispatch [hand 6 / lib 45], tap Great Furnace + Wind-Scarred Crag
+m1: Pursue the Past // Pursue the Past resolves (OL+2), discard Sneaky Snacker, draw Ragged Short Spear (Pursue the Past) [hand 5 / lib 44], draw Melded Moxite (Pursue the Past) [hand 6 / lib 43] // Sneaky Snacker returns resolves, Melded Moxite [paid Ancient Den + Wind-Scarred Crag + Bojuka Bog / 0 lands left] // Melded Moxite ETB resolves, discard Ragged Short Spear // Opp draws 2 (Mountain, Sneaky Snacker) [hand 6 / lib 41], Mountain
+co: 
+m2: 
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 23]
+[Cards H hand 4 / lib 43 / gy 2 / exile 5 / board 6 | O hand 5 / lib 41 / gy 5 / exile 0 / board 9]
+--T5-H--
+uk: 
+dr: Malevolent Rumble [hand 5 / lib 42], tap Forest + Survivors' Encampment
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Winding Way, Forest, Survivors' Encampment, Lotleth Giant, Malevolent Rumble picks Lotleth Giant, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Town Greeter [paid Haunted Mire + Forest / 1 land left] // Town Greeter ETB resolves // Town Greeter mills 4: Molten Gatekeeper ★, Malevolent Rumble, Stinkweed Imp, Forest, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+[Cards H hand 4 / lib 34 / gy 9 / exile 5 / board 8 | O hand 5 / lib 41 / gy 5 / exile 0 / board 9]
+--T6-O--
+uk: 
+dr: Boros Garrison [hand 6 / lib 40]
+m1: Kor Skyfisher [paid Ancient Den + Bojuka Bog / 3 lands left] // Kor Skyfisher ETB resolves, Bojuka Bog returns to hand, Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (9 cards)
+co: Glint Hawk, Sneaky Snacker attack, Combat damage: 4 to Hero (Glint Hawk, Sneaky Snacker)
+m2: 
+et: 
+[Life H 16 / O 23]
+[Cards H hand 4 / lib 34 / gy 0 / exile 14 / board 8 | O hand 5 / lib 40 / gy 5 / exile 0 / board 10]
+--T6-H--
+uk: 
+dr: Stinkweed Imp [hand 5 / lib 33]
+m1: Forest // [rewind 1], Generous Ent // Generous Ent resolves // Generous Ent ETB resolves, Generous Ent creates a Food token, tap 3x Forest + Haunted Mire + Survivors' Encampment + Wooded Ridgeline
+co: 
+m2: 
+et: [rewind 3] // opp: Galvanic Blast @ Generous Ent [paid Wind-Scarred Crag / 2 lands left], Lightning Bolt @ Generous Ent // Lightning Bolt @ Generous Ent resolves // Lightning Bolt deals 3 damage to Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent, Generous Ent dies
+[Life H 16 / O 23]
+[Cards H hand 3 / lib 33 / gy 1 / exile 14 / board 9 | O hand 3 / lib 40 / gy 7 / exile 0 / board 10]
+--T7-O--
+uk: 
+dr: Ragged Short Spear [hand 4 / lib 39]
+m1: Boros Garrison [tapped] // [rewind 1] // Boros Garrison ETB resolves, Bojuka Bog returns to hand, Ragged Short Spear [paid Bojuka Bog + Mountain / 3 lands left] // Ragged Short Spear ETB resolves, discard Sneaky Snacker // Opp draws 2 (Thraben Charm, Rustvale Bridge) [hand 4 / lib 37] // Sneaky Snacker returns resolves
+co: Glint Hawk, Sneaky Snacker, Kor Skyfisher attack, Combat damage: 6 to Hero (Glint Hawk, Sneaky Snacker, Kor Skyfisher)
+m2: 
+et: 
+[Life H 10 / O 23]
+[Cards H hand 3 / lib 33 / gy 1 / exile 14 / board 9 | O hand 4 / lib 37 / gy 7 / exile 0 / board 12]
+--T7-H--
+uk: 
+dr: Eldrazi Repurposer [hand 4 / lib 32]
+m1: 
+co: Town Greeter, Scrapwork Mutt, Eldrazi Spawn, Town Greeter attack, Combat damage: 4 to Opp (Town Greeter, Scrapwork Mutt, Eldrazi Spawn, Town Greeter), tap 3x Forest
+m2: Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves, Stinkweed Imp [paid Haunted Mire + Survivors' Encampment + Wooded Ridgeline / 0 lands left]
+et: // opp: Dispatch @ Stinkweed Imp // Dispatch @ Stinkweed Imp resolves, Exile Stinkweed Imp
+[Life H 10 / O 19]
+[Cards H hand 2 / lib 32 / gy 1 / exile 15 / board 10 | O hand 3 / lib 37 / gy 8 / exile 0 / board 12]
+--T8-O--
+uk: 
+dr: Melded Moxite [hand 4 / lib 36]
+m1: 
+co: Glint Hawk, Sneaky Snacker, Kor Skyfisher, Sneaky Snacker attack, Combat damage: 8 to Hero (Glint Hawk, Sneaky Snacker, Kor Skyfisher, Sneaky Snacker)
+m2: flashback Pursue the Past [paid Mountain + Wind-Scarred Crag + Boros Garrison / 2 lands left] // flashback Pursue the Past resolves (OL+2), discard Rustvale Bridge, draw Lembas (Pursue the Past) [hand 4 / lib 35], draw Sneaky Snacker (Pursue the Past) [hand 5 / lib 34], Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (1 cards)
+et: 
+[Life H 2 / O 21]
+[Cards H hand 2 / lib 32 / gy 0 / exile 16 / board 10 | O hand 4 / lib 34 / gy 8 / exile 1 / board 13]
+--T8-H--
+uk: 
+dr: Stinkweed Imp [hand 3 / lib 31]
+m1: 
+
+End: Hero concedes T8.
+==================
+
