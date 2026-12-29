@@ -1420,17 +1420,7 @@
   "repurposer-dredge": {
    "boards": [
     {
-     "when": "On the play",
-     "in": [
-      "3 Faerie Macabre"
-     ],
-     "out": [
-      "2 Gnaw to the Bone",
-      "1 Winding Way"
-     ]
-    },
-    {
-     "when": "On the draw",
+     "when": "",
      "in": [
       "3 Faerie Macabre",
       "2 Ancient Grudge"
