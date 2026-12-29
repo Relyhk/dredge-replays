@@ -1,0 +1,162 @@
+G1 | vs [03.9%] Mono White Aggro | 2026-12-29 | OTP | W
+--0--
+Mull?: 2
+Hand: 2x Forest, Generous Ent, Eldrazi Repurposer, Gnaw to the Bone, Haunted Mire, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Ancient Den, Novice Inspector, Magitek Infantry, Clowning Around, Salt Road Packbeast, Plains
+SEED_H: Winding Way|Dread Return|Generous Ent|Scrapwork Mutt|Khalni Garden|Holdout Settlement|Holdout Settlement|Lotleth Giant|Malevolent Rumble|Satyr Wayfinder|Scrapwork Mutt|Forest|Survivors' Encampment|Molten Gatekeeper|Town Greeter|Generous Ent|Molten Gatekeeper|Satyr Wayfinder|Malevolent Rumble|Khalni Garden|Dread Return|Scrapwork Mutt|Satyr Wayfinder|Khalni Garden|Winding Way|Lotleth Giant|Wooded Ridgeline|Satyr Wayfinder|Generous Ent|Malevolent Rumble|Survivors' Encampment|Lotleth Giant|Stinkweed Imp|Town Greeter|Forest|Eldrazi Repurposer|Holdout Settlement|Dread Return|Town Greeter|Gnaw to the Bone|Stinkweed Imp|Stinkweed Imp|Forest|Lotleth Giant|Scrapwork Mutt|Winding Way|Dread Return|Khalni Garden|Stinkweed Imp|Molten Gatekeeper|Survivors' Encampment|Malevolent Rumble|Molten Gatekeeper
+SEED_O: Plains|Plains|Plains|Leonardo, Big Brother|Leonardo, Big Brother|Dispatch|Plains|Novice Inspector|Magitek Infantry|Thraben Charm|Clowning Around|Plains|Plains|Mechanized Ninja Cavalry|Salt Road Packbeast|Leonardo, Big Brother|Thraben Inspector|Ancient Den|Dispatch|Novice Inspector|Search Party Captain|Ancient Den|Plains|Thraben Inspector|Dispatch|Plains|Leonardo, Big Brother|Thraben Inspector|Search Party Captain|Guardians' Pledge|Plains|Salt Road Packbeast|Novice Inspector|Mechanized Ninja Cavalry|Salt Road Packbeast|Clowning Around|Mechanized Ninja Cavalry|Ramosian Rally|Mechanized Ninja Cavalry|Plains|Magitek Infantry|Ramosian Rally|Search Party Captain|Plains|Magitek Infantry|Search Party Captain|Dispatch|Ramosian Rally|Plains|Clowning Around|Ramosian Rally|Plains|Thraben Inspector
+--T1-H--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Plains [hand 8 / lib 52]
+m1: Ancient Den, Magitek Infantry
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk:
+dr: Winding Way [hand 7 / lib 52]
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Generous Ent, Scrapwork Mutt ★, Khalni Garden, Town Greeter picks Khalni Garden
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk:
+dr: Plains [hand 7 / lib 51]
+m1: Plains, Clowning Around // Clowning Around resolves, 2x Clown Robot // Roll 1-6: 6, Clown Robot, tap Ancient Den + Plains
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 5 / lib 51 / gy 1 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Holdout Settlement [hand 7 / lib 47]
+m1: Holdout Settlement, Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves, tap Forest + Haunted Mire + Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 3 / exile 0 / board 5 | O hand 5 / lib 51 / gy 1 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Plains [hand 6 / lib 50]
+m1: Novice Inspector [paid Plains / 1 land left] // Novice Inspector ETB resolves, creates a Clue token, Salt Road Packbeast [paid Ancient Den / 0 lands left] // Salt Road Packbeast ETB resolves, draw Leonardo, Big Brother (Salt Road Packbeast) [hand 5 / lib 49], Plains
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 3 / exile 0 / board 5 | O hand 4 / lib 49 / gy 1 / exile 0 / board 6]
+--T4-H--
+uk:
+dr: Holdout Settlement [hand 6 / lib 46], tap Forest + Haunted Mire
+m1: Winding Way // Winding Way resolves // Winding Way (creature): reveals 4: Lotleth Giant | Malevolent Rumble | Satyr Wayfinder | Scrapwork Mutt → hand: Lotleth Giant | Satyr Wayfinder | Scrapwork Mutt; GY: Malevolent Rumble, Forest, Satyr Wayfinder [paid Forest + Holdout Settlement / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Forest, Molten Gatekeeper ★, Town Greeter, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 38 / gy 8 / exile 0 / board 7 | O hand 4 / lib 49 / gy 1 / exile 0 / board 6]
+--T4-O--
+uk:
+dr: Leonardo, Big Brother [hand 5 / lib 48]
+m1: Ancient Den, Clue activated [paid 2x Plains / 2 lands left], Sac Clue // Clue activated resolves, draw Dispatch (Clue) [hand 5 / lib 47], Dispatch @ Eldrazi Repurposer [paid Ancient Den / 1 land left] // Dispatch @ Eldrazi Repurposer resolves // hero: Exile Eldrazi Repurposer
+co: Magitek Infantry, Clown Robot, Clown Robot, Clown Robot, Novice Inspector, Salt Road Packbeast attack // hero: Block Magitek Infantry with Town Greeter // [rewind 1], Leonardo, Big Brother [put into play], Novice Inspector returns to hand [paid Ancient Den / 0 lands left], Combat damage: 13 to Hero (Clown Robot, Clown Robot, Clown Robot, Salt Road Packbeast, Leonardo, Big Brother) // hero: Town Greeter dies in combat // opp: Magitek Infantry dies in combat
+m2:
+et:
+[Life H 7 / O 20]
+[Cards H hand 7 / lib 38 / gy 9 / exile 1 / board 5 | O hand 4 / lib 47 / gy 3 / exile 0 / board 6]
+--T5-H--
+uk:
+dr: Generous Ent [hand 8 / lib 37]
+m1: Holdout Settlement, Scrapwork Mutt [paid 2x Forest / 3 lands left] // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Molten Gatekeeper) [hand 6 / lib 36]
+co:
+m2:
+et:
+[Life H 7 / O 20]
+[Cards H hand 6 / lib 36 / gy 10 / exile 1 / board 7 | O hand 4 / lib 47 / gy 3 / exile 0 / board 6]
+--T5-O--
+uk:
+dr: Plains [hand 5 / lib 46]
+m1: Novice Inspector [paid Plains / 3 lands left] // Novice Inspector ETB resolves, creates a Clue token, Clue activated [paid Plains + Ancient Den / 1 land left], Sac Clue // Clue activated resolves, draw Novice Inspector (Clue) [hand 5 / lib 45], Plains // [rewind 5], Novice Inspector [paid Plains / 1 land left] // Novice Inspector ETB resolves, creates a Clue token
+co: Clown Robot, Clown Robot, Clown Robot, Salt Road Packbeast, Leonardo, Big Brother attack // hero: Satyr Wayfinder and Scrapwork Mutt block Leonardo, Big Brother, Block Salt Road Packbeast with Eldrazi Spawn // [rewind 2], Leonardo, Big Brother [put into play], Clown Robot returns to hand [paid Ancient Den / 0 lands left], Leonardo, Big Brother dies // hero: Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Cycle Generous Ent [paid Eldrazi Spawn / 3 lands left], search, Forest to hand, shuffle library, Gnaw to the Bone [paid Haunted Mire + 2x Holdout Settlement / 0 lands left] // Gnaw to the Bone resolves // Gnaw to the Bone: gain 14 life (7 creatures in GY), Combat damage: 8 to Hero (Clown Robot, Clown Robot, Leonardo, Big Brother)
+m2:
+et:
+[Life H 13 / O 20]
+[Cards H hand 5 / lib 35 / gy 12 / exile 1 / board 7 | O hand 2 / lib 45 / gy 4 / exile 0 / board 9]
+--T6-H--
+uk:
+dr: Scrapwork Mutt [hand 6 / lib 34] // [rewind 20]
+m1: Scrapwork Mutt [paid 2x Forest / 3 lands left] // Scrapwork Mutt ETB resolves, discard Generous Ent // Hero draws 1 (Scrapwork Mutt) [hand 5 / lib 33], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Satyr Wayfinder, Sac Scrapwork Mutt, Sac Scrapwork Mutt, flashback Dread Return (sacrificed Satyr Wayfinder, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant [paid Haunted Mire + 2x Holdout Settlement / 0 lands left], flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY) // flashback Dread Return (sacrificed Satyr Wayfinder, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY)
+co:
+m2:
+et:
+[Life H 35 / O 10]
+[Cards H hand 4 / lib 33 / gy 13 / exile 3 / board 7 | O hand 2 / lib 45 / gy 4 / exile 0 / board 9]
+--T6-O--
+uk:
+dr: Magitek Infantry [hand 3 / lib 44]
+m1: Clue activated [paid 2x Plains / 3 lands left], Sac Clue // Clue activated resolves, draw Thraben Charm (Clue) [hand 4 / lib 43], Plains, Magitek Infantry [paid Plains / 3 lands left]
+co: [rewind 3], Leonardo, Big Brother attacks, Combat damage: 7 to Hero (Leonardo, Big Brother)
+m2:
+et:
+[Life H 28 / O 10]
+[Cards H hand 4 / lib 33 / gy 13 / exile 3 / board 7 | O hand 2 / lib 43 / gy 4 / exile 0 / board 11]
+--T7-H--
+uk:
+dr: Eldrazi Repurposer [hand 5 / lib 32], Holdout Settlement mana ability (colored, tapped Plant), tap Holdout Settlement + 2x Forest
+m1: Molten Gatekeeper [paid Holdout Settlement / 2 lands left], Holdout Settlement mana ability (colored, tapped Molten Gatekeeper), Unearth Molten Gatekeeper (haste, exile at EOT) // opp: Thraben Charm @ Hero // Thraben Charm @ Hero resolves, Exile Generous Ent from graveyard, Exile Scrapwork Mutt from graveyard, Exile Malevolent Rumble from graveyard, Exile Winding Way from graveyard, Exile Forest from graveyard // Unearth Molten Gatekeeper (haste, exile at EOT) fizzles, Exile Molten Gatekeeper from graveyard, Exile Town Greeter from graveyard, Exile Town Greeter from graveyard, Exile Generous Ent from graveyard, Exile Generous Ent from graveyard, Exile Satyr Wayfinder from graveyard, Exile Scrapwork Mutt from graveyard, Exile Scrapwork Mutt from graveyard, Survivors' Encampment, Eldrazi Repurposer // Molten Gatekeeper deals 1 damage resolves (OL-1) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // opp: tap 2x Ancient Den
+co:
+m2:
+et:
+[Life H 28 / O 8]
+[Cards H hand 2 / lib 32 / gy 0 / exile 16 / board 10 | O hand 1 / lib 43 / gy 5 / exile 0 / board 11]
+--T7-O--
+uk:
+dr: Clowning Around [hand 2 / lib 42]
+m1: Clowning Around // Clowning Around resolves, 2x Clown Robot // Roll 1-6: 6 // [rewind 2] [I accidentally gave WW an extra token earlier when they rolled a 6.  Rather than rewinding we are just going to pretend they rolled a 1 that time.]
+co: // hero: tap Haunted Mire + Khalni Garden + Survivors' Encampment
+m2: tap 2x Ancient Den
+et:
+[Life H 28 / O 8]
+[Cards H hand 2 / lib 32 / gy 0 / exile 16 / board 10 | O hand 1 / lib 42 / gy 6 / exile 0 / board 11]
+--T8-H--
+uk:
+dr: Stinkweed Imp [hand 3 / lib 31]
+m1: Scrapwork Mutt [paid 2x Forest / 5 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Lotleth Giant, Holdout Settlement, Survivors' Encampment, Winding Way, Malevolent Rumble) [hand 2 / lib 26], Stinkweed Imp [paid Haunted Mire + 2x Holdout Settlement / 2 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co:
+m2:
+et: [rewind 1] // opp: Magitek Infantry activated [paid 3x Plains / 1 land left] // Magitek Infantry activated resolves // opp: Magitek Infantry [put into play], shuffle library
+[Life H 28 / O 6]
+[Cards H hand 1 / lib 26 / gy 5 / exile 16 / board 12 | O hand 1 / lib 41 / gy 6 / exile 0 / board 12]
+--T8-O--
+uk:
+dr: Mechanized Ninja Cavalry [hand 2 / lib 40]
+m1: [rewind 1], Mechanized Ninja Cavalry // Mechanized Ninja Cavalry ETB resolves, creates a Robot token, tap 2x Plains
+co:
+m2:
+et:
+[Life H 28 / O 6]
+[Cards H hand 1 / lib 26 / gy 5 / exile 16 / board 12 | O hand 1 / lib 40 / gy 6 / exile 0 / board 13]
+--T9-H--
+uk:
+dr: Dread Return [hand 2 / lib 25]
+m1:
+co: Scrapwork Mutt attacks, Stinkweed Imp attacks, Eldrazi Repurposer attacks, Lotleth Giant attacks, Molten Gatekeeper attacks // opp: Block Eldrazi Repurposer with Clown Robot, Block Lotleth Giant with Clown Robot, Block Molten Gatekeeper with Salt Road Packbeast // hero: Combat damage: 3 to Opp (Scrapwork Mutt, Stinkweed Imp) // opp: Clown Robot dies in combat, Clown Robot dies in combat // hero: Molten Gatekeeper dies in combat, Holdout Settlement mana ability (colored, tapped Plant), tap Haunted Mire + 2x Holdout Settlement + Forest
+m2: Dread Return @ Molten Gatekeeper // Dread Return @ Molten Gatekeeper resolves, Molten Gatekeeper returns to battlefield, Sac Eldrazi Repurposer, Sac Scrapwork Mutt, Sac Stinkweed Imp, flashback Dread Return (sacrificed Eldrazi Repurposer, Scrapwork Mutt, Stinkweed Imp) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // Molten Gatekeeper deals 1 damage resolves (OL-1) // flashback Dread Return (sacrificed Eldrazi Repurposer, Scrapwork Mutt, Stinkweed Imp) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 3 damage (3 creatures in GY)
+
+End: Opp concedes T9.
+==================

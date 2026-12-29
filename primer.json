@@ -285,15 +285,16 @@
     "White Robots"
    ],
    "speed": [
-    "Our wins came on turns 6 and 7. The games that went past that were losses {mo-1789a9a3af}.",
+    "Live wins came on turns 6 and 7, and the live games that went longer were losses {mo-1789a9a3af}. A longer win needs Gnaw to flip the race first: Gnaw at 7 life, then Giant for 10 with a Gnaw flashback the next turn {pt-60803b0aab}.",
     "Giants on back-to-back turns are a clean finish {mo-9f8e1e82a4}."
    ],
    "stop": [
     "Ramosian Rally. They can cast it for free by tapping a creature, so they don't need open mana {mo-129451125c}.",
-    "Leonardo, Big Brother gets +1/+0 for each other creature they have.",
+    "Leonardo, Big Brother gets +1/+0 for each other creature they have. With two, they can sneak the second after the first is blocked: the legend rule removes the blocked one, so our blockers do nothing and the new one hits unblocked {pt-60803b0aab}.",
     "Cheap extra bodies: Clowning Around, Mechanized Ninja Cavalry, Search Party Captain."
    ],
    "strong": [
+    "Gnaw held as an instant through their big attack. It answers the surprise sneak damage after blocks, when they can't add more {pt-60803b0aab}.",
     "Small sweeps such as Fang Dragon's Forktail Sweep. They deploy several 1-2 toughness threats a turn, so one-for-one removal like Death Spark is too slow; dig for Gnaw and combo instead.",
     "Generous Ent on the ground, backed by Imp {mo-3dbf933011}.",
     {
@@ -305,11 +306,11 @@
    ],
    "beware": [
     "Dispatch exiles a key blocker, and their artifacts make that easy.",
-    "Thraben Charm on the graveyard: 1 main, more after sideboarding {mo-98b1ceeba3}.",
+    "Thraben Charm on the graveyard: 1 main, more after sideboarding {mo-98b1ceeba3}. They hold it for our unearth or Dread Return {pt-60803b0aab}.",
     "Holy Light after sideboarding kills our 1-toughness creatures.",
     "An early Dread Return on Ent trades three chump blockers for one durable blocker plus Food. Ent blocks only one attacker per combat, so the turn it comes down can hurt, and unblocked attackers feed Leonardo's sneak {mo-c26d9bfc44}."
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-29",
    "note": "Includes the games logged as White Robots, which is the build in the stock gauntlet. The other version is a lifegain weenie deck with Soul's Attendant."
   },
   {
