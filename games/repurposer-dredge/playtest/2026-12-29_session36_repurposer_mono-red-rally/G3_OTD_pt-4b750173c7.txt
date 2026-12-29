@@ -1,0 +1,133 @@
+G3 | vs [06.1%] Mono Red Rally | 2026-12-29 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Forest, Scrapwork Mutt, Holdout Settlement, Lotleth Giant, Khalni Garden, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: 2x Galvanic Blast, Clockwork Percussionist, Mountain, Wrenn's Resolve, Lightning Bolt, Great Furnace
+SEED_H: Winding Way|Molten Gatekeeper|Satyr Wayfinder|Generous Ent|Town Greeter|Generous Ent|Wooded Ridgeline|Molten Gatekeeper|Stinkweed Imp|Holdout Settlement|Lotleth Giant|Gnaw to the Bone|Survivors' Encampment|Haunted Mire|Forest|Molten Gatekeeper|Stinkweed Imp|Scrapwork Mutt|Malevolent Rumble|Lotleth Giant|Town Greeter|Satyr Wayfinder|Stinkweed Imp|Holdout Settlement|Lotleth Giant|Town Greeter|Winding Way|Forest|Khalni Garden|Satyr Wayfinder|Stinkweed Imp|Gnaw to the Bone|Scrapwork Mutt|Khalni Garden|Eldrazi Repurposer|Dread Return|Scrapwork Mutt|Forest|Survivors' Encampment|Dread Return|Town Greeter|Survivors' Encampment|Winding Way|Malevolent Rumble|Generous Ent|Dread Return|Eldrazi Repurposer|Khalni Garden|Malevolent Rumble|Dread Return|Forest|Generous Ent|Molten Gatekeeper
+SEED_O: Burning-Tree Emissary|Goblin Bushwhacker|Goblin Bushwhacker|Voldaren Epicure|Mountain|Galvanic Blast|Mountain|Rally at the Hornburg|Goblin Tomb Raider|Goblin Tomb Raider|Clockwork Percussionist|Burning-Tree Emissary|Wrenn's Resolve|Voldaren Epicure|Mountain|End the Festivities|Goblin Bushwhacker|Mountain|Clockwork Percussionist|Mountain|Mountain|Chain Lightning|Great Furnace|Great Furnace|Mountain|Goblin Bushwhacker|Rally at the Hornburg|Lightning Bolt|Wrenn's Resolve|Voldaren Epicure|Rally at the Hornburg|Great Furnace|Galvanic Blast|Burning-Tree Emissary|Mountain|Mountain|Experimental Synthesizer|Experimental Synthesizer|Experimental Synthesizer|Lightning Bolt|Lightning Bolt|Goblin Tomb Raider|Clockwork Percussionist|Burning-Tree Emissary|Mountain|Mountain|Mountain|Rally at the Hornburg|Voldaren Epicure|Mountain|Goblin Tomb Raider|Chain Lightning|Wrenn's Resolve
+--T1-O--
+uk:
+dr:
+m1: Great Furnace, Clockwork Percussionist
+co: Clockwork Percussionist attack, Combat damage: 1 to Hero (Clockwork Percussionist)
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T1-H--
+uk:
+dr: Winding Way [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk:
+dr: Burning-Tree Emissary [hand 6 / lib 52]
+m1: Mountain, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Burning-Tree Emissary adds {R}{G}, Wrenn's Resolve // Wrenn's Resolve resolves, Exile Goblin Bushwhacker from library (Wrenn's Resolve), Exile Goblin Bushwhacker from library (Wrenn's Resolve), tap Great Furnace + Mountain
+co: Clockwork Percussionist attack, Combat damage: 1 to Hero (Clockwork Percussionist)
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 3 / lib 50 / gy 1 / exile 2 / board 4]
+--T2-H--
+uk:
+dr: Molten Gatekeeper [hand 8 / lib 51]
+m1: Forest, Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Generous Ent, Town Greeter, Generous Ent, tap Forest + Khalni Garden
+co:
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 3 / lib 50 / gy 1 / exile 2 / board 4]
+--T3-O--
+uk:
+dr: Voldaren Epicure [hand 4 / lib 49]
+m1: cast Goblin Bushwhacker from exile (kicked) [paid Mountain + Great Furnace / 0 lands left] // cast Goblin Bushwhacker from exile (kicked) resolves // Goblin Bushwhacker ETB resolves, creatures get +1/+0 and haste (Goblin Bushwhacker)
+co: Clockwork Percussionist, Burning-Tree Emissary, Goblin Bushwhacker attack // hero: Block Goblin Bushwhacker with Satyr Wayfinder, Block Burning-Tree Emissary with Plant // opp: Combat damage: 2 to Hero (Clockwork Percussionist) // hero: Satyr Wayfinder dies in combat // opp: Goblin Bushwhacker dies in combat // hero: Plant dies in combat
+m2:
+et:
+[Life H 16 / O 20]
+[Cards H hand 6 / lib 47 / gy 5 / exile 0 / board 2 | O hand 4 / lib 49 / gy 2 / exile 1 / board 4]
+--T3-H--
+uk:
+dr: Wooded Ridgeline [hand 7 / lib 46]
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Stinkweed Imp, Lotleth Giant, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Wooded Ridgeline [tapped], tap Forest + Khalni Garden
+co:
+m2:
+et:
+[Life H 16 / O 20]
+[Cards H hand 6 / lib 42 / gy 9 / exile 0 / board 3 | O hand 4 / lib 49 / gy 2 / exile 1 / board 4]
+--T4-O--
+uk:
+dr: Mountain [hand 5 / lib 48]
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token, tap Mountain
+co: Clockwork Percussionist, Burning-Tree Emissary attack, Combat damage: 3 to Hero (Clockwork Percussionist, Burning-Tree Emissary)
+m2:
+et:
+[Life H 12 / O 20]
+[Cards H hand 6 / lib 42 / gy 9 / exile 0 / board 3 | O hand 3 / lib 48 / gy 2 / exile 1 / board 6]
+--T4-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Survivors' Encampment, Haunted Mire, Forest, Molten Gatekeeper ★) [hand 7 / lib 37]
+m1: Holdout Settlement, Winding Way [paid Khalni Garden + Forest / 2 lands left] // Winding Way resolves // Winding Way (land): reveals 4: Stinkweed Imp | Scrapwork Mutt | Malevolent Rumble | Lotleth Giant → hand: (none); GY: Stinkweed Imp | Scrapwork Mutt | Malevolent Rumble | Lotleth Giant, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, flashback Gnaw to the Bone [paid Holdout Settlement + Wooded Ridgeline + Eldrazi Spawn / 0 lands left] // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY)
+co:
+m2:
+et:
+[Life H 34 / O 20]
+[Cards H hand 5 / lib 33 / gy 17 / exile 1 / board 4 | O hand 3 / lib 48 / gy 2 / exile 1 / board 6]
+--T5-O--
+uk:
+dr: Galvanic Blast [hand 4 / lib 47]
+m1:
+co: Clockwork Percussionist, Burning-Tree Emissary, Voldaren Epicure attack, Combat damage: 4 to Hero (Clockwork Percussionist, Burning-Tree Emissary, Voldaren Epicure)
+m2:
+et:
+[Life H 30 / O 20]
+[Cards H hand 5 / lib 33 / gy 17 / exile 1 / board 4 | O hand 4 / lib 47 / gy 2 / exile 1 / board 6]
+--T5-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Town Greeter, Satyr Wayfinder, Stinkweed Imp, Holdout Settlement, Lotleth Giant) [hand 6 / lib 28]
+m1: Holdout Settlement, Scrapwork Mutt [paid Forest + Khalni Garden / 3 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Town Greeter, Winding Way, Forest, Khalni Garden, Satyr Wayfinder) [hand 4 / lib 23], Molten Gatekeeper [paid Wooded Ridgeline + 2x Holdout Settlement / 0 lands left]
+co:
+m2:
+et: // opp: Lightning Bolt @ Molten Gatekeeper // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper, Molten Gatekeeper dies // opp: Galvanic Blast @ Hero [paid Mountain / 2 lands left] // Galvanic Blast @ Hero resolves (HL-4) // opp: Galvanic Blast @ Hero [paid Mountain / 1 land left] // Galvanic Blast @ Hero resolves (HL-4) // opp: tap Great Furnace
+[Life H 22 / O 20]
+[Cards H hand 3 / lib 23 / gy 27 / exile 1 / board 6 | O hand 1 / lib 47 / gy 5 / exile 1 / board 6]
+--T6-O--
+uk:
+dr: Mountain [hand 2 / lib 46]
+m1: Galvanic Blast @ Hero // Galvanic Blast @ Hero resolves (HL-4), Blood activated [paid 2x Mountain / 1 land left], discard Mountain, Sac Blood // Blood activated resolves, draw Rally at the Hornburg (Blood) [hand 1 / lib 45]
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks, Combat damage: 2 to Hero (Clockwork Percussionist, Voldaren Epicure)
+m2:
+et:
+[Life H 16 / O 20]
+[Cards H hand 3 / lib 23 / gy 27 / exile 1 / board 6 | O hand 1 / lib 45 / gy 7 / exile 1 / board 6]
+--T6-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Gnaw to the Bone ★, Scrapwork Mutt ★, Khalni Garden, Eldrazi Repurposer) [hand 4 / lib 18] // [rewind 4], flashback Gnaw to the Bone [paid Wooded Ridgeline / 4 lands left] // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 38 life (19 creatures in GY), tap Holdout Settlement + Khalni Garden
+m1:
+co: [rewind 1]
+m2:
+et:
+[Life H 54 / O 20]
+[Cards H hand 4 / lib 18 / gy 30 / exile 2 / board 6 | O hand 1 / lib 45 / gy 7 / exile 1 / board 6]
+--T7-O--
+uk:
+dr: Goblin Tomb Raider [hand 2 / lib 44]
+m1: Goblin Tomb Raider [paid 2x Mountain + Great Furnace / 0 lands left], Rally at the Hornburg // Rally at the Hornburg resolves, creates a 1/1 Human Soldier token, creates a 1/1 Human Soldier token
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks, Human Soldier attacks, Human Soldier attacks, Combat damage: 4 to Hero (Clockwork Percussionist, Voldaren Epicure, Human Soldier, Human Soldier)
+m2:
+et:
+[Life H 50 / O 20]
+[Cards H hand 4 / lib 18 / gy 30 / exile 2 / board 6 | O hand 0 / lib 44 / gy 8 / exile 1 / board 7]
+--T7-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Dread Return ★, Scrapwork Mutt ★, Forest, Survivors' Encampment, Dread Return ★) [hand 5 / lib 13], Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Molten Gatekeeper), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 3 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Molten Gatekeeper) // Molten Gatekeeper deals 1 damage resolves (OL-1), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1), Sac Scrapwork Mutt, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Molten Gatekeeper, Molten Gatekeeper) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Molten Gatekeeper, Molten Gatekeeper) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 16 damage (16 creatures in GY)
+
+End: Opp concedes T7.
+==================
+
