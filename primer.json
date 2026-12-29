@@ -223,7 +223,7 @@
    "speed": [
     "Go fast if the draw allows it, because the graveyard is temporary. With no early Charm or Bog, three Dread Returns beat four Dispatches, since Giant damage lands on entry {pt-1a1e74a016}.",
     "If the yard keeps getting wiped, switch plans: Giants as 6/5s, Ents as 5/7s and Gatekeeper pings won the long game {pt-32036df703}.",
-    "Don't trade the whole board for a few points. Keep bodies unless the Giant hit is big {pt-8c0f8a4cf0}."
+    "Don't trade the whole board for a few points. Keep bodies unless the Giant hit is big {pt-8c0f8a4cf0}. A 4-point Dread Return into open white mana gave up Repurposer and two more bodies, and Dispatch exiled the Giant at end step {pt-67c800d7c1}."
    ],
    "stop": [
     "Their card flow: Melded Moxite, Ragged Short Spear and Pursue the Past.",
@@ -238,7 +238,7 @@
    "beware": [
     "Thraben Charm at instant speed. Open white mana at our end step is the tell.",
     "Bojuka Bog, which Boros Garrison and Kor Skyfisher can pick up and reuse {pt-9e931376c4} {mo-cd07f07182}.",
-    "Prismatic Strands naming black prevents Giant's damage. It can come from hand with no warning {mo-1c4e5c2399}.",
+    "Prismatic Strands naming black prevents Giant's damage. It can come from hand with no warning {mo-1c4e5c2399}, or from their yard with an untapped white creature {pt-4cf62253b4}. Don't attack Giant into blockers when it can be cast {pt-67c800d7c1}.",
     "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}. Two Galvanic Blasts plus Bolt burned 11 in one turn while Gnaw sat in the yard {mo-4f1a58a33e}."
    ],
    "updated": "2026-12-29"
