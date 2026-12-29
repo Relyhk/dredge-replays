@@ -1,0 +1,115 @@
+G5 | vs [05.8%] Boros Moxite | 2026-12-29 | OTD | W
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, 2x Khalni Garden, Molten Gatekeeper, Survivors' Encampment, Town Greeter, Stinkweed Imp
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Dispatch, Plains, Pursue the Past, Ancient Den, Wind-Scarred Crag, Rustvale Bridge
+SEED_H: Generous Ent|Satyr Wayfinder|Forest|Haunted Mire|Gnaw to the Bone|Scrapwork Mutt|Winding Way|Satyr Wayfinder|Eldrazi Repurposer|Malevolent Rumble|Dread Return|Town Greeter|Malevolent Rumble|Generous Ent|Survivors' Encampment|Dread Return|Lotleth Giant|Forest|Malevolent Rumble|Molten Gatekeeper|Scrapwork Mutt|Khalni Garden|Holdout Settlement|Winding Way|Holdout Settlement|Lotleth Giant|Town Greeter|Stinkweed Imp|Lotleth Giant|Generous Ent|Stinkweed Imp|Molten Gatekeeper|Lotleth Giant|Forest|Stinkweed Imp|Wooded Ridgeline|Molten Gatekeeper|Generous Ent|Town Greeter|Forest|Gnaw to the Bone|Dread Return|Eldrazi Repurposer|Holdout Settlement|Survivors' Encampment|Winding Way|Scrapwork Mutt|Satyr Wayfinder|Dread Return|Khalni Garden|Scrapwork Mutt|Malevolent Rumble|Forest
+SEED_O: Makeshift Munitions|Mountain|Glint Hawk|Wind-Scarred Crag|Pursue the Past|Glint Hawk|Ancient Den|Kor Skyfisher|Rustvale Bridge|Dispatch|Melded Moxite|Sneaky Snacker|Sneaky Snacker|Ancient Den|Melded Moxite|Rustvale Bridge|Prismatic Strands|Lembas|Lightning Bolt|Lembas|Sneaky Snacker|Prismatic Strands|Pursue the Past|Melded Moxite|Glint Hawk|Great Furnace|Ragged Short Spear|Lightning Bolt|Kor Skyfisher|Plains|Kor Skyfisher|Galvanic Blast|Thraben Charm|Mountain|Great Furnace|Great Furnace|Thraben Charm|Melded Moxite|Bojuka Bog|Sneaky Snacker|Galvanic Blast|Ragged Short Spear|Galvanic Blast|Dispatch|Boros Garrison|Kor Skyfisher|Ragged Short Spear|Pursue the Past|Galvanic Blast|Boros Garrison|Great Furnace|Glint Hawk|Wind-Scarred Crag
+--T1-O--
+uk: 
+dr: 
+m1: Rustvale Bridge [tapped]
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk: 
+dr: Generous Ent [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk: 
+dr: Makeshift Munitions [hand 7 / lib 52]
+m1: Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk: 
+dr: Satyr Wayfinder [hand 8 / lib 51]
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Haunted Mire, Gnaw to the Bone ★, Scrapwork Mutt ★, Forest, Town Greeter picks Forest, tap Khalni Garden + Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T3-O--
+uk: 
+dr: Mountain [hand 7 / lib 51]
+m1: Pursue the Past [paid Rustvale Bridge + Wind-Scarred Crag / 0 lands left] // Pursue the Past resolves (OL+2), discard Mountain, draw Glint Hawk (Pursue the Past) [hand 6 / lib 50], draw Wind-Scarred Crag (Pursue the Past) [hand 7 / lib 49], Wind-Scarred Crag [tapped] // Wind-Scarred Crag ETB resolves (OL+1)
+co: 
+m2: 
+et: 
+[Life H 20 / O 24]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 6 / lib 49 / gy 2 / exile 0 / board 3]
+--T3-H--
+uk: 
+dr: Winding Way [hand 8 / lib 46]
+m1: Survivors' Encampment mana ability (colored, tapped Plant), Forest, Molten Gatekeeper [paid Survivors' Encampment + Khalni Garden + Forest / 0 lands left]
+co: Town Greeter attack, Combat damage: 1 to Opp (Town Greeter)
+m2: 
+et: 
+[Life H 20 / O 23]
+[Cards H hand 6 / lib 46 / gy 3 / exile 0 / board 5 | O hand 6 / lib 49 / gy 2 / exile 0 / board 3]
+--T4-O--
+uk: 
+dr: Pursue the Past [hand 7 / lib 48]
+m1: Ancient Den // [rewind 4], flashback Pursue the Past [paid Ancient Den + Rustvale Bridge + 2x Wind-Scarred Crag / 0 lands left] // flashback Pursue the Past resolves (OL+2), discard Makeshift Munitions, draw Glint Hawk (Pursue the Past) [hand 6 / lib 47], draw Ancient Den (Pursue the Past) [hand 7 / lib 46]
+co: 
+m2: 
+et: 
+[Life H 20 / O 25]
+[Cards H hand 6 / lib 46 / gy 3 / exile 0 / board 5 | O hand 7 / lib 46 / gy 2 / exile 1 / board 4]
+--T4-H--
+uk: 
+dr: Satyr Wayfinder [hand 7 / lib 45], tap Forest + Khalni Garden
+m1: Satyr Wayfinder // Molten Gatekeeper deals 1 damage resolves (OL-1) // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Eldrazi Repurposer, Malevolent Rumble, Dread Return ★, Town Greeter, Cycle Generous Ent [paid Survivors' Encampment / 0 lands left], search, Wooded Ridgeline to hand, shuffle library, Wooded Ridgeline [tapped]
+co: Plant, Town Greeter, Molten Gatekeeper attack, Combat damage: 3 to Opp (Plant, Town Greeter, Molten Gatekeeper)
+m2: 
+et: 
+[Life H 20 / O 21]
+[Cards H hand 5 / lib 40 / gy 8 / exile 0 / board 7 | O hand 7 / lib 46 / gy 2 / exile 1 / board 4]
+--T5-O--
+uk: 
+dr: Kor Skyfisher [hand 8 / lib 45]
+m1: Ancient Den, Dispatch @ Molten Gatekeeper // Dispatch @ Molten Gatekeeper resolves // hero: Exile Molten Gatekeeper // opp: Pursue the Past [paid 2x Ancient Den + Rustvale Bridge / 2 lands left] // Pursue the Past resolves (OL+2), discard Plains, draw Rustvale Bridge (Pursue the Past) [hand 5 / lib 44], draw Dispatch (Pursue the Past) [hand 6 / lib 43], Kor Skyfisher [paid 2x Wind-Scarred Crag / 0 lands left] // Kor Skyfisher ETB resolves, Ancient Den returns to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 23]
+[Cards H hand 5 / lib 40 / gy 8 / exile 1 / board 6 | O hand 6 / lib 43 / gy 5 / exile 1 / board 5]
+--T5-H--
+uk: 
+dr: Khalni Garden [hand 6 / lib 39], tap Forest + Khalni Garden
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Scrapwork Mutt ★, Satyr Wayfinder, Lotleth Giant, Lotleth Giant, Satyr Wayfinder [paid Wooded Ridgeline + Survivors' Encampment / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Malevolent Rumble, Malevolent Rumble, Dread Return ★, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment // [rewind 6], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Town Greeter, Sac Satyr Wayfinder, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Town Greeter, Satyr Wayfinder, Satyr Wayfinder) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Satyr Wayfinder, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY), Sac Plant, Sac Satyr Wayfinder, Sac Plant, flashback Dread Return (sacrificed Plant, Satyr Wayfinder, Plant) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Satyr Wayfinder, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY)
+co: 
+m2: 
+et: 
+[Life H 20 / O 3]
+[Cards H hand 4 / lib 31 / gy 15 / exile 3 / board 7 | O hand 6 / lib 43 / gy 5 / exile 1 / board 5]
+--T6-O--
+uk: 
+dr: Melded Moxite [hand 7 / lib 42]
+m1: Melded Moxite [paid Rustvale Bridge + Ancient Den / 2 lands left] // Melded Moxite ETB resolves, discard Rustvale Bridge // Opp draws 2 (Sneaky Snacker, Sneaky Snacker) [hand 7 / lib 40], Ancient Den, Dispatch @ Lotleth Giant [paid Ancient Den / 2 lands left] // Dispatch @ Lotleth Giant resolves // hero: Exile Lotleth Giant // opp: Dispatch @ Lotleth Giant [paid Wind-Scarred Crag / 1 land left] // Dispatch @ Lotleth Giant resolves // hero: Exile Lotleth Giant
+co: Kor Skyfisher attacks, Combat damage: 2 to Hero (Kor Skyfisher)
+m2: Glint Hawk [paid Wind-Scarred Crag / 0 lands left] // Glint Hawk ETB resolves, Melded Moxite returns to hand
+et: 
+[Life H 18 / O 3]
+[Cards H hand 4 / lib 31 / gy 15 / exile 5 / board 5 | O hand 4 / lib 40 / gy 8 / exile 1 / board 7]
+--T6-H--
+uk: 
+dr: Scrapwork Mutt [hand 5 / lib 30] // [rewind 3]
+m1: Unearth Scrapwork Mutt (haste, exile at EOT) [paid Wooded Ridgeline + Khalni Garden / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Eldrazi Repurposer, Winding Way, Molten Gatekeeper ★, Forest) [hand 5 / lib 25], Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Survivors' Encampment, Survivors' Encampment mana ability (colored, tapped Molten Gatekeeper), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Scrapwork Mutt [paid Forest + Khalni Garden / 0 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1)
+
+End: Opp concedes T6.
+==================
