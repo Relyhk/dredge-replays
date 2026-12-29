@@ -1,0 +1,116 @@
+G2 | vs [06.1%] Mono Red Rally | 2026-12-29 | OTD | W
+--0--
+Mull?: 0
+Hand: Dread Return, Malevolent Rumble, Stinkweed Imp, Holdout Settlement, Winding Way, Forest, Lotleth Giant
+--Opp--
+O.Mull?: 0
+O.Hand: Lightning Bolt, 2x Goblin Bushwhacker, Great Furnace, Mountain, Burning-Tree Emissary, Wrenn's Resolve
+SEED_H: Town Greeter|Khalni Garden|Generous Ent|Gnaw to the Bone|Forest|Stinkweed Imp|Scrapwork Mutt|Scrapwork Mutt|Lotleth Giant|Scrapwork Mutt|Generous Ent|Satyr Wayfinder|Lotleth Giant|Stinkweed Imp|Haunted Mire|Dread Return|Malevolent Rumble|Holdout Settlement|Survivors' Encampment|Winding Way|Malevolent Rumble|Forest|Khalni Garden|Survivors' Encampment|Stinkweed Imp|Molten Gatekeeper|Forest|Molten Gatekeeper|Survivors' Encampment|Town Greeter|Molten Gatekeeper|Gnaw to the Bone|Satyr Wayfinder|Satyr Wayfinder|Holdout Settlement|Satyr Wayfinder|Forest|Eldrazi Repurposer|Generous Ent|Eldrazi Repurposer|Scrapwork Mutt|Khalni Garden|Malevolent Rumble|Dread Return|Town Greeter|Dread Return|Town Greeter|Wooded Ridgeline|Generous Ent|Khalni Garden|Lotleth Giant|Molten Gatekeeper|Winding Way
+SEED_O: Great Furnace|Experimental Synthesizer|Wrenn's Resolve|Mountain|Rally at the Hornburg|Wrenn's Resolve|Mountain|Mountain|Mountain|Galvanic Blast|Experimental Synthesizer|Lightning Bolt|Galvanic Blast|Mountain|Voldaren Epicure|Rally at the Hornburg|Goblin Bushwhacker|Mountain|Goblin Tomb Raider|Goblin Tomb Raider|Galvanic Blast|Burning-Tree Emissary|Mountain|Mountain|Lightning Bolt|Mountain|Clockwork Percussionist|Mountain|Rally at the Hornburg|Voldaren Epicure|Clockwork Percussionist|Lightning Bolt|Mountain|Galvanic Blast|Voldaren Epicure|Mountain|Chain Lightning|Goblin Tomb Raider|Burning-Tree Emissary|Experimental Synthesizer|Great Furnace|Goblin Tomb Raider|Voldaren Epicure|Mountain|Wrenn's Resolve|Chain Lightning|Goblin Bushwhacker|Burning-Tree Emissary|Rally at the Hornburg|Clockwork Percussionist|End the Festivities|Great Furnace|Clockwork Percussionist
+--T1-O--
+uk:
+dr:
+m1: Mountain
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Town Greeter [hand 8 / lib 52]
+m1: Forest
+co:
+m2:
+et: // opp: Lightning Bolt @ Hero // Lightning Bolt @ Hero resolves (HL-3)
+[Life H 17 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 53 / gy 1 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Great Furnace [hand 6 / lib 52]
+m1: Great Furnace, Burning-Tree Emissary // Burning-Tree Emissary ETB resolves, Burning-Tree Emissary adds {R}{G}, Wrenn's Resolve // Wrenn's Resolve resolves, Exile Experimental Synthesizer from library (Wrenn's Resolve), Exile Wrenn's Resolve from library (Wrenn's Resolve)
+co:
+m2:
+et:
+[Life H 17 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 3 / lib 50 / gy 2 / exile 2 / board 3]
+--T2-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 51]
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Gnaw to the Bone ★, Stinkweed Imp, Forest, Town Greeter picks Forest
+co:
+m2:
+et:
+[Life H 17 / O 20]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 3 / lib 50 / gy 2 / exile 2 / board 3]
+--T3-O--
+uk:
+dr: Mountain [hand 4 / lib 49]
+m1: cast Experimental Synthesizer from exile [paid Mountain / 1 land left] // cast Experimental Synthesizer from exile resolves // Experimental Synthesizer ETB resolves, Exile Rally at the Hornburg from library (Experimental Synthesizer), Mountain, cast Rally at the Hornburg from exile [paid Mountain + Great Furnace / 0 lands left] // cast Rally at the Hornburg from exile resolves, creates a 1/1 Human Soldier token, creates a 1/1 Human Soldier token
+co: Burning-Tree Emissary, Human Soldier, Human Soldier attack // hero: Block Human Soldier with Town Greeter // opp: Combat damage: 3 to Hero (Burning-Tree Emissary, Human Soldier) // hero: Town Greeter dies in combat // opp: Human Soldier dies in combat
+m2:
+et:
+[Life H 14 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 3 / lib 48 / gy 3 / exile 1 / board 5]
+--T3-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Scrapwork Mutt ★, Lotleth Giant, Scrapwork Mutt ★, Generous Ent) [hand 8 / lib 42]
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Lotleth Giant, Stinkweed Imp, Haunted Mire, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token // [rewind 3], Forest, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Satyr Wayfinder [paid 2x Forest + Holdout Settlement + Eldrazi Spawn / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Malevolent Rumble, Survivors' Encampment, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 14 / O 20]
+[Cards H hand 7 / lib 34 / gy 15 / exile 0 / board 4 | O hand 3 / lib 48 / gy 3 / exile 1 / board 5]
+--T4-O--
+uk:
+dr: Wrenn's Resolve [hand 4 / lib 47]
+m1: Great Furnace, Goblin Bushwhacker (kicked) // Goblin Bushwhacker (kicked) resolves // Goblin Bushwhacker ETB resolves, creatures get +1/+0 and haste (Goblin Bushwhacker), Goblin Bushwhacker (kicked) // Goblin Bushwhacker (kicked) resolves // Goblin Bushwhacker ETB resolves, creatures get +1/+0 and haste (Goblin Bushwhacker)
+co: Burning-Tree Emissary, Human Soldier, Goblin Bushwhacker, Goblin Bushwhacker attack // hero: Block Goblin Bushwhacker with Satyr Wayfinder // opp: Combat damage: 9 to Hero (Burning-Tree Emissary, Human Soldier, Goblin Bushwhacker) // hero: Satyr Wayfinder dies in combat // opp: Goblin Bushwhacker dies in combat
+m2:
+et:
+[Life H 5 / O 20]
+[Cards H hand 7 / lib 34 / gy 16 / exile 0 / board 3 | O hand 1 / lib 47 / gy 4 / exile 1 / board 7]
+--T4-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Winding Way, Malevolent Rumble, Forest, Khalni Garden, Survivors' Encampment) [hand 8 / lib 29]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, flashback Gnaw to the Bone // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 18 life (9 creatures in GY)
+co:
+m2:
+et:
+[Life H 23 / O 20]
+[Cards H hand 7 / lib 29 / gy 19 / exile 1 / board 4 | O hand 1 / lib 47 / gy 4 / exile 1 / board 7]
+--T5-O--
+uk:
+dr: Mountain [hand 2 / lib 46]
+m1: Wrenn's Resolve [paid 2x Mountain / 2 lands left] // Wrenn's Resolve resolves, Exile Mountain from library (Wrenn's Resolve), Exile Mountain from library (Wrenn's Resolve), play Mountain from exile
+co: Burning-Tree Emissary, Human Soldier, Goblin Bushwhacker attack, Combat damage: 4 to Hero (Burning-Tree Emissary, Human Soldier, Goblin Bushwhacker)
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 7 / lib 29 / gy 19 / exile 1 / board 4 | O hand 1 / lib 44 / gy 5 / exile 2 / board 8]
+--T5-H--
+uk:
+dr: Stinkweed Imp [hand 8 / lib 28]
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Forest, Molten Gatekeeper ★, Survivors' Encampment, Town Greeter) [hand 7 / lib 23] // [rewind 1], Holdout Settlement mana ability (colored, tapped Scrapwork Mutt), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 1 land left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Gnaw to the Bone ★, Satyr Wayfinder, Satyr Wayfinder, Holdout Settlement) [hand 7 / lib 18]
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: Sac Plant, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 12 damage (12 creatures in GY)
+et: [rewind 3]
+[Life H 19 / O 6]
+[Cards H hand 7 / lib 18 / gy 25 / exile 4 / board 6 | O hand 1 / lib 44 / gy 5 / exile 2 / board 8]
+--T6-O--
+uk:
+dr: Galvanic Blast [hand 2 / lib 43]
+m1: play Mountain from exile, Galvanic Blast @ Hero [paid Mountain / 5 lands left] // Galvanic Blast @ Hero resolves (HL-4), Experimental Synthesizer activated [paid 3x Mountain / 2 lands left], Sac Experimental Synthesizer // Experimental Synthesizer activated resolves, creates a 2/2 Samurai token // Experimental Synthesizer LTB resolves, Exile Experimental Synthesizer from library (Experimental Synthesizer), cast Experimental Synthesizer from exile [paid Great Furnace / 1 land left] // cast Experimental Synthesizer from exile resolves // Experimental Synthesizer ETB resolves, Exile Lightning Bolt from library (Experimental Synthesizer), cast Lightning Bolt from exile @ Hero [paid Great Furnace / 0 lands left] // cast Lightning Bolt from exile @ Hero resolves (HL-3)
+co: [rewind 5]
+m2:
+et:
+[Life H 12 / O 6]
+[Cards H hand 7 / lib 18 / gy 25 / exile 4 / board 6 | O hand 1 / lib 41 / gy 8 / exile 1 / board 9]
+--T6-H--
+uk:
+dr: Satyr Wayfinder [hand 8 / lib 17]
+m1: Holdout Settlement mana ability (colored, tapped Lotleth Giant), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Satyr Wayfinder [paid Forest + Khalni Garden / 2 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Eldrazi Repurposer, Generous Ent, Eldrazi Repurposer, Forest, Satyr Wayfinder picks Forest, Forest, Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 1 land left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Scrapwork Mutt) [hand 7 / lib 12] // [rewind 1], Sac Lotleth Giant, Sac Satyr Wayfinder, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Lotleth Giant, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Lotleth Giant, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 14 damage (14 creatures in GY)
+
+End: Opp concedes T6.
+==================
+

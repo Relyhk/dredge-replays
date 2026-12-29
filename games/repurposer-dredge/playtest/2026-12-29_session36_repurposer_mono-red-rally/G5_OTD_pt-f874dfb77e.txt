@@ -1,0 +1,117 @@
+G5 | vs [06.1%] Mono Red Rally | 2026-12-29 | OTD | W
+--0--
+Mull?: 0
+Hand: 2x Satyr Wayfinder, Survivors' Encampment, 2x Town Greeter, Wooded Ridgeline, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: Goblin Tomb Raider, 3x Mountain, Voldaren Epicure, Chain Lightning, Galvanic Blast
+SEED_H: Lotleth Giant|Lotleth Giant|Stinkweed Imp|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder|Khalni Garden|Molten Gatekeeper|Forest|Survivors' Encampment|Town Greeter|Generous Ent|Holdout Settlement|Molten Gatekeeper|Molten Gatekeeper|Malevolent Rumble|Gnaw to the Bone|Stinkweed Imp|Holdout Settlement|Malevolent Rumble|Lotleth Giant|Town Greeter|Dread Return|Winding Way|Winding Way|Scrapwork Mutt|Generous Ent|Malevolent Rumble|Molten Gatekeeper|Khalni Garden|Gnaw to the Bone|Generous Ent|Stinkweed Imp|Scrapwork Mutt|Eldrazi Repurposer|Khalni Garden|Forest|Malevolent Rumble|Eldrazi Repurposer|Dread Return|Generous Ent|Satyr Wayfinder|Survivors' Encampment|Khalni Garden|Haunted Mire|Forest|Lotleth Giant|Stinkweed Imp|Dread Return|Scrapwork Mutt|Forest|Winding Way|Forest
+SEED_O: Great Furnace|Lightning Bolt|Mountain|Lightning Bolt|Mountain|Mountain|Chain Lightning|Clockwork Percussionist|Experimental Synthesizer|Rally at the Hornburg|Voldaren Epicure|Wrenn's Resolve|Galvanic Blast|Voldaren Epicure|Lightning Bolt|Burning-Tree Emissary|Burning-Tree Emissary|Rally at the Hornburg|Mountain|Wrenn's Resolve|Goblin Bushwhacker|Goblin Bushwhacker|Goblin Bushwhacker|Mountain|Wrenn's Resolve|Voldaren Epicure|Galvanic Blast|End the Festivities|Mountain|Mountain|Goblin Tomb Raider|Goblin Tomb Raider|Mountain|Clockwork Percussionist|Great Furnace|Rally at the Hornburg|Experimental Synthesizer|Galvanic Blast|Rally at the Hornburg|Mountain|Great Furnace|Mountain|Lightning Bolt|Clockwork Percussionist|Burning-Tree Emissary|Wrenn's Resolve|Great Furnace|Goblin Bushwhacker|Mountain|Clockwork Percussionist|Goblin Tomb Raider|Experimental Synthesizer|Burning-Tree Emissary
+--T1-O--
+uk:
+dr:
+m1: Mountain, Voldaren Epicure // Voldaren Epicure ETB resolves (HL-1), creates a Blood token
+co:
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T1-H--
+uk:
+dr: Lotleth Giant [hand 8 / lib 52]
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk:
+dr: Great Furnace [hand 6 / lib 52]
+m1: Great Furnace, Goblin Tomb Raider [paid Mountain / 1 land left]
+co: Voldaren Epicure, Goblin Tomb Raider attack, Combat damage: 3 to Hero (Voldaren Epicure, Goblin Tomb Raider)
+m2:
+et:
+[Life H 16 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 4 / lib 52 / gy 0 / exile 0 / board 4]
+--T2-H--
+uk:
+dr: Lotleth Giant [hand 8 / lib 51]
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Stinkweed Imp, Scrapwork Mutt ★, Satyr Wayfinder, Holdout Settlement, Town Greeter picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 16 / O 20]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 4 / lib 52 / gy 0 / exile 0 / board 4]
+--T3-O--
+uk:
+dr: Lightning Bolt [hand 5 / lib 51]
+m1: Mountain
+co: Voldaren Epicure, Goblin Tomb Raider attack // hero: Block Voldaren Epicure with Town Greeter // opp: Combat damage: 2 to Hero (Goblin Tomb Raider) // hero: Town Greeter dies in combat // opp: Voldaren Epicure dies in combat, tap Mountain
+m2: Chain Lightning @ Hero // Chain Lightning @ Hero resolves (HL-3)
+et:
+[Life H 11 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 3 / lib 51 / gy 2 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Molten Gatekeeper ★, Forest, Survivors' Encampment, Town Greeter) [hand 8 / lib 42], tap Wooded Ridgeline + Survivors' Encampment
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Molten Gatekeeper ★, Molten Gatekeeper ★, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement, Holdout Settlement
+co:
+m2:
+et:
+[Life H 11 / O 20]
+[Cards H hand 7 / lib 38 / gy 11 / exile 0 / board 4 | O hand 3 / lib 51 / gy 2 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Mountain [hand 4 / lib 50]
+m1:
+co: Goblin Tomb Raider attack // hero: Block Goblin Tomb Raider with Satyr Wayfinder, Satyr Wayfinder dies in combat
+m2: Mountain
+et:
+[Life H 11 / O 20]
+[Cards H hand 7 / lib 38 / gy 12 / exile 0 / board 3 | O hand 3 / lib 50 / gy 2 / exile 0 / board 5]
+--T4-H--
+uk:
+dr: Malevolent Rumble [hand 8 / lib 37], tap Wooded Ridgeline + Survivors' Encampment
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Gnaw to the Bone ★, Stinkweed Imp, Malevolent Rumble, Holdout Settlement, Town Greeter picks Holdout Settlement, Holdout Settlement, Holdout Settlement mana ability (colored, tapped Town Greeter), Satyr Wayfinder [paid 2x Holdout Settlement / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Town Greeter, Dread Return ★, Winding Way
+co:
+m2:
+et:
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 29 / gy 19 / exile 0 / board 6 | O hand 3 / lib 50 / gy 2 / exile 0 / board 5]
+--T5-O--
+uk:
+dr: Lightning Bolt [hand 4 / lib 49]
+m1: [rewind 6]
+co: Goblin Tomb Raider attacks // hero: Block Goblin Tomb Raider with Satyr Wayfinder, Satyr Wayfinder dies in combat
+m2: [rewind 2], Mountain
+et:
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 29 / gy 20 / exile 0 / board 5 | O hand 3 / lib 49 / gy 2 / exile 0 / board 6]
+--T5-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Winding Way, Scrapwork Mutt ★, Generous Ent, Malevolent Rumble, Molten Gatekeeper ★) [hand 7 / lib 24]
+m1: Holdout Settlement, Malevolent Rumble [paid Wooded Ridgeline + Survivors' Encampment / 3 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Gnaw to the Bone ★, Generous Ent, Stinkweed Imp, Khalni Garden, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Khalni Garden [tapped] // opp: Galvanic Blast @ Town Greeter // hero: Holdout Settlement mana ability (colored, tapped Town Greeter) // Galvanic Blast @ Town Greeter resolves // Galvanic Blast deals 2 damage to Town Greeter, Town Greeter dies // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, flashback Gnaw to the Bone [paid 3x Holdout Settlement / 0 lands left] // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 36 life (18 creatures in GY)
+co:
+m2:
+et:
+[Life H 47 / O 20]
+[Cards H hand 5 / lib 20 / gy 28 / exile 1 / board 6 | O hand 2 / lib 49 / gy 3 / exile 0 / board 6]
+--T6-O--
+uk:
+dr: Mountain [hand 3 / lib 48]
+m1:
+co:
+m2:
+et:
+[Life H 47 / O 20]
+[Cards H hand 5 / lib 20 / gy 28 / exile 1 / board 6 | O hand 3 / lib 48 / gy 3 / exile 0 / board 6]
+--T6-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Eldrazi Repurposer, Khalni Garden, Forest, Malevolent Rumble) [hand 6 / lib 15]
+m1: Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 5 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // [rewind 13], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 4 lands left] // opp: Lightning Bolt @ Molten Gatekeeper // hero: Holdout Settlement mana ability (colored, tapped Molten Gatekeeper) // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 3 lands left] // opp: Lightning Bolt @ Molten Gatekeeper [paid 2x Mountain / 3 lands left] // hero: Holdout Settlement mana ability (colored, tapped Molten Gatekeeper) // Lightning Bolt @ Molten Gatekeeper resolves // Lightning Bolt deals 3 damage to Molten Gatekeeper, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Holdout Settlement mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Khalni Garden + Holdout Settlement / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Eldrazi Repurposer) [hand 6 / lib 14] // [rewind 5]
+co: Molten Gatekeeper, Molten Gatekeeper, Scrapwork Mutt attack // opp: Block Scrapwork Mutt with Goblin Tomb Raider // hero: Combat damage: 4 to Opp (Molten Gatekeeper, Molten Gatekeeper) // opp: Goblin Tomb Raider dies in combat // hero: Scrapwork Mutt dies in combat // Scrapwork Mutt exiled (unearth — would leave battlefield)
+m2: Sac Eldrazi Spawn, Sac Plant, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Eldrazi Spawn, Plant, Molten Gatekeeper) @ Lotleth Giant // flashback Dread Return (sacrificed Eldrazi Spawn, Plant, Molten Gatekeeper) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+
+End: Opp concedes T6.
+==================
