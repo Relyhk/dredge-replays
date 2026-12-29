@@ -685,18 +685,24 @@
    "stop": [
     "Enchanted lands (Wild Growth, Utopia Sprawl, Fertile Ground, Market Festival) are the engine.",
     "Vizier of Tumbling Sands, Esper Sojourners and Twitch untap those lands.",
-    "Make It So is how the mana turns into cards."
+    "Make It So and Reaping the Graves are how the mana turns into cards. Reaping returns Vizier and Sojourners to cycle again."
    ],
    "strong": [
     "A fast Giant. They have no main-deck counterspells and nothing that touches our graveyard. Dread Return on Giant on turn 5 won game 1 {mo-e1410ccac3}.",
-    "Early pressure, since they barely block."
+    {
+     "text": "Faerie Macabre in response to Reaping the Graves, on the creatures it targets. Don't spend it in your own turn {mo-dd1cfe5b96}.",
+     "needs": [
+      "Faerie Macabre"
+     ]
+    }
    ],
    "beware": [
-    "Stream of Thought can target us and mill the last of our library.",
-    "Dispel after sideboarding counters Gnaw.",
+    "Snap bounces a reanimated Giant. Its damage has already happened, but plan the next Dread Return's three bodies early {mo-dd1cfe5b96}.",
+    "Weather the Storm after sideboarding: it gained 23 in one turn {mo-878a061762}.",
+    "Stream of Thought can mill our last cards. They also use it on themselves to refill Reaping targets.",
     "Mwonvuli Acid-Moss destroys a land. Losing Encampment can cut our black sources for Dread Return."
    ],
-   "updated": "2026-12-24",
+   "updated": "2026-12-29",
    "note": "Also called Simic Sojourners (the stock gauntlet name). The first logged match (Dec 12) ended in an early concession, so it isn't counted."
   },
   {

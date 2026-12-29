@@ -1,0 +1,84 @@
+G1 | vs Unknown | 2026-12-29 | OTD | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Gnaw to the Bone, Survivors' Encampment, Forest, Haunted Mire, Scrapwork Mutt, Eldrazi Repurposer, Town Greeter
+--Opp--
+O.Mull?: 2
+O.Hand: 5x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Land Grant by revealing your hand, Forest, Utopia Sprawl, Utopia Sprawl chooses blue
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Winding Way
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Holdout Settlement
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Forest, Winding Way, Town Greeter, Generous Ent, Town Greeter picks Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Wild Growth, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Deep Analysis, Forest, flashback Deep Analysis
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T4-H--
+uk: 
+dr: Dread Return
+m1: Winding Way, Winding Way (creature): reveals 4: Generous Ent | Malevolent Rumble | Molten Gatekeeper | Khalni Garden → hand: Generous Ent | Molten Gatekeeper; GY: Malevolent Rumble | Khalni Garden, Forest, Eldrazi Spawn to GY, Molten Gatekeeper
+co: Eldrazi Repurposer attacks, Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 16]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Wild Growth, Hidden Strings, Lórien Revealed, Deep Analysis, Forest, Cycle Esper Sojourners, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Utopia Sprawl, Utopia Sprawl chooses blue, Utopia Sprawl, Utopia Sprawl chooses blue, flashback Deep Analysis, Cycle Vizier of Tumbling Sands, Wild Growth, Preordain, Lórien Revealed, Cycle Esper Sojourners, Preordain, Cycle Esper Sojourners, Preordain, Lórien Revealed, Cycle Esper Sojourners
+co: 
+m2: 
+et: 
+[Life H 20 / O 9]
+
+End: Hero concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Sideboard: 2x Gnaw to the Bone, 2x Masked Vandal, 3x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon, 1x Eldrazi Repurposer, 2x Avenging Hunter. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

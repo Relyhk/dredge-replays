@@ -1,0 +1,100 @@
+G3 | vs Unknown | 2026-12-29 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Holdout Settlement, Lotleth Giant, Scrapwork Mutt, Generous Ent, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Forest, Wild Growth
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Generous Ent
+m1: Holdout Settlement, Cycle Generous Ent
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Cycle Lórien Revealed, Island, Fertile Ground
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Dread Return, Lotleth Giant, Generous Ent, Satyr Wayfinder, Stinkweed Imp)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Utopia Sprawl, Utopia Sprawl chooses blue, Cycle Vizier of Tumbling Sands, Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Make It So choosing "Untap target permanent you control. Target player draws 2 cards.", Utopia Sprawl, Utopia Sprawl chooses blue, Rimewood Falls
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Lotleth Giant, Town Greeter, Survivors' Encampment, Lotleth Giant)
+m1: Town Greeter, Town Greeter mills 4: Eldrazi Repurposer, Khalni Garden, Generous Ent, Forest, Town Greeter picks Khalni Garden
+co: Scrapwork Mutt attacks
+m2: Khalni Garden, Khalni Garden creates a Plant token, flashback Dread Return, Sac Scrapwork Mutt, Sac Town Greeter, Sac Plant, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 20 / O 18]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Reaping the Graves, Return Vizier of Tumbling Sands to hand, Cycle Vizier of Tumbling Sands, Snap, Return Lotleth Giant to hand, Stream of Thought with Replicate {2UU} (Replicated 2 times), Stream of Thought mills 4: Vizier of Tumbling Sands, Weather the Storm, Preordain, Utopia Sprawl, Stream of Thought mills 4: Lórien Revealed, Vizier of Tumbling Sands, Make It So, Wild Growth, Stream of Thought mills 4: Brainstorm, Make It So, Preordain, Vizier of Tumbling Sands, Tangled Islet
+co: 
+m2: 
+et: 
+[Life H 20 / O 8]
+--T4-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Malevolent Rumble, Malevolent Rumble reveals Eldrazi Repurposer, Faerie Macabre, Molten Gatekeeper, Satyr Wayfinder, Malevolent Rumble picks Faerie Macabre, Malevolent Rumble creates a Eldrazi Spawn token, Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Forest, Eldrazi Repurposer, Dread Return, Dread Return), Eldrazi Spawn to GY, Khalni Garden, Khalni Garden creates a Plant token
+co: Scrapwork Mutt attacks, discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Stream of Thought and Vizier of Tumbling Sands activated
+m2: 
+et: 
+[Life H 20 / O 6]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Forest, // hero: Scrapwork Mutt to exile //, Stream of Thought with Replicate {2UU} (Replicated 2 times), Stream of Thought mills 4: Lórien Revealed, Fertile Ground, Lórien Revealed, Fertile Ground, Stream of Thought mills 4: Tangled Islet, Tangled Islet, Esper Sojourners, Forest, Stream of Thought mills 4: Esper Sojourners, Brainstorm, Reaping the Graves, Brainstorm
+co: 
+m2: 
+et: 
+[Life H 20 / O 6]
+--T5-H--
+uk: 
+dr: Forest
+m1: Cycle Generous Ent, Haunted Mire, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 6]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Reaping the Graves, Return Vizier of Tumbling Sands to hand, Cycle Vizier of Tumbling Sands
+co: 
+m2: 
+et: 
+[Life H 20 / O 6]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2). Sideboard: 2x Avenging Hunter, 4x Gnaw to the Bone, 3x Winding Way, 1x Faerie Macabre, 2x Ancient Grudge, 3x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================
