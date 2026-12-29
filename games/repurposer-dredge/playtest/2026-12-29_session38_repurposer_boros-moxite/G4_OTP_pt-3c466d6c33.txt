@@ -1,0 +1,91 @@
+G4 | vs [05.8%] Boros Moxite | 2026-12-29 | OTP | W
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Holdout Settlement, Winding Way, Town Greeter, Forest, Satyr Wayfinder
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Glint Hawk, Rustvale Bridge, Lembas, Kor Skyfisher, Great Furnace, Pursue the Past
+SEED_H: Survivors' Encampment|Generous Ent|Khalni Garden|Haunted Mire|Holdout Settlement|Khalni Garden|Dread Return|Lotleth Giant|Molten Gatekeeper|Satyr Wayfinder|Malevolent Rumble|Survivors' Encampment|Town Greeter|Survivors' Encampment|Forest|Forest|Scrapwork Mutt|Generous Ent|Stinkweed Imp|Khalni Garden|Malevolent Rumble|Scrapwork Mutt|Malevolent Rumble|Lotleth Giant|Scrapwork Mutt|Scrapwork Mutt|Dread Return|Stinkweed Imp|Lotleth Giant|Holdout Settlement|Dread Return|Eldrazi Repurposer|Town Greeter|Lotleth Giant|Forest|Winding Way|Generous Ent|Winding Way|Molten Gatekeeper|Gnaw to the Bone|Dread Return|Stinkweed Imp|Generous Ent|Satyr Wayfinder|Wooded Ridgeline|Town Greeter|Molten Gatekeeper|Eldrazi Repurposer|Forest|Malevolent Rumble|Molten Gatekeeper|Gnaw to the Bone|Satyr Wayfinder
+SEED_O: Galvanic Blast|Lembas|Rustvale Bridge|Boros Garrison|Dispatch|Great Furnace|Ragged Short Spear|Melded Moxite|Glint Hawk|Ancient Den|Plains|Prismatic Strands|Great Furnace|Glint Hawk|Makeshift Munitions|Lightning Bolt|Ancient Den|Plains|Thraben Charm|Lightning Bolt|Ancient Den|Wind-Scarred Crag|Galvanic Blast|Mountain|Dispatch|Bojuka Bog|Sneaky Snacker|Pursue the Past|Great Furnace|Galvanic Blast|Kor Skyfisher|Mountain|Dispatch|Kor Skyfisher|Ragged Short Spear|Melded Moxite|Prismatic Strands|Galvanic Blast|Pursue the Past|Ragged Short Spear|Thraben Charm|Sneaky Snacker|Rustvale Bridge|Sneaky Snacker|Wind-Scarred Crag|Dispatch|Wind-Scarred Crag|Melded Moxite|Boros Garrison|Pursue the Past|Sneaky Snacker|Melded Moxite|Kor Skyfisher
+--T1-H--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Galvanic Blast [hand 8 / lib 52]
+m1: Rustvale Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Survivors' Encampment [hand 7 / lib 52]
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Haunted Mire, Holdout Settlement, Khalni Garden, Town Greeter picks Khalni Garden
+co:
+m2: tap Holdout Settlement + Khalni Garden
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Lembas [hand 8 / lib 51]
+m1: Great Furnace, Lembas // Lembas ETB resolves, scry 1 (Rustvale Bridge on top), draw Rustvale Bridge (Lembas) [hand 7 / lib 50]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Khalni Garden [hand 7 / lib 47]
+m1: Satyr Wayfinder [paid Holdout Settlement + Khalni Garden / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Lotleth Giant, Molten Gatekeeper ★, Satyr Wayfinder, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Plant, Sac Town Greeter, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Plant, Town Greeter, Satyr Wayfinder) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Town Greeter, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 5 damage (5 creatures in GY)
+co:
+m2:
+et:
+[Life H 20 / O 15]
+[Cards H hand 5 / lib 43 / gy 7 / exile 1 / board 4 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Boros Garrison [hand 8 / lib 49]
+m1: Rustvale Bridge [tapped], Kor Skyfisher [paid Great Furnace + Rustvale Bridge / 0 lands left] // Kor Skyfisher ETB resolves, Lembas returns to hand
+co:
+m2:
+et:
+[Life H 20 / O 15]
+[Cards H hand 5 / lib 43 / gy 7 / exile 1 / board 4 | O hand 7 / lib 49 / gy 0 / exile 0 / board 4]
+--T4-H--
+uk:
+dr: Malevolent Rumble [hand 6 / lib 42]
+m1:
+co: Lotleth Giant attacks, Combat damage: 6 to Opp (Lotleth Giant)
+m2: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Survivors' Encampment, Survivors' Encampment, Forest, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Winding Way [paid 2x Khalni Garden + Forest + Holdout Settlement / 0 lands left] // Winding Way resolves // Winding Way (creature): reveals 4: Forest | Scrapwork Mutt | Generous Ent | Stinkweed Imp → hand: Scrapwork Mutt | Generous Ent | Stinkweed Imp; GY: Forest
+et:
+[Life H 20 / O 9]
+[Cards H hand 7 / lib 34 / gy 13 / exile 1 / board 5 | O hand 7 / lib 49 / gy 0 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Dispatch [hand 8 / lib 48]
+m1: Dispatch @ Lotleth Giant [paid Rustvale Bridge / 2 lands left] // Dispatch @ Lotleth Giant resolves // hero: Exile Lotleth Giant // opp: Lembas [paid Rustvale Bridge + Great Furnace / 0 lands left] // Lembas ETB resolves, scry 1 (Great Furnace to bottom), draw Ragged Short Spear (Lembas) [hand 7 / lib 47], Boros Garrison [tapped] // Boros Garrison ETB resolves, Great Furnace returns to hand
+co: Kor Skyfisher attack, Combat damage: 2 to Hero (Kor Skyfisher)
+m2:
+et:
+[Life H 18 / O 9]
+[Cards H hand 7 / lib 34 / gy 13 / exile 2 / board 4 | O hand 7 / lib 47 / gy 1 / exile 0 / board 5]
+--T5-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 33] // [rewind 2]
+m1: Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 3 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // [rewind 1], Scrapwork Mutt [paid 2x Khalni Garden / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Scrapwork Mutt ★, Malevolent Rumble, Lotleth Giant, Scrapwork Mutt ★) [hand 7 / lib 28] // [rewind 1], Survivors' Encampment, Survivors' Encampment mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Forest / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Dread Return ★, Stinkweed Imp, Lotleth Giant, Holdout Settlement) [hand 6 / lib 23]
+co: Molten Gatekeeper attacks, Scrapwork Mutt attacks, Combat damage: 4 to Opp (Molten Gatekeeper, Scrapwork Mutt)
+m2: Sac Plant, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 8 damage (8 creatures in GY)
+
+End: Opp concedes T5.
+==================
+

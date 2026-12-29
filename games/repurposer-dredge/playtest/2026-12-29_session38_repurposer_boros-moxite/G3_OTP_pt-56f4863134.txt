@@ -1,0 +1,107 @@
+G3 | vs [05.8%] Boros Moxite | 2026-12-29 | OTP | W
+--0--
+Mull?: 1
+Hand: Khalni Garden, Forest, 2x Winding Way, Lotleth Giant, Malevolent Rumble, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: Sneaky Snacker, Wind-Scarred Crag, Dispatch, Kor Skyfisher, Ancient Den, Great Furnace, Melded Moxite
+SEED_H: Eldrazi Repurposer|Scrapwork Mutt|Scrapwork Mutt|Survivors' Encampment|Dread Return|Town Greeter|Forest|Khalni Garden|Malevolent Rumble|Malevolent Rumble|Forest|Lotleth Giant|Survivors' Encampment|Khalni Garden|Scrapwork Mutt|Stinkweed Imp|Holdout Settlement|Molten Gatekeeper|Town Greeter|Holdout Settlement|Molten Gatekeeper|Molten Gatekeeper|Molten Gatekeeper|Eldrazi Repurposer|Town Greeter|Scrapwork Mutt|Wooded Ridgeline|Gnaw to the Bone|Holdout Settlement|Stinkweed Imp|Stinkweed Imp|Survivors' Encampment|Satyr Wayfinder|Satyr Wayfinder|Lotleth Giant|Gnaw to the Bone|Satyr Wayfinder|Winding Way|Generous Ent|Haunted Mire|Forest|Dread Return|Dread Return|Generous Ent|Generous Ent|Town Greeter|Satyr Wayfinder|Generous Ent|Forest|Malevolent Rumble|Khalni Garden|Stinkweed Imp|Lotleth Giant
+SEED_O: Rustvale Bridge|Mountain|Great Furnace|Ancient Den|Pursue the Past|Plains|Galvanic Blast|Lembas|Ragged Short Spear|Lembas|Dispatch|Melded Moxite|Rustvale Bridge|Boros Garrison|Ancient Den|Kor Skyfisher|Sneaky Snacker|Wind-Scarred Crag|Boros Garrison|Prismatic Strands|Glint Hawk|Lightning Bolt|Rustvale Bridge|Melded Moxite|Sneaky Snacker|Dispatch|Bojuka Bog|Makeshift Munitions|Wind-Scarred Crag|Thraben Charm|Melded Moxite|Pursue the Past|Ragged Short Spear|Great Furnace|Sneaky Snacker|Prismatic Strands|Glint Hawk|Galvanic Blast|Pursue the Past|Kor Skyfisher|Galvanic Blast|Kor Skyfisher|Plains|Dispatch|Ragged Short Spear|Thraben Charm|Glint Hawk|Mountain|Lightning Bolt|Glint Hawk|Pursue the Past|Great Furnace|Galvanic Blast
+--T1-H--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Rustvale Bridge [hand 8 / lib 52]
+m1: Rustvale Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Eldrazi Repurposer [hand 7 / lib 52]
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Scrapwork Mutt ★, Scrapwork Mutt ★, Dread Return ★, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap Forest + Khalni Garden
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Mountain [hand 8 / lib 51]
+m1: Ancient Den, Melded Moxite // Melded Moxite ETB resolves, discard Sneaky Snacker // Opp draws 2 (Great Furnace, Ancient Den) [hand 7 / lib 49] // Sneaky Snacker returns resolves, tap Ancient Den + Rustvale Bridge
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 7 / lib 49 / gy 0 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Town Greeter [hand 7 / lib 47]
+m1: Survivors' Encampment, Eldrazi Repurposer [paid Forest + Khalni Garden + Survivors' Encampment / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 4 / exile 0 / board 4 | O hand 7 / lib 49 / gy 0 / exile 0 / board 4]
+--T3-O--
+uk:
+dr: Pursue the Past [hand 8 / lib 48]
+m1: Ancient Den, Kor Skyfisher [paid Ancient Den + Rustvale Bridge / 1 land left] // Kor Skyfisher ETB resolves, Melded Moxite returns to hand
+co: Sneaky Snacker attack, Combat damage: 2 to Hero (Sneaky Snacker), Dispatch @ Eldrazi Repurposer [paid Ancient Den / 0 lands left] // Dispatch @ Eldrazi Repurposer resolves // hero: Exile Eldrazi Repurposer
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 47 / gy 4 / exile 1 / board 3 | O hand 6 / lib 48 / gy 1 / exile 0 / board 5]
+--T4-H--
+uk:
+dr: Forest [hand 6 / lib 46]
+m1: Winding Way [paid Forest + Khalni Garden / 1 land left] // Winding Way resolves // Winding Way (creature): reveals 4: Khalni Garden | Malevolent Rumble | Malevolent Rumble | Forest → hand: (none); GY: Khalni Garden | Malevolent Rumble | Malevolent Rumble | Forest, Forest, Winding Way [paid Forest + Survivors' Encampment / 0 lands left] // Winding Way resolves // Winding Way (creature): reveals 4: Lotleth Giant | Survivors' Encampment | Khalni Garden | Scrapwork Mutt → hand: Lotleth Giant | Scrapwork Mutt; GY: Survivors' Encampment | Khalni Garden
+co:
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 38 / gy 12 / exile 1 / board 4 | O hand 6 / lib 48 / gy 1 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Plains [hand 7 / lib 47]
+m1:
+co: Sneaky Snacker, Kor Skyfisher attack, Combat damage: 4 to Hero (Sneaky Snacker, Kor Skyfisher)
+m2: [rewind 1], Melded Moxite // Melded Moxite ETB resolves, discard Wind-Scarred Crag // Opp draws 2 (Galvanic Blast, Lembas) [hand 7 / lib 45], Great Furnace, Lembas [paid Rustvale Bridge + Ancient Den / 2 lands left] // Lembas ETB resolves, scry 1 (Ragged Short Spear to bottom), draw Lembas (Lembas) [hand 6 / lib 44]
+et: tap Ancient Den + Great Furnace
+[Life H 14 / O 20]
+[Cards H hand 5 / lib 38 / gy 12 / exile 1 / board 4 | O hand 6 / lib 44 / gy 2 / exile 0 / board 8]
+--T5-H--
+uk:
+dr: Stinkweed Imp [hand 6 / lib 37] // [rewind 1], tap 2x Forest
+m1: Scrapwork Mutt // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Molten Gatekeeper ★, Town Greeter, Holdout Settlement, Molten Gatekeeper ★) [hand 5 / lib 32], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Town Greeter [paid Survivors' Encampment + Khalni Garden + Eldrazi Spawn / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Molten Gatekeeper ★, Molten Gatekeeper ★, Eldrazi Repurposer, Town Greeter, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Unearth Scrapwork Mutt (haste, exile at EOT) [paid Eldrazi Spawn / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Scrapwork Mutt) [hand 4 / lib 27]
+co: Plant, Scrapwork Mutt attack, Combat damage: 2 to Opp (Plant, Scrapwork Mutt)
+m2: Sac Scrapwork Mutt, Sac Town Greeter, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Town Greeter, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Town Greeter, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY)
+et:
+[Life H 14 / O 8]
+[Cards H hand 4 / lib 27 / gy 21 / exile 3 / board 5 | O hand 6 / lib 44 / gy 2 / exile 0 / board 8]
+--T5-O--
+uk:
+dr: Dispatch [hand 7 / lib 43]
+m1: Dispatch @ Lotleth Giant // Dispatch @ Lotleth Giant resolves // hero: Exile Lotleth Giant // opp: tap Ancient Den
+co: Sneaky Snacker attacks, Kor Skyfisher attacks, Combat damage: 4 to Hero (Sneaky Snacker, Kor Skyfisher), tap Ancient Den + Great Furnace
+m2: Lembas // Lembas ETB resolves, scry 1 (Melded Moxite to bottom), draw Rustvale Bridge (Lembas) [hand 6 / lib 42], Great Furnace, Pursue the Past // Pursue the Past resolves (OL+2), discard Mountain, draw Boros Garrison (Pursue the Past) [hand 4 / lib 41], draw Ancient Den (Pursue the Past) [hand 5 / lib 40], tap Great Furnace + Rustvale Bridge
+et:
+[Life H 10 / O 10]
+[Cards H hand 4 / lib 27 / gy 21 / exile 4 / board 4 | O hand 5 / lib 40 / gy 5 / exile 0 / board 10]
+--T6-H--
+uk:
+dr: Wooded Ridgeline [hand 5 / lib 26]
+m1: Scrapwork Mutt [paid 2x Forest / 2 lands left] // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Gnaw to the Bone) [hand 4 / lib 25], Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Khalni Garden / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Holdout Settlement) [hand 4 / lib 24], Sac Plant, Sac Scrapwork Mutt, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 10 damage (10 creatures in GY)
+
+End: Opp concedes T6.
+==================
+
