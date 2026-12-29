@@ -690,7 +690,7 @@
    "strong": [
     "A fast Giant. They have no main-deck counterspells and nothing that touches our graveyard. Dread Return on Giant on turn 5 won game 1 {mo-e1410ccac3}.",
     {
-     "text": "Faerie Macabre in response to Reaping the Graves, on the creatures it targets. Don't spend it in your own turn {mo-dd1cfe5b96}.",
+     "text": "Faerie Macabre on a Stream of Thought already in their graveyard. Stream can't shuffle itself back, so only their second Stream can return it. Exile it before that one resolves {mo-dd1cfe5b96}. The other use is in response to Reaping the Graves, on the Viziers and Sojourners it targets.",
      "needs": [
       "Faerie Macabre"
      ]
@@ -699,7 +699,7 @@
    "beware": [
     "Snap bounces a reanimated Giant. Its damage has already happened, but plan the next Dread Return's three bodies early {mo-dd1cfe5b96}.",
     "Weather the Storm after sideboarding: it gained 23 in one turn {mo-878a061762}.",
-    "Stream of Thought can mill our last cards. They also use it on themselves to refill Reaping targets.",
+    "Stream of Thought with replicate is their finish: it mills our library. They also aim it at themselves to refill Reaping targets.",
     "Mwonvuli Acid-Moss destroys a land. Losing Encampment can cut our black sources for Dread Return."
    ],
    "updated": "2026-12-29",
