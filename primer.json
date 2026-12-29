@@ -232,7 +232,7 @@
    ],
    "strong": [
     "Toughness 5 or more. Bolt does 3 and Blast does 4, so one Ent can cost them two cards.",
-    "More big threats than they have Dispatches (4). Every Dispatch spent on a small creature can't hit Giant, Ent or Hunter, and unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}.",
+    "More big threats than they have Dispatches (4). Every Dispatch spent on a small creature can't hit Giant, Ent or Hunter, and unearthed Gatekeepers soak their Blasts for free {pt-1a1e74a016}. Repurposer and its Spawn ping twice each with two Gatekeepers out: 5 damage in one turn from an empty yard {pt-d90ed52fc1}.",
     "Imp as a blocker: our only answer to Glint Hawk, Kor Skyfisher and Snacker in the air. When all their attackers fly, Imps beat Ent or Giant as bodies {mo-1c4e5c2399}."
    ],
    "beware": [
@@ -241,7 +241,7 @@
     "Prismatic Strands naming black prevents Giant's damage. It can come from hand with no warning {mo-1c4e5c2399}.",
     "Makeshift Munitions pings our X/1s every turn and sets up a burn turn with Galvanic Blast. Grudge it first post-board, and flash back Gnaw before that burn turn {mo-ee9a6adff2}. Two Galvanic Blasts plus Bolt burned 11 in one turn while Gnaw sat in the yard {mo-4f1a58a33e}."
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-29"
   },
   {
    "id": "mono-blue-terror",
