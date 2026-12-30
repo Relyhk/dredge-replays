@@ -1,0 +1,146 @@
+G3 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | W
+Match: Bo3 | M1 G2 | 1-0 | post-board
+SB_H: +3 Ancient Grudge|+2 Masked Vandal|-1 Molten Gatekeeper|-2 Gnaw to the Bone|-2 Winding Way
+SB_O: +1 Krark-Clan Shaman|+2 Hydroblast|+1 Unexpected Fangs|-2 Black Mage's Rod|-1 Utrom Monitor|-1 Sewer-veillance Cam
+--0--
+Mull?: 0
+Hand: Generous Ent, Malevolent Rumble, Dread Return, Eldrazi Repurposer, Satyr Wayfinder, Forest, Masked Vandal
+--Opp--
+O.Mull?: 8
+O.Hand: Galvanic Blast, Drossforge Bridge, Seat of the Synod, Vault of Whispers, Krark-Clan Shaman, Blood Fountain, Black Mage's Rod
+SEED_H: Town Greeter|Forest|Stinkweed Imp|Town Greeter|Malevolent Rumble|Stinkweed Imp|Satyr Wayfinder|Scrapwork Mutt|Holdout Settlement|Haunted Mire|Survivors' Encampment|Khalni Garden|Wooded Ridgeline|Town Greeter|Generous Ent|Lotleth Giant|Ancient Grudge|Lotleth Giant|Ancient Grudge|Forest|Forest|Stinkweed Imp|Eldrazi Repurposer|Ancient Grudge|Malevolent Rumble|Molten Gatekeeper|Molten Gatekeeper|Dread Return|Survivors' Encampment|Lotleth Giant|Generous Ent|Forest|Holdout Settlement|Khalni Garden|Scrapwork Mutt|Holdout Settlement|Stinkweed Imp|Satyr Wayfinder|Malevolent Rumble|Generous Ent|Molten Gatekeeper|Eldrazi Repurposer|Dread Return|Scrapwork Mutt|Dread Return|Satyr Wayfinder|Town Greeter|Survivors' Encampment|Khalni Garden|Lotleth Giant|Khalni Garden|Masked Vandal|Scrapwork Mutt
+SEED_O: Seat of the Synod|Ichor Wellspring|Utrom Monitor|Unexpected Fangs|Mistvault Bridge|Silverbluff Bridge|Mistvault Bridge|Refurbished Familiar|Thoughtcast|Galvanic Blast|Great Furnace|Thoughtcast|Thoughtcast|Galvanic Blast|Drossforge Bridge|Myr Enforcer|Reckoner's Bargain|Silverbluff Bridge|Nihil Spellbomb|Reckoner's Bargain|Utrom Monitor|Ichor Wellspring|Vault of Whispers|Krark-Clan Shaman|Hydroblast|Ichor Wellspring|Great Furnace|Toxin Analysis|Reckoner's Bargain|Galvanic Blast|Nihil Spellbomb|Refurbished Familiar|Refurbished Familiar|Mistvault Bridge|Thoughtcast|Reckoner's Bargain|Blood Fountain|Vault of Whispers|Krark-Clan Shaman|Ichor Wellspring|Myr Enforcer|Drossforge Bridge|Makeshift Munitions|Myr Enforcer|Myr Enforcer|Vault of Whispers|Mountain|Krark-Clan Shaman|Refurbished Familiar|Mistvault Bridge|Drossforge Bridge|Toxin Analysis|Hydroblast
+--T1-O--
+uk:
+dr:
+m1: Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Town Greeter [hand 8 / lib 52]
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Seat of the Synod [hand 7 / lib 52]
+m1: Seat of the Synod, Black Mage's Rod [paid Drossforge Bridge + Seat of the Synod / 0 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co:
+m2:
+et: // hero: Cycle Generous Ent, search, Forest to hand, shuffle library
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 51 / gy 1 / exile 0 / board 1 | O hand 5 / lib 52 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 50]
+m1: Forest, Masked Vandal // Masked Vandal resolves // Masked Vandal ETB resolves, Exile Generous Ent from graveyard // opp: Exile Drossforge Bridge // hero: tap 2x Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 50 / gy 0 / exile 1 / board 3 | O hand 5 / lib 52 / gy 0 / exile 1 / board 2]
+--T3-O--
+uk:
+dr: Ichor Wellspring [hand 6 / lib 51]
+m1: Vault of Whispers, Ichor Wellspring [paid Seat of the Synod + Vault of Whispers / 0 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Ichor Wellspring ETB resolves, draw Utrom Monitor (Ichor Wellspring) [hand 5 / lib 50]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 50 / gy 0 / exile 1 / board 3 | O hand 5 / lib 50 / gy 0 / exile 1 / board 4]
+--T3-H--
+uk:
+dr: Survivors' Encampment [hand 7 / lib 49]
+m1: Survivors' Encampment
+co: Masked Vandal attack, Combat damage: 1 to Opp (Masked Vandal), tap 2x Forest + Survivors' Encampment
+m2: Eldrazi Repurposer // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves
+et:
+[Life H 19 / O 19]
+[Cards H hand 5 / lib 49 / gy 0 / exile 1 / board 5 | O hand 5 / lib 50 / gy 0 / exile 1 / board 4]
+--T4-O--
+uk:
+dr: Unexpected Fangs [hand 6 / lib 49]
+m1: Seat of the Synod, Utrom Monitor [paid Seat of the Synod / 2 lands left]
+co:
+m2:
+et:
+[Life H 19 / O 19]
+[Cards H hand 5 / lib 49 / gy 0 / exile 1 / board 5 | O hand 4 / lib 49 / gy 0 / exile 1 / board 6]
+--T4-H--
+uk:
+dr: Dread Return [hand 6 / lib 48]
+m1:
+co: Eldrazi Repurposer attacks // opp: Block Eldrazi Repurposer with Utrom Monitor, Unexpected Fangs @ Utrom Monitor [paid Vault of Whispers + Seat of the Synod / 0 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Unexpected Fangs @ Utrom Monitor resolves // opp: Utrom Monitor +1 +1/+1 (1 total), Utrom Monitor +1 lifelink (1 total), Utrom Monitor lifelink (OL+4) // hero: Eldrazi Repurposer dies in combat // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // [rewind 1]
+m2: Malevolent Rumble [paid 2x Forest / 1 land left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Khalni Garden, Satyr Wayfinder, Survivors' Encampment, Malevolent Rumble picks Survivors' Encampment, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Town Greeter [paid Survivors' Encampment + Eldrazi Spawn / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Town Greeter, Generous Ent, Forest, Khalni Garden, Town Greeter picks Khalni Garden, Survivors' Encampment, Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Satyr Wayfinder [paid Survivors' Encampment + Eldrazi Spawn / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Ancient Grudge ★, Molten Gatekeeper ★, Scrapwork Mutt ★, Holdout Settlement, Satyr Wayfinder picks Holdout Settlement
+et:
+[Life H 18 / O 23]
+[Cards H hand 5 / lib 36 / gy 11 / exile 1 / board 7 | O hand 3 / lib 49 / gy 1 / exile 1 / board 6]
+--T5-O--
+uk:
+dr: Mistvault Bridge [hand 4 / lib 48]
+m1:
+co: Utrom Monitor attacks, Combat damage: 4 to Hero (Utrom Monitor), Utrom Monitor lifelink (OL+4)
+m2: Mistvault Bridge [tapped]
+et: [rewind 1]
+[Life H 14 / O 27]
+[Cards H hand 5 / lib 36 / gy 11 / exile 1 / board 7 | O hand 3 / lib 48 / gy 1 / exile 1 / board 7]
+--T5-H--
+uk:
+dr: Malevolent Rumble [hand 6 / lib 35], flashback Ancient Grudge @ Utrom Monitor [paid Forest / 3 lands left] // [rewind 3] // flashback Ancient Grudge @ Utrom Monitor resolves // opp: Utrom Monitor dies
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Survivors' Encampment mana ability (colored, tapped Town Greeter), Dread Return @ Generous Ent [paid Holdout Settlement + 2x Survivors' Encampment + Forest / 0 lands left] // Dread Return @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co: Masked Vandal, Satyr Wayfinder attack, Combat damage: 2 to Opp (Masked Vandal, Satyr Wayfinder)
+m2:
+et:
+[Life H 14 / O 25]
+[Cards H hand 4 / lib 35 / gy 10 / exile 2 / board 9 | O hand 3 / lib 48 / gy 2 / exile 1 / board 6]
+--T6-O--
+uk:
+dr: Silverbluff Bridge [hand 4 / lib 47]
+m1: Silverbluff Bridge [tapped] // [rewind 1], Blood Fountain [paid Vault of Whispers / 3 lands left] // Blood Fountain ETB resolves, creates a Blood token // Black Mage's Rod deals 1 damage resolves (HL-1)
+co:
+m2:
+et:
+[Life H 13 / O 25]
+[Cards H hand 4 / lib 35 / gy 10 / exile 2 / board 9 | O hand 2 / lib 47 / gy 2 / exile 1 / board 8]
+--T6-H--
+uk:
+dr: Lotleth Giant [hand 5 / lib 34]
+m1:
+co: [rewind 4], Masked Vandal attacks, Town Greeter attacks, Satyr Wayfinder attacks, Generous Ent attacks, Combat damage: 8 to Opp (Masked Vandal, Town Greeter, Satyr Wayfinder, Generous Ent)
+m2: Malevolent Rumble [paid 2x Forest / 3 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Haunted Mire, Khalni Garden, Malevolent Rumble, Eldrazi Repurposer, Malevolent Rumble picks Eldrazi Repurposer, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Repurposer [paid Holdout Settlement + 2x Survivors' Encampment / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et:
+[Life H 13 / O 17]
+[Cards H hand 3 / lib 30 / gy 14 / exile 2 / board 11 | O hand 2 / lib 47 / gy 2 / exile 1 / board 8]
+--T7-O--
+uk:
+dr: Mistvault Bridge [hand 3 / lib 46], tap Silverbluff Bridge
+m1: Krark-Clan Shaman, Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves, draw Refurbished Familiar (Ichor Wellspring) [hand 3 / lib 45], Krark-Clan Shaman activated (sacrificed Blood), Sac Blood, Krark-Clan Shaman activated (sacrificed Black Mage's Rod), Sac Black Mage's Rod, Krark-Clan Shaman activated (sacrificed Mistvault Bridge) [paid Mistvault Bridge + Vault of Whispers / 2 lands left], Sac Mistvault Bridge, Galvanic Blast @ Generous Ent // Galvanic Blast @ Generous Ent resolves // Galvanic Blast deals 4 damage to Generous Ent // Krark-Clan Shaman activated (sacrificed Mistvault Bridge) resolves // Krark-Clan Shaman deals 1 damage to Masked Vandal // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Town Greeter // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Generous Ent // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Eldrazi Repurposer // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Plant // Krark-Clan Shaman deals 1 damage to Hero Token // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // hero: Eldrazi Spawn dies, Town Greeter dies, Satyr Wayfinder dies, Eldrazi Spawn dies, Eldrazi Spawn dies, Plant dies // opp: Hero Token dies, Krark-Clan Shaman dies // Krark-Clan Shaman activated (sacrificed Black Mage's Rod) resolves // Krark-Clan Shaman deals 1 damage to Masked Vandal // Krark-Clan Shaman deals 1 damage to Generous Ent // Krark-Clan Shaman deals 1 damage to Eldrazi Repurposer // Krark-Clan Shaman activated (sacrificed Blood) resolves // Krark-Clan Shaman deals 1 damage to Masked Vandal // Krark-Clan Shaman deals 1 damage to Generous Ent // Krark-Clan Shaman deals 1 damage to Eldrazi Repurposer // hero: Masked Vandal dies, Generous Ent dies, Eldrazi Repurposer dies // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // hero: Eldrazi Spawn dies // opp: Refurbished Familiar // [rewind 6] // Refurbished Familiar ETB resolves // hero: discard Lotleth Giant
+co:
+m2:
+et:
+[Life H 13 / O 17]
+[Cards H hand 2 / lib 30 / gy 20 / exile 2 / board 6 | O hand 1 / lib 45 / gy 7 / exile 1 / board 6]
+--T7-H--
+uk:
+dr: Lotleth Giant [hand 3 / lib 29]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Survivors' Encampment mana ability (colored, tapped Plant), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 5 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Survivors' Encampment mana ability (colored, tapped Molten Gatekeeper), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Forest / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Town Greeter) [hand 2 / lib 28], Town Greeter [paid Forest + Holdout Settlement / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Town Greeter ETB resolves // Town Greeter mills 4: Lotleth Giant, Lotleth Giant, Masked Vandal, Forest, Town Greeter picks Forest
+co: Scrapwork Mutt attacks // opp: Block Scrapwork Mutt with Refurbished Familiar, Refurbished Familiar dies in combat // hero: Scrapwork Mutt dies in combat // Scrapwork Mutt exiled (unearth — would leave battlefield)
+m2: Sac Plant, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Town Greeter, flashback Dread Return (sacrificed Plant, Molten Gatekeeper, Town Greeter) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Molten Gatekeeper, Town Greeter) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 14 damage (14 creatures in GY)
+et:
+[Life H 13 / O 1]
+[Cards H hand 2 / lib 24 / gy 21 / exile 5 / board 8 | O hand 1 / lib 45 / gy 8 / exile 1 / board 5]
+--T8-O--
+uk:
+dr: Thoughtcast [hand 2 / lib 44]
+m1: Thoughtcast [paid Seat of the Synod / 3 lands left] // Thoughtcast resolves, draw Galvanic Blast (Thoughtcast) [hand 2 / lib 43], draw Great Furnace (Thoughtcast) [hand 3 / lib 42]
+
+End: Opp concedes T8.
+Notes: I must be playing grixis wrong
+==================
