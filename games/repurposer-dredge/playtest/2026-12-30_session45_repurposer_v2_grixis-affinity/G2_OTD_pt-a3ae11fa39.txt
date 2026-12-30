@@ -1,0 +1,208 @@
+G2 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | W
+Match: Bo3 | M1 G2 | 1-0 | post-board
+SB_H: +3 Ancient Grudge|+2 Masked Vandal|-2 Molten Gatekeeper|-1 Gnaw to the Bone|-2 Winding Way
+SB_O: +1 Krark-Clan Shaman|+2 Hydroblast|+1 Unexpected Fangs|-2 Black Mage's Rod|-1 Utrom Monitor|-1 Sewer-veillance Cam
+--0--
+Mull?: 0
+Hand: Dread Return, Malevolent Rumble, 2x Stinkweed Imp, 2x Forest, Town Greeter
+--Opp--
+O.Mull?: 1
+O.Hand: 2x Utrom Monitor, Krark-Clan Shaman, Thoughtcast, Nihil Spellbomb, Drossforge Bridge, Vault of Whispers
+SEED_H: Haunted Mire|Gnaw to the Bone|Stinkweed Imp|Survivors' Encampment|Scrapwork Mutt|Masked Vandal|Satyr Wayfinder|Survivors' Encampment|Survivors' Encampment|Scrapwork Mutt|Holdout Settlement|Khalni Garden|Forest|Malevolent Rumble|Eldrazi Repurposer|Forest|Ancient Grudge|Generous Ent|Molten Gatekeeper|Khalni Garden|Molten Gatekeeper|Satyr Wayfinder|Malevolent Rumble|Eldrazi Repurposer|Holdout Settlement|Wooded Ridgeline|Lotleth Giant|Town Greeter|Eldrazi Repurposer|Dread Return|Satyr Wayfinder|Generous Ent|Scrapwork Mutt|Holdout Settlement|Lotleth Giant|Lotleth Giant|Ancient Grudge|Masked Vandal|Lotleth Giant|Ancient Grudge|Dread Return|Satyr Wayfinder|Khalni Garden|Dread Return|Town Greeter|Forest|Scrapwork Mutt|Generous Ent|Stinkweed Imp|Malevolent Rumble|Town Greeter|Generous Ent|Khalni Garden
+SEED_O: Ichor Wellspring|Silverbluff Bridge|Black Mage's Rod|Mountain|Vault of Whispers|Mistvault Bridge|Refurbished Familiar|Mistvault Bridge|Ichor Wellspring|Reckoner's Bargain|Toxin Analysis|Vault of Whispers|Ichor Wellspring|Reckoner's Bargain|Mistvault Bridge|Reckoner's Bargain|Myr Enforcer|Refurbished Familiar|Unexpected Fangs|Drossforge Bridge|Great Furnace|Refurbished Familiar|Galvanic Blast|Myr Enforcer|Silverbluff Bridge|Reckoner's Bargain|Galvanic Blast|Drossforge Bridge|Galvanic Blast|Seat of the Synod|Blood Fountain|Seat of the Synod|Galvanic Blast|Vault of Whispers|Hydroblast|Blood Fountain|Myr Enforcer|Krark-Clan Shaman|Thoughtcast|Makeshift Munitions|Nihil Spellbomb|Drossforge Bridge|Refurbished Familiar|Mistvault Bridge|Myr Enforcer|Krark-Clan Shaman|Great Furnace|Hydroblast|Toxin Analysis|Krark-Clan Shaman|Thoughtcast|Ichor Wellspring|Thoughtcast
+--T1-O--
+uk:
+dr: [advice for Opp]
+m1: Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Haunted Mire [hand 8 / lib 52]
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Ichor Wellspring [hand 7 / lib 52] // [advice for Opp]
+m1: Vault of Whispers, Ichor Wellspring // Ichor Wellspring ETB resolves, draw Silverbluff Bridge (Ichor Wellspring) [hand 6 / lib 51], tap Drossforge Bridge + Vault of Whispers
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Gnaw to the Bone [hand 8 / lib 51]
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Stinkweed Imp, Survivors' Encampment, Scrapwork Mutt ★, Masked Vandal, Malevolent Rumble picks Masked Vandal, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap Forest + Haunted Mire
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Black Mage's Rod [hand 7 / lib 50]
+m1: [advice for Opp]
+co:
+m2: Silverbluff Bridge [tapped], Nihil Spellbomb [paid Vault of Whispers / 1 land left], Krark-Clan Shaman [paid Drossforge Bridge / 0 lands left]
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 4 / lib 50 / gy 0 / exile 0 / board 6]
+--T3-H--
+uk:
+dr: Satyr Wayfinder [hand 8 / lib 46]
+m1: Forest, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Masked Vandal [paid Forest + Eldrazi Spawn / 2 lands left] // [advice for Opp] // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // Nihil Spellbomb activated @ Hero resolves, all graveyard (4) to exile // Masked Vandal ETB fizzles, Town Greeter [paid Forest + Haunted Mire / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Survivors' Encampment, Scrapwork Mutt ★, Holdout Settlement, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 42 / gy 3 / exile 4 / board 5 | O hand 4 / lib 50 / gy 1 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Mountain [hand 5 / lib 49]
+m1: [advice for Opp], Mountain // [rewind 2], Black Mage's Rod [paid Vault of Whispers + Mountain / 2 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token, Thoughtcast [paid Silverbluff Bridge / 1 land left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Thoughtcast resolves, draw Vault of Whispers (Thoughtcast) [hand 3 / lib 48], draw Mistvault Bridge (Thoughtcast) [hand 4 / lib 47]
+co:
+m2:
+et:
+[Life H 19 / O 20]
+[Cards H hand 6 / lib 42 / gy 3 / exile 4 / board 5 | O hand 4 / lib 47 / gy 2 / exile 0 / board 7]
+--T4-H--
+uk:
+dr: Khalni Garden [hand 7 / lib 41]
+m1:
+co: Masked Vandal attacks, Town Greeter attacks // opp: Block Town Greeter with Hero Token // hero: Combat damage: 1 to Opp (Masked Vandal) // opp: Hero Token dies in combat // hero: Town Greeter dies in combat, tap Haunted Mire + 2x Forest
+m2: Stinkweed Imp, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et:
+[Life H 19 / O 19]
+[Cards H hand 5 / lib 41 / gy 4 / exile 4 / board 6 | O hand 4 / lib 47 / gy 2 / exile 0 / board 7]
+--T5-O--
+uk:
+dr: Refurbished Familiar [hand 5 / lib 46] // [advice for Opp]
+m1: Mistvault Bridge [tapped], Utrom Monitor [paid Silverbluff Bridge / 3 lands left], Black Mage's Rod activated @ Utrom Monitor [paid Drossforge Bridge + Mountain + Vault of Whispers / 0 lands left] // Black Mage's Rod activated @ Utrom Monitor resolves, Black Mage's Rod enchants Utrom Monitor
+co:
+m2:
+et:
+[Life H 19 / O 19]
+[Cards H hand 5 / lib 41 / gy 4 / exile 4 / board 6 | O hand 3 / lib 46 / gy 2 / exile 0 / board 9]
+--T5-H--
+uk:
+dr: Forest [hand 6 / lib 40], tap 2x Forest
+m1: Satyr Wayfinder // Satyr Wayfinder resolves // [rewind 1] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Malevolent Rumble, Eldrazi Repurposer, Ancient Grudge ★, Forest, Satyr Wayfinder picks Forest
+co: Stinkweed Imp attacks, Combat damage: 1 to Opp (Stinkweed Imp)
+m2: Survivors' Encampment // [rewind 2], Stinkweed Imp [paid Haunted Mire + Khalni Garden + Survivors' Encampment / 0 lands left] // [advice for Opp] // Stinkweed Imp resolves
+et:
+[Life H 19 / O 18]
+[Cards H hand 4 / lib 36 / gy 7 / exile 4 / board 9 | O hand 3 / lib 46 / gy 2 / exile 0 / board 9]
+--T6-O--
+uk:
+dr: Mistvault Bridge [hand 4 / lib 45]
+m1: Mistvault Bridge [tapped], Utrom Monitor [paid Silverbluff Bridge / 4 lands left] // [rewind 2]
+co:
+m2:
+et:
+[Life H 19 / O 18]
+[Cards H hand 4 / lib 36 / gy 7 / exile 4 / board 9 | O hand 2 / lib 45 / gy 2 / exile 0 / board 11]
+--T6-H--
+uk:
+dr: Generous Ent [hand 5 / lib 35]
+m1:
+co: Stinkweed Imp attacks, Stinkweed Imp attacks, Combat damage: 2 to Opp (Stinkweed Imp, Stinkweed Imp)
+m2: Forest, Generous Ent [paid 3x Forest + Haunted Mire + Khalni Garden + Survivors' Encampment / 0 lands left] // Generous Ent resolves // Generous Ent ETB resolves, Generous Ent creates a Food token
+et:
+[Life H 19 / O 16]
+[Cards H hand 3 / lib 35 / gy 7 / exile 4 / board 11 | O hand 2 / lib 45 / gy 2 / exile 0 / board 11]
+--T7-O--
+uk:
+dr: Ichor Wellspring [hand 3 / lib 44], tap Mountain + Vault of Whispers
+m1: Ichor Wellspring // Black Mage's Rod deals 1 damage resolves (HL-1) // Ichor Wellspring ETB resolves, draw Reckoner's Bargain (Ichor Wellspring) [hand 3 / lib 43], Vault of Whispers, Sac Ichor Wellspring, Reckoner's Bargain (sacrificed Ichor Wellspring) [paid Vault of Whispers + Mistvault Bridge / 3 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Ichor Wellspring to graveyard resolves, draw Toxin Analysis (Ichor Wellspring) [hand 2 / lib 42] // Reckoner's Bargain (sacrificed Ichor Wellspring) resolves (OL+2), draw Vault of Whispers (Reckoner's Bargain) [hand 3 / lib 41], draw Ichor Wellspring (Reckoner's Bargain) [hand 4 / lib 40], Toxin Analysis @ Krark-Clan Shaman [paid Mistvault Bridge / 2 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Toxin Analysis @ Krark-Clan Shaman resolves // Krark-Clan Shaman gains deathtouch and lifelink, Toxin Analysis creates a Clue token, Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves, draw Reckoner's Bargain (Ichor Wellspring) [hand 4 / lib 39] // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Masked Vandal // Krark-Clan Shaman deals 1 damage to Plant // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Generous Ent // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman, Krark-Clan Shaman lifelink (OL+5) // hero: Masked Vandal dies, Plant dies, Satyr Wayfinder dies, Generous Ent dies // opp: Krark-Clan Shaman dies
+co: Utrom Monitor, Utrom Monitor attack, Combat damage: 7 to Hero (Utrom Monitor, Utrom Monitor)
+m2:
+et:
+[Life H 9 / O 23]
+[Cards H hand 3 / lib 35 / gy 10 / exile 4 / board 8 | O hand 4 / lib 39 / gy 7 / exile 0 / board 10]
+--T7-H--
+uk:
+dr: Molten Gatekeeper [hand 4 / lib 34]
+m1: Gnaw to the Bone [paid 3x Forest / 3 lands left] // Gnaw to the Bone resolves // Gnaw to the Bone: gain 12 life (6 creatures in GY), Forest, Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Dread Return @ Generous Ent [paid Haunted Mire + Forest + Khalni Garden + Survivors' Encampment / 0 lands left] // [advice for Opp] // Dread Return @ Generous Ent resolves, Generous Ent returns to battlefield // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et: [rewind 2] // opp: Sac Vault of Whispers, Reckoner's Bargain (sacrificed Vault of Whispers) [paid Silverbluff Bridge + Drossforge Bridge / 0 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Reckoner's Bargain (sacrificed Vault of Whispers) resolves // opp: draw Mistvault Bridge (Reckoner's Bargain) [hand 4 / lib 38], draw Reckoner's Bargain (Reckoner's Bargain) [hand 5 / lib 37]
+[Life H 20 / O 23]
+[Cards H hand 1 / lib 34 / gy 11 / exile 4 / board 10 | O hand 5 / lib 37 / gy 9 / exile 0 / board 9]
+--T8-O--
+uk:
+dr: Myr Enforcer [hand 6 / lib 36]
+m1: [advice for Opp], Vault of Whispers, Ichor Wellspring [paid Vault of Whispers + Mountain / 5 lands left] // Ichor Wellspring ETB resolves, draw Refurbished Familiar (Ichor Wellspring) [hand 5 / lib 35] // Black Mage's Rod deals 1 damage resolves (HL-1), Sac Ichor Wellspring, Reckoner's Bargain (sacrificed Ichor Wellspring) [paid Vault of Whispers + Mistvault Bridge / 3 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Ichor Wellspring to graveyard resolves, draw Unexpected Fangs (Ichor Wellspring) [hand 5 / lib 34] // Reckoner's Bargain (sacrificed Ichor Wellspring) resolves (OL+2), draw Drossforge Bridge (Reckoner's Bargain) [hand 6 / lib 33], draw Great Furnace (Reckoner's Bargain) [hand 7 / lib 32] // [advice for Opp], Myr Enforcer [paid Mistvault Bridge / 2 lands left], Refurbished Familiar // Refurbished Familiar ETB resolves // hero: discard Molten Gatekeeper // opp: Refurbished Familiar [paid Drossforge Bridge / 1 land left] // Refurbished Familiar ETB resolves, draw Refurbished Familiar (Refurbished Familiar) [hand 5 / lib 31]
+co:
+m2:
+et:
+[Life H 18 / O 25]
+[Cards H hand 0 / lib 34 / gy 12 / exile 4 / board 10 | O hand 5 / lib 31 / gy 11 / exile 0 / board 13]
+--T8-H--
+uk:
+dr: Khalni Garden [hand 1 / lib 33]
+m1:
+co: Stinkweed Imp attacks, Stinkweed Imp attacks // [advice for Opp], Combat damage: 2 to Opp (Stinkweed Imp, Stinkweed Imp)
+m2: [rewind 2], Sac Stinkweed Imp, Sac Stinkweed Imp, Sac Generous Ent, flashback Dread Return (sacrificed Stinkweed Imp, Stinkweed Imp, Generous Ent) @ Scrapwork Mutt // flashback Dread Return (sacrificed Stinkweed Imp, Stinkweed Imp, Generous Ent) @ Scrapwork Mutt resolves, Scrapwork Mutt returns to battlefield // Scrapwork Mutt ETB resolves, discard Khalni Garden, Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Satyr Wayfinder, Malevolent Rumble, Eldrazi Repurposer, Holdout Settlement) [hand 1 / lib 28], Stinkweed Imp [paid 2x Forest + Haunted Mire / 4 lands left]
+et:
+[Life H 18 / O 23]
+[Cards H hand 0 / lib 28 / gy 18 / exile 5 / board 9 | O hand 5 / lib 31 / gy 11 / exile 0 / board 13]
+--T9-O--
+uk:
+dr: Galvanic Blast [hand 6 / lib 30] // [advice for Opp]
+m1: Great Furnace, Refurbished Familiar [paid Vault of Whispers / 7 lands left] // Refurbished Familiar ETB resolves, draw Myr Enforcer (Refurbished Familiar) [hand 5 / lib 29], Clue activated [paid Vault of Whispers + Mountain / 5 lands left], Sac Clue // Clue activated resolves, draw Silverbluff Bridge (Clue) [hand 6 / lib 28], Galvanic Blast @ Stinkweed Imp [paid Great Furnace / 4 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Galvanic Blast @ Stinkweed Imp resolves // Galvanic Blast deals 4 damage to Stinkweed Imp // hero: Stinkweed Imp dies
+co: Utrom Monitor attacks, Utrom Monitor attacks, Myr Enforcer attacks, Refurbished Familiar attacks, Refurbished Familiar attacks, Unexpected Fangs @ Utrom Monitor [paid Mistvault Bridge + Silverbluff Bridge / 2 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // hero: flashback Ancient Grudge @ Utrom Monitor [paid Forest / 3 lands left] // flashback Ancient Grudge @ Utrom Monitor resolves, Utrom Monitor dies // Unexpected Fangs @ Utrom Monitor fizzles // [rewind 1], Combat damage: 12 to Hero (Utrom Monitor, Utrom Monitor, Myr Enforcer, Refurbished Familiar, Refurbished Familiar)
+m2: Myr Enforcer
+et: // hero: flashback Gnaw to the Bone [paid Forest + Khalni Garden + Survivors' Encampment / 0 lands left] // flashback Gnaw to the Bone resolves // Gnaw to the Bone: gain 22 life (11 creatures in GY)
+[Life H 26 / O 23]
+[Cards H hand 0 / lib 28 / gy 17 / exile 7 / board 8 | O hand 3 / lib 28 / gy 14 / exile 0 / board 15]
+--T9-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Lotleth Giant, Town Greeter, Eldrazi Repurposer, Dread Return ★) [hand 1 / lib 23], Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 6 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, tap Haunted Mire + Khalni Garden + Forest
+m1: Stinkweed Imp // Stinkweed Imp resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Sac Scrapwork Mutt, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Stinkweed Imp, flashback Dread Return (sacrificed Scrapwork Mutt, Molten Gatekeeper, Stinkweed Imp) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Molten Gatekeeper, Stinkweed Imp) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+co:
+m2:
+et:
+[Life H 26 / O 9]
+[Cards H hand 0 / lib 23 / gy 20 / exile 9 / board 8 | O hand 3 / lib 28 / gy 14 / exile 0 / board 15]
+--T10-O--
+uk:
+dr: Reckoner's Bargain [hand 4 / lib 27]
+m1: [advice for Opp] // [rewind 3], tap Vault of Whispers + Mountain
+co: Utrom Monitor attacks, Myr Enforcer attacks, Refurbished Familiar attacks, Myr Enforcer attacks // hero: Block Myr Enforcer with Lotleth Giant // opp: Sac Myr Enforcer, Reckoner's Bargain (sacrificed Myr Enforcer) [paid Silverbluff Bridge / 6 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Reckoner's Bargain (sacrificed Myr Enforcer) resolves (OL+7), draw Galvanic Blast (Reckoner's Bargain) [hand 4 / lib 26], draw Drossforge Bridge (Reckoner's Bargain) [hand 5 / lib 25], Combat damage: 10 to Hero (Utrom Monitor, Refurbished Familiar, Myr Enforcer)
+m2: [advice for Opp], Silverbluff Bridge [tapped]
+et: [rewind 2] // hero: Food activated [paid 2x Forest / 1 land left], Sac Food // Food activated resolves (HL+3)
+[Life H 18 / O 16]
+[Cards H hand 0 / lib 23 / gy 20 / exile 9 / board 8 | O hand 4 / lib 25 / gy 16 / exile 0 / board 15]
+--T10-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Generous Ent, Scrapwork Mutt ★, Holdout Settlement, Lotleth Giant) [hand 1 / lib 18], tap Haunted Mire + 2x Forest
+m1: Stinkweed Imp
+co:
+m2:
+et: [advice for Opp]
+[Life H 18 / O 16]
+[Cards H hand 0 / lib 18 / gy 24 / exile 9 / board 9 | O hand 4 / lib 25 / gy 16 / exile 0 / board 15]
+--T11-O--
+uk:
+dr: Galvanic Blast [hand 5 / lib 24]
+m1: Drossforge Bridge [tapped], Galvanic Blast @ Stinkweed Imp [paid Mountain / 8 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Galvanic Blast @ Stinkweed Imp resolves // Galvanic Blast deals 4 damage to Stinkweed Imp // hero: Stinkweed Imp dies
+co: Utrom Monitor attacks, Refurbished Familiar attacks, Refurbished Familiar attacks, Refurbished Familiar attacks, Combat damage: 10 to Hero (Utrom Monitor, Refurbished Familiar, Refurbished Familiar, Refurbished Familiar)
+m2:
+et: [rewind 1] // hero: Food activated [paid 2x Forest / 2 lands left], Sac Food // Food activated resolves (HL+3)
+[Life H 10 / O 16]
+[Cards H hand 0 / lib 18 / gy 25 / exile 9 / board 8 | O hand 3 / lib 24 / gy 17 / exile 0 / board 16]
+--T11-H--
+uk:
+dr: Lotleth Giant [hand 1 / lib 17], tap 4x Forest + Haunted Mire + Khalni Garden + Survivors' Encampment
+m1: Lotleth Giant // Lotleth Giant ETB resolves // Lotleth Giant deals 17 damage (17 creatures in GY)
+
+End: Opp concedes T11.
+==================

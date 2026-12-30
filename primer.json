@@ -398,7 +398,7 @@
    "strong": [
     "Giant's damage before they've stabilized. A Giant that dies attacking goes back to the yard for the next Dread Return {pt-ae95078f1a}.",
     "Refurbished Familiar's discard can help us. We've thrown away Imp and Giant to it.",
-    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it. But an Imp on the battlefield can't dredge: discard it to Mutt and cast it a turn later {pt-a530bfb71c}.",
+    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it. But an Imp on the battlefield can't dredge: discard it to Mutt and cast it a turn later {pt-a530bfb71c}. On a kill turn, dredge instead of drawing: dredging Imp, then a Mutt unearth that discards Imp, sees ten cards for a Dread Return {pt-a3ae11fa39}.",
     "After sideboarding, attack their mana: Ancient Grudge and its flashback on artifact lands {pt-f714e6e599} {pt-93510c3d2f}, or Masked Vandal exiling a Bridge (indestructible, so Grudge can't) when it's their only red source for Shaman and Galvanic Blast {pt-49ac8f7161}."
    ],
    "beware": [
