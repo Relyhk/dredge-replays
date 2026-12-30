@@ -1,0 +1,119 @@
+G2 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | W
+Match: Bo3 | M1 G2 | 1-0 | post-board
+SB_H: +3 Ancient Grudge|+2 Masked Vandal|-1 Molten Gatekeeper|-2 Gnaw to the Bone|-2 Winding Way
+SB_O: +1 Krark-Clan Shaman|+2 Hydroblast|+1 Unexpected Fangs|-2 Black Mage's Rod|-1 Utrom Monitor|-1 Sewer-veillance Cam
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Eldrazi Repurposer, Ancient Grudge, 2x Forest, Scrapwork Mutt, Lotleth Giant
+--Opp--
+O.Mull?: 0
+O.Hand: Ichor Wellspring, Blood Fountain, Black Mage's Rod, Myr Enforcer, Vault of Whispers, Krark-Clan Shaman, Seat of the Synod
+SEED_H: Khalni Garden|Eldrazi Repurposer|Survivors' Encampment|Satyr Wayfinder|Satyr Wayfinder|Stinkweed Imp|Lotleth Giant|Malevolent Rumble|Generous Ent|Satyr Wayfinder|Malevolent Rumble|Stinkweed Imp|Town Greeter|Masked Vandal|Malevolent Rumble|Lotleth Giant|Molten Gatekeeper|Malevolent Rumble|Scrapwork Mutt|Khalni Garden|Generous Ent|Haunted Mire|Ancient Grudge|Forest|Survivors' Encampment|Scrapwork Mutt|Holdout Settlement|Molten Gatekeeper|Dread Return|Eldrazi Repurposer|Generous Ent|Satyr Wayfinder|Holdout Settlement|Forest|Town Greeter|Scrapwork Mutt|Stinkweed Imp|Masked Vandal|Forest|Stinkweed Imp|Molten Gatekeeper|Wooded Ridgeline|Generous Ent|Lotleth Giant|Khalni Garden|Town Greeter|Dread Return|Dread Return|Survivors' Encampment|Ancient Grudge|Dread Return|Khalni Garden|Town Greeter
+SEED_O: Ichor Wellspring|Krark-Clan Shaman|Toxin Analysis|Myr Enforcer|Myr Enforcer|Krark-Clan Shaman|Reckoner's Bargain|Thoughtcast|Ichor Wellspring|Toxin Analysis|Utrom Monitor|Refurbished Familiar|Hydroblast|Silverbluff Bridge|Mistvault Bridge|Krark-Clan Shaman|Drossforge Bridge|Nihil Spellbomb|Galvanic Blast|Reckoner's Bargain|Drossforge Bridge|Nihil Spellbomb|Great Furnace|Vault of Whispers|Mistvault Bridge|Drossforge Bridge|Utrom Monitor|Refurbished Familiar|Thoughtcast|Myr Enforcer|Great Furnace|Hydroblast|Blood Fountain|Mistvault Bridge|Galvanic Blast|Seat of the Synod|Galvanic Blast|Thoughtcast|Vault of Whispers|Reckoner's Bargain|Silverbluff Bridge|Vault of Whispers|Mountain|Makeshift Munitions|Reckoner's Bargain|Mistvault Bridge|Thoughtcast|Galvanic Blast|Ichor Wellspring|Drossforge Bridge|Unexpected Fangs|Refurbished Familiar|Refurbished Familiar
+--T1-O--
+uk:
+dr:
+m1: Vault of Whispers, Blood Fountain [paid Vault of Whispers / 0 lands left] // Blood Fountain ETB resolves, creates a Blood token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T1-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk:
+dr: Ichor Wellspring [hand 6 / lib 52]
+m1: Seat of the Synod, Black Mage's Rod [paid Seat of the Synod + Vault of Whispers / 0 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 4 / lib 52 / gy 0 / exile 0 / board 4]
+--T2-H--
+uk:
+dr: Eldrazi Repurposer [hand 8 / lib 51]
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Plant), Ancient Grudge @ Seat of the Synod [paid Holdout Settlement + Khalni Garden / 0 lands left] // Ancient Grudge @ Seat of the Synod resolves // opp: Seat of the Synod dies
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 51 / gy 1 / exile 0 / board 2 | O hand 4 / lib 52 / gy 1 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Krark-Clan Shaman [hand 5 / lib 51]
+m1:
+co: Hero Token attack, Combat damage: 2 to Hero (Hero Token), Blood activated [paid Vault of Whispers / 0 lands left], discard Myr Enforcer, Sac Blood // Blood activated resolves, draw Toxin Analysis (Blood) [hand 5 / lib 50]
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 51 / gy 1 / exile 0 / board 2 | O hand 5 / lib 50 / gy 2 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Survivors' Encampment [hand 7 / lib 50]
+m1: Forest, Scrapwork Mutt [paid Forest + Holdout Settlement / 1 land left] // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Satyr Wayfinder) [hand 5 / lib 49], flashback Ancient Grudge @ Vault of Whispers [paid Khalni Garden / 0 lands left] // flashback Ancient Grudge @ Vault of Whispers resolves // opp: Vault of Whispers dies
+co:
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 49 / gy 1 / exile 1 / board 4 | O hand 5 / lib 50 / gy 3 / exile 0 / board 2]
+--T4-O--
+uk:
+dr: Myr Enforcer [hand 6 / lib 49]
+m1:
+co:
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 5 / lib 49 / gy 1 / exile 1 / board 4 | O hand 6 / lib 49 / gy 3 / exile 0 / board 2]
+--T4-H--
+uk:
+dr: Satyr Wayfinder [hand 6 / lib 48]
+m1: Satyr Wayfinder [paid Forest + Holdout Settlement / 1 land left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Stinkweed Imp, Lotleth Giant, Malevolent Rumble, Generous Ent
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: Survivors' Encampment, Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Malevolent Rumble, Stinkweed Imp, Town Greeter
+et:
+[Life H 18 / O 18]
+[Cards H hand 3 / lib 40 / gy 9 / exile 1 / board 7 | O hand 6 / lib 49 / gy 3 / exile 0 / board 2]
+--T5-O--
+uk:
+dr: Myr Enforcer [hand 7 / lib 48]
+m1:
+co:
+m2:
+et:
+[Life H 18 / O 18]
+[Cards H hand 3 / lib 40 / gy 9 / exile 1 / board 7 | O hand 7 / lib 48 / gy 3 / exile 0 / board 2]
+--T5-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Masked Vandal, Malevolent Rumble, Lotleth Giant, Molten Gatekeeper ★, Malevolent Rumble) [hand 4 / lib 35]
+m1: Forest, Survivors' Encampment mana ability (colored, tapped Plant), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Eldrazi Repurposer [paid 2x Forest + Khalni Garden / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: Scrapwork Mutt, Satyr Wayfinder, Satyr Wayfinder, Molten Gatekeeper attack, Combat damage: 6 to Opp (Scrapwork Mutt, Satyr Wayfinder, Satyr Wayfinder, Molten Gatekeeper)
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 18 / O 10]
+[Cards H hand 2 / lib 35 / gy 12 / exile 2 / board 9 | O hand 7 / lib 48 / gy 3 / exile 0 / board 2]
+--T6-O--
+uk:
+dr: Krark-Clan Shaman [hand 8 / lib 47]
+m1:
+co:
+m2:
+et: discard Krark-Clan Shaman
+[Life H 18 / O 10]
+[Cards H hand 2 / lib 35 / gy 12 / exile 2 / board 9 | O hand 7 / lib 47 / gy 4 / exile 0 / board 2]
+--T6-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Khalni Garden, Generous Ent, Haunted Mire, Ancient Grudge ★) [hand 3 / lib 30]
+m1: Holdout Settlement mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Survivors' Encampment, Scrapwork Mutt ★, Holdout Settlement, Molten Gatekeeper ★) [hand 3 / lib 25], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 2 lands left], Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn // [rewind 4] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Eldrazi Repurposer [paid Forest + Khalni Garden + Eldrazi Spawn / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: Scrapwork Mutt, Satyr Wayfinder, Satyr Wayfinder, Eldrazi Repurposer, Scrapwork Mutt, Molten Gatekeeper attack // opp: Block Eldrazi Repurposer with Hero Token // hero: Combat damage: 8 to Opp (Scrapwork Mutt, Satyr Wayfinder, Satyr Wayfinder, Scrapwork Mutt, Molten Gatekeeper) // opp: Hero Token dies in combat
+
+End: Opp concedes T6.
+==================

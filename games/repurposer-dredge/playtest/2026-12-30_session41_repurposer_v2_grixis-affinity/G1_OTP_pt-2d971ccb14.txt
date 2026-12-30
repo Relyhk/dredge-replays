@@ -1,0 +1,126 @@
+G1 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTP | W
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 0
+Hand: Forest, Survivors' Encampment, Lotleth Giant, Haunted Mire, Satyr Wayfinder, Stinkweed Imp, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: Drossforge Bridge, 2x Ichor Wellspring, Seat of the Synod, Thoughtcast, 2x Vault of Whispers
+SEED_H: Eldrazi Repurposer|Survivors' Encampment|Khalni Garden|Khalni Garden|Dread Return|Eldrazi Repurposer|Molten Gatekeeper|Khalni Garden|Lotleth Giant|Generous Ent|Town Greeter|Malevolent Rumble|Forest|Town Greeter|Molten Gatekeeper|Lotleth Giant|Satyr Wayfinder|Stinkweed Imp|Scrapwork Mutt|Holdout Settlement|Satyr Wayfinder|Khalni Garden|Forest|Wooded Ridgeline|Malevolent Rumble|Forest|Holdout Settlement|Malevolent Rumble|Dread Return|Gnaw to the Bone|Dread Return|Generous Ent|Scrapwork Mutt|Generous Ent|Winding Way|Survivors' Encampment|Gnaw to the Bone|Forest|Scrapwork Mutt|Molten Gatekeeper|Molten Gatekeeper|Town Greeter|Generous Ent|Winding Way|Malevolent Rumble|Satyr Wayfinder|Stinkweed Imp|Scrapwork Mutt|Stinkweed Imp|Eldrazi Repurposer|Dread Return|Holdout Settlement|Lotleth Giant
+SEED_O: Refurbished Familiar|Mistvault Bridge|Krark-Clan Shaman|Myr Enforcer|Great Furnace|Toxin Analysis|Vault of Whispers|Ichor Wellspring|Blood Fountain|Krark-Clan Shaman|Black Mage's Rod|Drossforge Bridge|Galvanic Blast|Mistvault Bridge|Toxin Analysis|Myr Enforcer|Utrom Monitor|Mistvault Bridge|Drossforge Bridge|Mountain|Krark-Clan Shaman|Galvanic Blast|Thoughtcast|Vault of Whispers|Sewer-veillance Cam|Reckoner's Bargain|Myr Enforcer|Refurbished Familiar|Thoughtcast|Mistvault Bridge|Drossforge Bridge|Reckoner's Bargain|Seat of the Synod|Reckoner's Bargain|Galvanic Blast|Makeshift Munitions|Refurbished Familiar|Reckoner's Bargain|Thoughtcast|Utrom Monitor|Silverbluff Bridge|Refurbished Familiar|Nihil Spellbomb|Nihil Spellbomb|Blood Fountain|Utrom Monitor|Myr Enforcer|Silverbluff Bridge|Ichor Wellspring|Black Mage's Rod|Galvanic Blast|Great Furnace|Black Mage's Rod
+--T1-H--
+uk:
+dr:
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Refurbished Familiar [hand 8 / lib 52]
+m1: Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Eldrazi Repurposer [hand 7 / lib 52]
+m1: Survivors' Encampment, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Survivors' Encampment, Khalni Garden, Dread Return ★, Khalni Garden, Town Greeter picks Khalni Garden, tap Haunted Mire + Survivors' Encampment
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Mistvault Bridge [hand 8 / lib 51]
+m1: Seat of the Synod, Ichor Wellspring [paid Drossforge Bridge + Seat of the Synod / 0 lands left] // Ichor Wellspring ETB resolves, draw Krark-Clan Shaman (Ichor Wellspring) [hand 7 / lib 50]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 3 / exile 0 / board 3 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Eldrazi Repurposer [hand 7 / lib 47]
+m1: Forest // [rewind 1], Eldrazi Repurposer [paid Forest + Haunted Mire + Survivors' Encampment / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 5 / lib 47 / gy 3 / exile 0 / board 5 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Myr Enforcer [hand 8 / lib 49]
+m1: Mistvault Bridge [tapped], Refurbished Familiar [paid Drossforge Bridge / 1 land left] // Refurbished Familiar ETB resolves // hero: discard Stinkweed Imp // opp: Thoughtcast [paid Seat of the Synod / 0 lands left] // Thoughtcast resolves, draw Great Furnace (Thoughtcast) [hand 6 / lib 48], draw Toxin Analysis (Thoughtcast) [hand 7 / lib 47]
+co:
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 4 / lib 47 / gy 4 / exile 0 / board 5 | O hand 7 / lib 47 / gy 1 / exile 0 / board 5]
+--T4-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Khalni Garden, Lotleth Giant, Generous Ent, Town Greeter) [hand 5 / lib 42], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves
+m1: Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Eldrazi Repurposer [paid Forest + Haunted Mire + Eldrazi Spawn / 0 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: Town Greeter attacks, Eldrazi Repurposer, Molten Gatekeeper attack, Combat damage: 6 to Opp (Town Greeter, Eldrazi Repurposer, Molten Gatekeeper)
+m2: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token // Molten Gatekeeper deals 1 damage resolves (OL-1), Sac Town Greeter, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Plant, flashback Dread Return (sacrificed Town Greeter, Molten Gatekeeper, Plant) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Molten Gatekeeper, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 3 damage (3 creatures in GY)
+et:
+[Life H 20 / O 7]
+[Cards H hand 3 / lib 42 / gy 6 / exile 2 / board 7 | O hand 7 / lib 47 / gy 1 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Vault of Whispers [hand 8 / lib 46]
+m1: Great Furnace, Ichor Wellspring [paid Seat of the Synod + Great Furnace / 2 lands left] // Ichor Wellspring ETB resolves, draw Ichor Wellspring (Ichor Wellspring) [hand 7 / lib 45], Krark-Clan Shaman [paid Mistvault Bridge / 1 land left], Myr Enforcer [paid Drossforge Bridge / 0 lands left], Toxin Analysis @ Krark-Clan Shaman // Toxin Analysis @ Krark-Clan Shaman resolves // Krark-Clan Shaman gains deathtouch and lifelink, Toxin Analysis creates a Clue token, Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves, draw Blood Fountain (Ichor Wellspring) [hand 5 / lib 44], Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves, draw Krark-Clan Shaman (Ichor Wellspring) [hand 6 / lib 43] // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Eldrazi Repurposer // Krark-Clan Shaman deals 1 damage to Eldrazi Repurposer // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Lotleth Giant // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman, Krark-Clan Shaman lifelink (OL+5) // hero: Eldrazi Repurposer dies, Eldrazi Repurposer dies, Eldrazi Spawn dies, Lotleth Giant dies // opp: Krark-Clan Shaman dies // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn, Krark-Clan Shaman lifelink (OL+2) // hero: Eldrazi Spawn dies, Eldrazi Spawn dies // Myr Enforcer resolves
+co: Refurbished Familiar attacks, Combat damage: 2 to Hero (Refurbished Familiar)
+m2:
+et:
+[Life H 18 / O 14]
+[Cards H hand 3 / lib 42 / gy 9 / exile 2 / board 4 | O hand 6 / lib 43 / gy 5 / exile 0 / board 6]
+--T5-H--
+uk:
+dr: Malevolent Rumble [hand 4 / lib 41]
+m1: Malevolent Rumble [paid Forest + Khalni Garden / 2 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Forest, Molten Gatekeeper ★, Lotleth Giant, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Town Greeter [paid Haunted Mire + Survivors' Encampment / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Satyr Wayfinder, Stinkweed Imp, Scrapwork Mutt ★, Holdout Settlement, Town Greeter picks Holdout Settlement // [rewind 1], Holdout Settlement
+co:
+m2:
+et:
+[Life H 18 / O 14]
+[Cards H hand 3 / lib 33 / gy 16 / exile 2 / board 6 | O hand 6 / lib 43 / gy 5 / exile 0 / board 6]
+--T5-O--
+uk:
+dr: Black Mage's Rod [hand 7 / lib 42]
+m1: Ichor Wellspring [paid Great Furnace + Seat of the Synod / 2 lands left] // Ichor Wellspring ETB resolves, draw Drossforge Bridge (Ichor Wellspring) [hand 7 / lib 41], Vault of Whispers
+co: Refurbished Familiar, Myr Enforcer attack, Combat damage: 6 to Hero (Refurbished Familiar, Myr Enforcer), tap Mistvault Bridge
+m2: Krark-Clan Shaman [paid Vault of Whispers / 1 land left], Blood Fountain // Blood Fountain ETB resolves, creates a Blood token
+et:
+[Life H 12 / O 14]
+[Cards H hand 3 / lib 33 / gy 16 / exile 2 / board 6 | O hand 4 / lib 41 / gy 5 / exile 0 / board 10]
+--T6-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Khalni Garden, Forest, Wooded Ridgeline, Malevolent Rumble) [hand 4 / lib 28]
+m1: Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn) // [rewind 6], Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Forest / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // opp: Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves // opp: draw Galvanic Blast (Ichor Wellspring) [hand 5 / lib 40] // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Eldrazi Spawn // Krark-Clan Shaman deals 1 damage to Town Greeter // Krark-Clan Shaman deals 1 damage to Scrapwork Mutt // Krark-Clan Shaman deals 1 damage to Myr Enforcer // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman, Eldrazi Spawn dies, Town Greeter dies, Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield) // opp: Krark-Clan Shaman dies // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Holdout Settlement, Malevolent Rumble, Dread Return ★, Gnaw to the Bone ★) [hand 4 / lib 23], Stinkweed Imp [paid Khalni Garden + Haunted Mire + Holdout Settlement / 0 lands left]
+co:
+m2:
+et:
+[Life H 12 / O 14]
+[Cards H hand 3 / lib 23 / gy 25 / exile 3 / board 6 | O hand 5 / lib 40 / gy 7 / exile 0 / board 8]
+--T6-O--
+uk:
+dr: Mistvault Bridge [hand 6 / lib 39]
+m1: Clue activated [paid Great Furnace + Seat of the Synod / 3 lands left], Sac Clue // Clue activated resolves, draw Toxin Analysis (Clue) [hand 7 / lib 38], Drossforge Bridge [tapped], Black Mage's Rod [paid Drossforge Bridge + Vault of Whispers / 1 land left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co: Refurbished Familiar, Myr Enforcer attack, Combat damage: 6 to Hero (Refurbished Familiar, Myr Enforcer)
+m2:
+et:
+[Life H 6 / O 14]
+[Cards H hand 3 / lib 23 / gy 25 / exile 3 / board 6 | O hand 5 / lib 38 / gy 7 / exile 0 / board 10]
+--T7-H--
+uk:
+dr: Dread Return [hand 4 / lib 22]
+m1: [rewind 10], Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // [rewind 1], Satyr Wayfinder [paid Forest + Khalni Garden / 2 lands left] // opp: Galvanic Blast @ Molten Gatekeeper // Black Mage's Rod deals 1 damage resolves (HL-1) // Galvanic Blast @ Molten Gatekeeper resolves // Galvanic Blast deals 4 damage to Molten Gatekeeper, Molten Gatekeeper dies // Molten Gatekeeper exiled (unearth — would leave battlefield) // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Generous Ent, Scrapwork Mutt ★, Generous Ent, Winding Way, Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Haunted Mire / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Gnaw to the Bone ★, Forest, Scrapwork Mutt ★, Molten Gatekeeper ★) [hand 3 / lib 13], Sac Stinkweed Imp, Sac Satyr Wayfinder, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Stinkweed Imp, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Stinkweed Imp, Satyr Wayfinder, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 15 damage (15 creatures in GY)
+
+End: Opp concedes T7.
+==================
+
