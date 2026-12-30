@@ -1,0 +1,163 @@
+G3 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | L
+Match: Bo3 | M1 G3 | 1-1 | post-board
+SB_H: +3 Ancient Grudge|+2 Masked Vandal|-1 Molten Gatekeeper|-2 Gnaw to the Bone|-2 Winding Way
+SB_O: +1 Krark-Clan Shaman|+2 Hydroblast|+1 Unexpected Fangs|-2 Black Mage's Rod|-1 Utrom Monitor|-1 Sewer-veillance Cam
+--0--
+Mull?: 1
+Hand: 2x Scrapwork Mutt, Wooded Ridgeline, Generous Ent, Satyr Wayfinder, Stinkweed Imp, Dread Return
+--Opp--
+O.Mull?: 1
+O.Hand: Toxin Analysis, Black Mage's Rod, Great Furnace, Krark-Clan Shaman, Seat of the Synod, Nihil Spellbomb, Thoughtcast
+SEED_H: Lotleth Giant|Masked Vandal|Town Greeter|Ancient Grudge|Dread Return|Ancient Grudge|Generous Ent|Khalni Garden|Satyr Wayfinder|Town Greeter|Haunted Mire|Town Greeter|Khalni Garden|Eldrazi Repurposer|Lotleth Giant|Masked Vandal|Malevolent Rumble|Dread Return|Malevolent Rumble|Molten Gatekeeper|Town Greeter|Malevolent Rumble|Lotleth Giant|Forest|Stinkweed Imp|Eldrazi Repurposer|Generous Ent|Holdout Settlement|Lotleth Giant|Molten Gatekeeper|Dread Return|Stinkweed Imp|Satyr Wayfinder|Survivors' Encampment|Forest|Eldrazi Repurposer|Scrapwork Mutt|Khalni Garden|Stinkweed Imp|Satyr Wayfinder|Survivors' Encampment|Forest|Malevolent Rumble|Forest|Holdout Settlement|Molten Gatekeeper|Holdout Settlement|Generous Ent|Khalni Garden|Ancient Grudge|Scrapwork Mutt|Forest|Survivors' Encampment
+SEED_O: Utrom Monitor|Mistvault Bridge|Hydroblast|Vault of Whispers|Blood Fountain|Thoughtcast|Blood Fountain|Krark-Clan Shaman|Drossforge Bridge|Drossforge Bridge|Myr Enforcer|Drossforge Bridge|Mistvault Bridge|Ichor Wellspring|Ichor Wellspring|Ichor Wellspring|Vault of Whispers|Galvanic Blast|Silverbluff Bridge|Silverbluff Bridge|Krark-Clan Shaman|Myr Enforcer|Galvanic Blast|Toxin Analysis|Thoughtcast|Reckoner's Bargain|Galvanic Blast|Vault of Whispers|Seat of the Synod|Reckoner's Bargain|Hydroblast|Makeshift Munitions|Refurbished Familiar|Reckoner's Bargain|Mistvault Bridge|Thoughtcast|Drossforge Bridge|Galvanic Blast|Utrom Monitor|Reckoner's Bargain|Nihil Spellbomb|Refurbished Familiar|Mistvault Bridge|Ichor Wellspring|Unexpected Fangs|Myr Enforcer|Myr Enforcer|Refurbished Familiar|Vault of Whispers|Krark-Clan Shaman|Great Furnace|Mountain|Refurbished Familiar
+--T1-O--
+uk: [advice for Opp]
+dr:
+m1: Great Furnace, Nihil Spellbomb [paid Great Furnace / 0 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T1-H--
+uk:
+dr: Lotleth Giant [hand 8 / lib 52]
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 53 / gy 0 / exile 0 / board 2]
+--T2-O--
+uk:
+dr: Utrom Monitor [hand 6 / lib 52] // [advice for Opp]
+m1: Seat of the Synod, Utrom Monitor [paid Seat of the Synod + Great Furnace / 0 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 4 / lib 52 / gy 0 / exile 0 / board 4]
+--T2-H--
+uk:
+dr: Masked Vandal [hand 8 / lib 51], tap Wooded Ridgeline
+m1: Cycle Generous Ent, search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 50 / gy 1 / exile 0 / board 2 | O hand 4 / lib 52 / gy 0 / exile 0 / board 4]
+--T3-O--
+uk:
+dr: Mistvault Bridge [hand 5 / lib 51] // [advice for Opp], tap Seat of the Synod
+m1: Thoughtcast // Thoughtcast resolves, draw Hydroblast (Thoughtcast) [hand 5 / lib 50], draw Vault of Whispers (Thoughtcast) [hand 6 / lib 49], Vault of Whispers, Black Mage's Rod [paid Great Furnace + Vault of Whispers / 0 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co: Utrom Monitor attacks, Combat damage: 3 to Hero (Utrom Monitor)
+m2:
+et:
+[Life H 17 / O 20]
+[Cards H hand 7 / lib 50 / gy 1 / exile 0 / board 2 | O hand 4 / lib 49 / gy 1 / exile 0 / board 6]
+--T3-H--
+uk:
+dr: Molten Gatekeeper [hand 8 / lib 49] // [rewind 1], tap Haunted Mire + Wooded Ridgeline
+m1: Masked Vandal // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // Nihil Spellbomb activated @ Hero resolves, all graveyard (1) to exile // Masked Vandal fizzles
+co:
+m2:
+et:
+[Life H 17 / O 20]
+[Cards H hand 7 / lib 49 / gy 1 / exile 1 / board 2 | O hand 4 / lib 49 / gy 2 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Blood Fountain [hand 5 / lib 48]
+m1:
+co: Utrom Monitor attacks, Combat damage: 3 to Hero (Utrom Monitor)
+m2: Blood Fountain [paid Vault of Whispers / 2 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Blood Fountain resolves // Blood Fountain ETB resolves, creates a Blood token, Krark-Clan Shaman [paid Great Furnace / 1 land left], Mistvault Bridge [tapped]
+et:
+[Life H 13 / O 20]
+[Cards H hand 7 / lib 49 / gy 1 / exile 1 / board 2 | O hand 2 / lib 48 / gy 2 / exile 0 / board 8]
+--T4-H--
+uk:
+dr: Survivors' Encampment [hand 8 / lib 48]
+m1: Survivors' Encampment, Stinkweed Imp [paid Haunted Mire + Survivors' Encampment + Wooded Ridgeline / 0 lands left]
+co:
+m2:
+et:
+[Life H 13 / O 20]
+[Cards H hand 6 / lib 48 / gy 1 / exile 1 / board 4 | O hand 2 / lib 48 / gy 2 / exile 0 / board 8]
+--T5-O--
+uk:
+dr: Thoughtcast [hand 3 / lib 47] // [advice for Opp], tap Seat of the Synod
+m1: Thoughtcast // Black Mage's Rod deals 1 damage resolves (HL-1) // Thoughtcast resolves, draw Blood Fountain (Thoughtcast) [hand 3 / lib 46], draw Krark-Clan Shaman (Thoughtcast) [hand 4 / lib 45] // hero: Masked Vandal returns to battlefield // opp: Blood Fountain [paid Vault of Whispers / 2 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Blood Fountain ETB resolves, creates a Blood token, Blood activated [paid Great Furnace / 1 land left], discard Krark-Clan Shaman, Sac Blood // Blood activated resolves, draw Drossforge Bridge (Blood) [hand 3 / lib 44], Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 48 / gy 0 / exile 1 / board 5 | O hand 2 / lib 44 / gy 4 / exile 0 / board 10]
+--T5-H--
+uk:
+dr: Dread Return [hand 7 / lib 47], tap Haunted Mire + Survivors' Encampment
+m1: Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Scrapwork Mutt ★, Eldrazi Repurposer, Dread Return ★, Satyr Wayfinder // [rewind 3]
+co:
+m2:
+et: [advice for Opp]
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 43 / gy 4 / exile 1 / board 6 | O hand 2 / lib 44 / gy 4 / exile 0 / board 10]
+--T6-O--
+uk:
+dr: Drossforge Bridge [hand 3 / lib 43] // [advice for Opp]
+m1: Drossforge Bridge [tapped], Black Mage's Rod activated @ Utrom Monitor // Black Mage's Rod activated @ Utrom Monitor resolves, Black Mage's Rod enchants Utrom Monitor, tap Drossforge Bridge + Great Furnace + Seat of the Synod
+co:
+m2:
+et:
+[Life H 11 / O 20]
+[Cards H hand 6 / lib 43 / gy 4 / exile 1 / board 6 | O hand 2 / lib 43 / gy 4 / exile 0 / board 11]
+--T6-H--
+uk:
+dr: Molten Gatekeeper [hand 7 / lib 42], tap Haunted Mire + Survivors' Encampment
+m1: Scrapwork Mutt // opp: Toxin Analysis @ Krark-Clan Shaman [paid Vault of Whispers / 1 land left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Toxin Analysis @ Krark-Clan Shaman resolves // Krark-Clan Shaman gains deathtouch and lifelink // opp: Toxin Analysis creates a Clue token, Krark-Clan Shaman activated (sacrificed Blood), Sac Blood // Krark-Clan Shaman activated (sacrificed Blood) resolves // Krark-Clan Shaman deals 1 damage to Masked Vandal // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Scrapwork Mutt // Krark-Clan Shaman deals 1 damage to Hero Token // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // opp: Krark-Clan Shaman lifelink (OL+5) // hero: Masked Vandal dies, Satyr Wayfinder dies, Scrapwork Mutt dies // opp: Hero Token dies, Krark-Clan Shaman dies // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Town Greeter) [hand 6 / lib 41]
+co:
+m2:
+et: [rewind 3]
+[Life H 10 / O 25]
+[Cards H hand 6 / lib 41 / gy 8 / exile 1 / board 4 | O hand 1 / lib 43 / gy 6 / exile 0 / board 10]
+--T7-O--
+uk:
+dr: Myr Enforcer [hand 2 / lib 42]
+m1:
+co: Utrom Monitor attacks // [rewind 5], Combat damage: 4 to Hero (Utrom Monitor)
+m2: Myr Enforcer, Blood Fountain activated @ Krark-Clan Shaman and Krark-Clan Shaman, Sac Blood Fountain // Blood Fountain activated @ Krark-Clan Shaman and Krark-Clan Shaman resolves, Return Krark-Clan Shaman to hand, Return Krark-Clan Shaman to hand, Krark-Clan Shaman [paid Vault of Whispers + Mistvault Bridge + 2x Drossforge Bridge + Great Furnace / 1 land left]
+et:
+[Life H 6 / O 25]
+[Cards H hand 6 / lib 41 / gy 8 / exile 1 / board 4 | O hand 2 / lib 42 / gy 5 / exile 0 / board 11]
+--T7-H--
+uk:
+dr: Ancient Grudge [hand 7 / lib 40], tap Haunted Mire + Survivors' Encampment
+m1: Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Stinkweed Imp, Dread Return ★, Stinkweed Imp, Forest, Town Greeter picks Forest, Forest
+co:
+m2:
+et:
+[Life H 6 / O 25]
+[Cards H hand 6 / lib 36 / gy 11 / exile 1 / board 6 | O hand 2 / lib 42 / gy 5 / exile 0 / board 11]
+--T8-O--
+uk:
+dr: Drossforge Bridge [hand 3 / lib 41] // [advice for Opp], Clue activated [paid Vault of Whispers + Drossforge Bridge / 4 lands left], Sac Clue // Clue activated resolves, draw Mistvault Bridge (Clue) [hand 4 / lib 40]
+m1: Mistvault Bridge [tapped]
+co: Utrom Monitor attacks, Myr Enforcer attacks // [rewind 2] // hero: Ancient Grudge @ Utrom Monitor [paid Wooded Ridgeline + Forest / 0 lands left] // opp: Hydroblast @ Ancient Grudge [paid Seat of the Synod / 3 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Hydroblast @ Ancient Grudge resolves, [Ancient Grudge @ Utrom Monitor countered] // [rewind 3], Krark-Clan Shaman activated (sacrificed Vault of Whispers), Sac Vault of Whispers // Krark-Clan Shaman activated (sacrificed Vault of Whispers) resolves // Krark-Clan Shaman deals 1 damage to Town Greeter // Krark-Clan Shaman deals 1 damage to Myr Enforcer // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // hero: Town Greeter dies // opp: Krark-Clan Shaman dies // hero: Block Utrom Monitor with Stinkweed Imp // opp: Combat damage: 4 to Hero (Myr Enforcer) // hero: Stinkweed Imp dies in combat // Stinkweed Imp destroys the creature it damaged resolves, Utrom Monitor dies
+m2: Krark-Clan Shaman [paid Great Furnace / 2 lands left]
+et:
+[Life H 1 / O 25]
+[Cards H hand 5 / lib 36 / gy 14 / exile 1 / board 4 | O hand 1 / lib 40 / gy 9 / exile 0 / board 10]
+--T8-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Khalni Garden, Generous Ent, Khalni Garden, Eldrazi Repurposer) [hand 6 / lib 31]
+m1: flashback Ancient Grudge @ Myr Enforcer [paid Forest / 3 lands left] // flashback Ancient Grudge @ Myr Enforcer resolves // opp: Myr Enforcer dies // hero: Stinkweed Imp [paid Haunted Mire + Survivors' Encampment + Wooded Ridgeline / 0 lands left]
+co:
+m2:
+et:
+[Life H 1 / O 25]
+[Cards H hand 5 / lib 31 / gy 17 / exile 2 / board 5 | O hand 1 / lib 40 / gy 10 / exile 0 / board 9]
+--T9-O--
+uk:
+dr: Ichor Wellspring [hand 2 / lib 39], tap Great Furnace + 2x Mistvault Bridge
+m1: Black Mage's Rod activated @ Krark-Clan Shaman // Black Mage's Rod activated @ Krark-Clan Shaman resolves, Black Mage's Rod enchants Krark-Clan Shaman, Ichor Wellspring [paid Drossforge Bridge + Seat of the Synod / 1 land left] // Black Mage's Rod deals 1 damage resolves (HL-1)
+
+End: Hero concedes T9.
+==================
