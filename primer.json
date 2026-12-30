@@ -385,7 +385,7 @@
     "Grixis Affinity"
    ],
    "speed": [
-    "Both wins were fast, on turns 5 and 6 {mo-d96aeb63fa} {mo-6af350ed89}.",
+    "Win fast. Live wins came on turns 5 and 6 {mo-d96aeb63fa} {mo-6af350ed89}, and a turn 7 win needed a second Dread Return after Shaman wiped the first Giant {pt-2d971ccb14}.",
     "Long games go badly even at a high life total. We lost one at 57 life {mo-1cfaec667a}.",
     "Hold back a green creature or Khalni Garden so we can rebuild after a sweep."
    ],
@@ -397,14 +397,15 @@
    "strong": [
     "Giant's damage before they've stabilized.",
     "Refurbished Familiar's discard can help us. We've thrown away Imp and Giant to it.",
-    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it."
+    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it.",
+    "After sideboarding, Ancient Grudge on an artifact land, then its flashback on another, can strand a two-land hand with nothing to cast {pt-f714e6e599}."
    ],
    "beware": [
-    "Toxin Analysis on Shaman gives deathtouch and lifelink, so one activation kills every ground creature and gains life.",
+    "Toxin Analysis on Shaman gives deathtouch and lifelink, so one activation kills every ground creature, 3/3 Repurposers and Giant included, and gains life {pt-2d971ccb14}.",
     "Hydroblast after sideboarding answers Gatekeeper and our other red cards.",
     "Reckoner's Bargain life can break exact lethal."
    ],
-   "updated": "2026-12-22",
+   "updated": "2026-12-30",
    "open": "Working theory. This one needs more games before we lock it in."
   },
   {

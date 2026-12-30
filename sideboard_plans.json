@@ -538,15 +538,18 @@
     {
      "when": "",
      "in": [
-      "1 Ancient Grudge"
+      "3 Ancient Grudge",
+      "2 Masked Vandal"
      ],
      "out": [
-      "1 Gnaw to the Bone"
+      "2 Gnaw to the Bone",
+      "2 Winding Way",
+      "1 Molten Gatekeeper"
      ]
     }
    ],
-   "notes": "Grudge answers Nihil Spellbomb. Keep a green creature or Khalni Garden back to rebuild after a Shaman sweep.",
-   "basis": "theory"
+   "notes": "Grudge has targets all game: Spellbomb, Familiar, Myr Enforcer and their non-Bridge artifact lands, and it still works when milled. Vandal exiles what Grudge can't, like Bridges; use it before they crack Spellbomb. Mulligan for a hand that does something, not just Grudges.",
+   "basis": "games"
   },
   "gatekeeper-dredge": {
    "boards": [
