@@ -747,18 +747,17 @@
      "when": "",
      "in": [
       "2 Avenging Hunter",
-      "2 Ancient Grudge",
-      "1 Fang Dragon"
+      "2 Ancient Grudge"
      ],
      "out": [
       "2 Gnaw to the Bone",
-      "2 Winding Way",
+      "1 Lotleth Giant",
       "1 Malevolent Rumble"
      ]
     }
    ],
-   "notes": "Hunter and Dragon are threats they must answer. Grudge answers Campfire. Gnaw doesn't help in a game we want to end fast.",
-   "basis": "theory"
+   "notes": "Hunter is a threat they must answer, and Grudge answers Campfire and Spellbomb. Keep both Winding Ways: they refill in a grindy game. Fang Dragon has too few targets here, and Gnaw doesn't help.",
+   "basis": "games"
   },
   "gatekeeper-dredge": {
    "boards": [
@@ -968,19 +967,18 @@
     {
      "when": "",
      "in": [
-      "3 Ancient Grudge",
+      "2 Ancient Grudge",
       "2 Masked Vandal",
       "2 Avenging Hunter"
      ],
      "out": [
       "2 Gnaw to the Bone",
       "2 Lotleth Giant",
-      "2 Winding Way",
-      "1 Malevolent Rumble"
+      "2 Malevolent Rumble"
      ]
     }
    ],
-   "notes": "Grudge and Vandal answer their Campfires and Nihils. Hunter and Repurposer survive Crypt Rats better than small creatures.",
+   "notes": "Grudge and Vandal answer their Campfires and Nihils. Hunter and Repurposer survive Crypt Rats better than small creatures. Keep both Winding Ways to refill in the long game.",
    "basis": "theory"
   },
   "gatekeeper-dredge": {
