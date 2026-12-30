@@ -387,23 +387,24 @@
    "speed": [
     "Win fast. Live wins came on turns 5 and 6 {mo-d96aeb63fa} {mo-6af350ed89}, and a turn 7 win needed a second Dread Return after Shaman wiped the first Giant {pt-2d971ccb14}.",
     "Long games go badly even at a high life total. We lost one at 57 life {mo-1cfaec667a}.",
-    "Hold back a green creature or Khalni Garden so we can rebuild after a sweep. When Shaman activates, tap our creatures for Holdout or Encampment mana in response: the mana stays for the rest of the phase {pt-7fd0aae014}."
+    "Hold back a green creature or Khalni Garden so we can rebuild after a sweep. When Shaman activates, tap our creatures for Holdout or Encampment mana in response: the mana stays for the rest of the phase {pt-7fd0aae014}.",
+    "In game 1, cast Gnaw to the Bone while the yard is big, before Spellbomb or Familiar's discard takes it. A Gatekeeper cast into a Shaman on the battlefield did nothing while a 22-life Gnaw sat in hand, and that game was lost to exactly 6 damage {pt-6800c2ef3a}."
    ],
    "stop": [
     "Krark-Clan Shaman. It wipes our board, our flashback fodder and our colored mana at once {mo-e0b77a7a98}.",
-    "Nihil Spellbomb (2 main). Shaman and Spellbomb together are what beats us.",
+    "Nihil Spellbomb (2 main). Shaman and Spellbomb together are what beats us. Ancient Grudge or its flashback at their end step makes them use it on a small yard {pt-fde6acbcb4}.",
     "Blood Fountain rebuys Familiar and Shaman in long games."
    ],
    "strong": [
     "Giant's damage before they've stabilized. A Giant that dies attacking goes back to the yard for the next Dread Return {pt-ae95078f1a}.",
     "Refurbished Familiar's discard can help us. We've thrown away Imp and Giant to it.",
-    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it.",
+    "Each Shaman activation deals only 1, so Giant and Ent make them sacrifice a lot. Imp flies, so Shaman can't hit it. But an Imp on the battlefield can't dredge: discard it to Mutt and cast it a turn later {pt-a530bfb71c}.",
     "After sideboarding, attack their mana: Ancient Grudge and its flashback on artifact lands {pt-f714e6e599} {pt-93510c3d2f}, or Masked Vandal exiling a Bridge (indestructible, so Grudge can't) when it's their only red source for Shaman and Galvanic Blast {pt-49ac8f7161}."
    ],
    "beware": [
     "Toxin Analysis on Shaman gives deathtouch and lifelink, so one activation kills every ground creature, 3/3 Repurposers and Giant included, and gains life {pt-2d971ccb14}.",
     "Hydroblast after sideboarding answers Gatekeeper and our other red cards.",
-    "Reckoner's Bargain life can break exact lethal."
+    "Reckoner's Bargain life can break exact lethal. Sacrificing Myr Enforcer gains 7, and it left them at 2 after a 19-point Giant {pt-6800c2ef3a}."
    ],
    "updated": "2026-12-30",
    "open": "Working theory. This one needs more games before we lock it in."

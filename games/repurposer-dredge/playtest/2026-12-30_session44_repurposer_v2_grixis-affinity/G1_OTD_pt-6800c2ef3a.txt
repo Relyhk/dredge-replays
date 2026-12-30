@@ -1,0 +1,180 @@
+G1 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | L
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 1
+Hand: Lotleth Giant, Forest, Haunted Mire, Molten Gatekeeper, Gnaw to the Bone, Town Greeter, Stinkweed Imp
+--Opp--
+O.Mull?: 1
+O.Hand: 3x Drossforge Bridge, Krark-Clan Shaman, Seat of the Synod, Blood Fountain, Thoughtcast
+SEED_H: Malevolent Rumble|Khalni Garden|Malevolent Rumble|Stinkweed Imp|Generous Ent|Winding Way|Eldrazi Repurposer|Survivors' Encampment|Khalni Garden|Lotleth Giant|Town Greeter|Satyr Wayfinder|Holdout Settlement|Generous Ent|Khalni Garden|Scrapwork Mutt|Dread Return|Town Greeter|Forest|Survivors' Encampment|Holdout Settlement|Survivors' Encampment|Scrapwork Mutt|Forest|Lotleth Giant|Dread Return|Winding Way|Dread Return|Eldrazi Repurposer|Molten Gatekeeper|Forest|Satyr Wayfinder|Lotleth Giant|Malevolent Rumble|Generous Ent|Stinkweed Imp|Satyr Wayfinder|Dread Return|Satyr Wayfinder|Holdout Settlement|Khalni Garden|Stinkweed Imp|Forest|Wooded Ridgeline|Molten Gatekeeper|Generous Ent|Gnaw to the Bone|Town Greeter|Malevolent Rumble|Eldrazi Repurposer|Scrapwork Mutt|Molten Gatekeeper|Scrapwork Mutt
+SEED_O: Black Mage's Rod|Vault of Whispers|Reckoner's Bargain|Blood Fountain|Ichor Wellspring|Myr Enforcer|Seat of the Synod|Black Mage's Rod|Vault of Whispers|Krark-Clan Shaman|Black Mage's Rod|Refurbished Familiar|Nihil Spellbomb|Utrom Monitor|Vault of Whispers|Thoughtcast|Galvanic Blast|Mistvault Bridge|Nihil Spellbomb|Makeshift Munitions|Toxin Analysis|Krark-Clan Shaman|Refurbished Familiar|Galvanic Blast|Utrom Monitor|Drossforge Bridge|Great Furnace|Mistvault Bridge|Reckoner's Bargain|Ichor Wellspring|Toxin Analysis|Thoughtcast|Myr Enforcer|Sewer-veillance Cam|Thoughtcast|Myr Enforcer|Great Furnace|Silverbluff Bridge|Refurbished Familiar|Silverbluff Bridge|Mountain|Ichor Wellspring|Mistvault Bridge|Mistvault Bridge|Reckoner's Bargain|Ichor Wellspring|Reckoner's Bargain|Refurbished Familiar|Galvanic Blast|Myr Enforcer|Galvanic Blast|Utrom Monitor|Vault of Whispers
+--T1-O--
+uk:
+dr:
+m1: Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Malevolent Rumble [hand 8 / lib 52]
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Black Mage's Rod [hand 7 / lib 52]
+m1: Seat of the Synod, Black Mage's Rod // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 5 / lib 52 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 51]
+m1: Forest // [rewind 1], Town Greeter // Town Greeter resolves // Town Greeter ETB resolves // Town Greeter mills 4: Malevolent Rumble, Stinkweed Imp, Generous Ent, Winding Way, tap Forest + Haunted Mire
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 5 / lib 52 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Vault of Whispers [hand 6 / lib 51]
+m1: Drossforge Bridge [tapped], Thoughtcast [paid Seat of the Synod / 1 land left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Thoughtcast resolves, draw Reckoner's Bargain (Thoughtcast) [hand 5 / lib 50], draw Blood Fountain (Thoughtcast) [hand 6 / lib 49], Blood Fountain [paid Drossforge Bridge / 0 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Blood Fountain resolves // Blood Fountain ETB resolves, creates a Blood token
+co:
+m2:
+et:
+[Life H 18 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 5 / lib 49 / gy 1 / exile 0 / board 5]
+--T3-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Eldrazi Repurposer, Survivors' Encampment, Khalni Garden, Lotleth Giant, Town Greeter) [hand 7 / lib 42]
+m1: Malevolent Rumble [paid Forest + Haunted Mire / 0 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Holdout Settlement, Generous Ent, Khalni Garden, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2:
+et:
+[Life H 18 / O 19]
+[Cards H hand 6 / lib 38 / gy 12 / exile 0 / board 4 | O hand 5 / lib 49 / gy 1 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Ichor Wellspring [hand 6 / lib 48]
+m1:
+co: Hero Token attack, Combat damage: 2 to Hero (Hero Token)
+m2: Ichor Wellspring [paid Drossforge Bridge + Seat of the Synod / 1 land left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Ichor Wellspring ETB resolves, draw Myr Enforcer (Ichor Wellspring) [hand 6 / lib 47], Drossforge Bridge [tapped], Myr Enforcer, Krark-Clan Shaman [paid Drossforge Bridge / 0 lands left]
+et:
+[Life H 15 / O 19]
+[Cards H hand 6 / lib 38 / gy 12 / exile 0 / board 4 | O hand 3 / lib 47 / gy 1 / exile 0 / board 9]
+--T4-H--
+uk:
+dr: Scrapwork Mutt [hand 7 / lib 37], Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, tap Forest + Eldrazi Spawn
+m1: [rewind 2], Satyr Wayfinder // [advice for Opp] // Satyr Wayfinder resolves // opp: Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves // opp: draw Seat of the Synod (Ichor Wellspring) [hand 4 / lib 46] // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Town Greeter // Krark-Clan Shaman deals 1 damage to Plant // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Hero Token // Krark-Clan Shaman deals 1 damage to Myr Enforcer // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman, Town Greeter dies, Plant dies, Satyr Wayfinder dies // opp: Hero Token dies, Krark-Clan Shaman dies // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Town Greeter, Forest, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment // [rewind 1], Stinkweed Imp [paid Haunted Mire + Khalni Garden + Survivors' Encampment / 0 lands left]
+co:
+m2:
+et:
+[Life H 15 / O 19]
+[Cards H hand 5 / lib 33 / gy 17 / exile 0 / board 5 | O hand 4 / lib 46 / gy 3 / exile 0 / board 7]
+--T5-O--
+uk:
+dr: Black Mage's Rod [hand 5 / lib 45]
+m1: Seat of the Synod // [rewind 1] // [advice for Opp]
+co: Myr Enforcer attacks // hero: Block Myr Enforcer with Stinkweed Imp, Stinkweed Imp dies in combat // Stinkweed Imp destroys the creature it damaged resolves, Myr Enforcer dies
+m2: Blood Fountain activated @ Krark-Clan Shaman and Myr Enforcer [paid 2x Seat of the Synod + 2x Drossforge Bridge / 1 land left], Sac Blood Fountain // Blood Fountain activated @ Krark-Clan Shaman and Myr Enforcer resolves, Return Krark-Clan Shaman to hand, Return Myr Enforcer to hand, Krark-Clan Shaman [paid Drossforge Bridge / 0 lands left], Myr Enforcer
+et:
+[Life H 15 / O 19]
+[Cards H hand 5 / lib 33 / gy 18 / exile 0 / board 4 | O hand 4 / lib 45 / gy 3 / exile 0 / board 8]
+--T5-H--
+uk:
+dr: Holdout Settlement [hand 6 / lib 32]
+m1: Holdout Settlement, Scrapwork Mutt [paid Forest + Holdout Settlement / 3 lands left] // [advice for Opp] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Scrapwork Mutt ★, Forest, Lotleth Giant, Dread Return ★) [hand 4 / lib 27], Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Molten Gatekeeper [paid Survivors' Encampment + Haunted Mire + Khalni Garden / 0 lands left] // [advice for Opp] // Molten Gatekeeper resolves
+co:
+m2:
+et:
+[Life H 15 / O 19]
+[Cards H hand 3 / lib 27 / gy 23 / exile 0 / board 7 | O hand 4 / lib 45 / gy 3 / exile 0 / board 8]
+--T6-O--
+uk:
+dr: Vault of Whispers [hand 5 / lib 44]
+m1: Vault of Whispers, Blood Fountain [paid Vault of Whispers / 5 lands left] // Blood Fountain ETB resolves, creates a Blood token, Krark-Clan Shaman activated (sacrificed Blood), Sac Blood, Krark-Clan Shaman activated (sacrificed Blood), Sac Blood, Krark-Clan Shaman activated (sacrificed Black Mage's Rod), Sac Black Mage's Rod // Krark-Clan Shaman activated (sacrificed Black Mage's Rod) resolves // Krark-Clan Shaman deals 1 damage to Scrapwork Mutt // Krark-Clan Shaman deals 1 damage to Molten Gatekeeper // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // Krark-Clan Shaman deals 1 damage to Myr Enforcer // hero: Scrapwork Mutt dies // opp: Krark-Clan Shaman dies // Krark-Clan Shaman activated (sacrificed Blood) resolves // Krark-Clan Shaman deals 1 damage to Molten Gatekeeper // Krark-Clan Shaman deals 1 damage to Myr Enforcer // Krark-Clan Shaman activated (sacrificed Blood) resolves // Krark-Clan Shaman deals 1 damage to Molten Gatekeeper // Krark-Clan Shaman deals 1 damage to Myr Enforcer // hero: Molten Gatekeeper dies
+co: Myr Enforcer attack, Combat damage: 4 to Hero (Myr Enforcer)
+m2: Blood Fountain activated @ Krark-Clan Shaman [paid 2x Drossforge Bridge + 2x Seat of the Synod / 1 land left], Sac Blood Fountain // Blood Fountain activated @ Krark-Clan Shaman resolves, Return Krark-Clan Shaman to hand, Krark-Clan Shaman [paid Drossforge Bridge / 0 lands left]
+et:
+[Life H 11 / O 19]
+[Cards H hand 3 / lib 27 / gy 25 / exile 0 / board 5 | O hand 3 / lib 44 / gy 5 / exile 0 / board 8]
+--T6-H--
+uk:
+dr: Winding Way [hand 4 / lib 26], tap Forest + Holdout Settlement
+m1: Winding Way // Winding Way resolves // Winding Way (land): reveals 4: Dread Return | Eldrazi Repurposer | Molten Gatekeeper | Forest → hand: Forest; GY: Dread Return | Eldrazi Repurposer | Molten Gatekeeper, Forest // [rewind 1], Stinkweed Imp [paid Haunted Mire + Forest + Khalni Garden / 1 land left] // [advice for Opp]
+co:
+m2:
+et: [advice for Opp]
+[Life H 11 / O 19]
+[Cards H hand 2 / lib 22 / gy 29 / exile 0 / board 7 | O hand 3 / lib 44 / gy 5 / exile 0 / board 8]
+--T7-O--
+uk:
+dr: Krark-Clan Shaman [hand 4 / lib 43]
+m1: Vault of Whispers, Black Mage's Rod [paid 2x Seat of the Synod / 5 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co: Myr Enforcer attacks, Combat damage: 4 to Hero (Myr Enforcer)
+m2:
+et:
+[Life H 7 / O 19]
+[Cards H hand 2 / lib 22 / gy 29 / exile 0 / board 7 | O hand 2 / lib 43 / gy 5 / exile 0 / board 10]
+--T7-H--
+uk:
+dr: Satyr Wayfinder [hand 3 / lib 21], tap 2x Forest
+m1: Satyr Wayfinder // Satyr Wayfinder resolves // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Lotleth Giant, Malevolent Rumble, Generous Ent, Stinkweed Imp, Survivors' Encampment mana ability (colored, tapped Satyr Wayfinder), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 3 lands left] // opp: Krark-Clan Shaman activated (sacrificed Seat of the Synod), Sac Seat of the Synod // Krark-Clan Shaman activated (sacrificed Seat of the Synod) resolves // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Myr Enforcer // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // Krark-Clan Shaman deals 1 damage to Hero Token, Satyr Wayfinder dies // opp: Krark-Clan Shaman dies, Hero Token dies // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Stinkweed Imp), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Khalni Garden / 1 land left] // [rewind 1] // opp: Sac Myr Enforcer, Reckoner's Bargain (sacrificed Myr Enforcer) [paid Vault of Whispers / 4 lands left] // Reckoner's Bargain (sacrificed Myr Enforcer) resolves (OL+7) // opp: draw Black Mage's Rod (Reckoner's Bargain) [hand 2 / lib 42], draw Refurbished Familiar (Reckoner's Bargain) [hand 3 / lib 41] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Dread Return ★, Satyr Wayfinder, Holdout Settlement, Khalni Garden) [hand 2 / lib 12]
+co: Molten Gatekeeper attacks, Scrapwork Mutt attacks, Combat damage: 4 to Opp (Molten Gatekeeper, Scrapwork Mutt)
+m2: Sac Stinkweed Imp, Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Stinkweed Imp, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Stinkweed Imp, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 19 damage (19 creatures in GY)
+et:
+[Life H 7 / O 2]
+[Cards H hand 2 / lib 12 / gy 36 / exile 3 / board 7 | O hand 3 / lib 41 / gy 9 / exile 0 / board 7]
+--T8-O--
+uk:
+dr: Nihil Spellbomb [hand 4 / lib 40] // [advice for Opp]
+m1: Black Mage's Rod [paid Vault of Whispers + Seat of the Synod / 4 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token, Nihil Spellbomb [paid Drossforge Bridge / 3 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1), Refurbished Familiar [paid Vault of Whispers / 2 lands left] // [rewind 1] // Refurbished Familiar ETB resolves // hero: discard Gnaw to the Bone // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves, draw Utrom Monitor (Nihil Spellbomb) [hand 2 / lib 39] // Nihil Spellbomb activated @ Hero resolves // hero: all graveyard (37) to exile // opp: Krark-Clan Shaman [paid 2x Drossforge Bridge / 0 lands left]
+co:
+m2:
+et:
+[Life H 6 / O 2]
+[Cards H hand 1 / lib 12 / gy 0 / exile 40 / board 7 | O hand 1 / lib 39 / gy 10 / exile 0 / board 10]
+--T8-H--
+uk:
+dr: Stinkweed Imp [hand 2 / lib 11]
+m1:
+co: Lotleth Giant attack // opp: Block Lotleth Giant with Hero Token, Hero Token dies in combat
+m2: Stinkweed Imp [paid Haunted Mire + 2x Forest / 3 lands left], Holdout Settlement mana ability (colored, tapped Stinkweed Imp), Stinkweed Imp [paid Holdout Settlement + Khalni Garden + Survivors' Encampment / 0 lands left] // [rewind 1]
+et: [rewind 1] // [advice for Opp] // opp: Krark-Clan Shaman activated (sacrificed Vault of Whispers), Sac Vault of Whispers, Krark-Clan Shaman activated (sacrificed Vault of Whispers), Sac Vault of Whispers, Krark-Clan Shaman activated (sacrificed Black Mage's Rod), Sac Black Mage's Rod // Krark-Clan Shaman activated (sacrificed Black Mage's Rod) resolves // Krark-Clan Shaman deals 1 damage to Lotleth Giant // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman // opp: Krark-Clan Shaman dies // Krark-Clan Shaman activated (sacrificed Vault of Whispers) resolves // Krark-Clan Shaman deals 1 damage to Lotleth Giant // Krark-Clan Shaman activated (sacrificed Vault of Whispers) resolves // Krark-Clan Shaman deals 1 damage to Lotleth Giant, Lotleth Giant dies
+[Life H 6 / O 2]
+[Cards H hand 0 / lib 11 / gy 1 / exile 40 / board 8 | O hand 1 / lib 39 / gy 14 / exile 0 / board 6]
+--T9-O--
+uk:
+dr: Vault of Whispers [hand 2 / lib 38]
+m1: Vault of Whispers, Utrom Monitor [paid Seat of the Synod / 4 lands left], Black Mage's Rod activated @ Utrom Monitor [paid 2x Drossforge Bridge + Vault of Whispers / 1 land left] // Black Mage's Rod activated @ Utrom Monitor resolves, Black Mage's Rod enchants Utrom Monitor
+co:
+m2:
+et:
+[Life H 6 / O 2]
+[Cards H hand 0 / lib 11 / gy 1 / exile 40 / board 8 | O hand 0 / lib 38 / gy 14 / exile 0 / board 8]
+--T9-H--
+uk:
+dr: Forest [hand 1 / lib 10]
+m1:
+co: Stinkweed Imp attacks, Combat damage: 1 to Opp (Stinkweed Imp)
+m2:
+et:
+[Life H 6 / O 1]
+[Cards H hand 1 / lib 10 / gy 1 / exile 40 / board 8 | O hand 0 / lib 38 / gy 14 / exile 0 / board 8]
+--T10-O--
+uk:
+dr: Thoughtcast [hand 1 / lib 37], tap Seat of the Synod
+m1: Thoughtcast // Black Mage's Rod deals 1 damage resolves (HL-1) // Thoughtcast resolves, draw Galvanic Blast (Thoughtcast) [hand 1 / lib 36], draw Mistvault Bridge (Thoughtcast) [hand 2 / lib 35], Galvanic Blast @ Hero [paid Drossforge Bridge / 3 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Galvanic Blast @ Hero resolves (HL-4)
+
+End: Hero concedes T10.
+==================
+
