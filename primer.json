@@ -452,7 +452,7 @@
    ],
    "speed": [
     "Race. They reach a lethal attack by turn 4 or 5 {mo-15804a4c66} {mo-e60f062f43}.",
-    "33 life wasn't safe. Don't wait a turn for a cleaner kill."
+    "Count their possible attackers against your untapped blockers. One unblocked elf plus two Timberwatch pumps dealt 19, so don't spend a body on mana when they have a big attack {mo-6d9e514bd3}."
    ],
    "stop": [
     "Priest of Titania with Quirion Ranger makes most of their mana.",
@@ -467,10 +467,10 @@
    "beware": [
     "Chump blocks don't stop trample.",
     "Masked Vandal exiles Mutt or Gatekeeper.",
-    "4 Faerie Macabre after sideboarding can fizzle Dread Return."
+    "Faerie Macabre after sideboarding fizzled a lone Giant on Dread Return {mo-df7f3b6f50}. Get two Giants in the yard first if you can."
    ],
-   "updated": "2026-12-22",
-   "note": "Both losses were with the Turbo list, which has no Gatekeeper."
+   "updated": "2026-12-30",
+   "note": "Losses with both the Turbo and Repurposer lists."
   },
   {
    "id": "ephemerate-tron",
@@ -514,7 +514,7 @@
     "Dimir Control"
    ],
    "speed": [
-    "We're the beatdown. Their card advantage wins a long game, so bring big threats and leave Gnaw out (it's insurance for midrange). Earlier wins still took 12 and 14 turns {mo-e88304588c} {mo-af04bf61ca}.",
+    "We're the beatdown. Their card advantage wins a long game, so bring big threats and leave Gnaw out (it's insurance for midrange). Wins took 7 to 14 turns {mo-b289c03fe3} {mo-e88304588c}.",
     "Don't rush a small reanimation. Mill enough for a real Giant and keep a second Dread Return back.",
     "Both wins ended with an empty library, so count cards."
    ],
@@ -525,15 +525,21 @@
    ],
    "strong": [
     "Repeated 5-toughness threats: Ent, then Giant, then both again.",
-    "Snuff Out can't hit Giant or Imp, because they're black.",
-    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Keep Fang Dragon in after sideboarding."
+    "Snuff Out can't hit Giant or Imp. Each free one costs them 4 life: three did 12 of the 15 damage in a win {mo-435e5f83bc}.",
+    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Keep Fang Dragon in after sideboarding.",
+    {
+     "text": "Gatekeeper unearths. Counterspell can't stop them. Two Gatekeepers and two Mutts are 5 pings {mo-435e5f83bc}.",
+     "needs": [
+      "Molten Gatekeeper"
+     ]
+    }
    ],
    "beware": [
-    "2 Bojuka Bog main; post-board some builds add Nihil Spellbomb (two in one game) and Arms of Hadar (-2/-2 to our team).",
+    "2 Bojuka Bog main, and Arms of Hadar (-2/-2 to our team) even before sideboarding. Post-board Nihil Spellbomb exiled the yard on turn 6 {mo-b289c03fe3}.",
     "Baleful Strix trades with any attacker.",
     "Campfire life gain, and it can shuffle their graveyard back so they don't deck."
    ],
-   "updated": "2026-12-25",
+   "updated": "2026-12-30",
    "note": "The logged match was a Tolarian Terror build. The stock list is Strix, Mystic and Thorn."
   },
   {

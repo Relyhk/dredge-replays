@@ -1,0 +1,124 @@
+G2 | vs Unknown | 2026-12-30 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Ancient Grudge, Khalni Garden, 2x Forest, Lotleth Giant, Winding Way, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Island, Preordain
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Survivors' Encampment
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Island, Augur of Bolas
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Winding Way, Winding Way (creature): reveals 4: Eldrazi Repurposer | Molten Gatekeeper | Dread Return | Eldrazi Repurposer → hand: Eldrazi Repurposer | Molten Gatekeeper | Eldrazi Repurposer; GY: Dread Return, discard Lotleth Giant, discard Ancient Grudge
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: 
+co: Augur of Bolas attacks, Cycle Lórien Revealed
+m2: Dimir Aqueduct, Return Island to hand
+et: 
+[Life H 19 / O 20]
+--T3-H--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Augur of Bolas, Island
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4-H--
+uk: 
+dr: Khalni Garden
+m1: Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered, // opp: Plunder the Trollshaws //
+co: 
+m2: 
+et: 
+[Life H 19 / O 17]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Contaminated Aquifer, Baleful Strix
+co: 
+m2: 
+et: 
+[Life H 19 / O 17]
+--T5-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: 
+co: Eldrazi Repurposer attacks, Molten Gatekeeper attacks, Block Molten Gatekeeper with Augur of Bolas, Block Eldrazi Repurposer with Baleful Strix, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, // opp: Baleful Strix to GY //, Eldrazi Repurposer to GY
+m2: Eldrazi Repurposer, // opp: Counterspell, [Eldrazi Repurposer countered] //, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Forest, Scrapwork Mutt, Molten Gatekeeper triggered, discard Forest, flashback Dread Return, Sac Plant, Lotleth Giant returns to battlefield, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Lotleth Giant triggered
+et: 
+[Life H 19 / O 6]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Baleful Strix, Cast Down, Nihil Spellbomb, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated, Contaminated Aquifer, // hero: Molten Gatekeeper to exile //
+co: 
+m2: 
+et: 
+[Life H 19 / O 6]
+--T6-H--
+uk: 
+dr: Avenging Hunter
+m1: Town Greeter, Town Greeter mills 4: Khalni Garden, Generous Ent, Stinkweed Imp, Generous Ent, Town Greeter picks Khalni Garden, Avenging Hunter, Forest, Eldrazi Spawn to GY, Eldrazi Spawn to GY
+co: 
+m2: 
+et: 
+[Life H 19 / O 6]
+--T7-O--
+uk: 
+dr: Unknown
+m1: 
+co: Baleful Strix attacks
+m2: Island, // hero: Lotleth Giant to GY //, Exile Preordain, Exile Lórien Revealed, Extract a Confession with its additional cost
+et: 
+[Life H 18 / O 6]
+--T7-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Forest, Dread Return, Malevolent Rumble, Forest)
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Scrapwork Mutt, Malevolent Rumble, Avenging Hunter, Khalni Garden), Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Survivors' Encampment, Ancient Grudge, Holdout Settlement, Satyr Wayfinder)
+co: Scrapwork Mutt attacks, Avenging Hunter attacks, // opp: Cast Down, Block Scrapwork Mutt with Augur of Bolas //, Avenging Hunter to GY, Scrapwork Mutt to exile
+m2: flashback Dread Return, Lotleth Giant returns to battlefield, // opp: Snuff Out by paying 4 life //
+et: 
+[Life H 18 / O 6]
+
+End: Opp concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T2, T4). Sideboard: 1x Lotleth Giant, 2x Rotten Reunion, 2x Mesmeric Fiend, 1x Malevolent Rumble, 3x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 1x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================

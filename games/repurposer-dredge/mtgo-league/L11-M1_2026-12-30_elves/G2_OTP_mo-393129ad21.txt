@@ -1,0 +1,100 @@
+G2 | vs Unknown | 2026-12-30 | OTP | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Satyr Wayfinder, Survivors' Encampment, Forest, Generous Ent, Eldrazi Repurposer, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Forest, Fyndhorn Elves
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Generous Ent
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Scrapwork Mutt, Dread Return, Eldrazi Repurposer, Gnaw to the Bone (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Forest, Jaspera Sentinel, Roost Seek
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Forest, Timberwatch Elf, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Lotleth Giant
+m1: Cycle Generous Ent, Forest, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Forest, Timberwatch Elf
+co: Fyndhorn Elves attacks, Block Fyndhorn Elves with Eldrazi Repurposer, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Fyndhorn Elves activated, // hero: Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Eldrazi Repurposer to GY //
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-H--
+uk: 
+dr: Malevolent Rumble
+m1: Town Greeter, Molten Gatekeeper triggered, Molten Gatekeeper mills 4: Scrapwork Mutt, Town Greeter, Dread Return, Khalni Garden, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O 15]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Forest, Sagu Wildling
+co: Fyndhorn Elves attacks, Block Fyndhorn Elves with Satyr Wayfinder, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Fyndhorn Elves activated, // hero: Cycle Generous Ent, Satyr Wayfinder to GY //
+m2: 
+et: 
+[Life H 20 / O 18]
+--T6-H--
+uk: 
+dr: Town Greeter
+m1: Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Lotleth Giant, Town Greeter, Satyr Wayfinder, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper triggered, Forest, token to GY, token to GY, Lotleth Giant, Molten Gatekeeper triggered, Lotleth Giant triggered, flashback Dread Return, token to GY, Sac Town Greeter, Sac Lotleth Giant, Sac token, Lotleth Giant returns to battlefield, Molten Gatekeeper triggered, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O -5]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Winding Way
+==================
