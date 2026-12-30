@@ -1,0 +1,89 @@
+G1 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTP | W
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 1
+Hand: Gnaw to the Bone, Stinkweed Imp, 3x Malevolent Rumble, 2x Forest
+--Opp--
+O.Mull?: 0
+O.Hand: Sewer-veillance Cam, Great Furnace, Krark-Clan Shaman, Reckoner's Bargain, Mistvault Bridge, Refurbished Familiar, Utrom Monitor
+SEED_H: Stinkweed Imp|Molten Gatekeeper|Lotleth Giant|Holdout Settlement|Generous Ent|Satyr Wayfinder|Lotleth Giant|Satyr Wayfinder|Generous Ent|Eldrazi Repurposer|Dread Return|Town Greeter|Scrapwork Mutt|Forest|Survivors' Encampment|Molten Gatekeeper|Satyr Wayfinder|Scrapwork Mutt|Survivors' Encampment|Dread Return|Stinkweed Imp|Wooded Ridgeline|Lotleth Giant|Town Greeter|Forest|Khalni Garden|Lotleth Giant|Dread Return|Scrapwork Mutt|Stinkweed Imp|Molten Gatekeeper|Winding Way|Holdout Settlement|Scrapwork Mutt|Generous Ent|Town Greeter|Molten Gatekeeper|Town Greeter|Khalni Garden|Forest|Eldrazi Repurposer|Generous Ent|Haunted Mire|Survivors' Encampment|Eldrazi Repurposer|Malevolent Rumble|Satyr Wayfinder|Dread Return|Khalni Garden|Holdout Settlement|Gnaw to the Bone|Khalni Garden|Winding Way
+SEED_O: Mistvault Bridge|Refurbished Familiar|Ichor Wellspring|Thoughtcast|Ichor Wellspring|Utrom Monitor|Reckoner's Bargain|Reckoner's Bargain|Drossforge Bridge|Mountain|Krark-Clan Shaman|Refurbished Familiar|Myr Enforcer|Reckoner's Bargain|Drossforge Bridge|Great Furnace|Vault of Whispers|Thoughtcast|Myr Enforcer|Galvanic Blast|Ichor Wellspring|Mistvault Bridge|Makeshift Munitions|Galvanic Blast|Myr Enforcer|Krark-Clan Shaman|Vault of Whispers|Toxin Analysis|Myr Enforcer|Utrom Monitor|Ichor Wellspring|Toxin Analysis|Thoughtcast|Mistvault Bridge|Galvanic Blast|Thoughtcast|Blood Fountain|Vault of Whispers|Vault of Whispers|Blood Fountain|Black Mage's Rod|Seat of the Synod|Drossforge Bridge|Silverbluff Bridge|Refurbished Familiar|Black Mage's Rod|Black Mage's Rod|Nihil Spellbomb|Nihil Spellbomb|Silverbluff Bridge|Drossforge Bridge|Galvanic Blast|Seat of the Synod
+--T1-H--
+uk:
+dr:
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Mistvault Bridge [hand 8 / lib 52]
+m1: Mistvault Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Stinkweed Imp [hand 7 / lib 52]
+m1: Forest, Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Molten Gatekeeper ★, Lotleth Giant, Generous Ent, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, tap 2x Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Refurbished Familiar [hand 8 / lib 51] // [advice for Opp]
+m1: Great Furnace, Krark-Clan Shaman [paid Great Furnace / 1 land left]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 48 / gy 4 / exile 0 / board 2 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-H--
+uk: // opp: Sewer-veillance Cam // Sewer-veillance Cam ETB resolves // opp: tap Eldrazi Spawn
+dr: Satyr Wayfinder [hand 7 / lib 47], tap 2x Forest
+m1: Malevolent Rumble // Malevolent Rumble resolves // Malevolent Rumble mills 4: Lotleth Giant, Satyr Wayfinder, Generous Ent, Eldrazi Repurposer, Malevolent Rumble picks Eldrazi Repurposer, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Holdout Settlement, Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Sac Eldrazi Spawn, Satyr Wayfinder [paid Holdout Settlement / 0 lands left] // [advice for Opp] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Dread Return ★, Town Greeter, Scrapwork Mutt ★, Forest, Satyr Wayfinder picks Forest // opp: tap Mistvault Bridge
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 39 / gy 11 / exile 0 / board 4 | O hand 5 / lib 51 / gy 0 / exile 0 / board 4]
+--T3-O--
+uk:
+dr: Ichor Wellspring [hand 6 / lib 50]
+m1: [advice for Opp], Ichor Wellspring [paid Mistvault Bridge + Great Furnace / 0 lands left] // Ichor Wellspring ETB resolves, draw Thoughtcast (Ichor Wellspring) [hand 6 / lib 49], Mistvault Bridge [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 39 / gy 11 / exile 0 / board 4 | O hand 5 / lib 49 / gy 0 / exile 0 / board 6]
+--T4-H--
+uk:
+dr: Survivors' Encampment [hand 7 / lib 38]
+m1:
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2: Survivors' Encampment, Eldrazi Repurposer [paid 2x Forest + Holdout Settlement / 1 land left] // [advice for Opp] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // opp: Krark-Clan Shaman activated (sacrificed Ichor Wellspring), Sac Ichor Wellspring // Ichor Wellspring to graveyard resolves // opp: draw Ichor Wellspring (Ichor Wellspring) [hand 6 / lib 48] // [rewind 4], Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn // Krark-Clan Shaman activated (sacrificed Ichor Wellspring) resolves // Krark-Clan Shaman deals 1 damage to Satyr Wayfinder // Krark-Clan Shaman deals 1 damage to Krark-Clan Shaman, Satyr Wayfinder dies // opp: Krark-Clan Shaman dies // Eldrazi Repurposer resolves, Stinkweed Imp [paid Survivors' Encampment + 2x Eldrazi Spawn / 0 lands left]
+et:
+[Life H 20 / O 19]
+[Cards H hand 4 / lib 38 / gy 12 / exile 0 / board 6 | O hand 6 / lib 48 / gy 2 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Utrom Monitor [hand 7 / lib 47] // [advice for Opp]
+m1: Thoughtcast [paid Mistvault Bridge / 2 lands left] // [rewind 5] // Thoughtcast resolves, draw Reckoner's Bargain (Thoughtcast) [hand 7 / lib 46], draw Reckoner's Bargain (Thoughtcast) [hand 8 / lib 45], Utrom Monitor [paid Mistvault Bridge / 1 land left]
+co:
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 4 / lib 38 / gy 12 / exile 0 / board 6 | O hand 7 / lib 45 / gy 3 / exile 0 / board 5]
+--T5-H--
+uk:
+dr: Molten Gatekeeper [hand 5 / lib 37], Survivors' Encampment mana ability (colored, tapped Stinkweed Imp), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Forest / 2 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Scrapwork Mutt ★, Survivors' Encampment, Dread Return ★, Stinkweed Imp) [hand 5 / lib 32] // [rewind 1], Holdout Settlement mana ability (colored, tapped Scrapwork Mutt), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Wooded Ridgeline, Lotleth Giant, Town Greeter, Forest, Khalni Garden) [hand 5 / lib 27], Sac Eldrazi Repurposer, Sac Stinkweed Imp, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Eldrazi Repurposer, Stinkweed Imp, Scrapwork Mutt) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Eldrazi Repurposer, Stinkweed Imp, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), Sac Eldrazi Spawn, Sac Lotleth Giant, flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Spawn, Lotleth Giant) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Eldrazi Spawn, Lotleth Giant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+
+End: Opp concedes T5.
+==================
+
