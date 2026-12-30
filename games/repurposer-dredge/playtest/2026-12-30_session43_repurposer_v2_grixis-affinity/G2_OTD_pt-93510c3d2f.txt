@@ -1,0 +1,100 @@
+G2 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | W
+Match: Bo3 | M1 G2 | 1-0 | post-board
+SB_H: +3 Ancient Grudge|+2 Masked Vandal|-1 Molten Gatekeeper|-2 Gnaw to the Bone|-2 Winding Way
+SB_O: +1 Krark-Clan Shaman|+2 Hydroblast|+1 Unexpected Fangs|-2 Black Mage's Rod|-1 Utrom Monitor|-1 Sewer-veillance Cam
+--0--
+Mull?: 0
+Hand: Haunted Mire, Stinkweed Imp, 2x Lotleth Giant, Survivors' Encampment, Khalni Garden, Satyr Wayfinder
+--Opp--
+O.Mull?: 1
+O.Hand: Ichor Wellspring, Seat of the Synod, Myr Enforcer, Refurbished Familiar, 2x Vault of Whispers, Reckoner's Bargain
+SEED_H: Scrapwork Mutt|Khalni Garden|Satyr Wayfinder|Scrapwork Mutt|Stinkweed Imp|Masked Vandal|Scrapwork Mutt|Scrapwork Mutt|Holdout Settlement|Molten Gatekeeper|Khalni Garden|Stinkweed Imp|Survivors' Encampment|Generous Ent|Forest|Town Greeter|Generous Ent|Dread Return|Malevolent Rumble|Eldrazi Repurposer|Forest|Forest|Ancient Grudge|Eldrazi Repurposer|Holdout Settlement|Molten Gatekeeper|Town Greeter|Dread Return|Satyr Wayfinder|Stinkweed Imp|Satyr Wayfinder|Forest|Dread Return|Ancient Grudge|Lotleth Giant|Generous Ent|Forest|Town Greeter|Ancient Grudge|Malevolent Rumble|Eldrazi Repurposer|Town Greeter|Masked Vandal|Dread Return|Lotleth Giant|Malevolent Rumble|Holdout Settlement|Survivors' Encampment|Malevolent Rumble|Khalni Garden|Generous Ent|Wooded Ridgeline|Molten Gatekeeper
+SEED_O: Thoughtcast|Unexpected Fangs|Krark-Clan Shaman|Utrom Monitor|Great Furnace|Makeshift Munitions|Ichor Wellspring|Hydroblast|Refurbished Familiar|Vault of Whispers|Drossforge Bridge|Galvanic Blast|Ichor Wellspring|Mistvault Bridge|Mistvault Bridge|Silverbluff Bridge|Nihil Spellbomb|Toxin Analysis|Krark-Clan Shaman|Refurbished Familiar|Thoughtcast|Galvanic Blast|Blood Fountain|Mountain|Myr Enforcer|Black Mage's Rod|Myr Enforcer|Great Furnace|Mistvault Bridge|Nihil Spellbomb|Krark-Clan Shaman|Reckoner's Bargain|Hydroblast|Seat of the Synod|Galvanic Blast|Blood Fountain|Galvanic Blast|Reckoner's Bargain|Mistvault Bridge|Drossforge Bridge|Utrom Monitor|Myr Enforcer|Drossforge Bridge|Thoughtcast|Silverbluff Bridge|Toxin Analysis|Thoughtcast|Drossforge Bridge|Refurbished Familiar|Ichor Wellspring|Krark-Clan Shaman|Vault of Whispers|Reckoner's Bargain
+--T1-O--
+uk:
+dr:
+m1: Vault of Whispers
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Scrapwork Mutt [hand 8 / lib 52]
+m1: Haunted Mire [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Thoughtcast [hand 7 / lib 52]
+m1: Seat of the Synod, Ichor Wellspring // Ichor Wellspring ETB resolves, draw Unexpected Fangs (Ichor Wellspring) [hand 6 / lib 51], tap Vault of Whispers + Seat of the Synod
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 51]
+m1: Survivors' Encampment, Satyr Wayfinder [paid Haunted Mire + Survivors' Encampment / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Scrapwork Mutt ★, Stinkweed Imp, Masked Vandal
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Krark-Clan Shaman [hand 7 / lib 50]
+m1: Vault of Whispers, Refurbished Familiar [paid Vault of Whispers / 2 lands left] // [rewind 1] // Refurbished Familiar ETB resolves // hero: discard Lotleth Giant
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 47 / gy 5 / exile 0 / board 3 | O hand 5 / lib 50 / gy 0 / exile 0 / board 5]
+--T3-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt ★, Scrapwork Mutt ★, Holdout Settlement, Molten Gatekeeper ★, Khalni Garden) [hand 6 / lib 42]
+m1:
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2: Scrapwork Mutt [paid Haunted Mire + Survivors' Encampment / 0 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Survivors' Encampment, Generous Ent, Forest, Town Greeter) [hand 5 / lib 37], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+et: [rewind 1] // opp: Sac Ichor Wellspring, Reckoner's Bargain (sacrificed Ichor Wellspring) [paid Vault of Whispers + Seat of the Synod / 0 lands left] // Ichor Wellspring to graveyard resolves // opp: draw Utrom Monitor (Ichor Wellspring) [hand 5 / lib 49] // Reckoner's Bargain (sacrificed Ichor Wellspring) resolves (OL+2) // opp: draw Great Furnace (Reckoner's Bargain) [hand 6 / lib 48], draw Makeshift Munitions (Reckoner's Bargain) [hand 7 / lib 47]
+[Life H 20 / O 21]
+[Cards H hand 4 / lib 37 / gy 14 / exile 0 / board 5 | O hand 7 / lib 47 / gy 2 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Ichor Wellspring [hand 8 / lib 46]
+m1: Great Furnace, Thoughtcast [paid Seat of the Synod / 3 lands left] // Thoughtcast resolves, draw Hydroblast (Thoughtcast) [hand 7 / lib 45], draw Refurbished Familiar (Thoughtcast) [hand 8 / lib 44], Refurbished Familiar [paid Vault of Whispers / 2 lands left] // Refurbished Familiar ETB resolves // hero: discard Stinkweed Imp // opp: Ichor Wellspring [paid Great Furnace + Vault of Whispers / 0 lands left] // Ichor Wellspring ETB resolves, draw Vault of Whispers (Ichor Wellspring) [hand 7 / lib 43], Myr Enforcer
+co: Refurbished Familiar attacks, Combat damage: 2 to Hero (Refurbished Familiar)
+m2:
+et:
+[Life H 18 / O 21]
+[Cards H hand 3 / lib 37 / gy 15 / exile 0 / board 5 | O hand 6 / lib 43 / gy 3 / exile 0 / board 8]
+--T4-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Generous Ent, Dread Return ★, Malevolent Rumble, Eldrazi Repurposer, Forest) [hand 4 / lib 32]
+m1: Survivors' Encampment mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Khalni Garden / 1 land left] // [rewind 2] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Lotleth Giant, Dredge Stinkweed Imp (mill 5: Forest, Ancient Grudge ★, Eldrazi Repurposer, Holdout Settlement, Molten Gatekeeper ★) [hand 4 / lib 27], flashback Ancient Grudge @ Great Furnace [paid Haunted Mire / 0 lands left] // flashback Ancient Grudge @ Great Furnace resolves // opp: Great Furnace dies // hero: Khalni Garden [tapped] // [rewind 1] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Scrapwork Mutt, Sac Plant, Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Scrapwork Mutt, Plant, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Scrapwork Mutt, Plant, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 13 damage (13 creatures in GY)
+co:
+m2:
+et:
+[Life H 18 / O 8]
+[Cards H hand 3 / lib 27 / gy 21 / exile 3 / board 6 | O hand 6 / lib 43 / gy 4 / exile 0 / board 7]
+--T5-O--
+uk:
+dr: Drossforge Bridge [hand 7 / lib 42]
+m1: Drossforge Bridge [tapped]
+co:
+m2:
+et:
+[Life H 18 / O 8]
+[Cards H hand 3 / lib 27 / gy 21 / exile 3 / board 6 | O hand 6 / lib 42 / gy 4 / exile 0 / board 8]
+--T5-H--
+uk:
+dr: Town Greeter [hand 4 / lib 26]
+m1: Town Greeter [paid 2x Khalni Garden / 2 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Dread Return ★, Satyr Wayfinder, Stinkweed Imp, Satyr Wayfinder, Survivors' Encampment mana ability (colored, tapped Town Greeter), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Haunted Mire / 0 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Dread Return ★, Ancient Grudge ★, Lotleth Giant, Generous Ent) [hand 3 / lib 17], Sac Satyr Wayfinder, Sac Plant, Sac Town Greeter, flashback Dread Return (sacrificed Satyr Wayfinder, Plant, Town Greeter) @ Lotleth Giant // flashback Dread Return (sacrificed Satyr Wayfinder, Plant, Town Greeter) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 18 damage (18 creatures in GY)
+
+End: Opp concedes T5.
+==================

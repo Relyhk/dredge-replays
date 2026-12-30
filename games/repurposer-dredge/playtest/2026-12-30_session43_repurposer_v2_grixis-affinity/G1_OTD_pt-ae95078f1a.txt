@@ -1,0 +1,135 @@
+G1 | vs [02.5%] Grixis Affinity | 2026-12-30 | OTD | W
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 0
+Hand: 2x Khalni Garden, Survivors' Encampment, Malevolent Rumble, Stinkweed Imp, Satyr Wayfinder, Dread Return
+--Opp--
+O.Mull?: 1
+O.Hand: Thoughtcast, 2x Ichor Wellspring, Galvanic Blast, 2x Vault of Whispers, Myr Enforcer
+SEED_H: Eldrazi Repurposer|Stinkweed Imp|Scrapwork Mutt|Forest|Dread Return|Generous Ent|Lotleth Giant|Stinkweed Imp|Molten Gatekeeper|Holdout Settlement|Scrapwork Mutt|Lotleth Giant|Forest|Dread Return|Eldrazi Repurposer|Generous Ent|Winding Way|Gnaw to the Bone|Wooded Ridgeline|Generous Ent|Khalni Garden|Molten Gatekeeper|Forest|Gnaw to the Bone|Forest|Satyr Wayfinder|Town Greeter|Malevolent Rumble|Town Greeter|Eldrazi Repurposer|Holdout Settlement|Forest|Satyr Wayfinder|Town Greeter|Molten Gatekeeper|Scrapwork Mutt|Generous Ent|Molten Gatekeeper|Malevolent Rumble|Holdout Settlement|Stinkweed Imp|Lotleth Giant|Dread Return|Survivors' Encampment|Haunted Mire|Malevolent Rumble|Satyr Wayfinder|Town Greeter|Lotleth Giant|Winding Way|Scrapwork Mutt|Khalni Garden|Survivors' Encampment
+SEED_O: Drossforge Bridge|Black Mage's Rod|Refurbished Familiar|Reckoner's Bargain|Seat of the Synod|Myr Enforcer|Mistvault Bridge|Myr Enforcer|Great Furnace|Toxin Analysis|Vault of Whispers|Black Mage's Rod|Vault of Whispers|Drossforge Bridge|Thoughtcast|Black Mage's Rod|Krark-Clan Shaman|Ichor Wellspring|Mistvault Bridge|Toxin Analysis|Reckoner's Bargain|Makeshift Munitions|Drossforge Bridge|Refurbished Familiar|Sewer-veillance Cam|Drossforge Bridge|Thoughtcast|Utrom Monitor|Galvanic Blast|Silverbluff Bridge|Ichor Wellspring|Galvanic Blast|Refurbished Familiar|Utrom Monitor|Krark-Clan Shaman|Galvanic Blast|Reckoner's Bargain|Reckoner's Bargain|Mistvault Bridge|Krark-Clan Shaman|Great Furnace|Seat of the Synod|Mountain|Silverbluff Bridge|Mistvault Bridge|Utrom Monitor|Refurbished Familiar|Blood Fountain|Nihil Spellbomb|Nihil Spellbomb|Myr Enforcer|Blood Fountain|Thoughtcast
+--T1-O--
+uk:
+dr:
+m1: Vault of Whispers
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Eldrazi Repurposer [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Drossforge Bridge [hand 7 / lib 52]
+m1: Vault of Whispers, Ichor Wellspring // Ichor Wellspring ETB resolves, draw Black Mage's Rod (Ichor Wellspring) [hand 6 / lib 51]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Stinkweed Imp [hand 8 / lib 51]
+m1: Survivors' Encampment, Malevolent Rumble [paid Khalni Garden + Survivors' Encampment / 0 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Forest, Dread Return ★, Generous Ent, Scrapwork Mutt ★, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a 0/1 Eldrazi Spawn token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Refurbished Familiar [hand 7 / lib 50]
+m1: Drossforge Bridge [tapped], Black Mage's Rod [paid 2x Vault of Whispers / 0 lands left] // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 4 / exile 0 / board 2 | O hand 5 / lib 50 / gy 0 / exile 0 / board 5]
+--T3-H--
+uk:
+dr: Lotleth Giant [hand 8 / lib 46]
+m1: Scrapwork Mutt [paid Khalni Garden + Survivors' Encampment / 0 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Molten Gatekeeper ★, Holdout Settlement, Scrapwork Mutt ★, Lotleth Giant) [hand 7 / lib 41], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Sac Plant, Sac Scrapwork Mutt, Sac Plant, flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Plant) @ Lotleth Giant // flashback Dread Return (sacrificed Plant, Scrapwork Mutt, Plant) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 5 damage (5 creatures in GY)
+co:
+m2:
+et:
+[Life H 20 / O 15]
+[Cards H hand 6 / lib 41 / gy 8 / exile 1 / board 4 | O hand 5 / lib 50 / gy 0 / exile 0 / board 5]
+--T4-O--
+uk:
+dr: Reckoner's Bargain [hand 6 / lib 49]
+m1: Refurbished Familiar [paid Vault of Whispers / 2 lands left] // Refurbished Familiar ETB resolves // hero: discard Stinkweed Imp // opp: Ichor Wellspring [paid Vault of Whispers + Drossforge Bridge / 0 lands left] // Ichor Wellspring ETB resolves, draw Seat of the Synod (Ichor Wellspring) [hand 5 / lib 48] // Black Mage's Rod deals 1 damage resolves (HL-1), Seat of the Synod, Thoughtcast [paid Seat of the Synod / 0 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Thoughtcast resolves, draw Myr Enforcer (Thoughtcast) [hand 4 / lib 47], draw Mistvault Bridge (Thoughtcast) [hand 5 / lib 46], Myr Enforcer, Myr Enforcer
+co:
+m2:
+et:
+[Life H 18 / O 15]
+[Cards H hand 5 / lib 41 / gy 9 / exile 1 / board 4 | O hand 3 / lib 46 / gy 1 / exile 0 / board 10]
+--T4-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Forest, Dread Return ★, Eldrazi Repurposer, Generous Ent, Winding Way) [hand 6 / lib 36] // [rewind 7]
+m1: [rewind 7]
+co: Lotleth Giant attacks // opp: Myr Enforcer and Myr Enforcer block Lotleth Giant, Myr Enforcer dies in combat // hero: Lotleth Giant dies in combat
+m2: Survivors' Encampment mana ability (colored, tapped Eldrazi Spawn), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Eldrazi Repurposer [paid 2x Khalni Garden + Eldrazi Spawn / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1), Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Eldrazi Repurposer, Sac Eldrazi Spawn, flashback Dread Return (sacrificed Molten Gatekeeper, Eldrazi Repurposer, Eldrazi Spawn) @ Lotleth Giant // Eldrazi Repurposer dies resolves, creates a Eldrazi Spawn token // flashback Dread Return (sacrificed Molten Gatekeeper, Eldrazi Repurposer, Eldrazi Spawn) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 7 damage (7 creatures in GY)
+et:
+[Life H 18 / O 6]
+[Cards H hand 5 / lib 36 / gy 12 / exile 3 / board 4 | O hand 3 / lib 46 / gy 2 / exile 0 / board 9]
+--T5-O--
+uk:
+dr: Myr Enforcer [hand 4 / lib 45]
+m1: Myr Enforcer
+co: [rewind 3]
+m2: Mistvault Bridge [tapped]
+et:
+[Life H 18 / O 6]
+[Cards H hand 5 / lib 36 / gy 12 / exile 3 / board 4 | O hand 2 / lib 45 / gy 2 / exile 0 / board 11]
+--T5-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Gnaw to the Bone ★, Wooded Ridgeline, Generous Ent, Khalni Garden, Molten Gatekeeper ★) [hand 6 / lib 31]
+m1:
+co: Lotleth Giant attacks // opp: Block Lotleth Giant with Refurbished Familiar, Refurbished Familiar dies in combat
+m2: [rewind 1], Satyr Wayfinder [paid 2x Khalni Garden / 1 land left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Gnaw to the Bone ★, Forest, Satyr Wayfinder, Forest, Satyr Wayfinder picks Forest, Forest
+et: // opp: Sac Myr Enforcer, Reckoner's Bargain (sacrificed Myr Enforcer) [paid 2x Vault of Whispers / 2 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // [rewind 3] // Reckoner's Bargain (sacrificed Myr Enforcer) resolves (OL+7) // opp: draw Great Furnace (Reckoner's Bargain) [hand 2 / lib 44], draw Toxin Analysis (Reckoner's Bargain) [hand 3 / lib 43]
+[Life H 17 / O 13]
+[Cards H hand 5 / lib 27 / gy 19 / exile 3 / board 6 | O hand 3 / lib 43 / gy 5 / exile 0 / board 9]
+--T6-O--
+uk:
+dr: Vault of Whispers [hand 4 / lib 42]
+m1: Great Furnace
+co:
+m2:
+et:
+[Life H 17 / O 13]
+[Cards H hand 5 / lib 27 / gy 19 / exile 3 / board 6 | O hand 3 / lib 42 / gy 5 / exile 0 / board 10]
+--T6-H--
+uk:
+dr: Town Greeter [hand 6 / lib 26]
+m1: [rewind 34], Town Greeter [paid Khalni Garden + Forest / 2 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Malevolent Rumble, Town Greeter, Eldrazi Repurposer, Holdout Settlement, Town Greeter picks Holdout Settlement, Holdout Settlement
+co: Lotleth Giant attacks // opp: Block Lotleth Giant with Hero Token, Toxin Analysis @ Hero Token [paid Vault of Whispers / 5 lands left] // Black Mage's Rod deals 1 damage resolves (HL-1) // Toxin Analysis @ Hero Token resolves // Hero Token gains deathtouch and lifelink // opp: Toxin Analysis creates a Clue token, Clue activated, Sac Clue // Clue activated resolves // opp: draw Black Mage's Rod (Clue) [hand 3 / lib 41], Hero Token lifelink (OL+2), Hero Token dies in combat // hero: Lotleth Giant dies in combat // opp: tap Seat of the Synod + Great Furnace
+m2: Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Survivors' Encampment mana ability (colored, tapped Town Greeter), Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Dread Return @ Lotleth Giant [paid Holdout Settlement + Survivors' Encampment + Khalni Garden + Eldrazi Spawn / 0 lands left] // Dread Return @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+et:
+[Life H 16 / O 4]
+[Cards H hand 4 / lib 22 / gy 23 / exile 3 / board 8 | O hand 3 / lib 41 / gy 6 / exile 0 / board 10]
+--T7-O--
+uk:
+dr: Vault of Whispers [hand 4 / lib 40]
+m1: Vault of Whispers, Black Mage's Rod // Black Mage's Rod ETB resolves, Hero Token [put into play], Black Mage's Rod enchants Hero Token, Black Mage's Rod activated @ Hero Token [paid 2x Vault of Whispers / 5 lands left] // Black Mage's Rod activated @ Hero Token resolves, Black Mage's Rod enchants Hero Token, tap Vault of Whispers + Seat of the Synod + Great Furnace
+co:
+m2:
+et:
+[Life H 16 / O 4]
+[Cards H hand 4 / lib 22 / gy 23 / exile 3 / board 8 | O hand 2 / lib 40 / gy 6 / exile 0 / board 12]
+--T7-H--
+uk:
+dr: Forest [hand 5 / lib 21]
+m1: Forest, Survivors' Encampment mana ability (colored, tapped Satyr Wayfinder), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 5 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Holdout Settlement mana ability (colored, tapped Molten Gatekeeper), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Khalni Garden / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Satyr Wayfinder) [hand 4 / lib 20], Satyr Wayfinder [paid 2x Forest / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Town Greeter, Molten Gatekeeper ★, Scrapwork Mutt ★, Generous Ent, Sac Satyr Wayfinder, Sac Town Greeter, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Satyr Wayfinder) @ Lotleth Giant // flashback Dread Return (sacrificed Satyr Wayfinder, Town Greeter, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Molten Gatekeeper deals 1 damage resolves (OL-1) // Lotleth Giant ETB resolves // Lotleth Giant deals 16 damage (16 creatures in GY)
+
+End: Opp concedes T7.
+==================
+
