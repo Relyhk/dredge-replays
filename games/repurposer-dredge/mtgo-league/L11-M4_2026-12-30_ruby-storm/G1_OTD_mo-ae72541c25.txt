@@ -1,0 +1,68 @@
+G1 | vs Unknown | 2026-12-30 | OTD | L
+Format: 18
+--0--
+Mull?: 2
+Hand: Stinkweed Imp, Holdout Settlement, Haunted Mire, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Sandstone Needle
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Sandstone Needle
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Dread Return
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Gnaw to the Bone, Forest, Eldrazi Repurposer, Town Greeter, Town Greeter picks Forest, // opp: Twinned Vision //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Reckless Impulse, Hickory Woodlot
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Winding Way, Stinkweed Imp, Khalni Garden (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, Haunted Mire
+co: Town Greeter attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Goblin Anarchomancer, Manamorphose with Reckless Impulse, Crossover Collaboration with Teamwork, Crossover Collaboration creates a Treasure token, Glimpse the Impossible, Mountain, Seething Song with Glimpse the Impossible, Glimpse the Impossible, Thornscape Familiar with Glimpse the Impossible, Crossover Collaboration with Teamwork and Crossover Collaboration, Crossover Collaboration creates a Treasure token, Seething Song with Crossover Collaboration, First Day of Class with Crossover Collaboration, Manamorphose with Crossover Collaboration, Abandon Attachments, discard Hickory Woodlot, Glimpse the Impossible, Seething Song with Glimpse the Impossible, Thornscape Familiar with Glimpse the Impossible, Twinned Vision with Glimpse the Impossible, Wrenn's Resolve, Twinned Vision with Wrenn's Resolve, Goblin Anarchomancer with Wrenn's Resolve, Seize the Storm with Glimpse the Impossible, Seize the Storm creates a Elemental token, discard Geothermal Crevice, Big Score, Manamorphose
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+
+End: Hero concedes T4.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, Opp turn after T1, T2). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon
+==================

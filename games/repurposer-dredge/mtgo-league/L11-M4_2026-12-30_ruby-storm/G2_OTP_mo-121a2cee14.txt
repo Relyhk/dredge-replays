@@ -1,0 +1,84 @@
+G2 | vs Unknown | 2026-12-30 | OTP | W
+Format: 18
+--0--
+Mull?: 1
+Hand: Mesmeric Fiend, Khalni Garden, Holdout Settlement, Forest, Scrapwork Mutt, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Sandstone Needle
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Khalni Garden, Forest, Lotleth Giant, Malevolent Rumble, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Desperate Ritual, Manamorphose, Goblin Anarchomancer, Manamorphose, Thornscape Familiar, Seething Song, First Day of Class, Abandon Attachments, discard Thornscape Familiar, Twinned Vision, Desperate Ritual, discard Geothermal Crevice, flashback Twinned Vision, Reckless Impulse, Geothermal Crevice
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Forest, Eldrazi Repurposer, Eldrazi Spawn to GY, Eldrazi Repurposer creates a Eldrazi Spawn token, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Geothermal Crevice
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Winding Way
+m1: 
+co: Eldrazi Repurposer attacks
+m2: Town Greeter, Town Greeter mills 4: Molten Gatekeeper, Dread Return, Holdout Settlement, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Survivors' Encampment, Winding Way, Winding Way (creature): reveals 4: Satyr Wayfinder | Dread Return | Winding Way | Molten Gatekeeper → hand: Satyr Wayfinder | Molten Gatekeeper; GY: Dread Return | Winding Way
+et: 
+[Life H 20 / O 17]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Mountain, Seize the Storm, Seize the Storm creates a Elemental token
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Wooded Ridgeline, Generous Ent, Generous Ent, Dread Return (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Wooded Ridgeline, Scrapwork Mutt, discard Molten Gatekeeper, flashback Dread Return, Lotleth Giant returns to battlefield, Eldrazi Repurposer creates a Eldrazi Spawn token, Lotleth Giant triggered, Survivors' Encampment, Unearth Molten Gatekeeper (haste, exile at EOT), flashback Dread Return, Satyr Wayfinder returns to battlefield, Molten Gatekeeper triggered, Satyr Wayfinder reveals Stinkweed Imp, Town Greeter, Satyr Wayfinder, Satyr Wayfinder (a land may go to hand, rest to graveyard), flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T4). Sideboard: 2x Rotten Reunion, 2x Avenging Hunter, 3x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon
+==================
