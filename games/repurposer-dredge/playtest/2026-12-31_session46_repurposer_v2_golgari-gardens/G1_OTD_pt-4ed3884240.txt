@@ -1,0 +1,179 @@
+G1 | vs [01.4%] Golgari Gardens | 2026-12-31 | OTD | W
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 3
+Hand: Generous Ent, Scrapwork Mutt, Town Greeter, Molten Gatekeeper, Lotleth Giant, Survivors' Encampment, Gnaw to the Bone
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Khalni Garden, Ichor Wellspring, Eviscerator's Insight, Bojuka Bog, Troll of Khazad-dûm, Swamp
+SEED_H: Khalni Garden|Generous Ent|Molten Gatekeeper|Eldrazi Repurposer|Molten Gatekeeper|Winding Way|Khalni Garden|Wooded Ridgeline|Holdout Settlement|Forest|Malevolent Rumble|Town Greeter|Malevolent Rumble|Malevolent Rumble|Stinkweed Imp|Forest|Forest|Stinkweed Imp|Stinkweed Imp|Molten Gatekeeper|Lotleth Giant|Dread Return|Eldrazi Repurposer|Town Greeter|Satyr Wayfinder|Scrapwork Mutt|Survivors' Encampment|Malevolent Rumble|Khalni Garden|Khalni Garden|Dread Return|Satyr Wayfinder|Holdout Settlement|Eldrazi Repurposer|Scrapwork Mutt|Forest|Holdout Settlement|Survivors' Encampment|Stinkweed Imp|Forest|Winding Way|Satyr Wayfinder|Dread Return|Scrapwork Mutt|Haunted Mire|Dread Return|Lotleth Giant|Gnaw to the Bone|Satyr Wayfinder|Generous Ent|Lotleth Giant|Town Greeter|Generous Ent
+SEED_O: Defile|Lembas|Cast Down|Ichor Wellspring|Defile|Lembas|Swamp|Swamp|Crypt Rats|Defile|Sagu Wildling|Snuff Out|Nihil Spellbomb|Campfire|Cast Down|Eviscerator's Insight|Swamp|Swamp|Forest|Ichor Wellspring|Ichor Wellspring|Eviscerator's Insight|Khalni Garden|Crypt Rats|Campfire|Swamp|Toxin Analysis|Fanatical Offering|Defile|Mycosynth Wellspring|Desert|Tithing Blade|Fanatical Offering|Swamp|Witch's Cottage|Campfire|Desert|Troll of Khazad-dûm|Fanatical Offering|Eviscerator's Insight|Nihil Spellbomb|Tithing Blade|Cast Down|Cast Down|Fanatical Offering|Khalni Garden|Troll of Khazad-dûm|Swamp|Mycosynth Wellspring|Nihil Spellbomb|Crypt Rats|Swamp|Swamp
+--T1-O--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Defile [hand 7 / lib 52]
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk:
+dr: Generous Ent [hand 8 / lib 51]
+m1: Survivors' Encampment, Town Greeter [paid Khalni Garden + Survivors' Encampment / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Molten Gatekeeper ★, Eldrazi Repurposer, Molten Gatekeeper ★, Winding Way
+co:
+m2:
+et: // opp: Sac Plant, Eviscerator's Insight (sacrificed Plant) // Eviscerator's Insight (sacrificed Plant) resolves // opp: draw Lembas (Eviscerator's Insight) [hand 6 / lib 51], draw Cast Down (Eviscerator's Insight) [hand 7 / lib 50]
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 7 / lib 50 / gy 1 / exile 0 / board 2]
+--T3-O--
+uk:
+dr: Ichor Wellspring [hand 8 / lib 49], tap Swamp + Khalni Garden
+m1: Lembas // Lembas ETB resolves, scry 1 (Defile to bottom), draw Lembas (Lembas) [hand 8 / lib 48], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Khalni Garden [hand 7 / lib 46]
+m1:
+co: [rewind 1], Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2: Scrapwork Mutt [paid Khalni Garden + Survivors' Encampment / 0 lands left] // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Wooded Ridgeline) [hand 6 / lib 45], Wooded Ridgeline [tapped]
+et:
+[Life H 20 / O 19]
+[Cards H hand 5 / lib 45 / gy 5 / exile 0 / board 5 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Swamp [hand 8 / lib 47]
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (5 cards), Ichor Wellspring [paid 2x Khalni Garden / 1 land left] // Ichor Wellspring ETB resolves, draw Swamp (Ichor Wellspring) [hand 7 / lib 46]
+co:
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 5 / lib 45 / gy 0 / exile 5 / board 5 | O hand 7 / lib 46 / gy 1 / exile 0 / board 6]
+--T4-H--
+uk:
+dr: Holdout Settlement [hand 6 / lib 44]
+m1:
+co: Town Greeter attacks, Scrapwork Mutt attacks // opp: Defile @ Scrapwork Mutt [paid Swamp / 0 lands left] // Defile @ Scrapwork Mutt resolves // Defile: Scrapwork Mutt gets -1/-1, Scrapwork Mutt dies, Combat damage: 1 to Opp (Town Greeter, Scrapwork Mutt)
+m2: Molten Gatekeeper [paid Khalni Garden + Survivors' Encampment + Wooded Ridgeline / 0 lands left], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token // Molten Gatekeeper deals 1 damage resolves (OL-1)
+et:
+[Life H 20 / O 17]
+[Cards H hand 4 / lib 44 / gy 1 / exile 5 / board 6 | O hand 6 / lib 46 / gy 2 / exile 0 / board 6]
+--T5-O--
+uk:
+dr: Crypt Rats [hand 7 / lib 45]
+m1: Swamp, Lembas [paid 2x Khalni Garden / 3 lands left] // Lembas ETB resolves, scry 1 (Defile on top), draw Defile (Lembas) [hand 6 / lib 44]
+co:
+m2:
+et:
+[Life H 20 / O 17]
+[Cards H hand 4 / lib 44 / gy 1 / exile 5 / board 6 | O hand 6 / lib 44 / gy 2 / exile 0 / board 8]
+--T5-H--
+uk:
+dr: Forest [hand 5 / lib 43]
+m1: Survivors' Encampment mana ability (colored, tapped Plant), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Survivors' Encampment + Khalni Garden / 2 lands left] // opp: Cast Down @ Molten Gatekeeper [paid Swamp + Bojuka Bog / 1 land left] // Cast Down @ Molten Gatekeeper resolves, Molten Gatekeeper dies // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Scrapwork Mutt ETB resolves, discard Gnaw to the Bone // Hero draws 1 (Malevolent Rumble) [hand 5 / lib 42], Malevolent Rumble [paid Khalni Garden + Wooded Ridgeline / 0 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Malevolent Rumble, Malevolent Rumble, Stinkweed Imp, Town Greeter, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a 0/1 Eldrazi Spawn token, Forest, Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Town Greeter [paid Forest + Eldrazi Spawn / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Forest, Stinkweed Imp, Stinkweed Imp, Forest, Town Greeter picks Forest
+co: Scrapwork Mutt attacks, Town Greeter attacks // opp: Defile @ Scrapwork Mutt // Defile @ Scrapwork Mutt resolves // Defile: Scrapwork Mutt gets -2/-2, Scrapwork Mutt dies // Scrapwork Mutt exiled (unearth — would leave battlefield), Combat damage: 1 to Opp (Scrapwork Mutt, Town Greeter) // opp: tap Swamp
+m2:
+et:
+[Life H 20 / O 16]
+[Cards H hand 4 / lib 34 / gy 9 / exile 6 / board 7 | O hand 4 / lib 44 / gy 4 / exile 0 / board 8]
+--T6-O--
+uk:
+dr: Sagu Wildling [hand 5 / lib 43]
+m1: Swamp, Crypt Rats [paid Swamp + 2x Khalni Garden / 3 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 16]
+[Cards H hand 4 / lib 34 / gy 9 / exile 6 / board 7 | O hand 3 / lib 43 / gy 4 / exile 0 / board 10]
+--T6-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Lotleth Giant, Dread Return ★, Eldrazi Repurposer, Town Greeter) [hand 5 / lib 29] // opp: Crypt Rats activated (X=1) [paid Swamp / 2 lands left] // Crypt Rats activated (X=1) resolves (HL-1) (OL-1) // Crypt Rats deals 1 damage to Plant // Crypt Rats deals 1 damage to Town Greeter // Crypt Rats deals 1 damage to Plant // Crypt Rats deals 1 damage to Town Greeter // Crypt Rats deals 1 damage to Plant // Crypt Rats deals 1 damage to Crypt Rats, Plant dies, Town Greeter dies, Plant dies, Town Greeter dies // opp: Plant dies, Crypt Rats dies
+m1: Forest // [rewind 1], Generous Ent [paid 2x Forest + 2x Khalni Garden + Survivors' Encampment + Wooded Ridgeline / 0 lands left] // Generous Ent resolves // Generous Ent ETB resolves, Generous Ent creates a Food token
+co:
+m2:
+et:
+[Life H 19 / O 15]
+[Cards H hand 3 / lib 29 / gy 15 / exile 6 / board 7 | O hand 3 / lib 43 / gy 5 / exile 0 / board 9]
+--T7-O--
+uk:
+dr: Snuff Out [hand 4 / lib 42], tap 2x Khalni Garden + 3x Swamp
+m1: Sagu Wildling // Sagu Wildling resolves // Sagu Wildling ETB resolves (OL+3)
+co:
+m2:
+et:
+[Life H 19 / O 18]
+[Cards H hand 3 / lib 29 / gy 15 / exile 6 / board 7 | O hand 3 / lib 42 / gy 5 / exile 0 / board 10]
+--T7-H--
+uk:
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Scrapwork Mutt ★, Survivors' Encampment, Malevolent Rumble, Khalni Garden) [hand 4 / lib 24]
+m1:
+co: Generous Ent attack // [rewind 2] // opp: Snuff Out (paid 4 life) @ Generous Ent (OL-4) // Snuff Out (paid 4 life) @ Generous Ent resolves, Generous Ent dies
+m2: [11 creatures in gy - 3 unearth - 1 giant = 7.  gatekeeper pings = 3. I need imp to reveal 4 creatures for lethal. I think going for it is unlikely to win the game now, but it puts our opponent on a one turn clock.  Not going for it does not guarantee lethal next turn either so putting them to 4 (or less) with a giant in play seems acceptable.], Unearth Molten Gatekeeper (haste, exile at EOT) [paid Wooded Ridgeline / 5 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Survivors' Encampment mana ability (colored, tapped Molten Gatekeeper), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Survivors' Encampment / 4 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1), Holdout Settlement, Holdout Settlement mana ability (colored, tapped Molten Gatekeeper), Unearth Scrapwork Mutt (haste, exile at EOT) [paid Holdout Settlement + Forest / 3 lands left] // Unearth Scrapwork Mutt (haste, exile at EOT) resolves // Molten Gatekeeper deals 1 damage resolves (OL-1) // Molten Gatekeeper deals 1 damage resolves (OL-1) // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Dread Return ★, Satyr Wayfinder, Holdout Settlement, Eldrazi Repurposer) [hand 3 / lib 19], Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Molten Gatekeeper // Molten Gatekeeper exiled (unearth — would leave battlefield), Sac Scrapwork Mutt // Scrapwork Mutt exiled (unearth — would leave battlefield), flashback Dread Return (sacrificed Molten Gatekeeper, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant // flashback Dread Return (sacrificed Molten Gatekeeper, Molten Gatekeeper, Scrapwork Mutt) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 9 damage (9 creatures in GY)
+et:
+[Life H 19 / O 2]
+[Cards H hand 3 / lib 19 / gy 20 / exile 10 / board 8 | O hand 2 / lib 42 / gy 6 / exile 0 / board 10]
+--T8-O--
+uk:
+dr: Nihil Spellbomb [hand 3 / lib 41]
+m1: Nihil Spellbomb [paid Swamp / 5 lands left]
+co:
+m2:
+et:
+[Life H 19 / O 2]
+[Cards H hand 3 / lib 19 / gy 20 / exile 10 / board 8 | O hand 2 / lib 41 / gy 6 / exile 0 / board 11]
+--T8-H--
+uk:
+dr: Scrapwork Mutt [hand 4 / lib 18]
+m1:
+co: Lotleth Giant attacks // opp: Block Lotleth Giant with Sagu Wildling, Sagu Wildling dies in combat // hero: tap 2x Forest
+m2: Scrapwork Mutt // Scrapwork Mutt ETB resolves // Scrapwork Mutt ETB resolves (no discard), Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Stinkweed Imp [paid Survivors' Encampment + 2x Khalni Garden / 2 lands left]
+et: [rewind 1] // opp: Lembas activated [paid 2x Swamp / 3 lands left], Sac Lembas // Lembas activated resolves (OL+3) // Lembas to graveyard resolves // opp: shuffle Lembas into library, Lembas activated [paid 2x Khalni Garden / 1 land left], Sac Lembas // Lembas activated resolves (OL+3) // Lembas to graveyard resolves // opp: shuffle Lembas into library, Nihil Spellbomb activated @ Hero [paid Bojuka Bog / 0 lands left], Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // opp: draw Defile (Nihil Spellbomb) [hand 3 / lib 42] // Nihil Spellbomb activated @ Hero resolves, all graveyard (20) to exile
+[Life H 19 / O 8]
+[Cards H hand 2 / lib 18 / gy 0 / exile 30 / board 10 | O hand 3 / lib 42 / gy 8 / exile 0 / board 7]
+--T9-O--
+uk:
+dr: Ichor Wellspring [hand 4 / lib 41], tap 2x Khalni Garden
+m1: Ichor Wellspring // Ichor Wellspring ETB resolves, draw Swamp (Ichor Wellspring) [hand 4 / lib 40], Ichor Wellspring [paid Swamp + Bojuka Bog / 2 lands left] // Ichor Wellspring ETB resolves, draw Nihil Spellbomb (Ichor Wellspring) [hand 4 / lib 39], Swamp, Nihil Spellbomb [paid Swamp / 2 lands left]
+co:
+m2:
+et:
+[Life H 19 / O 8]
+[Cards H hand 2 / lib 18 / gy 0 / exile 30 / board 10 | O hand 2 / lib 39 / gy 8 / exile 0 / board 11]
+--T9-H--
+uk:
+dr: Forest [hand 3 / lib 17]
+m1:
+co: Lotleth Giant, Scrapwork Mutt, Stinkweed Imp attack // opp: Defile @ Scrapwork Mutt // Defile @ Scrapwork Mutt resolves // Defile: Scrapwork Mutt gets -4/-4, Scrapwork Mutt dies, Combat damage: 7 to Opp (Lotleth Giant, Scrapwork Mutt, Stinkweed Imp) // opp: tap Swamp
+m2: Generous Ent // Generous Ent resolves // Generous Ent ETB resolves, Generous Ent creates a Food token, tap 2x Forest + Holdout Settlement + 2x Khalni Garden + Survivors' Encampment
+et: [rewind 1] // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // opp: draw Troll of Khazad-dûm (Nihil Spellbomb) [hand 2 / lib 38] // Nihil Spellbomb activated @ Hero resolves, all graveyard (1) to exile // opp: tap Swamp
+[Life H 19 / O 1]
+[Cards H hand 2 / lib 17 / gy 0 / exile 31 / board 10 | O hand 2 / lib 38 / gy 10 / exile 0 / board 10]
+--T10-O--
+uk:
+dr: Swamp [hand 3 / lib 37], Sac Ichor Wellspring, flashback Eviscerator's Insight (sacrificed Ichor Wellspring) [paid 3x Swamp + 2x Khalni Garden / 2 lands left] // Ichor Wellspring to graveyard resolves, draw Cast Down (Ichor Wellspring) [hand 4 / lib 36] // flashback Eviscerator's Insight (sacrificed Ichor Wellspring) resolves, draw Swamp (Eviscerator's Insight) [hand 5 / lib 35], draw Troll of Khazad-dûm (Eviscerator's Insight) [hand 6 / lib 34]
+
+End: Opp concedes T10.
+==================
+
