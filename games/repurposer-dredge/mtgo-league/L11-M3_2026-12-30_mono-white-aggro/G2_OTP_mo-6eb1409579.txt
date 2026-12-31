@@ -1,0 +1,155 @@
+G2 | vs Unknown | 2026-12-30 | OTP | W/L
+Format: 18
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Ancient Grudge, Holdout Settlement, Generous Ent, Dread Return, Malevolent Rumble, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Holdout Settlement, Cycle Generous Ent
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Plains, Thraben Inspector, Thraben Inspector creates a Clue token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Dread Return
+m1: Forest, Town Greeter, Town Greeter mills 4: Wooded Ridgeline, Ancient Grudge, Scrapwork Mutt, Satyr Wayfinder, Town Greeter picks Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: 
+co: Thraben Inspector attacks
+m2: Plains, Kor Skyfisher, Return Thraben Inspector to hand
+et: 
+[Life H 19 / O 20]
+--T3-H--
+uk: 
+dr: Gnaw to the Bone
+m1: Malevolent Rumble, Malevolent Rumble reveals Town Greeter, Stinkweed Imp, Scrapwork Mutt, Rotten Reunion, Malevolent Rumble picks Town Greeter, Malevolent Rumble creates a Eldrazi Spawn token, Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Plains
+co: Kor Skyfisher attacks
+m2: Lunarch Veteran
+et: 
+[Life H 17 / O 20]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Masked Vandal, Town Greeter, Survivors' Encampment, Satyr Wayfinder, Khalni Garden)
+m1: Town Greeter, Town Greeter mills 4: Lotleth Giant, Khalni Garden, Rotten Reunion, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Survivors' Encampment, // opp: Clue to GY, Clue activated //
+co: 
+m2: 
+et: 
+[Life H 17 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Plains, Thraben Inspector, Lunarch Veteran triggered, Thraben Inspector creates a Clue token, Thraben Inspector, Lunarch Veteran triggered, Thraben Inspector creates a Clue token
+co: Kor Skyfisher attacks
+m2: 
+et: 
+[Life H 15 / O 22]
+--T5-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Stinkweed Imp, // opp: Thraben Charm choosing "Thraben Charm deals damage equal to twice the number of creatures you control to target creature." //, // hero: Stinkweed Imp to GY //
+co: 
+m2: 
+et: 
+[Life H 15 / O 22]
+--T5-O--
+uk: 
+dr: Unknown
+m1: 
+co: Thraben Inspector attacks, // hero: Eldrazi Spawn to GY, Thraben Inspector attacks, Lunarch Veteran attacks, Kor Skyfisher attacks, Block Lunarch Veteran with Town Greeter, Block Thraben Inspector with Eldrazi Spawn Token, Cycle Generous Ent, Town Greeter to GY //, Lunarch Veteran to GY
+m2: Search Party Captain, Boros Garrison, Return Plains to hand, // hero: flashback Ancient Grudge //, Clue to GY
+et: 
+[Life H 12 / O 22]
+--T6-H--
+uk: 
+dr: Malevolent Rumble
+m1: Forest, Scrapwork Mutt, discard Ancient Grudge, Dredge Stinkweed Imp (mill 5: Forest, Malevolent Rumble, Khalni Garden, Scrapwork Mutt, Dread Return), // opp: Clue to GY, Clue activated //, Gnaw to the Bone
+co: 
+m2: 
+et: 
+[Life H 34 / O 22]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Plains, Battle Screech, flashback Battle Screech
+co: Search Party Captain attacks, Thraben Inspector attacks, Kor Skyfisher attacks, Block Search Party Captain with Scrapwork Mutt, // hero: Scrapwork Mutt to GY //, Search Party Captain to GY
+m2: 
+et: 
+[Life H 31 / O 22]
+--T7-H--
+uk: 
+dr: Generous Ent
+m1: Malevolent Rumble, Eldrazi Spawn to GY, Malevolent Rumble reveals Survivors' Encampment, Stinkweed Imp, Haunted Mire, Generous Ent, Malevolent Rumble picks Generous Ent, Malevolent Rumble creates a Eldrazi Spawn token, Dread Return, Lotleth Giant returns to battlefield, // opp: Thraben Charm choosing "Exile any number of target players' graveyards." //
+co: 
+m2: 
+et: 
+[Life H 31 / O 22]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Plains, Novice Inspector, Clue to GY, Novice Inspector creates a Clue token, Clue activated
+co: Bird Token attacks, Bird Token attacks, Bird Token attacks, Bird Token attacks, Thraben Inspector attacks, Thraben Inspector attacks, Kor Skyfisher attacks
+m2: Kor Skyfisher, Return Novice Inspector to hand, Novice Inspector, Novice Inspector creates a Clue token
+et: 
+[Life H 23 / O 22]
+--T8-H--
+uk: 
+dr: Khalni Garden
+m1: Khalni Garden, Khalni Garden creates a Plant token, Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 23 / O 22]
+--T8-O--
+uk: 
+dr: Unknown
+m1: Luminous Phantom by paying {1W} with disturb from the graveyard, Prismatic Strands
+co: Novice Inspector attacks, Kor Skyfisher attacks, Bird Token attacks, Bird Token attacks, Bird Token attacks, Bird Token attacks, Thraben Inspector attacks, Thraben Inspector attacks, Kor Skyfisher attacks, Block Kor Skyfisher with Stinkweed Imp, // hero: Stinkweed Imp to GY //
+m2: Thraben Charm choosing "Exile any number of target players' graveyards.", // hero: Cycle Generous Ent //
+et: 
+[Life H 14 / O 22]
+--T9-H--
+uk: 
+dr: Masked Vandal
+m1: Stinkweed Imp, Forest, Masked Vandal
+co: 
+m2: 
+et: 
+[Life H 14 / O 22]
+--T9-O--
+uk: 
+dr: Unknown
+m1: flashback Prismatic Strands
+co: Luminous Phantom attacks, Kor Skyfisher attacks, Bird Token attacks, Bird Token attacks, Bird Token attacks, Bird Token attacks, Thraben Inspector attacks, Thraben Inspector attacks, Kor Skyfisher attacks
+m2: 
+et: 
+[Life H 14 / O 22]
+
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 4x Molten Gatekeeper, 2x Mesmeric Fiend, 2x Avenging Hunter, 2x Fang Dragon, 2x Winding Way, 1x Faerie Macabre, 1x Ancient Grudge, 1x Lotleth Giant
+==================
