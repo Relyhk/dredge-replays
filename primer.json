@@ -124,7 +124,7 @@
     "Ruby Storm"
    ],
    "speed": [
-    "Play the fastest Giant kill you can. There's no reason to hold back a Dread Return.",
+    "Play the fastest Giant kill you can. They went off on turns 3 and 4 in our losses {mo-ae72541c25} {mo-5a934eb16f}.",
     "Keep hands that mill on turn 2 and 3. Slow, fair hands lose."
    ],
    "stop": [
@@ -132,15 +132,22 @@
     "Seize the Storm is the finisher: one huge trampling Elemental, and First Day of Class can give it haste."
    ],
    "strong": [
-    "Gnaw to the Bone at instant speed, after they've committed to attacking with the Elemental.",
+    {
+     "text": "Mesmeric Fiend on turn 3 after sideboarding: they did nothing that turn, and we won on turn 5 {mo-121a2cee14}.",
+     "needs": [
+      "Mesmeric Fiend"
+     ]
+    },
     "Stinkweed Imp in front of the Elemental. Its combat damage destroys the token, though trample still gets most of the damage through.",
     "Many of their lands run out (Hickory Woodlot, Sandstone Needle, Geothermal Crevice), so a failed big turn hurts them."
    ],
    "beware": [
-    "Weather the Storm after sideboarding. A big storm count can undo a Giant hit.",
-    "No graveyard hate in the stock 75, so our engine is safe."
+    "Glimpse the Impossible leaves 0/1 Spawns at end of turn, which chump our attackers. Count the kill without combat {mo-5a934eb16f}.",
+    "Sacrifice the first Giant to the second Dread Return: it counts as a creature card for the second trigger. Unearth Gatekeeper before Repurposer and Giant enter {mo-5a934eb16f}.",
+    "Weather the Storm after sideboarding. A big storm count can undo a Giant hit."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-31",
+   "note": "One league match (L 1-2, Repurposer list)."
   },
   {
    "id": "mono-red-rally",

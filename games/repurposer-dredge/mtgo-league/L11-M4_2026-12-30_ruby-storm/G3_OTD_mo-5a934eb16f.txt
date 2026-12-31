@@ -1,0 +1,75 @@
+G3 | vs Unknown | 2026-12-30 | OTD | W/L
+Format: 18
+--0--
+Mull?: 1
+Hand: Satyr Wayfinder, Holdout Settlement, Scrapwork Mutt, Dread Return, Wooded Ridgeline, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Sandstone Needle
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Wrenn's Resolve, Hickory Woodlot
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Forest
+m1: Holdout Settlement, Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Dread Return, Lotleth Giant, Dread Return (a land may go to hand, rest to graveyard)
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Lotus Petal with Wrenn's Resolve, Goblin Anarchomancer, Thornscape Familiar, Seething Song, Wrenn's Resolve with Wrenn's Resolve, Crossover Collaboration with Teamwork and Wrenn's Resolve, Crossover Collaboration creates a Treasure token, Twinned Vision with Crossover Collaboration, Manamorphose with Crossover Collaboration, discard Gruul Turf, flashback Twinned Vision, Twinned Vision, Thornscape Familiar, Mountain, Seize the Storm, Sandstone Needle to GY, Seize the Storm creates a Elemental token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Stinkweed Imp, Holdout Settlement, Forest, Town Greeter picks Holdout Settlement, Holdout Settlement
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Glimpse the Impossible, Sandstone Needle
+co: Elemental Token attacks, Thornscape Familiar attacks, Thornscape Familiar attacks, Goblin Anarchomancer attacks
+m2: 
+et: 
+[Life H 5 / O 20]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Forest, Town Greeter, Lotleth Giant, Holdout Settlement, Molten Gatekeeper)
+m1: Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Forest, Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Khalni Garden, Town Greeter, Molten Gatekeeper, Winding Way), flashback Dread Return, Lotleth Giant returns to battlefield, Eldrazi Repurposer creates a Eldrazi Spawn token, Lotleth Giant triggered, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 5 / O 20]
+
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0). Sideboard: 2x Rotten Reunion, 2x Avenging Hunter, 3x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon
+==================
