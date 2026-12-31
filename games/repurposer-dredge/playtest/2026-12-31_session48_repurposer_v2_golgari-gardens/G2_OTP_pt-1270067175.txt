@@ -1,0 +1,209 @@
+G2 | vs [01.4%] Golgari Gardens | 2026-12-31 | OTP | W
+Match: Bo3 | M1 G2 | 0-1 | post-board
+SB_H: +2 Ancient Grudge|+2 Masked Vandal|+2 Avenging Hunter|-2 Lotleth Giant|-2 Gnaw to the Bone|-2 Malevolent Rumble
+SB_O: +2 Rancid Earth|+2 Faerie Macabre|-2 Mycosynth Wellspring|-1 Tithing Blade|-1 Snuff Out
+--0--
+Mull?: 0
+Hand: Dread Return, Lotleth Giant, Generous Ent, Khalni Garden, Holdout Settlement, Ancient Grudge, Scrapwork Mutt
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Cast Down, Fanatical Offering, Ichor Wellspring, Khalni Garden, Swamp, Toxin Analysis
+SEED_H: Forest|Satyr Wayfinder|Eldrazi Repurposer|Generous Ent|Satyr Wayfinder|Generous Ent|Generous Ent|Stinkweed Imp|Survivors' Encampment|Wooded Ridgeline|Satyr Wayfinder|Dread Return|Masked Vandal|Scrapwork Mutt|Scrapwork Mutt|Khalni Garden|Town Greeter|Winding Way|Town Greeter|Ancient Grudge|Molten Gatekeeper|Survivors' Encampment|Avenging Hunter|Holdout Settlement|Khalni Garden|Eldrazi Repurposer|Stinkweed Imp|Dread Return|Holdout Settlement|Forest|Winding Way|Forest|Haunted Mire|Town Greeter|Molten Gatekeeper|Avenging Hunter|Khalni Garden|Town Greeter|Dread Return|Molten Gatekeeper|Masked Vandal|Survivors' Encampment|Molten Gatekeeper|Eldrazi Repurposer|Malevolent Rumble|Satyr Wayfinder|Lotleth Giant|Malevolent Rumble|Stinkweed Imp|Scrapwork Mutt|Stinkweed Imp|Forest|Forest
+SEED_O: Eviscerator's Insight|Defile|Fanatical Offering|Lembas|Eviscerator's Insight|Nihil Spellbomb|Swamp|Desert|Defile|Bojuka Bog|Sagu Wildling|Campfire|Swamp|Khalni Garden|Troll of Khazad-dûm|Troll of Khazad-dûm|Defile|Tithing Blade|Swamp|Eviscerator's Insight|Swamp|Fanatical Offering|Fanatical Offering|Troll of Khazad-dûm|Swamp|Khalni Garden|Faerie Macabre|Desert|Swamp|Rancid Earth|Nihil Spellbomb|Swamp|Lembas|Forest|Campfire|Ichor Wellspring|Swamp|Faerie Macabre|Khalni Garden|Rancid Earth|Swamp|Ichor Wellspring|Crypt Rats|Cast Down|Crypt Rats|Ichor Wellspring|Campfire|Eviscerator's Insight|Nihil Spellbomb|Crypt Rats|Defile|Cast Down|Witch's Cottage
+--T1-H--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 53 / gy 0 / exile 0 / board 0]
+--T1-O--
+uk:
+dr: Eviscerator's Insight [hand 8 / lib 52]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 53 / gy 0 / exile 0 / board 1 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-H--
+uk:
+dr: Forest [hand 7 / lib 52]
+m1: Holdout Settlement [put into play], Holdout Settlement mana ability (colored, tapped Plant) // [rewind 1], Scrapwork Mutt [paid Holdout Settlement + Khalni Garden / 0 lands left] // Scrapwork Mutt ETB resolves, discard Lotleth Giant // Hero draws 1 (Satyr Wayfinder) [hand 5 / lib 51]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 51 / gy 1 / exile 0 / board 3 | O hand 7 / lib 52 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Defile [hand 8 / lib 51]
+m1: Swamp, Ichor Wellspring [paid Swamp + Khalni Garden / 0 lands left] // Ichor Wellspring ETB resolves, draw Fanatical Offering (Ichor Wellspring) [hand 7 / lib 50]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 51 / gy 1 / exile 0 / board 3 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Eldrazi Repurposer [hand 6 / lib 50]
+m1: Forest
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: Eldrazi Repurposer [paid Forest + Holdout Settlement + Khalni Garden / 0 lands left] // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves
+et:
+[Life H 20 / O 18]
+[Cards H hand 4 / lib 50 / gy 1 / exile 0 / board 5 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Lembas [hand 8 / lib 49]
+m1: Lembas [paid Swamp + Khalni Garden / 0 lands left] // Lembas ETB resolves, scry 1 (Eviscerator's Insight to bottom), draw Nihil Spellbomb (Lembas) [hand 8 / lib 48]
+co:
+m2:
+et: discard Fanatical Offering
+[Life H 20 / O 18]
+[Cards H hand 4 / lib 50 / gy 1 / exile 0 / board 5 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T4-H--
+uk:
+dr: Generous Ent [hand 5 / lib 49] // [rewind 1], tap Forest + Khalni Garden
+m1: Satyr Wayfinder // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Satyr Wayfinder, Generous Ent, Generous Ent, Stinkweed Imp, Cycle Generous Ent [paid Holdout Settlement / 0 lands left], search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+co: Plant, Scrapwork Mutt, Eldrazi Repurposer, Eldrazi Spawn attack, Combat damage: 5 to Opp (Plant, Scrapwork Mutt, Eldrazi Repurposer, Eldrazi Spawn)
+m2:
+et:
+[Life H 20 / O 13]
+[Cards H hand 3 / lib 44 / gy 6 / exile 0 / board 7 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Swamp [hand 8 / lib 47]
+m1: Swamp, Nihil Spellbomb [paid Khalni Garden / 2 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 13]
+[Cards H hand 3 / lib 44 / gy 6 / exile 0 / board 7 | O hand 6 / lib 47 / gy 1 / exile 0 / board 6]
+--T5-H--
+uk: [rewind 5]
+dr: Lotleth Giant [hand 4 / lib 43]
+m1:
+co: Scrapwork Mutt attacks, Eldrazi Repurposer attacks, Satyr Wayfinder attacks // opp: Block Eldrazi Repurposer with Plant // hero: Combat damage: 3 to Opp (Scrapwork Mutt, Satyr Wayfinder) // opp: Plant dies in combat // hero: Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), tap Holdout Settlement + Forest + Haunted Mire + Khalni Garden
+m2: Dread Return @ Lotleth Giant // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // opp: draw Desert (Nihil Spellbomb) [hand 7 / lib 46], Defile @ Scrapwork Mutt [paid 2x Swamp / 0 lands left] // Defile @ Scrapwork Mutt resolves // Defile: Scrapwork Mutt gets -2/-2, Scrapwork Mutt dies // Nihil Spellbomb activated @ Hero resolves, all graveyard (7) to exile // Dread Return @ Lotleth Giant fizzles
+et:
+[Life H 20 / O 10]
+[Cards H hand 3 / lib 43 / gy 1 / exile 7 / board 6 | O hand 6 / lib 46 / gy 3 / exile 0 / board 5]
+--T5-O--
+uk:
+dr: Defile [hand 7 / lib 45]
+m1: Desert, Sac Ichor Wellspring, Eviscerator's Insight (sacrificed Ichor Wellspring) [paid Swamp + Khalni Garden / 2 lands left] // Ichor Wellspring to graveyard resolves, draw Bojuka Bog (Ichor Wellspring) [hand 6 / lib 44] // Eviscerator's Insight (sacrificed Ichor Wellspring) resolves, draw Sagu Wildling (Eviscerator's Insight) [hand 7 / lib 43], draw Campfire (Eviscerator's Insight) [hand 8 / lib 42]
+co:
+m2: [rewind 6]
+et: Cast Down @ Eldrazi Repurposer [paid Swamp + Desert / 0 lands left] // Cast Down @ Eldrazi Repurposer resolves // hero: Eldrazi Repurposer dies // Eldrazi Repurposer dies resolves // hero: creates a Eldrazi Spawn token
+[Life H 20 / O 10]
+[Cards H hand 3 / lib 43 / gy 2 / exile 7 / board 5 | O hand 7 / lib 42 / gy 6 / exile 0 / board 5]
+--T6-H--
+uk:
+dr: Avenging Hunter [hand 4 / lib 42] // [rewind 1]
+m1: Eldrazi Spawn mana ability (adds {C}), Sac Eldrazi Spawn, Avenging Hunter [paid Forest + Haunted Mire + Holdout Settlement + Khalni Garden + Eldrazi Spawn / 0 lands left] // Avenging Hunter ETB resolves, takes the initiative // Initiative — venture into Undercity resolves, ventures → Secret Entrance // Undercity: Secret Entrance resolves, search, Forest to hand, shuffle library, Forest
+co: Satyr Wayfinder attacks, Combat damage: 1 to Opp (Satyr Wayfinder)
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 3 / lib 41 / gy 2 / exile 7 / board 7 | O hand 7 / lib 42 / gy 6 / exile 0 / board 5]
+--T6-O--
+uk:
+dr: Swamp [hand 8 / lib 41] // [rewind 14]
+m1: [rewind 1], Swamp
+co:
+m2:
+et:
+[Life H 20 / O 9]
+[Cards H hand 3 / lib 41 / gy 2 / exile 7 / board 7 | O hand 7 / lib 41 / gy 6 / exile 0 / board 6]
+--T7-H--
+uk: Initiative — venture into Undercity resolves, ventures → Forge // Undercity: Forge resolves, Avenging Hunter +2 +1/+1 (2 total) // opp: Cast Down @ Avenging Hunter [paid Swamp + Khalni Garden / 3 lands left] // Cast Down @ Avenging Hunter resolves, Avenging Hunter dies // opp: Defile @ Satyr Wayfinder [paid Swamp / 2 lands left] // Defile @ Satyr Wayfinder resolves // Defile: Satyr Wayfinder gets -3/-3, Satyr Wayfinder dies
+dr: Stinkweed Imp [hand 4 / lib 40], tap Haunted Mire + 2x Forest
+m1: Stinkweed Imp, Sac Plant, Sac Eldrazi Spawn, Sac Stinkweed Imp, flashback Dread Return (sacrificed Plant, Eldrazi Spawn, Stinkweed Imp) @ Avenging Hunter // opp: Sac Lembas, Fanatical Offering (sacrificed Lembas) [paid Swamp + Desert / 0 lands left] // Lembas to graveyard resolves // opp: shuffle Lembas into library // Fanatical Offering (sacrificed Lembas) resolves // opp: draw Nihil Spellbomb (Fanatical Offering) [hand 5 / lib 41], draw Faerie Macabre (Fanatical Offering) [hand 6 / lib 40], creates a Map token // flashback Dread Return (sacrificed Plant, Eldrazi Spawn, Stinkweed Imp) @ Avenging Hunter resolves, Avenging Hunter returns to battlefield // Avenging Hunter ETB resolves, takes the initiative // Initiative — venture into Undercity resolves, ventures → Trap! // Undercity: Trap! resolves (OL-5)
+co:
+m2:
+et:
+[Life H 20 / O 4]
+[Cards H hand 3 / lib 40 / gy 3 / exile 8 / board 6 | O hand 6 / lib 40 / gy 9 / exile 0 / board 5]
+--T7-O--
+uk:
+dr: Swamp [hand 7 / lib 39] // [rewind 1]
+m1: [rewind 1], Sagu Wildling [paid Desert + Khalni Garden + 3x Swamp / 0 lands left] // Sagu Wildling resolves // Sagu Wildling ETB resolves (OL+3), Swamp
+co:
+m2:
+et:
+[Life H 20 / O 7]
+[Cards H hand 3 / lib 40 / gy 3 / exile 8 / board 6 | O hand 5 / lib 39 / gy 9 / exile 0 / board 7]
+--T8-H--
+uk: Initiative — venture into Undercity resolves, ventures → Archives // Undercity: Archives resolves, Dredge Stinkweed Imp (mill 5: Town Greeter, Molten Gatekeeper ★, Satyr Wayfinder, Stinkweed Imp, Dread Return ★) [hand 4 / lib 35]
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper ★, Avenging Hunter, Dread Return ★, Eldrazi Repurposer, Town Greeter) [hand 5 / lib 30] // [rewind 6]
+m1: [rewind 5], Stinkweed Imp [paid Haunted Mire + 2x Forest / 2 lands left] // [rewind 2]
+co: Avenging Hunter attacks // opp: Block Avenging Hunter with Sagu Wildling, Toxin Analysis @ Sagu Wildling [paid Swamp / 0 lands left] // Toxin Analysis @ Sagu Wildling resolves // Sagu Wildling gains deathtouch and lifelink // opp: Toxin Analysis creates a Clue token // hero: Combat damage: 2 to Opp (Avenging Hunter) // opp: Sagu Wildling lifelink (OL+3), Sagu Wildling dies in combat // hero: Avenging Hunter dies in combat
+m2:
+et:
+[Life H 20 / O 8]
+[Cards H hand 4 / lib 30 / gy 12 / exile 8 / board 6 | O hand 4 / lib 39 / gy 11 / exile 0 / board 6]
+--T8-O--
+uk:
+dr: Khalni Garden [hand 5 / lib 38]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Nihil Spellbomb [paid Khalni Garden / 5 lands left], Nihil Spellbomb activated @ Hero [paid Swamp / 4 lands left], Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves, draw Khalni Garden (Nihil Spellbomb) [hand 4 / lib 37] // Nihil Spellbomb activated @ Hero resolves // hero: all graveyard (12) to exile // opp: Campfire [paid Swamp / 3 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 8]
+[Cards H hand 4 / lib 30 / gy 0 / exile 20 / board 6 | O hand 3 / lib 37 / gy 12 / exile 0 / board 8]
+--T9-H--
+uk: Initiative — venture into Undercity resolves, ventures → Throne of the Dead Three // Undercity: Throne of the Dead Three resolves, reveal top ten (Forest, Scrapwork Mutt, Khalni Garden, Khalni Garden, Satyr Wayfinder, Malevolent Rumble, Masked Vandal, Molten Gatekeeper, Eldrazi Repurposer, Dread Return), Molten Gatekeeper [put into play], Molten Gatekeeper +3 +1/+1 (3 total)
+dr: Stinkweed Imp [hand 5 / lib 28]
+m1:
+co: Stinkweed Imp attacks, Combat damage: 1 to Opp (Stinkweed Imp)
+m2: Stinkweed Imp [paid Haunted Mire + 2x Forest / 2 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // opp: Campfire activated (gain life) [paid Desert / 2 lands left] // Campfire activated (gain life) resolves (OL+2)
+et:
+[Life H 20 / O 8]
+[Cards H hand 4 / lib 28 / gy 0 / exile 20 / board 8 | O hand 3 / lib 37 / gy 12 / exile 0 / board 8]
+--T9-O--
+uk:
+dr: Swamp [hand 4 / lib 36]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token // [rewind 1], Campfire activated (gain life) [paid Khalni Garden / 6 lands left] // Campfire activated (gain life) resolves (OL+2)
+co:
+m2:
+et:
+[Life H 20 / O 10]
+[Cards H hand 4 / lib 28 / gy 0 / exile 20 / board 8 | O hand 3 / lib 36 / gy 12 / exile 0 / board 9]
+--T10-H--
+uk: Initiative — venture into Undercity resolves, ventures → Secret Entrance // Undercity: Secret Entrance resolves, search, Forest to hand, shuffle library
+dr: Winding Way [hand 6 / lib 26]
+m1: Forest
+co: Stinkweed Imp, Molten Gatekeeper, Stinkweed Imp attack // opp: Block Molten Gatekeeper with Plant, Sac Plant, flashback Eviscerator's Insight (sacrificed Plant) [paid 4x Swamp + Khalni Garden / 1 land left] // flashback Eviscerator's Insight (sacrificed Plant) resolves // opp: draw Cast Down (Eviscerator's Insight) [hand 4 / lib 35], draw Witch's Cottage (Eviscerator's Insight) [hand 5 / lib 34] // hero: Combat damage: 2 to Opp (Stinkweed Imp, Stinkweed Imp)
+m2: Winding Way [paid 2x Forest / 4 lands left] // Winding Way resolves // Winding Way (creature): reveals 4: Masked Vandal | Scrapwork Mutt | Eldrazi Repurposer | Khalni Garden → hand: Masked Vandal | Scrapwork Mutt | Eldrazi Repurposer; GY: Khalni Garden, Eldrazi Repurposer [paid Forest + Holdout Settlement + Khalni Garden / 1 land left] // Molten Gatekeeper deals 1 damage resolves (OL-1) // Eldrazi Repurposer cast — create an Eldrazi Spawn resolves // Molten Gatekeeper deals 1 damage resolves (OL-1)
+et:
+[Life H 20 / O 6]
+[Cards H hand 6 / lib 22 / gy 2 / exile 20 / board 10 | O hand 5 / lib 34 / gy 11 / exile 1 / board 9]
+--T10-O--
+uk:
+dr: Campfire [hand 6 / lib 33]
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (2 cards), Campfire [paid Khalni Garden / 7 lands left], Clue activated [paid 2x Khalni Garden / 5 lands left], Sac Clue // Clue activated resolves, draw Fanatical Offering (Clue) [hand 5 / lib 32]
+co:
+m2: [rewind 6]
+et:
+[Life H 20 / O 6]
+[Cards H hand 6 / lib 22 / gy 0 / exile 22 / board 10 | O hand 5 / lib 32 / gy 11 / exile 1 / board 11]
+--T11-H--
+uk: Initiative — venture into Undercity resolves, ventures → Forge // Undercity: Forge resolves, Stinkweed Imp +2 +1/+1 (2 total)
+dr: Molten Gatekeeper [hand 7 / lib 21]
+m1: Holdout Settlement mana ability (colored, tapped Eldrazi Spawn), Ancient Grudge @ Campfire [paid Forest + Holdout Settlement / 4 lands left] // opp: Campfire activated (gain life) [paid Swamp / 4 lands left] // Campfire activated (gain life) resolves (OL+2) // Ancient Grudge @ Campfire resolves // opp: Campfire dies // hero: flashback Ancient Grudge @ Campfire [paid Forest / 3 lands left] // opp: Campfire activated (gain life) [paid Swamp / 3 lands left] // Campfire activated (gain life) resolves (OL+2) // flashback Ancient Grudge @ Campfire resolves // opp: Campfire dies
+co: Stinkweed Imp, Molten Gatekeeper, Stinkweed Imp, Eldrazi Repurposer attack // opp: Block Molten Gatekeeper with Plant // [rewind 2] // opp: Sac Plant, Fanatical Offering (sacrificed Plant) [paid Swamp + Desert / 1 land left] // Fanatical Offering (sacrificed Plant) resolves // opp: draw Defile (Fanatical Offering) [hand 5 / lib 31], draw Desert (Fanatical Offering) [hand 6 / lib 30], creates a Map token, Defile @ Stinkweed Imp [paid Swamp / 0 lands left] // Defile @ Stinkweed Imp resolves // Defile: Stinkweed Imp gets -4/-4, Stinkweed Imp dies, Combat damage: 4 to Opp (Stinkweed Imp, Stinkweed Imp, Eldrazi Repurposer)
+m2: Stinkweed Imp [paid Haunted Mire + Forest + Khalni Garden / 0 lands left] // Molten Gatekeeper deals 1 damage resolves (OL-1)
+et:
+[Life H 20 / O 5]
+[Cards H hand 5 / lib 21 / gy 1 / exile 23 / board 10 | O hand 5 / lib 30 / gy 15 / exile 1 / board 9]
+--T11-O--
+uk:
+dr: Crypt Rats [hand 6 / lib 29]
+m1:
+
+End: Opp concedes T11.
+==================
+

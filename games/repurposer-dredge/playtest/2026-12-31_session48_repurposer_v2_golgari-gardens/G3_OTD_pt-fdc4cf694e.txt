@@ -1,0 +1,109 @@
+G3 | vs [01.4%] Golgari Gardens | 2026-12-31 | OTD | W
+Match: Bo3 | M1 G3 | 1-1 | post-board
+SB_H: +2 Ancient Grudge|+2 Masked Vandal|+2 Avenging Hunter|-2 Lotleth Giant|-2 Gnaw to the Bone|-2 Malevolent Rumble
+SB_O: +2 Rancid Earth|+2 Faerie Macabre|-2 Mycosynth Wellspring|-1 Tithing Blade|-1 Snuff Out
+--0--
+Mull?: 2
+Hand: 2x Satyr Wayfinder, Forest, Scrapwork Mutt, Town Greeter, Wooded Ridgeline, Holdout Settlement
+--Opp--
+O.Mull?: 0
+O.Hand: Witch's Cottage, Rancid Earth, Toxin Analysis, Khalni Garden, 2x Ichor Wellspring, Fanatical Offering
+SEED_H: Khalni Garden|Holdout Settlement|Holdout Settlement|Generous Ent|Ancient Grudge|Lotleth Giant|Haunted Mire|Stinkweed Imp|Malevolent Rumble|Eldrazi Repurposer|Town Greeter|Satyr Wayfinder|Winding Way|Stinkweed Imp|Masked Vandal|Lotleth Giant|Dread Return|Khalni Garden|Eldrazi Repurposer|Satyr Wayfinder|Molten Gatekeeper|Avenging Hunter|Forest|Molten Gatekeeper|Dread Return|Generous Ent|Survivors' Encampment|Winding Way|Masked Vandal|Khalni Garden|Scrapwork Mutt|Scrapwork Mutt|Scrapwork Mutt|Dread Return|Forest|Khalni Garden|Stinkweed Imp|Molten Gatekeeper|Survivors' Encampment|Forest|Avenging Hunter|Molten Gatekeeper|Forest|Stinkweed Imp|Generous Ent|Dread Return|Town Greeter|Eldrazi Repurposer|Survivors' Encampment|Generous Ent|Town Greeter|Ancient Grudge|Malevolent Rumble
+SEED_O: Lembas|Defile|Faerie Macabre|Cast Down|Sagu Wildling|Swamp|Nihil Spellbomb|Swamp|Swamp|Campfire|Tithing Blade|Nihil Spellbomb|Cast Down|Khalni Garden|Crypt Rats|Crypt Rats|Swamp|Swamp|Swamp|Rancid Earth|Troll of Khazad-dûm|Eviscerator's Insight|Ichor Wellspring|Troll of Khazad-dûm|Desert|Faerie Macabre|Lembas|Swamp|Eviscerator's Insight|Swamp|Desert|Cast Down|Eviscerator's Insight|Fanatical Offering|Fanatical Offering|Cast Down|Eviscerator's Insight|Defile|Fanatical Offering|Crypt Rats|Ichor Wellspring|Nihil Spellbomb|Khalni Garden|Defile|Bojuka Bog|Campfire|Troll of Khazad-dûm|Campfire|Swamp|Swamp|Forest|Defile|Khalni Garden
+--T1-O--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Khalni Garden [hand 8 / lib 52]
+m1: Wooded Ridgeline [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Lembas [hand 7 / lib 52]
+m1: Witch's Cottage [tapped]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk:
+dr: Holdout Settlement [hand 8 / lib 51]
+m1: Holdout Settlement, Town Greeter [paid Wooded Ridgeline + Holdout Settlement / 0 lands left] // Town Greeter ETB resolves // Town Greeter mills 4: Generous Ent, Ancient Grudge ★, Lotleth Giant, Holdout Settlement, Town Greeter picks Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T3-O--
+uk:
+dr: Defile [hand 7 / lib 51]
+m1: Lembas [paid Khalni Garden + Witch's Cottage / 0 lands left] // Lembas ETB resolves, scry 1 (Faerie Macabre on top), draw Faerie Macabre (Lembas) [hand 7 / lib 50]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 47 / gy 3 / exile 0 / board 3 | O hand 7 / lib 50 / gy 0 / exile 0 / board 3]
+--T3-H--
+uk:
+dr: Haunted Mire [hand 8 / lib 46]
+m1: Satyr Wayfinder [paid Holdout Settlement + Wooded Ridgeline / 0 lands left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Stinkweed Imp, Malevolent Rumble, Eldrazi Repurposer, Town Greeter, Haunted Mire [tapped]
+co: Town Greeter attack, Combat damage: 1 to Opp (Town Greeter) // opp: Faerie Macabre activated @ Ancient Grudge and Stinkweed Imp, discard Faerie Macabre // Faerie Macabre activated @ Ancient Grudge and Stinkweed Imp resolves, Exile Ancient Grudge from graveyard, Exile Stinkweed Imp from graveyard
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 6 / lib 42 / gy 5 / exile 2 / board 5 | O hand 6 / lib 50 / gy 1 / exile 0 / board 3]
+--T4-O--
+uk:
+dr: Cast Down [hand 7 / lib 49]
+m1: Sac Plant, Fanatical Offering (sacrificed Plant) [paid Khalni Garden + Witch's Cottage / 0 lands left] // Fanatical Offering (sacrificed Plant) resolves, draw Sagu Wildling (Fanatical Offering) [hand 7 / lib 48], draw Swamp (Fanatical Offering) [hand 8 / lib 47], creates a Map token, Swamp
+co:
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 6 / lib 42 / gy 5 / exile 2 / board 5 | O hand 7 / lib 47 / gy 2 / exile 0 / board 4]
+--T4-H--
+uk:
+dr: Satyr Wayfinder [hand 7 / lib 41]
+m1: Satyr Wayfinder [paid Holdout Settlement + Haunted Mire / 1 land left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Winding Way, Stinkweed Imp, Masked Vandal, Lotleth Giant, Forest // [rewind 1], Scrapwork Mutt [paid Forest + Wooded Ridgeline / 0 lands left] // Scrapwork Mutt ETB resolves, discard Holdout Settlement, Dredge Stinkweed Imp (mill 5: Dread Return ★, Khalni Garden, Eldrazi Repurposer, Satyr Wayfinder, Molten Gatekeeper ★) [hand 4 / lib 32]
+co: Town Greeter attacks, Satyr Wayfinder attacks, Combat damage: 2 to Opp (Town Greeter, Satyr Wayfinder)
+m2: Sac Town Greeter, Sac Satyr Wayfinder, Sac Satyr Wayfinder, flashback Dread Return (sacrificed Town Greeter, Satyr Wayfinder, Satyr Wayfinder) @ Lotleth Giant // flashback Dread Return (sacrificed Town Greeter, Satyr Wayfinder, Satyr Wayfinder) @ Lotleth Giant resolves, Lotleth Giant returns to battlefield // Lotleth Giant ETB resolves // Lotleth Giant deals 11 damage (11 creatures in GY)
+et:
+[Life H 20 / O 6]
+[Cards H hand 4 / lib 32 / gy 15 / exile 3 / board 6 | O hand 7 / lib 47 / gy 2 / exile 0 / board 4]
+--T5-O--
+uk:
+dr: Nihil Spellbomb [hand 8 / lib 46], tap Khalni Garden
+m1: Sagu Wildling (Roost Seek) // Sagu Wildling (Roost Seek) resolves, search, Swamp to hand, shuffle library, shuffle Sagu Wildling into library, Swamp, Cast Down @ Lotleth Giant [paid Witch's Cottage + Swamp / 1 land left] // Cast Down @ Lotleth Giant resolves // hero: Lotleth Giant dies // opp: Nihil Spellbomb [paid Swamp / 0 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 6]
+[Cards H hand 4 / lib 32 / gy 16 / exile 3 / board 5 | O hand 5 / lib 46 / gy 3 / exile 0 / board 6]
+--T5-H--
+uk:
+dr: Avenging Hunter [hand 5 / lib 31]
+m1:
+co: Scrapwork Mutt attacks, Combat damage: 2 to Opp (Scrapwork Mutt)
+m2: Holdout Settlement, Avenging Hunter [paid Forest + Haunted Mire + 2x Holdout Settlement + Wooded Ridgeline / 0 lands left] // Avenging Hunter ETB resolves, takes the initiative // Initiative — venture into Undercity resolves, ventures → Secret Entrance // Undercity: Secret Entrance resolves, search, Forest to hand, shuffle library
+et:
+[Life H 20 / O 4]
+[Cards H hand 4 / lib 30 / gy 16 / exile 3 / board 7 | O hand 5 / lib 46 / gy 3 / exile 0 / board 6]
+--T6-O--
+uk:
+dr: Defile [hand 6 / lib 45], tap Witch's Cottage + Khalni Garden
+m1: Ichor Wellspring // Ichor Wellspring ETB resolves, draw Campfire (Ichor Wellspring) [hand 6 / lib 44]
+
+End: Opp concedes T6.
+==================

@@ -1,0 +1,225 @@
+G1 | vs [01.4%] Golgari Gardens | 2026-12-31 | OTD | L
+Match: Bo3 | M1 G1 | 0-0 | pre-board
+--0--
+Mull?: 0
+Hand: 3x Forest, Town Greeter, Scrapwork Mutt, Molten Gatekeeper, Dread Return
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Lembas, Desert, Fanatical Offering, Nihil Spellbomb, Mycosynth Wellspring, Swamp
+SEED_H: Holdout Settlement|Satyr Wayfinder|Malevolent Rumble|Scrapwork Mutt|Molten Gatekeeper|Scrapwork Mutt|Dread Return|Forest|Eldrazi Repurposer|Survivors' Encampment|Holdout Settlement|Eldrazi Repurposer|Generous Ent|Gnaw to the Bone|Lotleth Giant|Haunted Mire|Town Greeter|Stinkweed Imp|Khalni Garden|Generous Ent|Khalni Garden|Lotleth Giant|Stinkweed Imp|Generous Ent|Stinkweed Imp|Winding Way|Molten Gatekeeper|Wooded Ridgeline|Winding Way|Survivors' Encampment|Town Greeter|Forest|Satyr Wayfinder|Town Greeter|Eldrazi Repurposer|Malevolent Rumble|Generous Ent|Dread Return|Holdout Settlement|Satyr Wayfinder|Dread Return|Lotleth Giant|Khalni Garden|Malevolent Rumble|Gnaw to the Bone|Survivors' Encampment|Satyr Wayfinder|Stinkweed Imp|Lotleth Giant|Scrapwork Mutt|Molten Gatekeeper|Khalni Garden|Malevolent Rumble
+SEED_O: Troll of Khazad-dûm|Bojuka Bog|Tithing Blade|Crypt Rats|Swamp|Ichor Wellspring|Troll of Khazad-dûm|Swamp|Troll of Khazad-dûm|Ichor Wellspring|Swamp|Snuff Out|Campfire|Swamp|Fanatical Offering|Khalni Garden|Eviscerator's Insight|Crypt Rats|Swamp|Khalni Garden|Fanatical Offering|Swamp|Crypt Rats|Eviscerator's Insight|Cast Down|Eviscerator's Insight|Sagu Wildling|Campfire|Defile|Forest|Khalni Garden|Eviscerator's Insight|Swamp|Campfire|Nihil Spellbomb|Cast Down|Desert|Defile|Swamp|Ichor Wellspring|Defile|Ichor Wellspring|Witch's Cottage|Defile|Swamp|Fanatical Offering|Nihil Spellbomb|Khalni Garden|Mycosynth Wellspring|Cast Down|Cast Down|Tithing Blade|Toxin Analysis
+--T1-O--
+uk:
+dr:
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Holdout Settlement [hand 8 / lib 52]
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Troll of Khazad-dûm [hand 7 / lib 52]
+m1: Desert, Mycosynth Wellspring [paid Desert + Swamp / 0 lands left] // Mycosynth Wellspring ETB resolves, search, Swamp to hand, shuffle library
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T2-H--
+uk:
+dr: Satyr Wayfinder [hand 8 / lib 51]
+m1: Holdout Settlement, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Malevolent Rumble, Scrapwork Mutt ★, Molten Gatekeeper ★, Scrapwork Mutt ★, tap Forest + Holdout Settlement
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 6 / lib 51 / gy 0 / exile 0 / board 3]
+--T3-O--
+uk:
+dr: Eviscerator's Insight [hand 7 / lib 50]
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 6 / lib 50 / gy 0 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Dread Return [hand 7 / lib 46]
+m1: Forest, Holdout Settlement mana ability (colored, tapped Town Greeter), Molten Gatekeeper [paid Holdout Settlement + 2x Forest / 0 lands left] // opp: Sac Mycosynth Wellspring, Eviscerator's Insight (sacrificed Mycosynth Wellspring) [paid Swamp + Desert / 1 land left] // Mycosynth Wellspring to graveyard resolves // opp: search, Forest to hand, shuffle library, Cycle Troll of Khazad-dûm [paid Swamp / 0 lands left], search, Witch's Cottage to hand, shuffle library // Eviscerator's Insight (sacrificed Mycosynth Wellspring) resolves // opp: draw Fanatical Offering (Eviscerator's Insight) [hand 7 / lib 47], draw Cast Down (Eviscerator's Insight) [hand 8 / lib 46]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 46 / gy 4 / exile 0 / board 5 | O hand 8 / lib 46 / gy 3 / exile 0 / board 3]
+--T4-O--
+uk:
+dr: Swamp [hand 9 / lib 45]
+m1: Swamp, Lembas [paid 2x Swamp / 2 lands left] // Lembas ETB resolves, scry 1 (Troll of Khazad-dûm to bottom), draw Cast Down (Lembas) [hand 8 / lib 44]
+co: [rewind 2]
+m2: Cast Down @ Molten Gatekeeper [paid Swamp + Desert / 0 lands left] // Cast Down @ Molten Gatekeeper resolves // hero: Molten Gatekeeper dies
+et:
+[Life H 20 / O 20]
+[Cards H hand 5 / lib 46 / gy 5 / exile 0 / board 4 | O hand 7 / lib 44 / gy 4 / exile 0 / board 5]
+--T4-H--
+uk:
+dr: Forest [hand 6 / lib 45]
+m1: Satyr Wayfinder [paid 2x Forest / 1 land left] // Satyr Wayfinder ETB resolves // Satyr Wayfinder mills 4: Eldrazi Repurposer, Holdout Settlement, Eldrazi Repurposer, Survivors' Encampment, Satyr Wayfinder picks Survivors' Encampment, Survivors' Encampment, Scrapwork Mutt [paid Survivors' Encampment + Holdout Settlement / 0 lands left] // Scrapwork Mutt ETB resolves, discard Forest // Hero draws 1 (Generous Ent) [hand 4 / lib 40]
+co: Town Greeter attack, Combat damage: 1 to Opp (Town Greeter)
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 4 / lib 40 / gy 9 / exile 0 / board 7 | O hand 7 / lib 44 / gy 4 / exile 0 / board 5]
+--T5-O--
+uk:
+dr: Fanatical Offering [hand 8 / lib 43]
+m1: Witch's Cottage // Witch's Cottage ETB resolves, Troll of Khazad-dûm to top of library, Nihil Spellbomb [paid Swamp / 4 lands left]
+co:
+m2:
+et:
+[Life H 20 / O 19]
+[Cards H hand 4 / lib 40 / gy 9 / exile 0 / board 7 | O hand 6 / lib 44 / gy 3 / exile 0 / board 7]
+--T5-H--
+uk:
+dr: Gnaw to the Bone [hand 5 / lib 39] // [rewind 2]
+m1: Survivors' Encampment mana ability (colored, tapped Scrapwork Mutt), Holdout Settlement mana ability (colored, tapped Satyr Wayfinder), Dread Return @ Molten Gatekeeper [paid Survivors' Encampment + Holdout Settlement + 2x Forest / 0 lands left] // opp: Nihil Spellbomb activated @ Hero, Sac Nihil Spellbomb // Nihil Spellbomb to graveyard resolves // opp: draw Troll of Khazad-dûm (Nihil Spellbomb) [hand 7 / lib 43] // Nihil Spellbomb activated @ Hero resolves, all graveyard (9) to exile // Dread Return @ Molten Gatekeeper fizzles, Forest // opp: tap Swamp
+co: [rewind 1]
+m2:
+et: [rewind 1] // opp: Cycle Troll of Khazad-dûm [paid Desert / 2 lands left], search, Swamp to hand, shuffle library // [rewind 1] // opp: Sac Lembas, Fanatical Offering (sacrificed Lembas) [paid Swamp + Witch's Cottage / 0 lands left] // Lembas to graveyard resolves // opp: shuffle Lembas into library // Fanatical Offering (sacrificed Lembas) resolves // opp: draw Nihil Spellbomb (Fanatical Offering) [hand 7 / lib 42], draw Defile (Fanatical Offering) [hand 8 / lib 41], creates a Map token
+[Life H 20 / O 19]
+[Cards H hand 3 / lib 39 / gy 1 / exile 9 / board 8 | O hand 8 / lib 41 / gy 6 / exile 0 / board 5]
+--T6-O--
+uk:
+dr: Tithing Blade [hand 9 / lib 40]
+m1: Swamp, Lembas [paid Witch's Cottage + Swamp / 4 lands left] // Lembas ETB resolves, scry 1 (Crypt Rats on top), draw Crypt Rats (Lembas) [hand 8 / lib 39]
+co: [rewind 2], tap Swamp
+m2: Nihil Spellbomb
+et:
+[Life H 20 / O 19]
+[Cards H hand 3 / lib 39 / gy 1 / exile 9 / board 8 | O hand 7 / lib 39 / gy 6 / exile 0 / board 8]
+--T6-H--
+uk:
+dr: Lotleth Giant [hand 4 / lib 38]
+m1:
+co: Town Greeter, Satyr Wayfinder, Scrapwork Mutt attack, Combat damage: 4 to Opp (Town Greeter, Satyr Wayfinder, Scrapwork Mutt), Satyr Wayfinder dies // [rewind 1] // opp: tap Desert
+m2: Cycle Generous Ent [paid Forest / 4 lands left], search, Haunted Mire to hand, shuffle library, Haunted Mire [tapped]
+et: // opp: Lembas activated [paid 2x Swamp / 0 lands left], Sac Lembas // Lembas activated resolves (OL+3) // Lembas to graveyard resolves // opp: shuffle Lembas into library
+[Life H 20 / O 18]
+[Cards H hand 3 / lib 37 / gy 3 / exile 9 / board 8 | O hand 7 / lib 40 / gy 6 / exile 0 / board 7]
+--T7-O--
+uk:
+dr: Eviscerator's Insight [hand 8 / lib 39]
+m1: Forest, Crypt Rats [paid Swamp + Forest + Witch's Cottage / 4 lands left], Map activated (explore) @ Crypt Rats [paid Swamp / 3 lands left], Sac Map // Map activated (explore) @ Crypt Rats resolves, reveal Khalni Garden, Khalni Garden to hand
+co:
+m2:
+et:
+[Life H 20 / O 18]
+[Cards H hand 3 / lib 37 / gy 3 / exile 9 / board 8 | O hand 7 / lib 38 / gy 6 / exile 0 / board 9]
+--T7-H--
+uk:
+dr: Stinkweed Imp [hand 4 / lib 36], tap Haunted Mire + 2x Forest
+m1: [rewind 1], Stinkweed Imp // opp: Crypt Rats activated (X=1) [paid Swamp / 2 lands left], Sac Crypt Rats, Fanatical Offering (sacrificed Crypt Rats) [paid Desert + Swamp / 0 lands left] // Fanatical Offering (sacrificed Crypt Rats) resolves // opp: draw Campfire (Fanatical Offering) [hand 7 / lib 37], draw Nihil Spellbomb (Fanatical Offering) [hand 8 / lib 36], creates a Map token // Crypt Rats activated (X=1) resolves (HL-1) (OL-1) // Crypt Rats deals 1 damage to Town Greeter // Crypt Rats deals 1 damage to Scrapwork Mutt, Town Greeter dies, Scrapwork Mutt dies // Stinkweed Imp resolves
+co:
+m2:
+et: [rewind 1]
+[Life H 19 / O 17]
+[Cards H hand 3 / lib 36 / gy 5 / exile 9 / board 7 | O hand 8 / lib 36 / gy 8 / exile 0 / board 8]
+--T8-O--
+uk:
+dr: Swamp [hand 9 / lib 35]
+m1: Swamp, Campfire [paid Forest / 7 lands left], Defile @ Stinkweed Imp [paid Swamp / 6 lands left] // Defile @ Stinkweed Imp resolves // Defile: Stinkweed Imp gets -6/-6 // hero: Stinkweed Imp dies // opp: Nihil Spellbomb activated @ Hero [paid Witch's Cottage / 5 lands left], Sac Nihil Spellbomb // [rewind 9] // Nihil Spellbomb to graveyard resolves, draw Troll of Khazad-dûm (Nihil Spellbomb) [hand 7 / lib 34] // hero: Gnaw to the Bone // Gnaw to the Bone resolves // Gnaw to the Bone: gain 10 life (5 creatures in GY) // Nihil Spellbomb activated @ Hero resolves // hero: all graveyard (7) to exile
+co: [rewind 1], Campfire activated (gain life) [paid Swamp / 4 lands left] // Campfire activated (gain life) resolves (OL+2)
+m2:
+et:
+[Life H 29 / O 19]
+[Cards H hand 2 / lib 36 / gy 0 / exile 16 / board 6 | O hand 7 / lib 34 / gy 10 / exile 0 / board 9]
+--T8-H--
+uk:
+dr: Lotleth Giant [hand 3 / lib 35]
+m1:
+co:
+m2:
+et:
+[Life H 29 / O 19]
+[Cards H hand 3 / lib 35 / gy 0 / exile 16 / board 6 | O hand 7 / lib 34 / gy 10 / exile 0 / board 9]
+--T9-O--
+uk:
+dr: Ichor Wellspring [hand 8 / lib 33] // [rewind 1], tap 4x Swamp + Forest + Desert
+m1: Troll of Khazad-dûm, Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 29 / O 19]
+[Cards H hand 3 / lib 35 / gy 0 / exile 16 / board 6 | O hand 6 / lib 33 / gy 10 / exile 0 / board 11]
+--T9-H--
+uk:
+dr: Dread Return [hand 4 / lib 34]
+m1:
+co:
+m2:
+et: [rewind 1] // opp: Campfire activated (gain life) [paid Swamp / 1 land left] // Campfire activated (gain life) resolves (OL+2)
+[Life H 29 / O 21]
+[Cards H hand 4 / lib 34 / gy 0 / exile 16 / board 6 | O hand 6 / lib 33 / gy 10 / exile 0 / board 11]
+--T10-O--
+uk:
+dr: Cast Down [hand 7 / lib 32]
+m1: Map activated (explore) @ Troll of Khazad-dûm, Sac Map // Map activated (explore) @ Troll of Khazad-dûm resolves, explore (reveals Mycosynth Wellspring), Troll of Khazad-dûm +1 +1/+1 (1 total) // Map mills 1: Mycosynth Wellspring, tap Desert
+co: Troll of Khazad-dûm attacks, Combat damage: 7 to Hero (Troll of Khazad-dûm), tap Swamp + Khalni Garden
+m2: Ichor Wellspring // Ichor Wellspring ETB resolves, draw Crypt Rats (Ichor Wellspring) [hand 7 / lib 30]
+et:
+[Life H 22 / O 21]
+[Cards H hand 4 / lib 34 / gy 0 / exile 16 / board 6 | O hand 7 / lib 30 / gy 11 / exile 0 / board 12]
+--T10-H--
+uk:
+dr: Survivors' Encampment [hand 5 / lib 33]
+m1:
+co:
+m2: Survivors' Encampment, Lotleth Giant [paid 3x Forest + Haunted Mire + Holdout Settlement + 2x Survivors' Encampment / 0 lands left] // Lotleth Giant ETB resolves // Lotleth Giant: no creatures in graveyard
+et: // opp: Campfire activated (gain life) [paid 2x Swamp + Forest / 3 lands left] // Campfire activated (gain life) resolves (OL+2) // opp: Sac Ichor Wellspring, Fanatical Offering (sacrificed Ichor Wellspring) // Ichor Wellspring to graveyard resolves // opp: draw Cast Down (Ichor Wellspring) [hand 7 / lib 29] // Fanatical Offering (sacrificed Ichor Wellspring) resolves // opp: draw Ichor Wellspring (Fanatical Offering) [hand 8 / lib 28], draw Eviscerator's Insight (Fanatical Offering) [hand 9 / lib 27], creates a Map token
+[Life H 22 / O 23]
+[Cards H hand 3 / lib 33 / gy 0 / exile 16 / board 8 | O hand 9 / lib 27 / gy 13 / exile 0 / board 11]
+--T11-O--
+uk:
+dr: Troll of Khazad-dûm [hand 10 / lib 26]
+m1: Map activated (explore) @ Troll of Khazad-dûm [paid Forest / 8 lands left], Sac Map // Map activated (explore) @ Troll of Khazad-dûm resolves, explore (reveals Toxin Analysis), Troll of Khazad-dûm +1 +1/+1 (2 total)
+co: Troll of Khazad-dûm attacks, Combat damage: 8 to Hero (Troll of Khazad-dûm), tap Swamp + Khalni Garden
+m2: Tithing Blade // Tithing Blade ETB resolves // hero: Sac Lotleth Giant // opp: Exile Troll of Khazad-dûm from graveyard, Tithing Blade transforms into Consuming Sepulcher [paid 4x Swamp + Desert / 1 land left]
+et: [rewind 1], discard Eviscerator's Insight, discard Eviscerator's Insight
+[Life H 14 / O 23]
+[Cards H hand 3 / lib 33 / gy 1 / exile 16 / board 7 | O hand 7 / lib 26 / gy 14 / exile 1 / board 12]
+--T11-H--
+uk:
+dr: Lotleth Giant [hand 4 / lib 32]
+m1: Lotleth Giant [paid 3x Forest + Haunted Mire + Holdout Settlement + 2x Survivors' Encampment / 0 lands left] // Lotleth Giant ETB resolves // Lotleth Giant deals 1 damage (1 creatures in GY)
+co:
+m2:
+et: // opp: Campfire activated (gain life) // Campfire activated (gain life) resolves (OL+2)
+[Life H 14 / O 24]
+[Cards H hand 3 / lib 32 / gy 1 / exile 16 / board 8 | O hand 7 / lib 26 / gy 14 / exile 1 / board 12]
+--T12-O--
+uk: Consuming Sepulcher drain 1 resolves (HL-1) (OL+1)
+dr: Toxin Analysis [hand 8 / lib 25]
+m1:
+co: Troll of Khazad-dûm attacks, Combat damage: 8 to Hero (Troll of Khazad-dûm), tap 3x Swamp + Forest + Khalni Garden + Desert
+m2: Troll of Khazad-dûm
+et:
+[Life H 5 / O 25]
+[Cards H hand 3 / lib 32 / gy 1 / exile 16 / board 8 | O hand 7 / lib 25 / gy 14 / exile 1 / board 13]
+--T12-H--
+uk:
+dr: Dread Return [hand 4 / lib 31], tap Haunted Mire + 3x Forest + Holdout Settlement + 2x Survivors' Encampment
+m1: Lotleth Giant // Lotleth Giant ETB resolves // Lotleth Giant deals 1 damage (1 creatures in GY)
+
+End: Hero concedes T12.
+==================
+
