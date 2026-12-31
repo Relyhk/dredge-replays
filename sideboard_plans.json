@@ -331,14 +331,15 @@
      "when": "",
      "in": [
       "1 Gnaw to the Bone",
-      "2 Mesmeric Fiend"
+      "2 Mesmeric Fiend",
+      "1 Ancient Grudge"
      ],
      "out": [
-      "3 Molten Gatekeeper"
+      "4 Molten Gatekeeper"
      ]
     }
    ],
-   "notes": "They're the aggressor, so Gnaw matters more than Gatekeeper. Fiend strips a counter before our big turn.",
+   "notes": "They're the aggressor, so Gnaw matters more than Gatekeeper, which trades badly with their cheap answers. Fiend strips a counter before our big turn. One Grudge is insurance against a sideboarded Relic or Crypt; bring more for game 3 if you see one.",
    "basis": "theory"
   },
   "gatekeeper-dredge": {

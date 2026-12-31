@@ -1,0 +1,172 @@
+G3 | vs Unknown | 2026-12-30 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Ancient Grudge, 2x Satyr Wayfinder, 2x Forest, Generous Ent, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Island, Ponder
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Forest
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Winding Way
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Winding Way, Malevolent Rumble, Forest, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, // opp: Brainstorm, Mental Note, Mental Note mills 2: Gut Shot, Brainstorm //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cryptic Serpent, Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Khalni Garden, Lotleth Giant, Generous Ent (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: 
+co: Cryptic Serpent attacks
+m2: Brainstorm, Island, // hero: Cycle Generous Ent //
+et: 
+[Life H 14 / O 20]
+--T4-H--
+uk: 
+dr: Khalni Garden
+m1: Eldrazi Repurposer, // opp: Counterspell, [Eldrazi Repurposer countered] //, Eldrazi Repurposer creates a Eldrazi Spawn token, Forest, Eldrazi Spawn to GY, Winding Way, // opp: Spell Pierce, [Winding Way countered] //
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Mental Note, Mental Note mills 2: Counterspell, Tolarian Terror, Tolarian Terror, Island
+co: Cryptic Serpent attacks, Block Cryptic Serpent with Satyr Wayfinder, // hero: Satyr Wayfinder to GY //
+m2: 
+et: 
+[Life H 14 / O 20]
+--T5-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 14 / O 20]
+--T6-O--
+uk: 
+dr: Unknown
+m1: 
+co: Tolarian Terror attacks, Cryptic Serpent attacks, Block Cryptic Serpent with Satyr Wayfinder, // hero: Satyr Wayfinder to GY //
+m2: Deep Analysis, Island
+et: 
+[Life H 9 / O 20]
+--T6-H--
+uk: 
+dr: Khalni Garden
+m1: Stinkweed Imp, // opp: Counterspell, [Stinkweed Imp countered] //, Scrapwork Mutt, discard Forest, Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Ancient Grudge, Mesmeric Fiend, Eldrazi Repurposer, Town Greeter), Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 9 / O 20]
+--T7-O--
+uk: 
+dr: Unknown
+m1: flashback Deep Analysis, Murmuring Mystic
+co: Tolarian Terror attacks, Cryptic Serpent attacks, Block Cryptic Serpent with Scrapwork Mutt, // hero: Scrapwork Mutt to GY //
+m2: Island, Tolarian Terror
+et: 
+[Life H 4 / O 17]
+--T7-H--
+uk: 
+dr: Stinkweed Imp
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Stinkweed Imp, Survivors' Encampment, Mesmeric Fiend, Gnaw to the Bone), Khalni Garden, Khalni Garden creates a Plant token, flashback Gnaw to the Bone, Scrapwork Mutt to exile
+co: 
+m2: 
+et: 
+[Life H 32 / O 17]
+--T8-O--
+uk: 
+dr: Unknown
+m1: Thought Scour, Murmuring Mystic creates a Bird Illusion token, Murmuring Mystic mills 2: Ponder, Brainstorm
+co: Tolarian Terror attacks, // hero: Plant to GY, Murmuring Mystic attacks, Tolarian Terror attacks, Cryptic Serpent attacks, Block Cryptic Serpent with Plant Token //
+m2: 
+et: 
+[Life H 21 / O 17]
+--T8-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Scrapwork Mutt, Lotleth Giant, Survivors' Encampment, Dread Return, Khalni Garden)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Holdout Settlement, Dread Return, Gnaw to the Bone, Holdout Settlement, Malevolent Rumble), Khalni Garden, // opp: Gut Shot //, // hero: Plant to GY //, // opp: Murmuring Mystic creates a Bird Illusion token //, Khalni Garden creates a Plant token, flashback Gnaw to the Bone, // opp: Bird Illusion to GY //
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Bird Illusion Token, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 49 / O 15]
+--T9-O--
+uk: 
+dr: Unknown
+m1: Island
+co: Bird Illusion Token attacks, Tolarian Terror attacks, Tolarian Terror attacks, Cryptic Serpent attacks
+m2: 
+et: 
+[Life H 32 / O 15]
+--T9-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Holdout Settlement, Stinkweed Imp, Scrapwork Mutt, Lotleth Giant, Town Greeter)
+m1: Stinkweed Imp
+co: 
+m2: 
+et: 
+[Life H 32 / O 15]
+--T10-O--
+uk: 
+dr: Unknown
+m1: Murmuring Mystic
+co: 
+m2: 
+et: 
+[Life H 32 / O 15]
+--T10-H--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Generous Ent, Dread Return, Survivors' Encampment, Lotleth Giant, Town Greeter picks Survivors' Encampment, Stinkweed Imp, flashback Dread Return, Sac Town Greeter, Sac Stinkweed Imp, Sac Stinkweed Imp, Lotleth Giant returns to battlefield
+co: 
+m2: 
+et: 
+[Life H 32 / O 15]
+
+End: Opp concedes T10.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Rotten Reunion, 1x Gnaw to the Bone, 2x Avenging Hunter, 4x Molten Gatekeeper, 2x Masked Vandal, 1x Faerie Macabre, 1x Ancient Grudge, 2x Fang Dragon
+==================
