@@ -64,7 +64,7 @@
   function clone(s) {
     return { hand: s.hand.slice(), gy: s.gy.slice(), ex: s.ex.slice(), adv: s.adv.slice(), lib: s.lib.slice(), wf: s.wf && Object.assign({}, s.wf),
       bf: s.bf.map(p => Object.assign({}, p)), opp: s.opp, ol: s.ol, ml: s.ml, land: s.land, ph: s.ph,
-      pool: Object.assign({}, s.pool), q: s.q.slice(), log: quiet ? null : s.log.slice(), nid: s.nid, seed: s.seed, lost: s.lost, seen: s.seen };
+      pool: Object.assign({}, s.pool), q: s.q.slice(), log: quiet ? null : s.log.slice(), nid: s.nid, seed: s.seed, lost: s.lost, seen: s.seen, top: s.top };
   }
   const say = (s, t) => { if (s.log) s.log.push(t); };
   const isPermCreature = p => isCr(p.n);
@@ -72,10 +72,11 @@
   const poolTotal = s => COLORS.reduce((a, c) => a + (s.pool[c] || 0), 0);
   const gyCreatures = s => s.gy.reduce((a, n) => a + (isCr(n) ? 1 : 0), 0);
 
-  /** Build a state from a puzzle definition. */
+  /** Build a state from a puzzle definition. p.top: cards the player knows are on top of the library, in order (p.lib is the rest). */
   function make(p) {
-    const s = { hand: p.hand.slice(), gy: p.gy.slice(), ex: [], adv: (p.adv || []).slice(), lib: (p.lib || []).slice(), wf: null, bf: [], opp: [], ol: p.oppLife, ml: p.life,
-      land: !!p.landPlayed, ph: 'm1', pool: {}, q: [], log: [], nid: 1, seed: p.seed || 12345, lost: false, seen: 0 };
+    const top = p.top || [];
+    const s = { hand: p.hand.slice(), gy: p.gy.slice(), ex: [], adv: (p.adv || []).slice(), lib: top.concat(p.lib || []), wf: null, bf: [], opp: [], ol: p.oppLife, ml: p.life,
+      land: !!p.landPlayed, ph: 'm1', pool: {}, q: [], log: [], nid: 1, seed: p.seed || 12345, lost: false, seen: 0, top: top.length };
     for (const x of p.bf) {
       const o = typeof x === 'string' ? { n: x } : x;
       s.bf.push({ id: s.nid++, n: o.n, tap: !!o.tap, sick: !!o.sick, ue: !!o.ue });
@@ -83,28 +84,32 @@
     s.opp = (p.opp || []).map((o, i) => Object.assign({ id: 'o' + i }, o));
     return s;
   }
-  /** Same position with the library hidden: every card off the top is a blank. */
+  /** Same position with the library hidden: every card is a blank, except the ones known to be on top. */
   function hideLibrary(s) {
     const q = clone(s);
     q.log = s.log ? s.log.slice() : [];
     if (s.wf) return q;
     q.wf = {};
     for (const n of s.lib) if (C(n).forest) q.wf[n] = (q.wf[n] || 0) + 1;
-    q.lib = s.lib.map(() => '?');
+    q.lib = s.lib.map((n, i) => i < s.top ? n : '?');
     return q;
   }
   function offTop(s, n) {
     const got = s.lib.splice(0, n);
     s.seen += got.length;
-    if (s.wf) for (const k in s.wf) s.wf[k] = Math.max(0, s.wf[k] - got.length); // worst case: they were all this card
+    if (s.wf) for (const k in s.wf) s.wf[k] = Math.max(0, s.wf[k] - got.filter(n => n === '?' || n === k).length); // worst case: unknown ones were all this card
+    s.top = Math.max(0, s.top - got.length);
     return got;
   }
-  function shuffle(s) {
-    if (s.wf) return;
+  /** keepTop: only shuffle the cards below the known ones (used when a puzzle starts). */
+  function shuffle(s, keepTop) {
+    const from = keepTop ? s.top : 0;
+    if (!keepTop) s.top = 0;
+    if (s.wf) { if (!keepTop) s.lib = s.lib.map(() => '?'); return; }
     let x = s.seed >>> 0;
-    for (let i = s.lib.length - 1; i > 0; i--) {
+    for (let i = s.lib.length - 1; i > from; i--) {
       x = (x + 0x6D2B79F5) >>> 0; let t = x; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-      const j = ((t ^ (t >>> 14)) >>> 0) % (i + 1);
+      const j = ((t ^ (t >>> 14)) >>> 0) % (i + 1 - from) + from;
       const a = s.lib[i]; s.lib[i] = s.lib[j]; s.lib[j] = a;
     }
     s.seed = x;
@@ -161,7 +166,7 @@
     return s;
   }
   function fetchCard(s, n) {
-    if (s.wf) { s.lib.pop(); s.wf[n]--; } else { rm(s.lib, n); shuffle(s); }
+    if (s.wf) { s.lib.pop(); s.wf[n]--; shuffle(s); } else { rm(s.lib, n); shuffle(s); }
     s.hand.push(n);
   }
   function doDraw(s) {
@@ -475,7 +480,7 @@
     let noise = 0; const g = [];
     for (const n of s.gy) if (isCr(n) || n === 'Dread Return' || C(n).fb || isLand(n)) g.push(n); else noise++;
     return [cnt(s.hand), g.sort().join(','), s.bf.map(p => p.n + (p.tap ? 1 : 0) + (p.sick && !p.ue ? 1 : 0) + (p.ue ? 1 : 0)).sort().join(','), s.adv.join(), s.land ? 1 : 0, s.ph,
-      COLORS.map(k => s.pool[k] || 0).join(''), s.wf ? s.lib.length + JSON.stringify(s.wf) : s.lib.join(','), s.opp.map(o => o.n + o.d).join(), s.q.map(f => f.k + (f.n || '') + (f.from || '') + (f.ids || '')).join()].join('|');
+      COLORS.map(k => s.pool[k] || 0).join(''), s.wf ? s.lib.length + JSON.stringify(s.wf) + s.lib.slice(0, s.top).join(',') : s.lib.join(','), s.opp.map(o => o.n + o.d).join(), s.q.map(f => f.k + (f.n || '') + (f.from || '') + (f.ids || '')).join()].join('|');
   }
   function Solver(ms) { this.memo = new Map(); this.nodes = 0; this.end = Date.now() + (ms || 5000); }
   /** Moves worth trying: [{steps:[actions], s:nextState}]. Player's side only. */
@@ -489,17 +494,17 @@
     };
     if (s.q.length) {
       const f = s.q[s.q.length - 1]; let cs = choices(s);
-      if (f.k === 'druidMill' && s.wf) cs = [cs[1]]; // blanks only
+      if (f.k === 'druidMill' && s.wf && !s.top) cs = [cs[1]]; // blanks only
       if (f.k === 'draw' && s.wf) cs = cs.filter(c => c.n || s.lib.length);
       for (const c of cs) go([c]);
       return out;
     }
-    const pl = plays(s), wild = !!s.wf;
+    const pl = plays(s), wild = !!s.wf, blank = wild && !s.top;
     const cols = uniq(s.hand.concat(s.gy, s.adv).flatMap(n => [C(n).cost, C(n).unearth, C(n).fb].filter(Boolean).flatMap(c => parseCost(c).pips)).concat(['B', 'R', 'G'])).filter(c => 'BRG'.includes(c));
     for (const p of pl) {
       if (p.a === 'land') { go([p]); continue; }
       if (p.a === 'macabre') { go([p]); continue; }
-      if (p.n === 'Gnaw to the Bone' || p.n === 'Flaring Pain' || p.n === 'Ray of Revelation' || (p.n === 'Winding Way' && wild)) continue;
+      if (p.n === 'Gnaw to the Bone' || p.n === 'Flaring Pain' || p.n === 'Ray of Revelation' || (p.n === 'Winding Way' && blank)) continue;
       if (p.a === 'sweep' && !s.opp.some(o => o.cr && !o.tap)) continue;
       const base = { a: p.a, n: p.n, from: p.from };
       if (p.sac) {
@@ -558,6 +563,7 @@
   /** Cheap upper bound on damage still possible with a hidden library. */
   function bound(s) {
     if (!s.wf) return 1e9;
+    if (s.top) { const t = clone(s); t.top = 0; const k = t.lib.splice(0, s.top); t.hand.push(...k); return bound(t) + 2 * k.length * (1 + s.gy.length); } // known cards may all be used
     const all = n => s.hand.filter(x => x === n).length + s.gy.filter(x => x === n).length + s.bf.filter(p => p.n === n).length + s.adv.filter(x => x === n).length;
     let mana = COLORS.reduce((a, c) => a + (s.pool[c] || 0), 0) + (s.land ? 0 : 1);
     let att = 0;
