@@ -1,0 +1,116 @@
+G2 | vs Unknown | 2026-12-31 | OTP | W
+Format: 18
+--0--
+Mull?: 2
+Hand: Mesmeric Fiend, Khalni Garden, Survivors' Encampment, Masked Vandal, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Scoured Barrens
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2-H--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Dread Return, Haunted Mire, Satyr Wayfinder, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Novice Inspector, Novice Inspector creates a Clue token, Orzhov Basilica, Return Scoured Barrens to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Malevolent Rumble, Survivors' Encampment, Ancient Grudge, Malevolent Rumble, Generous Ent)
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Forest, Town Greeter, Masked Vandal, Ancient Grudge (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, Forest, flashback Dread Return, Sac token, Sac token, Generous Ent returns to battlefield, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Lembas, Bojuka Bog, Clue to GY, // hero: flashback Ancient Grudge //
+co: 
+m2: 
+et: 
+[Life H 20 / O 21]
+--T4-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: 
+co: Generous Ent attacks
+m2: Khalni Garden, Khalni Garden creates a Plant token, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+et: 
+[Life H 20 / O 16]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Thraben Inspector, Thraben Inspector creates a Clue token, Orzhov Basilica, Return Bojuka Bog to hand
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T5-H--
+uk: 
+dr: Generous Ent
+m1: 
+co: Eldrazi Repurposer attacks, Generous Ent attacks
+m2: Mesmeric Fiend, Cycle Generous Ent, Wooded Ridgeline, Masked Vandal, // opp: Lembas to exile //, token to GY
+et: 
+[Life H 20 / O 8]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Thraben Inspector, Thraben Inspector creates a Clue token, Kabira Crossroads
+co: 
+m2: 
+et: 
+[Life H 20 / O 10]
+--T6-H--
+uk: 
+dr: Forest
+m1: 
+co: Eldrazi Repurposer attacks, Generous Ent attacks, Block Eldrazi Repurposer with Novice Inspector, Block Eldrazi Repurposer with Thraben Inspector, Block Eldrazi Repurposer with Thraben Inspector, Eldrazi Repurposer creates a Eldrazi Spawn token, // opp: Novice Inspector to GY //, Eldrazi Repurposer to GY
+m2: Stinkweed Imp
+et: 
+[Life H 20 / O 5]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Kor Skyfisher, Return Thraben Inspector to hand, Thraben Inspector, Thraben Inspector creates a Clue token, Dispatch, // hero: Food activated //, Scoured Barrens, // hero: Generous Ent to exile, token to GY //
+co: 
+m2: 
+et: 
+[Life H 23 / O 6]
+--T7-H--
+uk: 
+dr: Winding Way
+m1: Winding Way, Winding Way (creature): reveals 4: Satyr Wayfinder | Dread Return | Town Greeter | Eldrazi Repurposer → hand: Satyr Wayfinder | Town Greeter | Eldrazi Repurposer; GY: Dread Return, Town Greeter, Town Greeter mills 4: Generous Ent, Lotleth Giant, Winding Way, Stinkweed Imp, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 23 / O 6]
+
+End: Opp concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T1, Opp turn after T1, T5). Sideboard: 2x Rotten Reunion, 2x Avenging Hunter, 3x Gnaw to the Bone, 1x Faerie Macabre, 4x Molten Gatekeeper, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

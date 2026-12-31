@@ -2199,5 +2199,25 @@
    "notes": "",
    "basis": "games"
   }
+ },
+ "orzhov-glintblade": {
+  "repurposer-dredge": {
+   "boards": [
+    {
+     "when": "",
+     "in": [
+      "3 Ancient Grudge",
+      "2 Masked Vandal",
+      "1 Mesmeric Fiend"
+     ],
+     "out": [
+      "4 Molten Gatekeeper",
+      "2 Gnaw to the Bone"
+     ]
+    }
+   ],
+   "notes": "Grudge and Vandal have plenty of targets. Their cheap creatures leave little worth taking, so one Fiend is enough. Keep both Winding Ways to refill after their discard.",
+   "basis": "theory"
+  }
  }
 }

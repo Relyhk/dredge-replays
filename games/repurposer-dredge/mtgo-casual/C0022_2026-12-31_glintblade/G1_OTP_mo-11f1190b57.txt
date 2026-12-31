@@ -1,0 +1,196 @@
+G1 | vs Unknown | 2026-12-31 | OTP | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Eldrazi Repurposer, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Vault of Whispers, Duress, // hero: Duress reveals Lotleth Giant, Scrapwork Mutt, Malevolent Rumble, Eldrazi Repurposer, Dread Return, Holdout Settlement, discard Malevolent Rumble //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Scrapwork Mutt, discard Lotleth Giant
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Ancient Den, Refurbished Familiar, // hero: discard Dread Return //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: (unknown)
+m1: Holdout Settlement, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Refurbished Familiar, // opp: Refurbished Familiar to GY //, Scrapwork Mutt to GY
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Thraben Inspector, Thraben Inspector creates a Clue token, Swamp, Lembas
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Khalni Garden
+m1: Molten Gatekeeper
+co: Eldrazi Repurposer attacks
+m2: Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+et: 
+[Life H 20 / O 16]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Refurbished Familiar, // hero: discard Malevolent Rumble //, Kor Skyfisher, Return Refurbished Familiar to hand, Goldmire Bridge
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T5-H--
+uk: 
+dr: Khalni Garden
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Khalni Garden
+co: Scrapwork Mutt attacks, Molten Gatekeeper attacks, Eldrazi Repurposer attacks, Block Molten Gatekeeper with Thraben Inspector, Block Molten Gatekeeper with Kor Skyfisher, // opp: Thraben Inspector to GY //, Molten Gatekeeper to GY
+m2: flashback Dread Return, Sac Scrapwork Mutt, Sac Eldrazi Spawn, Sac Plant, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 20 / O 9]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Refurbished Familiar, // hero: discard Haunted Mire //
+co: Kor Skyfisher attacks, Return Kor Skyfisher to hand
+m2: Oroku Saki, Shredder Rising by paying {1B} and returning an unblocked attacking creature you control to its owner's hand with sneak, Refurbished Familiar, Scoured Barrens, Refurbished Familiar to GY
+et: 
+[Life H 17 / O 6]
+--T6-H--
+uk: 
+dr: (unknown)
+m1: 
+co: Lotleth Giant attacks, Eldrazi Repurposer attacks, Block Lotleth Giant with Refurbished Familiar
+m2: 
+et: 
+[Life H 17 / O 6]
+--T6-O--
+uk: 
+dr: Unknown
+m1: 
+co: Refurbished Familiar attacks
+m2: Glint Hawk, Refurbished Familiar, // hero: discard Dread Return //, Kor Skyfisher, Return Refurbished Familiar to hand, Refurbished Familiar, Orzhov Basilica, Return Scoured Barrens to hand
+et: 
+[Life H 15 / O 6]
+--T7-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Lotleth Giant attacks, Block Molten Gatekeeper with Oroku Saki, Shredder Rising, Block Lotleth Giant with Refurbished Familiar, // opp: Oroku Saki, Shredder Rising to GY //, Molten Gatekeeper to exile
+m2: 
+et: 
+[Life H 15 / O 4]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Dispatch, Kor Skyfisher, Return Lembas to hand, Scoured Barrens, Lembas, // hero: Lotleth Giant to exile //, Glint Hawk
+co: Glint Hawk attacks
+m2: 
+et: 
+[Life H 15 / O 5]
+--T8-H--
+uk: 
+dr: Scrapwork Mutt
+m1: 
+co: Eldrazi Repurposer attacks, Eldrazi Repurposer attacks, Block Eldrazi Repurposer with Kor Skyfisher, Block Eldrazi Repurposer with Kor Skyfisher, Block Eldrazi Repurposer with Glint Hawk, Eldrazi Repurposer creates a Eldrazi Spawn token, // opp: Kor Skyfisher to GY //, Eldrazi Repurposer to GY, // opp: Glint Hawk to GY //
+m2: 
+et: 
+[Life H 13 / O 5]
+--T8-O--
+uk: 
+dr: Unknown
+m1: Lembas, Lembas activated, Refurbished Familiar, // hero: Eldrazi Spawn to GY, discard Scrapwork Mutt //, Tithing Blade
+co: 
+m2: 
+et: 
+[Life H 13 / O 8]
+--T9-H--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Town Greeter, Gnaw to the Bone, Khalni Garden, Survivors' Encampment, Town Greeter picks Survivors' Encampment, Unearth Scrapwork Mutt (haste, exile at EOT), discard Survivors' Encampment
+co: Scrapwork Mutt attacks, Eldrazi Repurposer attacks, Block Scrapwork Mutt with Kor Skyfisher, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 13 / O 5]
+--T9-O--
+uk: 
+dr: Unknown
+m1: Lembas, Plains
+co: Refurbished Familiar attacks, Return Refurbished Familiar to hand, // hero: discard Forest //, Lembas activated
+m2: 
+et: 
+[Life H 10 / O 5]
+--T10-H--
+uk: 
+dr: Generous Ent
+m1: 
+co: Eldrazi Repurposer attacks, // opp: Lembas to another zone, Block Eldrazi Repurposer with Glint Hawk, Block Eldrazi Repurposer with Kor Skyfisher //, Eldrazi Repurposer creates a Eldrazi Spawn token, Cycle Generous Ent, // opp: Kor Skyfisher to GY //, Eldrazi Repurposer to GY
+m2: flashback Dread Return, Sac Eldrazi Spawn, Sac Eldrazi Spawn, Sac Town Greeter, Generous Ent returns to battlefield, Generous Ent creates a Food token
+et: 
+[Life H 10 / O 8]
+--T10-O--
+uk: 
+dr: Unknown
+m1: Refurbished Familiar, // hero: discard Forest //, Kor Skyfisher, Return Tithing Blade to hand, Tithing Blade, Clue activated, Scoured Barrens, // hero: Generous Ent to GY //, Clue to GY
+co: Okiba-Gang Shinobi attacks, Glint Hawk attacks, // hero: Food activated //
+m2: 
+et: 
+[Life H 5 / O 9]
+--T11-H--
+uk: 
+dr: Forest
+m1: Food to GY
+co: 
+m2: 
+et: 
+[Life H 8 / O 9]
+--T11-O--
+uk: 
+dr: Unknown
+m1: 
+co: Kor Skyfisher attacks, Refurbished Familiar attacks, Okiba-Gang Shinobi attacks, Glint Hawk attacks, // hero: flashback Gnaw to the Bone, discard Forest, Exile Tithing Blade, Exile Oroku Saki, Exile Shredder Rising //, Tithing Blade activated
+m2: Lembas, Glint Hawk, Refurbished Familiar
+et: 
+[Life H 9 / O 9]
+--T12-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Satyr Wayfinder, Satyr Wayfinder reveals Malevolent Rumble, Stinkweed Imp, Lotleth Giant, Forest (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest
+co: 
+m2: 
+et: 
+[Life H 9 / O 9]
+
+End: Hero concedes T12.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T1, T2, Opp turn after T2, Opp turn after T5). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================

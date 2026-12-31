@@ -1467,6 +1467,45 @@
    ],
    "note": "One casual match so far (2-1, Repurposer list, sideboarded by feel).",
    "updated": "2026-12-25"
+  },
+  {
+   "id": "orzhov-glintblade",
+   "name": "Orzhov Glintblade",
+   "share": null,
+   "pace": "beatdown",
+   "headline": "An artifact grind deck with discard and chump blockers. Win before the card advantage piles up.",
+   "archetypes": [
+    "Glintblade"
+   ],
+   "speed": [
+    "Their long game beat us: Familiars and Skyfishers chumped every turn, and the game went to turn 12 {mo-11f1190b57}. Our wins came on turn 7 off Dread Returns on Giant {mo-342b86841a} {mo-e3963c3fca}."
+   ],
+   "stop": [
+    "Refurbished Familiar and Duress: discard takes Dread Return and Rumble from hand, so get them into the yard early.",
+    "Kor Skyfisher and Glint Hawk rebuy Familiar, Lembas and Tithing Blade.",
+    "Dispatch exiles a Giant once they have metalcraft."
+   ],
+   "strong": [
+    {
+     "text": "Ancient Grudge on their artifact lands and Lembas.",
+     "needs": [
+      "Ancient Grudge"
+     ]
+    },
+    {
+     "text": "Masked Vandal exiles Lembas or another artifact.",
+     "needs": [
+      "Masked Vandal"
+     ]
+    },
+    "Giant's trigger: blockers don't stop it, and it's the damage that sticks."
+   ],
+   "beware": [
+    "Bojuka Bog, and Suffocating Fumes against our small creatures.",
+    "Chump blockers every turn: a Giant attack rarely connects."
+   ],
+   "note": "One practice match so far (casual, 2-1, Repurposer list).",
+   "updated": "2026-12-31"
   }
  ]
 }
