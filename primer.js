@@ -91,7 +91,7 @@
     const q = $('#p-search').value.trim().toLowerCase();
     const open = new Set([...document.querySelectorAll('.p-item[open]')].map(d => d.id));
     $('#p-paces').innerHTML = [['all', 'All'], ...Object.entries(P.paces)].map(([k, v]) => `<button data-pace="${k}" aria-pressed="${pace === k}" class="${pace === k ? 'on' : ''}">${esc(v)}</button>`).join('');
-    const hit = (m) => (pace === 'all' || m.pace === pace) && (!q || [m.name, m.headline, m.note, ...m.archetypes, ...SECTIONS.flatMap(s => bullets(m, s[0]))].join(' ').toLowerCase().includes(q));
+    const hit = (m) => (pace === 'all' || m.pace === pace) && (!q || [m.name, ...(m.aka || []), m.headline, m.note, ...m.archetypes, ...SECTIONS.flatMap(s => bullets(m, s[0]))].join(' ').toLowerCase().includes(q));
     const list = P.matchups.filter(hit);
     renderBuilds(); renderRecordFilter(list);
     const stock = list.filter(m => m.share).sort((a, b) => b.share - a.share), other = list.filter(m => !m.share);
