@@ -1,0 +1,84 @@
+G2 | vs Unknown | 2026-12-30 | OTP | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Mesmeric Fiend, Stinkweed Imp, Holdout Settlement, Winding Way, Haunted Mire, Generous Ent, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Haunted Mire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Island, Ponder
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Forest
+m1: Holdout Settlement, Mesmeric Fiend
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: Cycle Lórien Revealed
+dr: Unknown
+m1: Island, Ponder
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Satyr Wayfinder, Town Greeter, Survivors' Encampment, Ancient Grudge, Town Greeter picks Survivors' Encampment, Wooded Ridgeline
+co: Mesmeric Fiend attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Island, Mental Note, Mental Note mills 2: Deep Analysis, Lórien Revealed, Cryptic Serpent
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-H--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Winding Way, Winding Way (creature): reveals 4: Satyr Wayfinder | Generous Ent | Scrapwork Mutt | Lotleth Giant → hand: Satyr Wayfinder | Generous Ent | Scrapwork Mutt | Lotleth Giant; GY: (none), Satyr Wayfinder, Satyr Wayfinder reveals Dread Return, Lotleth Giant, Khalni Garden, Khalni Garden (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, discard Lotleth Giant
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-O--
+uk: 
+dr: Unknown
+m1: 
+co: Cryptic Serpent attacks
+m2: Cryptic Serpent, Tolarian Terror
+et: 
+[Life H 14 / O 19]
+--T5-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Gnaw to the Bone, Eldrazi Repurposer, Generous Ent, Holdout Settlement, Winding Way), Scrapwork Mutt, discard Dread Return, Forest, Cycle Generous Ent, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 14 / O 19]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Rotten Reunion, 1x Gnaw to the Bone, 2x Avenging Hunter, 4x Molten Gatekeeper, 2x Masked Vandal, 1x Faerie Macabre, 1x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (1 still unknown)
+==================

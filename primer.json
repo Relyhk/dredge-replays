@@ -285,7 +285,7 @@
    ],
    "speed": [
     "We're usually the control deck. Gnaw buys the turns, then Giant or Ent finishes {pt-4f834ec193}.",
-    "A fast combo draw is still good. Two Dread Returns can beat one counter {pt-d8944fbf99}."
+    "Wait until you have bodies for two Dread Returns in one turn: two beat one Counterspell {pt-d8944fbf99} {mo-c6d26ecdc2}."
    ],
    "stop": [
     "Early Delver. Get Imp down while they're tapped out, because it can block and kill the flipped side {mo-7f0327cd61}.",
@@ -293,16 +293,23 @@
     "Their 4 Counterspells. Make them spend one on Gatekeeper or Rumble before the spell that matters {pt-8eb11b4bc7}."
    ],
    "strong": [
-    "Gnaw to the Bone when they're tapped low. Cast into open mana, it gets countered.",
+    "Gnaw to the Bone when they're tapped low. Cast into open mana, it gets countered. Flashbacks off Mutt dredges took us from 4 to 49 {mo-c6d26ecdc2}.",
     "Stinkweed Imp as a blocker. It destroys a Terror or Serpent that it blocks.",
-    "Flashback. One card gives us two must-answer spells."
+    {
+     "text": "Mesmeric Fiend after sideboarding: they have little removal, so hold it for the combo turn and take a counter first. Don't sacrifice Fiend to Dread Return: its leave trigger resolves first, and the counter is back in time. Gut Shot kills it.",
+     "needs": [
+      "Mesmeric Fiend"
+     ]
+    },
+    "Flashback. One card gives us two must-answer spells. A countered Imp still lands in the yard for Mutt to dredge {mo-c6d26ecdc2}."
    ],
    "beware": [
     "Don't treat Imp walls as safe. Some lists run Artful Dodge and make one Terror unblockable twice {pt-9ac4e775ff}.",
     "Sitting on two lands against four Counterspells loses {mo-a3249daf11}. Develop mana first.",
-    "Gut Shot after sideboarding can kill the creature we need for colored mana."
+    "Gut Shot after sideboarding can kill the creature we need for colored mana.",
+    "Count Giant damage exactly. Cycling Ent before Dread Return adds 1 to each Giant; it made 20 against 19 {mo-3c1c6b41f1}."
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-31"
   },
   {
    "id": "mono-white-aggro",
