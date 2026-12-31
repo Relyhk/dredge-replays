@@ -1,0 +1,124 @@
+G2 | vs Unknown | 2026-12-30 | OTD | L
+Format: 18
+--0--
+Mull?: 1
+Hand: Fang Dragon, Forktail Sweep, Generous Ent, 2x Dread Return, Malevolent Rumble
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Mountain, Clockwork Percussionist
+co: Clockwork Percussionist attacks
+m2: 
+et: 
+[Life H 19 / O 20]
+--T1-H--
+uk: 
+dr: Dread Return
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Goblin Tomb Raider
+co: Goblin Tomb Raider attacks, Clockwork Percussionist attacks, // hero: Cycle Generous Ent //
+m2: 
+et: 
+[Life H 16 / O 20]
+--T2-H--
+uk: 
+dr: Holdout Settlement
+m1: Forest, Town Greeter, Town Greeter mills 4: Town Greeter, Ancient Grudge, Masked Vandal, Survivors' Encampment, Town Greeter picks Survivors' Encampment
+co: 
+m2: 
+et: 
+[Life H 16 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Goblin Tomb Raider
+co: Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Clockwork Percussionist attacks
+m2: 
+et: 
+[Life H 11 / O 20]
+--T3-H--
+uk: 
+dr: Dread Return
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Gnaw to the Bone, Forest, Forest, Eldrazi Repurposer, Malevolent Rumble picks Eldrazi Repurposer, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 11 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Mountain, Burning-Tree Emissary, Rally at the Hornburg
+co: Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Block Burning-Tree Emissary with Town Greeter, // hero: flashback Ancient Grudge, Town Greeter to GY //, Clockwork Percussionist to GY
+m2: 
+et: 
+[Life H 7 / O 20]
+--T4-H--
+uk: 
+dr: Malevolent Rumble
+m1: Holdout Settlement, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 7 / O 20]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Clockwork Percussionist, // hero: Eldrazi Spawn to GY, Plant to GY //, Goblin Tomb Raider with Clockwork Percussionist
+co: Goblin Tomb Raider attacks, Clockwork Percussionist attacks, Human Soldier Token attacks, Human Soldier Token attacks, Burning-Tree Emissary attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Block Burning-Tree Emissary with Eldrazi Repurposer, Block Goblin Tomb Raider with Eldrazi Spawn Token, Block Goblin Tomb Raider with Eldrazi Spawn Token, // hero: flashback Gnaw to the Bone //, Burning-Tree Emissary to GY
+m2: 
+et: 
+[Life H 10 / O 20]
+--T5-H--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Malevolent Rumble, Eldrazi Repurposer, Scrapwork Mutt, Gnaw to the Bone, Cycle Generous Ent, Forest, Forktail Sweep, // opp: Clockwork Percussionist to GY, token to GY, token to GY //
+co: 
+m2: 
+et: 
+[Life H 10 / O 20]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Tormod's Crypt with Clockwork Percussionist, Chain Lightning, // hero: Town Greeter to GY, Eldrazi Repurposer to GY //, Tormod's Crypt to GY, // hero: Eldrazi Repurposer creates a Eldrazi Spawn token //, End the Festivities
+co: Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Tormod's Crypt (Exile target player's graveyard.) targeting Hero activated
+m2: 
+et: 
+[Life H 3 / O 20]
+--T6-H--
+uk: 
+dr: Town Greeter
+m1: Town Greeter, Town Greeter mills 4: Holdout Settlement, Malevolent Rumble, Wooded Ridgeline, Holdout Settlement, Town Greeter picks Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Dread Return, Khalni Garden, Dread Return, Malevolent Rumble picks Khalni Garden, Malevolent Rumble creates a Eldrazi Spawn token, Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 3 / O 20]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Great Furnace, // hero: Food to GY //
+co: Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Goblin Tomb Raider attacks, Block Goblin Tomb Raider with Town Greeter, Block Goblin Tomb Raider with Plant Token, // hero: Town Greeter to GY //
+m2: 
+et: 
+[Life H 1 / O 20]
+--T7-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Lotleth Giant, Lotleth Giant, Eldrazi Repurposer, Scrapwork Mutt)
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Satyr Wayfinder, Fang Dragon, Khalni Garden, Generous Ent), Holdout Settlement, Stinkweed Imp, flashback Dread Return, Generous Ent returns to battlefield, Generous Ent creates a Food token
+co: 
+m2: 
+et: 
+[Life H 1 / O 20]
+
+End: Hero concedes T7.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Mulligan 1 hand: Forest, Fang Dragon, Forktail Sweep, Generous Ent, Generous Ent, Malevolent Rumble, Town Greeter. Mulligan 2 hand: Fang Dragon, Forktail Sweep, Generous Ent, Generous Ent, Dread Return, Malevolent Rumble, Town Greeter. Mulligan 3 hand: Forest, Fang Dragon, Forktail Sweep, Generous Ent, Dread Return, Malevolent Rumble, Town Greeter. Mulligan 4 hand: Holdout Settlement, Survivors' Encampment, Fang Dragon, Forktail Sweep, Generous Ent, Dread Return, Malevolent Rumble. Bottomed: Holdout Settlement, Eldrazi Repurposer. Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 2x Winding Way, 1x Lotleth Giant, 1x Faerie Macabre, 1x Ancient Grudge, 4x Molten Gatekeeper. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================
