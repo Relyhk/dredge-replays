@@ -1,0 +1,84 @@
+G1 | vs Unknown | 2026-12-30 | OTD | W
+Format: 18
+--0--
+Mull?: 1
+Hand: Khalni Garden, Survivors' Encampment, Forest, Lotleth Giant, Winding Way, Molten Gatekeeper
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Mountain, Voldaren Epicure, Voldaren Epicure creates a Blood token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T1-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Great Furnace, Clockwork Percussionist
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks
+m2: 
+et: 
+[Life H 17 / O 20]
+--T2-H--
+uk: 
+dr: Lotleth Giant
+m1: Survivors' Encampment, Satyr Wayfinder, Satyr Wayfinder reveals Stinkweed Imp, Stinkweed Imp, Forest, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, // opp: Galvanic Blast //
+co: 
+m2: 
+et: 
+[Life H 13 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: discard Mountain, Blood activated, Mountain, Blood to GY
+co: Clockwork Percussionist attacks, Voldaren Epicure attacks, Block Voldaren Epicure with Satyr Wayfinder, // hero: Satyr Wayfinder to GY //, Voldaren Epicure to GY
+m2: 
+et: 
+[Life H 12 / O 20]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Survivors' Encampment, Gnaw to the Bone, Generous Ent, Molten Gatekeeper, Forest)
+m1: Forest, Molten Gatekeeper, // opp: Lightning Bolt //
+co: 
+m2: 
+et: 
+[Life H 9 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: 
+co: Clockwork Percussionist attacks, Block Clockwork Percussionist with Molten Gatekeeper, Clockwork Percussionist to GY
+m2: 
+et: 
+[Life H 9 / O 20]
+--T4-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Gnaw to the Bone, Scrapwork Mutt, Scrapwork Mutt, Generous Ent)
+m1: Forest, // opp: Galvanic Blast //, flashback Gnaw to the Bone, // opp: Galvanic Blast //
+co: 
+m2: 
+et: 
+[Life H 21 / O 20]
+--T5-O--
+uk: 
+dr: Unknown
+m1: 
+co: 
+m2: 
+et: 
+[Life H 21 / O 20]
+
+End: Opp concedes T5.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon
+==================

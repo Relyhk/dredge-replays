@@ -175,7 +175,7 @@
    "stop": [
     "The kicked Goblin Bushwhacker turn. Count its damage every turn from their turn 3.",
     "Artifacts matter: Great Furnace, Experimental Synthesizer and Clockwork Percussionist turn on Goblin Tomb Raider and build metalcraft for Galvanic Blast.",
-    "Most of their creatures have 1 or 2 toughness, so small sweeps are strong."
+    "Most of their creatures have 1 toughness, so small sweeps are strong. Goblin Tomb Raider is 1/2 and survives Forktail Sweep {mo-7cb7bf2632}."
    ],
    "strong": [
     "Gnaw to the Bone. It has gained 22 to 38 from under 8 life and won the race {pt-0a8e08caa4} {pt-172c0b5d69}. With Repurposer Dredge, Gnaw and its flashback gained 32 to 64 a game {pt-d14e631731} {pt-c7fe92af44}. In live play, two Gnaws took us from 9 to 27 through three Rally turns {mo-6126bf9f4a}. Digging for it, Winding Way naming land bins every spell in the top four, so a Gnaw there goes straight to the yard to flash back {pt-4b750173c7}.",
@@ -190,9 +190,10 @@
    "beware": [
     "Their best curve beats us on the draw by turn 4 to 6, above all when our hand has no red source and no early Gnaw {pt-2252afe884} {pt-a1b75a994a} {pt-13a46665fa}.",
     "Holdout Settlement and Survivors' Encampment need an untapped creature for colored mana. Protect at least one body.",
-    "Relic of Progenitus after sideboarding shuts off Gnaw."
+    "After sideboarding: Relic of Progenitus or Tormod's Crypt on the yard, and End the Festivities on our blockers {mo-7cb7bf2632}.",
+    "Two Dread Returns in one turn: sacrifice creature cards (not tokens or unearthed Mutts) to the first, so both Giants hit harder {mo-33505c2b03}."
    ],
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "id": "spy-combo",
