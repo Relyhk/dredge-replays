@@ -1,0 +1,17 @@
+/* Max damage quiz; the rest comes from style.css and puzzles.css. */
+#ask { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(20,22,28,.97); border-top: 1px solid var(--line); padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); }
+#ask.hidden { display: none; }
+#ask label { font-size: 14px; }
+#guess { width: 84px; min-height: 48px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); font-size: 22px; font-weight: 700; text-align: center; }
+#guess:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+#ask .big { min-width: 88px; }
+.res { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 0 0 10px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+.res p { margin: 0; line-height: 1.45; } .res h2 { margin: 0; font-size: 16px; }
+.res .num { font-size: 26px; font-weight: 800; } .res .num.exact { color: var(--win); }
+.split { display: flex; flex-wrap: wrap; gap: 6px; } .split span { background: var(--panel2); border-radius: 8px; padding: 5px 9px; font-size: 13px; }
+.res details { border-top: 1px solid var(--line); padding-top: 4px; } .res summary { cursor: pointer; padding: 10px 0; font-weight: 600; }
+.steps li { padding-right: 38px; position: relative; } .steps .dmg { position: absolute; right: 0; top: 0; font-weight: 700; color: var(--gold); font-variant-numeric: tabular-nums; }
+.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.picks .opt { min-height: 44px; font-size: 13.5px; } .picks .wide { grid-column: 1 / -1; }
+.dr { display: flex; gap: 8px; align-items: baseline; padding: 8px 0; border-top: 1px solid var(--line); } .dr:first-child { border-top: 0; } .dr b { flex: 1; font-weight: 600; } .dr .ok { color: var(--win); } .dr .no { color: var(--loss); }
+.pz .st { min-width: 74px; }

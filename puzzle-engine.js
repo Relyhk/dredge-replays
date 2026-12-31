@@ -522,7 +522,7 @@
         }
         continue;
       }
-      for (const pay of payments(s, p.cost)) {
+      for (const pay of payments(s, p.cost).flatMap(q => floats(s, q, cols))) {
         const w = Object.assign({}, base, { use: pay.use });
         if (p.a === 'cycle') { const fs = wild ? Object.keys(s.wf).filter(n => s.wf[n] > 0) : uniq(s.lib.filter(n => C(n).forest)); for (const n of fs.length ? fs : [null]) go(pay.mana.concat([Object.assign({ find: n }, w)])); }
         else if (p.targets) for (const t of p.targets) go(pay.mana.concat([Object.assign({ tgt: t }, w)]));
@@ -544,6 +544,18 @@
     }
     return out;
   };
+  /** The same payment, plus versions where a Spawn about to be sacrificed for mana is first tapped for coloured mana that floats. */
+  function floats(s, pay, cols) {
+    const used = new Set(pay.mana.flatMap(m => m.a === 'mana' ? [m.id, m.cr] : []));
+    const sp = pay.mana.filter(m => m.a === 'spawn' && !used.has(m.id) && !s.bf.find(b => b.id === m.id).tap);
+    const land = s.bf.filter(q => C(q.n).m === '*' && !q.tap && !used.has(q.id));
+    const out = [pay];
+    const rec = (i, cur) => {
+      if (i) out.push(Object.assign({}, pay, { mana: cur.concat(pay.mana) }));
+      if (i < Math.min(sp.length, land.length)) for (const c of cols) if (!i || c >= cur[i - 1].as) rec(i + 1, cur.concat([{ a: 'mana', id: land[i].id, as: c, cr: sp[i].id }]));
+    };
+    rec(0, []); return out;
+  }
   /** Can this position force a win? Boolean; throws 'timeout' when out of time. */
   Solver.prototype.win = function (s) {
     if (s.ol <= 0) return true;
@@ -562,7 +574,7 @@
   };
   /** Cheap upper bound on damage still possible with a hidden library. */
   function bound(s) {
-    if (!s.wf) return 1e9;
+    if (!s.wf || s.q.length) return 1e9; // cards and triggers waiting on a choice are in no zone, so do not guess
     if (s.top) { const t = clone(s); t.top = 0; const k = t.lib.splice(0, s.top); t.hand.push(...k); return bound(t) + 2 * k.length * (1 + s.gy.length); } // known cards may all be used
     const all = n => s.hand.filter(x => x === n).length + s.gy.filter(x => x === n).length + s.bf.filter(p => p.n === n).length + s.adv.filter(x => x === n).length;
     let mana = COLORS.reduce((a, c) => a + (s.pool[c] || 0), 0) + (s.land ? 0 : 1);
@@ -613,6 +625,15 @@
   function solve(s, ms) {
     return silent(() => { const sv = new Solver(ms); try { const l = sv.line(hideLibrary(s)); return l && { line: l.flatMap(m => m.steps), plays: l, nodes: sv.nodes }; } catch (e) { if (e.message === 'timeout') return undefined; throw e; } });
   }
+  /** Most damage that can be forced this turn, not capped by the opponent's life, against every block. {max, line, plays}, or null when the
+   * search ran out of time. Proven: the search finds max and shows that max + 1 is impossible. */
+  function maximum(s, ms) {
+    return silent(() => { const sv = new Solver(ms), h = hideLibrary(s); let n = 0;
+      try { for (;;) { const t = clone(h); t.ol = n + 1; if (!sv.win(t)) break; n++; }
+        if (!n) return { max: 0, line: [], plays: [] };
+        const t = clone(h); t.ol = n; const l = sv.line(t, 20); return l && { max: n, line: l.flatMap(m => m.steps), plays: l }; }
+      catch (e) { if (e.message === 'timeout') return null; throw e; } });
+  }
   /** The opponent's best block: one that survives if there is one, else the one stopping the most damage. */
   function bestBlock(s, ms) {
     return silent(() => {
@@ -639,6 +660,6 @@
     return { sure: false, slip: -1 };
   }
 
-  const api = { judge, CARDS, COLORS, make, hideLibrary, clone, plays, choices, payments, poolPays, poolTotal, apply, canAttack, blockOptions, bestBlock, gyCreatures, guaranteed, solve, Solver, isCreature: isCr, isLand, parseCost, shuffle, silent };
+  const api = { judge, maximum, CARDS, COLORS, make, hideLibrary, clone, plays, choices, payments, poolPays, poolTotal, apply, canAttack, blockOptions, bestBlock, gyCreatures, guaranteed, solve, Solver, isCreature: isCr, isLand, parseCost, shuffle, silent };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.PuzzleEngine = api;
 })(typeof self !== 'undefined' ? self : globalThis);
