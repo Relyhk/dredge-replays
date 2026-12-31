@@ -706,10 +706,11 @@
      ]
     },
     "Finish early. The wins came on turns 6, 6 and 11, and the 18-turn game was a loss {mo-d94e8d0d3e}.",
-    "Keep one threat in hand once they have Crypt Rats mana {mo-7923904fd2}."
+    "Keep one threat in hand once they have Crypt Rats mana {mo-7923904fd2}. A Giant held as a hard-cast backup won a game after Bog took the yard {pt-a6d8cb2c02}.",
+    "Watch your library. Long games against their removal and hate ended with 0 and 2 cards left {pt-a6d8cb2c02} {pt-e878b2f274}. Stop drawing extra with Mutt once a lethal turn is set up."
    ],
    "stop": [
-    "Crypt Rats is the key card. With Toxin Analysis it wipes us and gained them 48 life in one game.",
+    "Crypt Rats is the key card. With Toxin Analysis it wipes us and gained them 48 life in one game. Attack with Giant before casting anything, so Rats has to block or fire before you commit Dread Return bodies {pt-a6d8cb2c02}.",
     "Nihil Spellbomb (3 main). It costs nothing to use, so Grudge only makes them use it early; don't skip developing on a land-light turn to do that {mo-760db6b5b2}.",
     "Campfire. It gains life every turn and shuffles their graveyard back."
    ],
