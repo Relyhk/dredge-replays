@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161c">
+<title>Max Damage</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="puzzles.css">
+<link rel="stylesheet" href="damage.css">
+</head>
+<body>
+<section id="list" class="hidden">
+  <header class="topbar"><h1>Max damage</h1><a class="navlink" href="puzzles.html">Puzzles</a><a class="navlink" href="index.html">Replays</a></header>
+  <div class="wrap">
+    <p class="intro">What is the most damage you can deal this turn? Sometimes it is lethal, sometimes it is not even close. When it falls short, name the draws that would finish it.</p>
+    <details class="rules"><summary>How these work</summary>
+      <ul>
+        <li>Each spot is a turn from one of your own games. It is your main phase, and you have already drawn.</li>
+        <li>The number is not capped at the opponent's life. If you can deal 26 to a player at 11, the answer is 26.</li>
+        <li>The opponent blocks as well as possible but never responds. In the real game they may have had an answer.</li>
+        <li>Count only what you can be sure of. Unknown cards you mill or draw add nothing, but an unknown card in your hand can still be discarded.</li>
+        <li>If a turn shows cards on top of your library, you will mill or draw those first, in that order.</li>
+      </ul></details>
+    <div id="dlist"></div>
+  </div>
+</section>
+<section id="play" class="hidden">
+  <header class="topbar">
+    <a class="icon back" href="#/" aria-label="Back to all turns">‹</a>
+    <div class="title-wrap"><div id="p-title"></div><div class="sub" id="p-sub"></div></div>
+  </header>
+  <main id="pboard"></main>
+  <form id="ask" autocomplete="off"><label for="guess">Most damage this turn</label><input id="guess" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3"><button class="big go" type="submit">Check</button></form>
+</section>
+<div id="psheet" class="sheet hidden"><div class="sheet-box" role="dialog" aria-modal="true" aria-labelledby="ps-title"><div class="sheet-head"><b id="ps-title"></b><button class="icon" id="ps-close" aria-label="Close">✕</button></div><div id="ps-body"></div></div></div>
+<script src="damage.js"></script>
+</body>
+</html>
