@@ -1,0 +1,100 @@
+G1 | vs Unknown | 2026-12-30 | OTD | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Forest, Lotleth Giant, Scrapwork Mutt, Dread Return, Molten Gatekeeper, Town Greeter
+--Opp--
+O.Mull?: 4
+O.Hand: 3x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Plains, Novice Inspector, Novice Inspector creates a Clue token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Generous Ent
+m1: Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Plains, Clue to GY, Clue activated
+co: Novice Inspector attacks, // hero: Cycle Generous Ent //
+m2: 
+et: 
+[Life H 19 / O 20]
+--T2-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Forest, Scrapwork Mutt, discard Lotleth Giant
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Lunarch Veteran, Boros Garrison, Return Plains to hand
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T3-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Molten Gatekeeper
+co: 
+m2: 
+et: 
+[Life H 19 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Plains, Lunarch Veteran
+co: 
+m2: 
+et: 
+[Life H 19 / O 21]
+--T4-H--
+uk: 
+dr: Satyr Wayfinder
+m1: Molten Gatekeeper, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 19 / O 18]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Plains, Kor Skyfisher, Lunarch Veteran triggered, Return Novice Inspector to hand, Novice Inspector, Clue to GY, Lunarch Veteran triggered, Novice Inspector creates a Clue token, Clue activated
+co: 
+m2: 
+et: 
+[Life H 19 / O 22]
+--T5-H--
+uk: 
+dr: Khalni Garden
+m1: Satyr Wayfinder, Molten Gatekeeper triggered, Satyr Wayfinder reveals Winding Way, Khalni Garden, Scrapwork Mutt, Gnaw to the Bone (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden, Town Greeter, Molten Gatekeeper triggered, Molten Gatekeeper mills 4: Scrapwork Mutt, Khalni Garden, Eldrazi Repurposer, Town Greeter, Town Greeter picks Khalni Garden, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+co: 
+m2: 
+et: 
+[Life H 19 / O 16]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Plains
+co: Novice Inspector attacks, Kor Skyfisher attacks, Lunarch Veteran attacks, Lunarch Veteran attacks
+m2: Rally the Peasants, flashback Rally the Peasants
+et: 
+[Life H -2 / O 16]
+
+End: Hero concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Fang Dragon
+==================

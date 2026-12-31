@@ -38,10 +38,6 @@
   {
    "id": "dimir-faeries",
    "name": "Dimir Faeries",
-   "aka": [
-    "UB Faeries",
-    "Dimir Ninjas"
-   ],
    "share": 13.0,
    "pace": "setup",
    "headline": "Don't rush the Dread Return. Build one big Giant turn and keep a backup.",
@@ -80,10 +76,6 @@
   {
    "id": "mono-red-madness",
    "name": "Mono Red Madness",
-   "aka": [
-    "Burn",
-    "Guttersnipe"
-   ],
    "share": 12.7,
    "pace": "survive",
    "headline": "Life total first, then kill. Don't tap out into their burst turn.",
@@ -145,10 +137,6 @@
   {
    "id": "mono-red-rally",
    "name": "Mono Red Rally",
-   "aka": [
-    "Goblins",
-    "Kuldotha Red"
-   ],
    "share": 6.1,
    "pace": "survive",
    "headline": "Keep bodies, outgain the swarm, then win in one turn.",
@@ -190,10 +178,6 @@
   {
    "id": "spy-combo",
    "name": "Spy Combo",
-   "aka": [
-    "Balustrade Spy",
-    "Walls Spy"
-   ],
    "share": 6.1,
    "pace": "race",
    "headline": "They can win on turn 3. Race game 1, and hold interaction after that.",
@@ -263,12 +247,6 @@
   {
    "id": "mono-blue-terror",
    "name": "Mono-Blue Terror",
-   "aka": [
-    "Delver",
-    "Mono-U Delver",
-    "Tolarian Terror",
-    "Mono U Terror"
-   ],
    "share": 5.8,
    "pace": "survive",
    "headline": "They're the beatdown. Gain life, stay alive, and make them counter everything.",
@@ -298,11 +276,7 @@
   },
   {
    "id": "mono-white-aggro",
-   "name": "White Weenie (Mono-White Aggro)",
-   "aka": [
-    "WW",
-    "Mono W"
-   ],
+   "name": "Mono-White Aggro",
    "share": 3.9,
    "pace": "survive",
    "headline": "Hold the ground, then kill in one turn. Expect one huge pump attack.",
@@ -317,12 +291,13 @@
    "stop": [
     "Ramosian Rally. They can cast it for free by tapping a creature, so they don't need open mana {mo-129451125c}.",
     "Leonardo, Big Brother gets +1/+0 for each other creature they have. With two, they can sneak the second after the first is blocked: the legend rule removes the blocked one, so our blockers do nothing and the new one hits unblocked {pt-60803b0aab}.",
-    "Cheap extra bodies: Clowning Around, Mechanized Ninja Cavalry, Search Party Captain."
+    "Cheap extra bodies (Clowning Around, Search Party Captain), and Battle Screech: four 1/1 fliers with its flashback {mo-6eb1409579}.",
+    "Rally the Peasants (some builds splash red for its flashback): +4/+0 to every attacker over two casts. Four attackers dealt 21 {mo-3f1486f27d}."
    ],
    "strong": [
     "Gnaw held as an instant through their big attack. It answers the surprise sneak damage after blocks, when they can't add more {pt-60803b0aab}.",
-    "Small sweeps such as Fang Dragon's Forktail Sweep. They deploy several 1-2 toughness threats a turn, so one-for-one removal like Death Spark is too slow; dig for Gnaw and combo instead.",
-    "Generous Ent on the ground, backed by Imp {mo-3dbf933011}.",
+    "Small sweeps such as Fang Dragon's Forktail Sweep, which kills Battle Screech birds and 1/1 weenies. Keep Fang Dragon in after sideboarding. One-for-one removal like Death Spark is too slow.",
+    "Generous Ent on the ground, backed by Imp {mo-3dbf933011}. Hard-cast with Spawn mana, its reach blocks birds, and graveyard hate can't touch it.",
     {
      "text": "Gatekeeper pings while the ground is clogged {mo-e30ffe9667}.",
      "needs": [
@@ -336,7 +311,7 @@
     "Holy Light after sideboarding kills our 1-toughness creatures.",
     "An early Dread Return on Ent trades three chump blockers for one durable blocker plus Food. Ent blocks only one attacker per combat, so the turn it comes down can hurt, and unblocked attackers feed Leonardo's sneak {mo-c26d9bfc44}."
    ],
-   "updated": "2026-12-29",
+   "updated": "2026-12-31",
    "note": "Includes the games logged as White Robots, which is the build in the stock gauntlet. The other version is a lifegain weenie deck with Soul's Attendant."
   },
   {
@@ -501,9 +476,6 @@
   {
    "id": "ephemerate-tron",
    "name": "Ephemerate Tron",
-   "aka": [
-    "Flicker Tron"
-   ],
    "share": 2.2,
    "pace": "beatdown",
    "headline": "Attack early. Once their card engine is running, they take over.",
@@ -632,10 +604,6 @@
   {
    "id": "familiars",
    "name": "Familiars",
-   "aka": [
-    "Azorius Familiars",
-    "UW Familiars"
-   ],
    "share": 1.4,
    "pace": "beatdown",
    "headline": "They're slow to kill us. Be fast and don't let the blink loop start.",
@@ -671,11 +639,6 @@
   {
    "id": "golgari-gardens",
    "name": "Golgari Gardens",
-   "aka": [
-    "Food Gardens",
-    "Pestilence",
-    "BG Gardens"
-   ],
    "share": 1.4,
    "pace": "beatdown",
    "headline": "Go wide early with Gatekeeper, and save Giant for reach.",
@@ -718,10 +681,6 @@
   {
    "id": "twiddle-storm",
    "name": "Twiddle Storm",
-   "aka": [
-    "Simic Sojourners",
-    "Vizier Storm"
-   ],
    "share": 1.4,
    "pace": "race",
    "headline": "Race. They untap lands for mana and draw most of their deck.",
@@ -758,10 +717,6 @@
   {
    "id": "jund-wildfire",
    "name": "Jund Wildfire",
-   "aka": [
-    "Cleansing Wildfire",
-    "4c Wildfire"
-   ],
    "share": 1.1,
    "pace": "setup",
    "headline": "Fight through removal with a graveyard kill. Don't rely on small creatures.",
@@ -825,11 +780,6 @@
   {
    "id": "bogles",
    "name": "Bogles",
-   "aka": [
-    "Hexproof",
-    "GW Auras",
-    "Selesnya Auras"
-   ],
    "share": 0.8,
    "pace": "race",
    "headline": "Chump, gain life, and kill them. We can't target their creature.",
@@ -1025,11 +975,6 @@
   {
    "id": "mono-red-sligh",
    "name": "Mono Red Sligh",
-   "aka": [
-    "Red Deck Wins",
-    "RDW",
-    "Burn"
-   ],
    "share": null,
    "pace": "survive",
    "headline": "Cheap ground creatures and burn. Block well, gain life, then kill.",
@@ -1062,9 +1007,6 @@
   {
    "id": "mono-red-kiln-fiend",
    "name": "Mono Red Kiln Fiend",
-   "aka": [
-    "Blitz"
-   ],
    "share": null,
    "pace": "survive",
    "headline": "One creature, one huge hit. Always keep a blocker and Gnaw mana.",
