@@ -50,7 +50,7 @@
   // ---------- one puzzle ----------
   function start(p) {
     P = p; epoch++; hist = []; helped = false; answer = null; done = false; busy = false; hideSheet();
-    cur = E.make(Object.assign({}, p, { seed: (Math.random() * 1e9) | 0 })); E.shuffle(cur); cur.log = [];
+    cur = E.make(Object.assign({}, p, { seed: (Math.random() * 1e9) | 0 })); E.shuffle(cur, true); cur.log = [];
     $('#list').classList.add('hidden'); $('#play').classList.remove('hidden');
     const i = DATA.puzzles.indexOf(p); document.title = p.title + ' · Lethal Puzzles';
     $('#p-title').textContent = `${i + 1}. ${p.title}`; $('#p-sub').textContent = `${p.deck} vs ${p.arch}, turn ${p.turn}`;
@@ -76,7 +76,7 @@
     const pend = s.q.length && s.q[s.q.length - 1].k !== 'blocks';
     const strip = busy ? '<div class="said"><div class="last">Opponent is choosing blocks…</div></div>'
       : pend && !answer ? `<div class="said ask"><span>${esc(questionTitle(s))}</span><button class="big go" data-act="choice">Choose</button></div>`
-      : `<div class="said">${said.length ? said.map((t, i) => `<div class="${i === said.length - 1 ? 'last' : ''}">${esc(t)}</div>`).join('') : `<div class="last">${answer ? 'The answer, one play at a time.' : hist.length ? 'Mana added.' : `Deal ${s.ol} this turn.`}</div>`}</div>`;
+      : `<div class="said">${said.length ? said.map((t, i) => `<div class="${i === said.length - 1 ? 'last' : ''}">${esc(t)}</div>`).join('') : `<div class="last">${answer ? 'The answer, one play at a time.' : hist.length ? 'Mana added.' : `Deal ${s.ol} this turn.${s.top ? ` You are shown the top ${s.top} cards of your library.` : ''}`}</div>`}</div>`;
     $('#pboard').innerHTML = `
       <div class="side opp"><div class="stats"><span class="who">OPPONENT</span><span class="life" id="ol">${s.ol}</span></div>
         <div class="zone-label">Creatures</div><div class="row">${oppG(o => o.cr) || '<span class="empty">none</span>'}</div>
@@ -86,6 +86,7 @@
         <div class="zone-label">Creatures</div><div class="row">${bf(p => E.isCreature(p.n))}</div>
         <div class="zone-label">Lands and others</div><div class="row">${bf(p => !E.isCreature(p.n))}</div>
         <div class="zone-label">Hand (${s.hand.length})</div><div class="row">${names(s.hand).map(g => cardChip(g, 'hand', live && can(g[0]) && plays.some(p => p.n === g[0] && p.from !== 'gy' && p.a !== 'unearth'))).join('') || '<span class="empty">empty</span>'}</div>
+        ${s.top ? `<div class="zone-label">Top of your library, in this order (${s.top} known)</div><div class="row">${s.lib.slice(0, s.top).map(n => cardChip([n], 'top', false)).join('')}</div>` : ''}
         ${s.adv.length ? `<div class="zone-label">On an adventure</div><div class="row">${names(s.adv).map(g => cardChip(g, 'adv', false)).join('')}</div>` : ''}
         <div class="zone-label">Graveyard (${s.gy.length})</div><div class="row">${names(s.gy).map(g => cardChip(g, 'gy', live && plays.some(p => p.n === g[0] && (p.from === 'gy' || p.a === 'unearth') && (!p.cost || E.payments(s, p.cost).length)))).join('') || '<span class="empty">empty</span>'}</div></div>`;
     $('#pbar').innerHTML = answer
@@ -177,7 +178,7 @@
   }
   const LABEL = { land: () => 'Play it', cast: p => p.from === 'gy' ? 'Flashback' : 'Cast', cycle: () => 'Forestcycle', macabre: () => 'Discard it (exile nothing)', sweep: () => 'Cast Forktail Sweep', unearth: () => 'Unearth' };
   function tapCard(n, zone) {
-    const s = cur, ps = answer || done || busy || s.q.length ? [] : E.plays(s).filter(p => p.n === n && (zone === 'gy' ? p.from === 'gy' || p.a === 'unearth' : zone === 'adv' ? p.from === 'adv' : p.from !== 'gy' && p.from !== 'adv' && p.a !== 'unearth'));
+    const s = cur, ps = answer || done || busy || s.q.length || zone === 'top' ? [] : E.plays(s).filter(p => p.n === n && (zone === 'gy' ? p.from === 'gy' || p.a === 'unearth' : zone === 'adv' ? p.from === 'adv' : p.from !== 'gy' && p.from !== 'adv' && p.a !== 'unearth'));
     if (ps.length === 1 && ps[0].a === 'land') return commit([ps[0]]);
     sheet(n === '?' ? 'Unknown card' : n, ps.map((p, i) => { const ok = !p.cost || E.payments(s, p.cost).length || E.poolPays(s, p.cost).length; return `<button class="opt ${ok ? 'go' : ''}" data-i="${i}" ${ok ? '' : 'disabled'}><span>${LABEL[p.a](p)}</span><small style="color:inherit">${ok ? (p.sac ? 'sacrifice three creatures' : p.cost ? '{' + E.parseCost(p.cost).pips.reduce((a, c) => a.concat(c), E.parseCost(p.cost).g ? [E.parseCost(p.cost).g] : []).join('}{') + '}' : 'free') : 'not enough mana'}</small></button>`; }).join('') + (n === '?' ? '<p>In the answer, library cards stay hidden because the kill does not need them.</p>' : cardText(n)));
     $('#ps-body').querySelectorAll('.opt').forEach(b => b.onclick = () => { hideSheet(); doPlay(ps[+b.dataset.i]); });
@@ -214,7 +215,7 @@
     if (won) {
       save(P.id, helped ? 'helped' : j.sure ? 'solved' : 'lucky');
       const slip = j.slip >= 0 && j.slip < acts.length ? acts[j.slip] : null;
-      sheet('Solved', head + (j.sure ? `<p>That kill works whatever your library holds. You used ${plays(n)}${n > P.best ? `; the shortest line is ${P.best}` : n === P.best ? ', which is as short as it gets' : ''}.</p>` : `<p>It worked, but you needed help from your library.${slip ? ` The sure kill was gone after: <b>${esc(describe(slip, states[j.slip]))}</b>.` : ''}</p>`) + game + `<div class="rowb"><button class="big" id="f-ans">Show the shortest line</button>${nextB}</div>`);
+      sheet('Solved', head + (j.sure ? `<p>${P.top ? 'That kill uses only the library cards you were shown.' : 'That kill works whatever your library holds.'} You used ${plays(n)}${n > P.best ? `; the shortest line is ${P.best}` : n === P.best ? ', which is as short as it gets' : ''}.</p>` : `<p>It worked, but you needed help from your library.${slip ? ` The sure kill was gone after: <b>${esc(describe(slip, states[j.slip]))}</b>.` : ''}</p>`) + game + `<div class="rowb"><button class="big" id="f-ans">Show the shortest line</button>${nextB}</div>`);
     } else {
       const slip = j.slip >= 0 && j.slip < acts.length ? acts[j.slip] : null, still = j.slip === states.length - 1;
       sheet('Turn over', head + (still ? '<p>You still had a sure kill from here. Keep going.</p>' : slip ? `<p>You had a sure kill until: <b>${esc(describe(slip, states[j.slip]))}</b>.</p>` : '') + `<div class="rowb">${still ? '<button class="big go" id="f-cont">Keep playing</button>' : slip ? '<button class="big go" id="f-back">Go back to that point</button>' : '<button class="big go" id="f-re">Try again</button>'}<button class="big" id="f-ans">Show the answer</button></div>`);
@@ -240,7 +241,7 @@
   function hint() {
     sheet('Hint', `<p>${esc(P.hint)}</p><button class="opt" id="h-chk"><span>Do I still have a sure kill?</span></button><button class="opt" id="h-next"><span>Show me the next play</span><small>counts as help</small></button><button class="opt" id="h-ans"><span>Show the whole answer</span><small>counts as help</small></button><p id="h-out" aria-live="polite"></p>`);
     const out = t => { if ($('#h-out')) $('#h-out').textContent = t; };
-    $('#h-chk').onclick = async () => { out('Checking…'); const g = await ask('guaranteed', cur, 6000); out(g === true ? 'Yes. There is a kill from here that needs nothing from your library.' : g === false ? 'No. From here you need help from your library. Undo and look for something else.' : 'This position is too big to check in time. Try undoing a step.'); };
+    $('#h-chk').onclick = async () => { out('Checking…'); const g = await ask('guaranteed', cur, 6000); out(g === true ? 'Yes. There is a kill from here that needs no luck from your library.' : g === false ? 'No. From here you need help from your library. Undo and look for something else.' : 'This position is too big to check in time. Try undoing a step.'); };
     $('#h-next').onclick = async () => { out('Looking…'); const s = cur, r = await ask('solve', s); if (cur !== s) return; if (!r) return out(r === null ? 'There is no sure kill from here any more. Undo first.' : 'This position is too big to solve in time. Undo a step, or see the whole answer.'); helped = true; const i = r.line.findIndex(isPlay); const d = describe(i >= 0 && !s.q.length ? r.line.slice(0, i + 1) : [r.line[0]], s); const tap = i > 0 && !s.q.length ? r.line.slice(0, i).map(m => m.a === 'spawn' ? 'sacrifice Spawn' : `${(s.bf.find(b => b.id === m.id) || {}).n}${m.cr ? ' + ' + (s.bf.find(b => b.id === m.cr) || {}).n : ''} {${m.as}}`).join(', ') : ''; out(`Next: ${d}.${tap ? ` Mana: ${tap}.` : ''}`); };
     $('#h-ans').onclick = showAnswer;
   }
