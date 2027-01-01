@@ -103,6 +103,7 @@
     if (/^[^()]+ chooses [^()]+$/i.test(a) || /\((non)?creature cards to hand, rest to graveyard\)$/i.test(a)) return '';
     return a.replace(/^(Dredge .+?) to hand \(mill (\d+) to graveyard: /i, '$1 (mill $2: ')
       .replace(/ mills (\d+) to graveyard: /i, ' mills $1: ')
+      .replace(/^Mill (\d+) to graveyard: /i, 'Effect mills $1: ')  // opponent's mill effect on us (Thought Scour)
       .replace(/^(Cycle|discard|Sac) (.+?) to graveyard$/i, '$1 $2')
       .replace(/ picks (.+?) to hand$/i, ' picks $1')
       .replace(/ without paying its mana cost(?= with |$)/i, '')

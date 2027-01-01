@@ -571,21 +571,25 @@
    "strong": [
     "Repeated 5-toughness threats: Ent, then Giant, then both again.",
     "Snuff Out can't hit Giant or Imp. Each free one costs them 4 life: three did 12 of the 15 damage in a win {mo-435e5f83bc}.",
-    "Creature threats that don't need the yard: Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate, and force Counterspell or an edict. Keep Fang Dragon in after sideboarding.",
+    "Creature threats that don't need the yard: Avenging Hunter, Fang Dragon, Ent, attacking Imps. They dodge Spell Pierce and graveyard hate. Hunter won both post-board games of one match: one attack took them from 17 to 7 {mo-4d012e7c4f}, and it finished the other with a hard-cast Giant {mo-e0f3e0894c}.",
     {
-     "text": "Gatekeeper unearths. Counterspell can't stop them. Two Gatekeepers and two Mutts are 5 pings {mo-435e5f83bc}.",
+     "text": "Gatekeeper unearths. Counterspell can't stop them. Two Gatekeepers and two Mutts are 5 pings {mo-435e5f83bc}. Once Campfire is possible, save them for one finishing turn: chip damage gets gained back.",
      "needs": [
       "Molten Gatekeeper"
      ]
     }
    ],
    "beware": [
+    "Blue-black lands plus Deem Inferior means a Terror hybrid: it can still have Baleful Strix, Campfire and counters, so it doesn't run out of answers. Deem Inferior also keeps our creatures out of the yard. In one loss Campfire took them from 1 life back to 26 {mo-2bec9b48aa}.",
     "2 Bojuka Bog main, and Arms of Hadar (-2/-2 to our team) even before sideboarding. Post-board Nihil Spellbomb exiled the yard on turn 6 {mo-b289c03fe3}.",
     "Baleful Strix trades with any attacker.",
     "Campfire life gain, and it can shuffle their graveyard back so they don't deck."
    ],
-   "updated": "2026-12-30",
-   "note": "The logged match was a Tolarian Terror build. The stock list is Strix, Mystic and Thorn."
+   "updated": "2027-01-01",
+   "note": "Both logged matches of late were Tolarian Terror builds. The stock list is Strix, Mystic and Thorn.",
+   "aka": [
+    "Dimir Terror"
+   ]
   },
   {
    "id": "gates-fog",
@@ -1481,11 +1485,12 @@
     "Their long game beat us: Familiars and Skyfishers chumped every turn, and the game went to turn 12 {mo-11f1190b57}. Our wins came on turn 7 off Dread Returns on Giant {mo-342b86841a} {mo-e3963c3fca}."
    ],
    "stop": [
-    "Refurbished Familiar and Duress: discard takes Dread Return and Rumble from hand, so get them into the yard early.",
+    "Duress takes Dread Return or Rumble from hand, so get them into the yard early.",
     "Kor Skyfisher and Glint Hawk rebuy Familiar, Lembas and Tithing Blade.",
     "Dispatch exiles a Giant once they have metalcraft."
    ],
    "strong": [
+    "Refurbished Familiar's discard helps us: we choose what to discard, so pitch a Giant or Dread Return. A discarded Giant came back with Dread Return on turn 4 {mo-e3963c3fca}. This makes the matchup better for us than Boros Moxite, which looks similar.",
     {
      "text": "Ancient Grudge on their artifact lands and Lembas.",
      "needs": [
