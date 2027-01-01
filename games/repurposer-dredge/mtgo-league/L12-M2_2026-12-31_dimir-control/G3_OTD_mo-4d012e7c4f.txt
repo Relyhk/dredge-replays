@@ -1,0 +1,100 @@
+G3 | vs Unknown | 2026-12-31 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Survivors' Encampment, 2x Generous Ent, Town Greeter
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Avenging Hunter
+m1: Khalni Garden, // opp: Consider //, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Brainstorm, Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Eldrazi Repurposer
+m1: Holdout Settlement, Town Greeter, Town Greeter mills 4: Town Greeter, Malevolent Rumble, Forest, Molten Gatekeeper, Town Greeter picks Forest, // opp: Consider //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Island, Campfire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Avenging Hunter
+m1: 
+co: Town Greeter attacks
+m2: Forest, Eldrazi Repurposer, // opp: Counterspell, [Eldrazi Repurposer countered] //, Eldrazi Repurposer creates a Eldrazi Spawn token
+et: 
+[Life H 20 / O 19]
+--T4-O--
+uk: 
+dr: Unknown
+m1: flashback Deep Analysis, Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 16]
+--T4-H--
+uk: 
+dr: Town Greeter
+m1: Survivors' Encampment, Eldrazi Spawn to GY
+co: Town Greeter attacks
+m2: Avenging Hunter, // opp: Cycle Lórien Revealed, Campfire activated //
+et: 
+[Life H 20 / O 15]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Consider, Tolarian Terror, Nihil Spellbomb, Ice Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-H--
+uk: 
+dr: Dread Return
+m1: 
+co: Avenging Hunter attacks
+m2: Forest, Avenging Hunter, // opp: Campfire activated //
+et: 
+[Life H 20 / O 7]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated, Nihil Spellbomb to GY
+co: 
+m2: 
+et: 
+[Life H 20 / O 7]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log. Sideboard: 1x Malevolent Rumble, 2x Rotten Reunion, 2x Mesmeric Fiend, 1x Lotleth Giant, 3x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 1x Ancient Grudge, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (0 still unknown)
+==================

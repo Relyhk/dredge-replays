@@ -1,0 +1,276 @@
+G1 | vs Unknown | 2026-12-31 | OTP | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Satyr Wayfinder, Holdout Settlement, Forest, Molten Gatekeeper, 2x Malevolent Rumble, Wooded Ridgeline
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-H--
+uk: 
+dr: 
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-O--
+uk: 
+dr: Unknown
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Forest
+m1: Forest, Satyr Wayfinder, Satyr Wayfinder reveals Survivors' Encampment, Molten Gatekeeper, Molten Gatekeeper, Generous Ent (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Survivors' Encampment, // opp: Consider //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Island
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Molten Gatekeeper
+m1: 
+co: Satyr Wayfinder attacks
+m2: Survivors' Encampment, Molten Gatekeeper, // opp: Lose Focus, [Molten Gatekeeper countered] //
+et: 
+[Life H 20 / O 19]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Lórien Revealed, Ice Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T4-H--
+uk: 
+dr: Forest
+m1: 
+co: Satyr Wayfinder attacks
+m2: Holdout Settlement, Molten Gatekeeper, // opp: Consider //
+et: 
+[Life H 20 / O 18]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Ponder, Island, Dreams of Laguna, // hero: Molten Gatekeeper to another zone //, Deem Inferior, // hero: Deem Inferior chooses Second from the top //
+co: 
+m2: 
+et: 
+[Life H 20 / O 18]
+--T5-H--
+uk: 
+dr: (unknown)
+m1: Forest, Malevolent Rumble, Malevolent Rumble reveals Molten Gatekeeper, Lotleth Giant, Winding Way, Dread Return, Malevolent Rumble picks Molten Gatekeeper, Malevolent Rumble creates a Eldrazi Spawn token, Molten Gatekeeper
+co: Satyr Wayfinder attacks
+m2: 
+et: 
+[Life H 20 / O 17]
+--T5-O--
+uk: 
+dr: Unknown
+m1: flashback Deep Analysis, Island, Deem Inferior, // hero: Molten Gatekeeper to another zone, Deem Inferior chooses Second from the top //
+co: 
+m2: 
+et: 
+[Life H 20 / O 14]
+--T6-H--
+uk: 
+dr: Stinkweed Imp
+m1: Malevolent Rumble, // opp: Counterspell, [Malevolent Rumble countered] //, Stinkweed Imp
+co: Satyr Wayfinder attacks
+m2: flashback Dread Return, Sac Stinkweed Imp, Sac Eldrazi Spawn, Sac Satyr Wayfinder, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+et: 
+[Life H 20 / O 7]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Baleful Strix, Ponder, Ice Tunnel
+co: 
+m2: 
+et: 
+[Life H 20 / O 7]
+--T7-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Molten Gatekeeper, Survivors' Encampment, Town Greeter, Khalni Garden, Satyr Wayfinder)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered, Stinkweed Imp, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Block Molten Gatekeeper with Baleful Strix, // opp: Consider, Baleful Strix to GY //, Molten Gatekeeper to exile, Molten Gatekeeper to exile
+m2: 
+et: 
+[Life H 20 / O 4]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Baleful Strix, Island, Sneaky Snacker, Tolarian Terror
+co: 
+m2: 
+et: 
+[Life H 20 / O 4]
+--T8-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered, Scrapwork Mutt, Molten Gatekeeper triggered, discard Forest
+co: Molten Gatekeeper attacks, Molten Gatekeeper attacks, Stinkweed Imp attacks, Block Molten Gatekeeper with Tolarian Terror, Block Stinkweed Imp with Sneaky Snacker, Block Molten Gatekeeper with Baleful Strix, // opp: Baleful Strix to GY //, Molten Gatekeeper to exile, Molten Gatekeeper to exile, Stinkweed Imp to GY, // opp: Sneaky Snacker to GY //
+m2: Forest
+et: 
+[Life H 20 / O 1]
+--T8-O--
+uk: 
+dr: Unknown
+m1: Island, Deep Analysis, Campfire, Campfire activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 3]
+--T9-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Khalni Garden, Lotleth Giant, Malevolent Rumble, Gnaw to the Bone, Holdout Settlement)
+m1: 
+co: Scrapwork Mutt attacks, Lotleth Giant attacks, Block Lotleth Giant with Tolarian Terror, Lotleth Giant to GY, // opp: Tolarian Terror to GY //
+m2: 
+et: 
+[Life H 20 / O 1]
+--T9-O--
+uk: 
+dr: Unknown
+m1: Campfire, Sneaky Snacker to GY, // hero: Scrapwork Mutt to GY, flashback Gnaw to the Bone, Gnaw to the Bone //
+co: 
+m2: 
+et: 
+[Life H 44 / O 1]
+--T10-H--
+uk: 
+dr: (unknown)
+m1: 
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Sneaky Snacker
+m2: Haunted Mire, // opp: flashback Dreams of Laguna, Campfire activated, Campfire activated //
+et: 
+[Life H 44 / O 5]
+--T10-O--
+uk: 
+dr: Unknown
+m1: Baleful Strix, Ice Tunnel
+co: 
+m2: 
+et: 
+[Life H 44 / O 5]
+--T11-H--
+uk: 
+dr: Holdout Settlement
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Khalni Garden, Generous Ent, Lotleth Giant, Survivors' Encampment, Dread Return)
+co: Scrapwork Mutt attacks, Block Scrapwork Mutt with Baleful Strix, // opp: Baleful Strix to GY //, Scrapwork Mutt to exile
+m2: Stinkweed Imp, // opp: Campfire activated, Campfire activated //
+et: 
+[Life H 44 / O 9]
+--T11-O--
+uk: 
+dr: Unknown
+m1: Lórien Revealed, Island
+co: 
+m2: 
+et: 
+[Life H 44 / O 9]
+--T12-H--
+uk: 
+dr: Dread Return
+m1: 
+co: Stinkweed Imp attacks, // opp: Campfire activated, Campfire activated //
+m2: 
+et: 
+[Life H 44 / O 12]
+--T12-O--
+uk: 
+dr: Unknown
+m1: Deep Analysis, Island, Ponder
+co: 
+m2: 
+et: 
+[Life H 44 / O 12]
+--T13-H--
+uk: 
+dr: Generous Ent
+m1: Generous Ent, // opp: Counterspell, [Generous Ent countered], Thought Scour, Thought Scour mills 2: Sneaky Snacker, Ice Tunnel, Campfire activated, Campfire activated //
+co: 
+m2: 
+et: 
+[Life H 44 / O 16]
+--T13-O--
+uk: 
+dr: Unknown
+m1: Lórien Revealed, Ponder, Island, discard Sneaky Snacker
+co: 
+m2: 
+et: 
+[Life H 44 / O 16]
+--T14-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Scrapwork Mutt, discard Holdout Settlement, Dread Return, // opp: Counterspell, [Dread Return countered], Brainstorm, Campfire activated, Brainstorm, Campfire activated //
+co: 
+m2: 
+et: 
+[Life H 44 / O 20]
+--T14-O--
+uk: 
+dr: Unknown
+m1: Island, Lórien Revealed, Unable to Scream
+co: 
+m2: 
+et: 
+[Life H 44 / O 20]
+--T15-H--
+uk: 
+dr: Stinkweed Imp
+m1: Stinkweed Imp, Dread Return, // opp: Spell Pierce, [Dread Return countered], Campfire activated, Campfire activated //
+co: 
+m2: 
+et: 
+[Life H 44 / O 24]
+--T15-O--
+uk: 
+dr: Unknown
+m1: Brainstorm, Consider, Island, Deem Inferior, // hero: Stinkweed Imp to another zone, Deem Inferior chooses Bottom //
+co: Sneaky Snacker attacks, Sneaky Snacker attacks
+m2: 
+et: 
+[Life H 40 / O 24]
+--T16-H--
+uk: 
+dr: Lotleth Giant
+m1: Lotleth Giant, // opp: Counterspell, [Lotleth Giant countered], Brainstorm, Thought Scour //, // hero: Stinkweed Imp to GY //, Lotleth Giant mills 2: Eldrazi Repurposer, Malevolent Rumble, // opp: Exile Campfire, Campfire activated, Campfire activated //
+co: 
+m2: 
+et: 
+[Life H 32 / O 26]
+--T16-O--
+uk: 
+dr: Unknown
+m1: Baleful Strix, Preordain, Thought Scour, // hero: Mill 2 to graveyard: Town Greeter, Khalni Garden //, Thought Scour, // hero: Mill 2 to graveyard: Town Greeter, Stinkweed Imp //, Deem Inferior, // hero: Deem Inferior chooses Bottom //
+co: Sneaky Snacker attacks, Sneaky Snacker attacks, Sneaky Snacker attacks, Sneaky Snacker attacks
+m2: Brainstorm, Baleful Strix
+et: 
+[Life H 32 / O 26]
+--T17-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Eldrazi Repurposer, Forest, Stinkweed Imp, Scrapwork Mutt, Generous Ent)
+m1: Stinkweed Imp, // opp: Unable to Scream to GY //, Unearth Scrapwork Mutt (haste, exile at EOT), flashback Dread Return, Sac Scrapwork Mutt, // opp: Consider, Consider, Counterspell, [Dread Return countered] //
+co: 
+m2: 
+et: 
+[Life H 32 / O 26]
+
+End: Hero concedes T17.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: T2, T4, Opp turn after T4, T7, Opp turn after T9, T14, T16). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================
