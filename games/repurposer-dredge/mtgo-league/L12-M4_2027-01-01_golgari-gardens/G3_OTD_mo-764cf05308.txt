@@ -1,0 +1,140 @@
+G3 | vs Unknown | 2027-01-01 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Holdout Settlement, Forest, Generous Ent, Dread Return, Malevolent Rumble, Wooded Ridgeline, Avenging Hunter
+--Opp--
+O.Mull?: 1
+O.Hand: 6x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: (unknown)
+m1: Wooded Ridgeline
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Swamp, Ichor Wellspring
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Masked Vandal, Survivors' Encampment, Winding Way, Dread Return, Malevolent Rumble picks Masked Vandal, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Cycle Troll of Khazad-dûm, Swamp
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Forest, Molten Gatekeeper, // opp: Ichor Wellspring to GY, Fanatical Offering, Fanatical Offering creates a Map token //
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Haunted Mire, Nihil Spellbomb, Campfire
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Khalni Garden
+m1: Holdout Settlement, Avenging Hunter, Eldrazi Spawn to GY, // opp: Map to GY //, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, // opp: Campfire activated //
+m2: 
+et: 
+[Life H 19 / O 19]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Map Token (Target creature you control explores.) targeting Plant activated
+co: Plant Token attacks
+m2: Swamp, Crypt Rats, // hero: Avenging Hunter to GY //, Crypt Rats to GY
+et: 
+[Life H 19 / O 19]
+--T5-H--
+uk: 
+dr: (unknown)
+m1: 
+co: Avenging Hunter attacks, Molten Gatekeeper attacks, Block Molten Gatekeeper with Crypt Rats, // opp: Defile //
+m2: Masked Vandal, Molten Gatekeeper triggered, Scrapwork Mutt, Molten Gatekeeper triggered, discard Forest, Khalni Garden, // opp: Nihil Spellbomb to exile //, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+et: 
+[Life H 19 / O 16]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Nihil Spellbomb, Crypt Rats
+co: 
+m2: 
+et: 
+[Life H 19 / O 16]
+--T6-H--
+uk: 
+dr: Dread Return
+m1: 
+co: Scrapwork Mutt attacks, Masked Vandal attacks, Molten Gatekeeper attacks, Block Molten Gatekeeper with Crypt Rats, Block Masked Vandal with Plant Token, // opp: Crypt Rats activated //, Scrapwork Mutt to GY, Masked Vandal to GY, // opp: Crypt Rats to GY //
+m2: Survivors' Encampment, Generous Ent, Plant to GY, Molten Gatekeeper triggered, Generous Ent creates a Food token
+et: 
+[Life H 18 / O 14]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Ichor Wellspring, Fanatical Offering, Fanatical Offering creates a Map token, Snow-Covered Forest, Cast Down, // hero: Generous Ent to GY //
+co: 
+m2: 
+et: 
+[Life H 13 / O 14]
+--T7-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Scrapwork Mutt, Town Greeter, Molten Gatekeeper triggered, Molten Gatekeeper mills 4: Satyr Wayfinder, Masked Vandal, Khalni Garden, Molten Gatekeeper, Town Greeter picks Khalni Garden, Unearth Molten Gatekeeper (haste, exile at EOT), Molten Gatekeeper triggered, Khalni Garden, Khalni Garden creates a Plant token, Molten Gatekeeper triggered
+co: Molten Gatekeeper attacks, Scrapwork Mutt attacks, Block Molten Gatekeeper with Plant Token, Molten Gatekeeper to exile, Scrapwork Mutt to exile
+m2: 
+et: 
+[Life H 13 / O 7]
+--T8-O--
+uk: 
+dr: Unknown
+m1: Fanatical Offering, Fanatical Offering creates a Map token, Lembas, Swamp
+co: Plant Token attacks, Block Plant Token with Plant Token
+m2: Nihil Spellbomb, // hero: Plant to GY //
+et: 
+[Life H 13 / O 7]
+--T8-H--
+uk: // opp: Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated, Nihil Spellbomb (Exile target player's graveyard.) targeting Hero activated //
+dr: Forest
+m1: 
+co: Town Greeter attacks, // opp: Nihil Spellbomb to GY, Nihil Spellbomb to GY, Molten Gatekeeper attacks //
+m2: 
+et: 
+[Life H 13 / O -3]
+
+End: Opp concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, T3, Opp turn after T4). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Malevolent Rumble, 3x Gnaw to the Bone, 2x Lotleth Giant, 1x Faerie Macabre, 1x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (2 still unknown)
+==================
