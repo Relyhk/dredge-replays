@@ -1,0 +1,140 @@
+G2 | vs Unknown | 2027-01-01 | OTD | L
+Format: 18
+--0--
+Mull?: 0
+Hand: Khalni Garden, Satyr Wayfinder, Holdout Settlement, Forest, Dread Return, Eldrazi Repurposer, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Forest, Cycle Generous Ent
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: Generous Ent
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Roost Seek, Forest
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: Dread Return
+m1: Holdout Settlement, Malevolent Rumble, Malevolent Rumble reveals Scrapwork Mutt, Wooded Ridgeline, Holdout Settlement, Town Greeter, Malevolent Rumble picks Wooded Ridgeline, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Forest, Lead the Stampede, Lead the Stampede reveals Priest of Titania, Llanowar Elves, Faerie Macabre, discard Nyxborn Hydra
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Town Greeter
+m1: Wooded Ridgeline, Satyr Wayfinder, Satyr Wayfinder reveals Generous Ent, Khalni Garden, Malevolent Rumble, Generous Ent (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Gingerbread Cabin, Gingerbread Cabin creates a Food token, Priest of Titania, Llanowar Elves, discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Scrapwork Mutt and Generous Ent activated
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T4-H--
+uk: 
+dr: Molten Gatekeeper
+m1: Town Greeter, Town Greeter mills 4: Lotleth Giant, Haunted Mire, Eldrazi Repurposer, Gnaw to the Bone, Town Greeter picks Haunted Mire, Haunted Mire, Town Greeter, token to GY, Town Greeter mills 4: Holdout Settlement, Lotleth Giant, Khalni Garden, Fang Dragon, Town Greeter picks Holdout Settlement
+co: Satyr Wayfinder attacks
+m2: 
+et: 
+[Life H 20 / O 19]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Forest, Avenging Hunter
+co: 
+m2: 
+et: 
+[Life H 20 / O 19]
+--T5-H--
+uk: 
+dr: Scrapwork Mutt
+m1: Holdout Settlement, Eldrazi Repurposer, Eldrazi Repurposer creates a Eldrazi Spawn token
+co: Town Greeter attacks, Town Greeter attacks, Satyr Wayfinder attacks, Block Town Greeter with Avenging Hunter, Block Town Greeter with Llanowar Elves, Block Satyr Wayfinder with Priest of Titania, // opp: Llanowar Elves to GY //, Satyr Wayfinder to GY, Town Greeter to GY, Town Greeter to GY, // opp: Priest of Titania to GY //
+m2: 
+et: 
+[Life H 20 / O 19]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Forest, Lead the Stampede, Lead the Stampede reveals Llanowar Elves, Avenging Hunter, Fyndhorn Elves
+co: Avenging Hunter attacks
+m2: Llanowar Elves, Fyndhorn Elves, // hero: flashback Gnaw to the Bone //
+et: 
+[Life H 13 / O 19]
+--T6-H--
+uk: 
+dr: Forest
+m1: Dread Return, token to GY, Lotleth Giant returns to battlefield, // opp: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Lotleth Giant activated //
+co: Eldrazi Repurposer attacks, Block Eldrazi Repurposer with Fyndhorn Elves, // opp: Fyndhorn Elves to GY //, Eldrazi Repurposer to GY
+m2: Khalni Garden, token to GY, Khalni Garden creates a Plant token, flashback Dread Return, Fang Dragon returns to battlefield, // opp: discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Fang Dragon and Generous Ent activated //, Eldrazi Repurposer creates a Eldrazi Spawn token, Scrapwork Mutt, discard Molten Gatekeeper
+et: 
+[Life H 31 / O 19]
+--T7-O--
+uk: 
+dr: Unknown
+m1: Nyxborn Hydra with Bestow
+co: Avenging Hunter attacks
+m2: 
+et: 
+[Life H 26 / O 19]
+--T7-H--
+uk: 
+dr: Forest
+m1: Malevolent Rumble, Malevolent Rumble reveals Stinkweed Imp, Satyr Wayfinder, Forest, Dread Return, Malevolent Rumble picks Satyr Wayfinder, Malevolent Rumble creates a Eldrazi Spawn token, Forest, Satyr Wayfinder, Satyr Wayfinder reveals Forest, Khalni Garden, Satyr Wayfinder, Molten Gatekeeper (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Khalni Garden
+co: Scrapwork Mutt attacks
+m2: Dread Return, Town Greeter returns to battlefield, Town Greeter mills 4: Molten Gatekeeper, Malevolent Rumble, Molten Gatekeeper, Scrapwork Mutt
+et: 
+[Life H 14 / O 17]
+--T8-O--
+uk: 
+dr: Unknown
+m1: 
+co: Avenging Hunter attacks, Block Avenging Hunter with Satyr Wayfinder, // hero: Satyr Wayfinder to GY //
+m2: Quirion Ranger, // hero: token to GY //, Return Gingerbread Cabin to hand, Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Llanowar Elves activated, Gingerbread Cabin, Gingerbread Cabin creates a Food token, Quirion Ranger, Avenging Hunter, Undercity reveals Forest, Elvish Mystic, Generous Ent, Fyndhorn Elves, Priest of Titania, Quirion Ranger, Nyxborn Hydra, Forest, Sagu Wildling, Forest, Sagu Wildling triggered
+et: 
+[Life H 3 / O 20]
+--T8-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Survivors' Encampment, Dread Return, Town Greeter, Survivors' Encampment)
+m1: Unearth Molten Gatekeeper (haste, exile at EOT), Unearth Scrapwork Mutt (haste, exile at EOT), Molten Gatekeeper triggered, discard Generous Ent, Dredge Stinkweed Imp (mill 5: Satyr Wayfinder, Lotleth Giant, Lotleth Giant, Gnaw to the Bone, Scrapwork Mutt), flashback Dread Return, Lotleth Giant returns to battlefield, // opp: Food activated, discard Faerie Macabre, Faerie Macabre (Exile up to two target cards from graveyards.) targeting Lotleth Giant and Lotleth Giant activated //
+co: 
+m2: 
+et: 
+[Life H 3 / O 20]
+
+End: Hero concedes T8.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, Opp turn after T3). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Winding Way
+==================

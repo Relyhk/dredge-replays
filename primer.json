@@ -498,7 +498,7 @@
    ],
    "stop": [
     "Priest of Titania with Quirion Ranger makes most of their mana.",
-    "Nyxborn Hydra bestowed for a huge amount, with trample, is how they beat us.",
+    "Avenging Hunter, often with Nyxborn Hydra bestowed on it for trample. Together they did most of the damage in both post-board losses {mo-06da43640d} {mo-a1e08366f3}. Stinkweed Imp blocks and destroys Hunter.",
     "Timberwatch Elf makes any unblocked attacker lethal. Lead the Stampede and Winding Way refill them."
    ],
    "strong": [
@@ -509,9 +509,9 @@
    "beware": [
     "Chump blocks don't stop trample.",
     "Masked Vandal exiles Mutt or Gatekeeper.",
-    "Faerie Macabre after sideboarding fizzled a lone Giant on Dread Return {mo-df7f3b6f50}. Get two Giants in the yard first if you can."
+    "Post-board they can have four Faerie Macabre. In one game they used it four times, three in response to Dread Return, and each one exiled two cards {mo-06da43640d}. A deeper yard doesn't beat that, so lean on threats that don't need the yard: hard-cast Giant, Repurposer, Ent."
    ],
-   "updated": "2026-12-30",
+   "updated": "2027-01-02",
    "note": "Losses with both the Turbo and Repurposer lists."
   },
   {
