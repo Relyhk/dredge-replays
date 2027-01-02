@@ -1,0 +1,108 @@
+G1 | vs Unknown | 2027-01-01 | OTD | W
+Format: 18
+--0--
+Mull?: 0
+Hand: Stinkweed Imp, Khalni Garden, Satyr Wayfinder, Survivors' Encampment, Winding Way, Generous Ent, Malevolent Rumble
+--Opp--
+O.Mull?: 0
+O.Hand: 7x Unknown
+--T1-O--
+uk: 
+dr: 
+m1: Forest, Fyndhorn Elves
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T1-H--
+uk: 
+dr: (unknown)
+m1: Khalni Garden, Khalni Garden creates a Plant token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-O--
+uk: 
+dr: Unknown
+m1: Forest, Elvish Mystic, Priest of Titania
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T2-H--
+uk: 
+dr: (unknown)
+m1: Survivors' Encampment, Malevolent Rumble, Malevolent Rumble reveals Malevolent Rumble, Stinkweed Imp, Scrapwork Mutt, Molten Gatekeeper, Malevolent Rumble picks Scrapwork Mutt, Malevolent Rumble creates a Eldrazi Spawn token
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-O--
+uk: 
+dr: Unknown
+m1: Forest, Winding Way, Winding Way (creature): reveals 4: Forest | Timberwatch Elf | Nyxborn Hydra | Masked Vandal → hand: Timberwatch Elf | Nyxborn Hydra | Masked Vandal; GY: Forest, Timberwatch Elf, Nyxborn Hydra with Bestow
+co: 
+m2: 
+et: 
+[Life H 20 / O 20]
+--T3-H--
+uk: 
+dr: Dredge Stinkweed Imp (mill 5: Lotleth Giant, Eldrazi Repurposer, Lotleth Giant, Forest, Scrapwork Mutt)
+m1: Forest, Satyr Wayfinder, Plant to GY, Eldrazi Spawn to GY, Satyr Wayfinder reveals Generous Ent, Malevolent Rumble, Town Greeter, Molten Gatekeeper (a land may go to hand, rest to graveyard), Scrapwork Mutt, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Forest, Holdout Settlement, Holdout Settlement, Town Greeter, Dread Return), flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 20 / O 10]
+--T4-O--
+uk: 
+dr: Unknown
+m1: Forest, Generous Ent, Generous Ent creates a Food token, Food activated
+co: Elvish Mystic attacks, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Elvish Mystic activated
+m2: 
+et: 
+[Life H 20 / O 13]
+--T4-H--
+uk: 
+dr: Stinkweed Imp
+m1: Cycle Generous Ent, Forest
+co: 
+m2: 
+et: 
+[Life H 13 / O 13]
+--T5-O--
+uk: 
+dr: Unknown
+m1: Forest, Nyxborn Hydra with Bestow
+co: Generous Ent attacks, Elvish Mystic attacks, Fyndhorn Elves attacks, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Fyndhorn Elves activated, // hero: Gnaw to the Bone //
+m2: 
+et: 
+[Life H 37 / O 7]
+--T5-H--
+uk: 
+dr: (unknown)
+m1: 
+co: Lotleth Giant attacks
+m2: flashback Gnaw to the Bone
+et: 
+[Life H 37 / O 7]
+--T6-O--
+uk: 
+dr: Unknown
+m1: Quirion Ranger, Masked Vandal, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Generous Ent activated, Return Forest to hand, Quirion Ranger (Return a Forest you control to its owner's hand: Untap target creature.) targeting Timberwatch Elf activated, Forest, Timberwatch Elf (Target creature gets +X/+X until end of turn, where X is the number of Elves on the battlefield.) targeting Generous Ent activated
+co: Generous Ent attacks, Elvish Mystic attacks
+m2: 
+et: 
+[Life H 37 / O 7]
+--T6-H--
+uk: 
+dr: Dread Return
+m1: Scrapwork Mutt, discard Dread Return, Satyr Wayfinder, Satyr Wayfinder reveals Town Greeter, Scrapwork Mutt, Forest, Satyr Wayfinder (a land may go to hand, rest to graveyard), Satyr Wayfinder picks Forest, flashback Dread Return, Lotleth Giant returns to battlefield, Lotleth Giant triggered
+co: 
+m2: 
+et: 
+[Life H 10 / O 7]
+
+End: Opp concedes T6.
+Notes: Imported from MTGO log. Exporter v2. Life totals from mtgo.log (approximate after: Opp turn after T0, T1, Opp turn after T1, T3, Opp turn after T4). Sideboard: 2x Rotten Reunion, 2x Mesmeric Fiend, 2x Avenging Hunter, 1x Gnaw to the Bone, 2x Masked Vandal, 1x Faerie Macabre, 3x Ancient Grudge, 2x Forktail Sweep, 2x Fang Dragon. Draw counts differ between the logs, so turn-start draws were read from the snapshots (3 still unknown)
+==================
