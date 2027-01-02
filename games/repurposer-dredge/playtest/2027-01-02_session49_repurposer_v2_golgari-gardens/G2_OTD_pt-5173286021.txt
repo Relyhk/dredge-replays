@@ -1,0 +1,172 @@
+G2 | vs [01.4%] Golgari Gardens | 2027-01-02 | OTD | L
+Match: Bo3 | M1 G2 | 1-0 | post-board
+SB_H: +2 Ancient Grudge|+2 Masked Vandal|+2 Avenging Hunter|-2 Lotleth Giant|-2 Gnaw to the Bone|-2 Malevolent Rumble
+SB_O: +2 Rancid Earth|+2 Faerie Macabre|-2 Mycosynth Wellspring|-1 Tithing Blade|-1 Snuff Out
+--0--
+Mull?: 1
+Hand: Town Greeter, Scrapwork Mutt, Stinkweed Imp, Malevolent Rumble, 2x Forest, Avenging Hunter
+--Opp--
+O.Mull?: 0
+O.Hand: 2x Khalni Garden, Rancid Earth, Eviscerator's Insight, Fanatical Offering, Crypt Rats, Swamp
+SEED_H: Ancient Grudge|Dread Return|Satyr Wayfinder|Town Greeter|Dread Return|Molten Gatekeeper|Holdout Settlement|Holdout Settlement|Satyr Wayfinder|Forest|Scrapwork Mutt|Khalni Garden|Stinkweed Imp|Eldrazi Repurposer|Holdout Settlement|Survivors' Encampment|Forest|Masked Vandal|Scrapwork Mutt|Forest|Scrapwork Mutt|Masked Vandal|Malevolent Rumble|Dread Return|Eldrazi Repurposer|Generous Ent|Survivors' Encampment|Molten Gatekeeper|Generous Ent|Molten Gatekeeper|Molten Gatekeeper|Satyr Wayfinder|Town Greeter|Stinkweed Imp|Lotleth Giant|Winding Way|Khalni Garden|Avenging Hunter|Dread Return|Survivors' Encampment|Haunted Mire|Town Greeter|Satyr Wayfinder|Khalni Garden|Khalni Garden|Ancient Grudge|Generous Ent|Winding Way|Stinkweed Imp|Eldrazi Repurposer|Generous Ent|Wooded Ridgeline|Lotleth Giant
+SEED_O: Khalni Garden|Sagu Wildling|Cast Down|Ichor Wellspring|Nihil Spellbomb|Defile|Faerie Macabre|Fanatical Offering|Cast Down|Fanatical Offering|Forest|Cast Down|Khalni Garden|Campfire|Fanatical Offering|Nihil Spellbomb|Defile|Crypt Rats|Defile|Campfire|Swamp|Witch's Cottage|Troll of Khazad-dûm|Swamp|Swamp|Toxin Analysis|Campfire|Swamp|Eviscerator's Insight|Tithing Blade|Troll of Khazad-dûm|Lembas|Bojuka Bog|Rancid Earth|Eviscerator's Insight|Nihil Spellbomb|Swamp|Defile|Faerie Macabre|Ichor Wellspring|Swamp|Crypt Rats|Troll of Khazad-dûm|Desert|Eviscerator's Insight|Swamp|Swamp|Ichor Wellspring|Ichor Wellspring|Swamp|Desert|Lembas|Cast Down
+--T1-O--
+uk:
+dr:
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 53 / gy 0 / exile 0 / board 0 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T1-H--
+uk:
+dr: Ancient Grudge [hand 8 / lib 52]
+m1: Forest
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 53 / gy 0 / exile 0 / board 1]
+--T2-O--
+uk:
+dr: Khalni Garden [hand 7 / lib 52]
+m1: Swamp
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 7 / lib 52 / gy 0 / exile 0 / board 1 | O hand 6 / lib 52 / gy 0 / exile 0 / board 2]
+--T2-H--
+uk:
+dr: Dread Return [hand 8 / lib 51]
+m1: Forest, Town Greeter // Town Greeter ETB resolves // Town Greeter mills 4: Satyr Wayfinder, Town Greeter, Dread Return ★, Molten Gatekeeper ★ // [rewind 2], tap 2x Forest
+co:
+m2:
+et: // opp: Sac Plant, Fanatical Offering (sacrificed Plant) [paid Swamp + Khalni Garden / 0 lands left] // Fanatical Offering (sacrificed Plant) resolves // opp: draw Sagu Wildling (Fanatical Offering) [hand 6 / lib 51], draw Cast Down (Fanatical Offering) [hand 7 / lib 50], creates a Map token
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 7 / lib 50 / gy 1 / exile 0 / board 2]
+--T3-O--
+uk:
+dr: Ichor Wellspring [hand 8 / lib 49], tap Khalni Garden
+m1: Sagu Wildling (Roost Seek) // Sagu Wildling (Roost Seek) resolves, search, Swamp to hand, shuffle library, shuffle Sagu Wildling into library, Swamp, Ichor Wellspring [paid 2x Swamp / 0 lands left] // Ichor Wellspring ETB resolves, draw Swamp (Ichor Wellspring) [hand 7 / lib 48]
+co:
+m2:
+et:
+[Life H 20 / O 20]
+[Cards H hand 6 / lib 47 / gy 4 / exile 0 / board 3 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T3-H--
+uk:
+dr: Holdout Settlement [hand 7 / lib 46]
+m1: Holdout Settlement, Holdout Settlement mana ability (colored, tapped Town Greeter), Unearth Molten Gatekeeper (haste, exile at EOT) [paid Holdout Settlement / 2 lands left] // Unearth Molten Gatekeeper (haste, exile at EOT) resolves, Malevolent Rumble [paid 2x Forest / 0 lands left] // Malevolent Rumble resolves // Malevolent Rumble mills 4: Satyr Wayfinder, Forest, Scrapwork Mutt ★, Holdout Settlement, Malevolent Rumble picks Holdout Settlement, Malevolent Rumble creates a 0/1 Eldrazi Spawn token // Molten Gatekeeper deals 1 damage resolves (OL-1)
+co: Molten Gatekeeper attack, Combat damage: 2 to Opp (Molten Gatekeeper)
+m2:
+et: Unearth exile — Molten Gatekeeper resolves // Molten Gatekeeper exiled (unearth end step)
+[Life H 20 / O 17]
+[Cards H hand 6 / lib 42 / gy 7 / exile 1 / board 4 | O hand 7 / lib 48 / gy 1 / exile 0 / board 4]
+--T4-O--
+uk:
+dr: Bojuka Bog [hand 8 / lib 47]
+m1: Bojuka Bog [tapped] // Bojuka Bog ETB resolves, Bojuka Bog exiles opponent's graveyard (7 cards), Rancid Earth @ Holdout Settlement [paid 2x Swamp + Khalni Garden / 0 lands left] // Rancid Earth @ Holdout Settlement resolves // hero: Holdout Settlement dies
+co:
+m2:
+et:
+[Life H 20 / O 17]
+[Cards H hand 6 / lib 42 / gy 1 / exile 8 / board 3 | O hand 6 / lib 47 / gy 2 / exile 0 / board 5]
+--T4-H--
+uk:
+dr: Khalni Garden [hand 7 / lib 41]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token, Scrapwork Mutt [paid 2x Forest / 0 lands left] // Scrapwork Mutt ETB resolves, discard Stinkweed Imp, Dredge Stinkweed Imp (mill 5: Stinkweed Imp, Eldrazi Repurposer, Holdout Settlement, Survivors' Encampment, Forest) [hand 5 / lib 36]
+co: Town Greeter attacks, Combat damage: 1 to Opp (Town Greeter)
+m2:
+et:
+[Life H 20 / O 16]
+[Cards H hand 5 / lib 36 / gy 6 / exile 8 / board 5 | O hand 6 / lib 47 / gy 2 / exile 0 / board 5]
+--T5-O--
+uk:
+dr: Defile [hand 7 / lib 46]
+m1: Swamp, Crypt Rats [paid Swamp + Khalni Garden + Bojuka Bog / 2 lands left]
+co:
+m2: [rewind 3], Map activated (explore) @ Crypt Rats [paid Swamp / 1 land left], Sac Map // Map activated (explore) @ Crypt Rats resolves, explore (reveals Fanatical Offering), Crypt Rats +1 +1/+1 (1 total)
+et:
+[Life H 20 / O 16]
+[Cards H hand 5 / lib 36 / gy 6 / exile 8 / board 5 | O hand 5 / lib 46 / gy 2 / exile 0 / board 7]
+--T5-H--
+uk:
+dr: Masked Vandal [hand 6 / lib 35] // opp: Crypt Rats activated (X=1) [paid Swamp / 0 lands left] // Crypt Rats activated (X=1) resolves (HL-1) (OL-1) // Crypt Rats deals 1 damage to Town Greeter // Crypt Rats deals 1 damage to Eldrazi Spawn // Crypt Rats deals 1 damage to Plant // Crypt Rats deals 1 damage to Scrapwork Mutt // Crypt Rats deals 1 damage to Crypt Rats, Town Greeter dies, Eldrazi Spawn dies, Plant dies, Scrapwork Mutt dies
+m1: Holdout Settlement, Masked Vandal [paid 2x Forest / 2 lands left]
+co:
+m2:
+et:
+[Life H 19 / O 15]
+[Cards H hand 4 / lib 35 / gy 8 / exile 8 / board 5 | O hand 5 / lib 46 / gy 2 / exile 0 / board 7]
+--T6-O--
+uk:
+dr: Fanatical Offering [hand 6 / lib 45]
+m1: Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token // [rewind 3]
+co:
+m2:
+et:
+[Life H 19 / O 15]
+[Cards H hand 4 / lib 35 / gy 8 / exile 8 / board 5 | O hand 5 / lib 45 / gy 2 / exile 0 / board 8]
+--T6-H--
+uk:
+dr: Scrapwork Mutt [hand 5 / lib 34]
+m1: Scrapwork Mutt [paid 2x Forest / 2 lands left] // Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves, discard Ancient Grudge // Hero draws 1 (Forest) [hand 4 / lib 33], Forest
+co:
+m2:
+et: // opp: Defile @ Masked Vandal [paid Swamp / 4 lands left] // Defile @ Masked Vandal resolves // Defile: Masked Vandal gets -3/-3, Masked Vandal dies // opp: Sac Plant, Eviscerator's Insight (sacrificed Plant) [paid Swamp + Khalni Garden / 2 lands left] // Eviscerator's Insight (sacrificed Plant) resolves // opp: draw Toxin Analysis (Eviscerator's Insight) [hand 4 / lib 44], draw Lembas (Eviscerator's Insight) [hand 5 / lib 43], Crypt Rats activated (X=1) [paid Swamp / 1 land left] // Crypt Rats activated (X=1) resolves (HL-1) (OL-1) // Crypt Rats deals 1 damage to Scrapwork Mutt // Crypt Rats deals 1 damage to Crypt Rats, Scrapwork Mutt dies
+[Life H 18 / O 14]
+[Cards H hand 3 / lib 33 / gy 11 / exile 8 / board 5 | O hand 5 / lib 43 / gy 4 / exile 0 / board 8]
+--T7-O--
+uk:
+dr: Rancid Earth [hand 6 / lib 42]
+m1: Lembas [paid 2x Khalni Garden / 4 lands left] // Lembas ETB resolves, scry 1 (Witch's Cottage to bottom), draw Crypt Rats (Lembas) [hand 6 / lib 41], Khalni Garden [tapped] // Khalni Garden ETB resolves, Khalni Garden creates a 0/1 Plant token
+co:
+m2:
+et:
+[Life H 18 / O 14]
+[Cards H hand 3 / lib 33 / gy 11 / exile 8 / board 5 | O hand 5 / lib 41 / gy 4 / exile 0 / board 10]
+--T7-H--
+uk:
+dr: Scrapwork Mutt [hand 4 / lib 32]
+m1: [rewind 1], Avenging Hunter // Avenging Hunter resolves // Avenging Hunter ETB resolves, takes the initiative // Initiative — venture into Undercity resolves, ventures → Secret Entrance // Undercity: Secret Entrance resolves, search, no card taken, shuffle library // opp: Cast Down @ Avenging Hunter [paid Swamp + Bojuka Bog / 2 lands left] // Cast Down @ Avenging Hunter resolves, Avenging Hunter dies // opp: Sac Ichor Wellspring, Fanatical Offering (sacrificed Ichor Wellspring) [paid 2x Swamp / 0 lands left] // Ichor Wellspring to graveyard resolves // opp: draw Khalni Garden (Ichor Wellspring) [hand 4 / lib 40] // Fanatical Offering (sacrificed Ichor Wellspring) resolves // opp: draw Troll of Khazad-dûm (Fanatical Offering) [hand 5 / lib 39], draw Troll of Khazad-dûm (Fanatical Offering) [hand 6 / lib 38], creates a Map token // hero: tap 3x Forest + Holdout Settlement + Khalni Garden
+co:
+m2:
+et:
+[Life H 18 / O 14]
+[Cards H hand 3 / lib 32 / gy 12 / exile 8 / board 5 | O hand 6 / lib 38 / gy 7 / exile 0 / board 9]
+--T8-O--
+uk:
+dr: Faerie Macabre [hand 7 / lib 37]
+m1:
+co: Crypt Rats attacks, Combat damage: 2 to Hero (Crypt Rats) // Combat damage — take the initiative resolves, takes the initiative // Initiative — venture into Undercity resolves, ventures → Secret Entrance // Undercity: Secret Entrance resolves, search, Swamp to hand, shuffle library
+m2: Swamp, Rancid Earth @ Holdout Settlement [paid 2x Swamp + Khalni Garden / 5 lands left] // Rancid Earth @ Holdout Settlement resolves // hero: Holdout Settlement dies (HL-1) (OL-1) // Rancid Earth deals 1 damage to Crypt Rats // Rancid Earth deals 1 damage to Plant, Plant dies
+et:
+[Life H 15 / O 13]
+[Cards H hand 3 / lib 32 / gy 13 / exile 8 / board 4 | O hand 6 / lib 36 / gy 8 / exile 0 / board 10]
+--T8-H--
+uk:
+dr: Stinkweed Imp [hand 4 / lib 31], tap 2x Forest
+m1: Scrapwork Mutt // Scrapwork Mutt resolves // Scrapwork Mutt ETB resolves, discard Dread Return // Hero draws 1 (Eldrazi Repurposer) [hand 3 / lib 30]
+co:
+m2:
+et: // opp: Crypt Rats activated (X=1) [paid Swamp / 4 lands left] // Crypt Rats activated (X=1) resolves (HL-1) (OL-1) // Crypt Rats deals 1 damage to Scrapwork Mutt // Crypt Rats deals 1 damage to Crypt Rats, Scrapwork Mutt dies
+[Life H 14 / O 12]
+[Cards H hand 3 / lib 30 / gy 15 / exile 8 / board 4 | O hand 6 / lib 36 / gy 8 / exile 0 / board 10]
+--T9-O--
+uk: Initiative — venture into Undercity resolves, ventures → Forge // Undercity: Forge resolves, Crypt Rats +2 +1/+1 (3 total)
+dr: Swamp [hand 7 / lib 35]
+m1:
+co: Crypt Rats attacks, Combat damage: 4 to Hero (Crypt Rats)
+m2: Swamp, Troll of Khazad-dûm [paid Bojuka Bog + 3x Khalni Garden + 2x Swamp / 3 lands left]
+et:
+[Life H 10 / O 12]
+[Cards H hand 3 / lib 30 / gy 15 / exile 8 / board 4 | O hand 5 / lib 35 / gy 8 / exile 0 / board 12]
+--T9-H--
+uk:
+dr: Lotleth Giant [hand 4 / lib 29]
+
+End: Hero concedes T9.
+==================
+
